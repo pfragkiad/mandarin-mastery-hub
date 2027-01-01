@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-music-festivals-media",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -208,7 +208,26 @@
     "院": "Characters:院",
     "静": "Characters:静",
     "音": "Characters:音",
-    "饭": "Characters:饭"
+    "饭": "Characters:饭",
+    "为": "Characters:为",
+    "伎": "Characters:伎",
+    "优": "Characters:优",
+    "值": "Characters:值",
+    "写": "Characters:写",
+    "前": "Characters:前",
+    "原": "Characters:原",
+    "后": "Characters:后",
+    "啦": "Characters:啦",
+    "因": "Characters:因",
+    "得": "Characters:得",
+    "更": "Characters:更",
+    "来": "Characters:来",
+    "比": "Characters:比",
+    "者": "Characters:者",
+    "觉": "Characters:觉",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "雅": "Characters:雅"
   },
   "sections": {
     "overview": {
@@ -287,7 +306,9 @@
               "hanzi": "你会表演吗？",
               "pinyin": "nǐ huì biǎoyǎn ma?",
               "english": "Can you perform?",
-              "teaching_note": "Short everyday spoken use of 表演."
+              "teaching_note": "Short everyday spoken use of 表演.",
+              "vocabulary_entry_id": "a9ea6f79-c30e-52f2-8d3d-4f1c5b7af83a",
+              "vocabulary_example_id": "eeca69a2-25bd-597c-8e7f-c6240566a139"
             },
             {
               "id": "ex-0530-2",
@@ -296,7 +317,66 @@
               "hanzi": "孩子们正在表演。",
               "pinyin": "háizimen zhèngzài biǎoyǎn.",
               "english": "The children are performing.",
-              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense.",
+              "vocabulary_entry_id": "a9ea6f79-c30e-52f2-8d3d-4f1c5b7af83a",
+              "vocabulary_example_id": "9dfc10c5-1336-58fe-8d6b-dee55ae63b1e"
+            },
+            {
+              "id": "ex-tatoeba-b6e0eeea-baf1-518b-b5ed-0013adc6a423",
+              "hanzi": "比起歌舞伎，我更喜欢能乐表演，因为我觉得后者比前者优雅。",
+              "pinyin": "Bǐqǐ gēwǔjì, wǒ gèng xǐhuan néngyuè biǎoyǎn, yīnwèi wǒ juéde hòuzhě bǐ qiánzhě yōuyǎ.",
+              "english": "I prefer Noh to Kabuki because I find the former to be more elegant than the latter.",
+              "style": "written",
+              "register": "plain_written",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a9ea6f79-c30e-52f2-8d3d-4f1c5b7af83a",
+              "vocabulary_example_id": "b6e0eeea-baf1-518b-b5ed-0013adc6a423",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "333336"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333336,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333336"
+                },
+                "english": {
+                  "id": 10253656,
+                  "author": "bekindtoall",
+                  "url": "https://tatoeba.org/en/sentences/show/10253656"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Bi3qi3 ge1wu3ji4, wo3 geng4 xi3huan5 neng2yue4 biao3yan3, yin1wei4 wo3 jue2de5 hou4zhe3 bi3 qian2zhe3 you1ya3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "e10fec16166e6da9d2dcebabe047c7e96caf26e7c53e97c02ce961ca7c4dc041",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -332,7 +412,9 @@
               "hanzi": "讲个故事吧！",
               "pinyin": "jiǎng gè gùshi ba!",
               "english": "Tell me a story!",
-              "teaching_note": "Short everyday spoken use of 故事."
+              "teaching_note": "Short everyday spoken use of 故事.",
+              "vocabulary_entry_id": "271d5312-f731-574e-ae9f-8a4f0131363e",
+              "vocabulary_example_id": "93d344c4-0521-556c-959f-af1be7b492e1"
             },
             {
               "id": "ex-0650-2",
@@ -341,7 +423,66 @@
               "hanzi": "爷爷常给孩子讲故事。",
               "pinyin": "yéye cháng gěi háizi jiǎng gùshi.",
               "english": "Grandpa often tells stories to the children.",
-              "teaching_note": "Simple descriptive or narrative use of 故事."
+              "teaching_note": "Simple descriptive or narrative use of 故事.",
+              "vocabulary_entry_id": "271d5312-f731-574e-ae9f-8a4f0131363e",
+              "vocabulary_example_id": "a39cf990-a95e-5678-a06f-918eb1c16925"
+            },
+            {
+              "id": "ex-tatoeba-042b75be-785f-5b86-acd7-d58320278c1e",
+              "hanzi": "这个故事是我朋友写的。",
+              "pinyin": "Zhège gùshi shì wǒ péngyou xiě de.",
+              "english": "This story was written by my friend.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "271d5312-f731-574e-ae9f-8a4f0131363e",
+              "vocabulary_example_id": "042b75be-785f-5b86-acd7-d58320278c1e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2051558"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2051558,
+                  "author": "cranewang",
+                  "url": "https://tatoeba.org/en/sentences/show/2051558"
+                },
+                "english": {
+                  "id": 2051556,
+                  "author": "Dejo",
+                  "url": "https://tatoeba.org/en/sentences/show/2051556"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4ge5 gu4shi5 shi4 wo3 peng2you5 xie3 de5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "c3c0df71072b6991616adc7c4969e6ce2441d338157898ac21f7de6ff70ceab7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -914,7 +1055,9 @@
               "hanzi": "今天晚上看电影吗？",
               "pinyin": "jīntiān wǎnshang kàn diànyǐng ma?",
               "english": "Shall we watch a movie tonight?",
-              "teaching_note": "Daily time or schedule context illustrating 电影 in a straightforward sentence."
+              "teaching_note": "Daily time or schedule context illustrating 电影 in a straightforward sentence.",
+              "vocabulary_entry_id": "f5d31b4f-ee15-47a5-a93a-96cc71554248",
+              "vocabulary_example_id": "a21bcecc-1905-55d0-8982-2e9cf31f24bb"
             },
             {
               "id": "ex-0037-2",
@@ -923,7 +1066,66 @@
               "hanzi": "电影院今天有新电影。",
               "pinyin": "diànyǐngyuàn jīntiān yǒu xīn diànyǐng.",
               "english": "There is a new movie at the cinema today.",
-              "teaching_note": "Natural cinema listing; 新电影 means a new movie, with no advanced grammar."
+              "teaching_note": "Natural cinema listing; 新电影 means a new movie, with no advanced grammar.",
+              "vocabulary_entry_id": "f5d31b4f-ee15-47a5-a93a-96cc71554248",
+              "vocabulary_example_id": "db14a28c-1f41-5fe0-a90e-1726ed8c203e"
+            },
+            {
+              "id": "ex-tatoeba-8d048cf0-e683-5840-a4ca-0a9ddc5d80dc",
+              "hanzi": "那部电影值得一看。",
+              "pinyin": "Nà bù diànyǐng zhíde yī kàn.",
+              "english": "That movie is worth seeing.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f5d31b4f-ee15-47a5-a93a-96cc71554248",
+              "vocabulary_example_id": "8d048cf0-e683-5840-a4ca-0a9ddc5d80dc",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2029445"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2029445,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2029445"
+                },
+                "english": {
+                  "id": 68571,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/68571"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Na4 bu4 dian4ying3 zhi2de5 yi1 kan4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "812ed1f9f6b10ae093ef36755675e5fdef68cfaa3c7ca5c88f6da60dcfdd46ce",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -960,7 +1162,9 @@
               "hanzi": "电影院在学校旁边。",
               "pinyin": "diànyǐngyuàn zài xuéxiào pángbiān.",
               "english": "The cinema is next to the school.",
-              "teaching_note": "旁边 means “beside” and functions as a location word after 学校."
+              "teaching_note": "旁边 means “beside” and functions as a location word after 学校.",
+              "vocabulary_entry_id": "01855ec7-b918-4e55-bb86-f6fc66cf4e8c",
+              "vocabulary_example_id": "d0f98540-1bc2-4ed0-b0b7-189a69e2a889"
             },
             {
               "id": "ex-0038-2",
@@ -969,7 +1173,66 @@
               "hanzi": "电影院晚上八点有电影。",
               "pinyin": "diànyǐngyuàn wǎnshang bā diǎn yǒu diànyǐng.",
               "english": "The cinema has a movie at eight tonight.",
-              "teaching_note": "Daily time or schedule context illustrating 电影院 in a straightforward sentence."
+              "teaching_note": "Daily time or schedule context illustrating 电影院 in a straightforward sentence.",
+              "vocabulary_entry_id": "01855ec7-b918-4e55-bb86-f6fc66cf4e8c",
+              "vocabulary_example_id": "087910a4-660b-56b9-bd69-46ca1ded6d42"
+            },
+            {
+              "id": "ex-tatoeba-ec14c2ed-ca60-5967-b56a-509e0fab3514",
+              "hanzi": "原来他们前天去电影院啦。",
+              "pinyin": "Yuánlái tāmen qiántiān qù diànyǐngyuàn la.",
+              "english": "It turns out that they went to the cinema the day before yesterday.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "01855ec7-b918-4e55-bb86-f6fc66cf4e8c",
+              "vocabulary_example_id": "ec14c2ed-ca60-5967-b56a-509e0fab3514",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2051563"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2051563,
+                  "author": "cranewang",
+                  "url": "https://tatoeba.org/en/sentences/show/2051563"
+                },
+                "english": {
+                  "id": 2051564,
+                  "author": "cranewang",
+                  "url": "https://tatoeba.org/en/sentences/show/2051564"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Yuan2lai2 ta1men5 qian2tian1 qu4 dian4ying3yuan4 la1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "4470c4387c74f7b9aa52164bb20d75eb3088f649a61adbb2c0c37c6f53225c51",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

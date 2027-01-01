@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-home-objects-clothing-accessories",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -341,7 +341,11 @@
     "首": "Characters:首",
     "香": "Characters:香",
     "马": "Characters:马",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "但": "Characters:但",
+    "没": "Characters:没",
+    "色": "Characters:色",
+    "颜": "Characters:颜"
   },
   "sections": {
     "overview": {
@@ -466,22 +470,69 @@
           ],
           "examples": [
             {
-              "id": "ex-3772-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我在找有我尺寸的上衣。",
-              "pinyin": "Wǒ zài zhǎo yǒu wǒ chǐcùn de shàngyī.",
-              "english": "I'm looking for a coat in my size.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3772-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "工匠仔细核对了木板的尺寸。",
               "pinyin": "Gōngjiàng zǐxì hé duì le mùbǎn de chǐcùn.",
               "english": "The craftsman carefully checked the plank's dimensions.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "956a9e7d-4fd7-5266-b493-1b0ca820a451",
+              "vocabulary_example_id": "7d252d75-e1f8-5e1b-acab-8afccc0b93ca"
+            },
+            {
+              "id": "ex-tatoeba-dd867a20-81f4-52c8-a4d6-157576870a44",
+              "hanzi": "我们有你的尺寸，但是没有那个颜色。",
+              "pinyin": "Wǒmen yǒu nǐ de chǐcùn, dànshì méiyǒu nàge yánsè.",
+              "english": "We have your size, but not in that color.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "956a9e7d-4fd7-5266-b493-1b0ca820a451",
+              "vocabulary_example_id": "dd867a20-81f4-52c8-a4d6-157576870a44",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "332857"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332857,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332857"
+                },
+                "english": {
+                  "id": 4753829,
+                  "author": "garborg",
+                  "url": "https://tatoeba.org/en/sentences/show/4753829"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Wo3men5 you3 ni3 de5 chi3cun5, dan4shi4 mei2you3 na4ge5 yan2se4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "e17655a2b1a26f5d10533bf75a852b38535be7f661340568d997e7770cf2046f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -601,22 +652,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4167-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我因为化妆品皮肤过敏了。",
-              "pinyin": "Wǒ yīnwèi huàzhuāng pǐn pífū guòmǐn le.",
-              "english": "I got a makeup-induced rash.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4167-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "演员在演出前完成了化妆。",
               "pinyin": "Yǎnyuán zài yǎnchū qián wánchéng le huàzhuāng.",
               "english": "The actor finished applying makeup before the performance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b74b943b-b600-5aab-a59c-230477dec7ae",
+              "vocabulary_example_id": "cce31b1d-e502-5634-9951-be1339af26aa"
             }
           ]
         },
@@ -833,7 +877,42 @@
               "hanzi": "这辆车是最新款。",
               "pinyin": "Zhè liàng chē shì zuì xīnkuǎn.",
               "english": "This car is the latest model.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0512ac61-6d46-5b1f-8f6a-7857e7e245af",
+              "vocabulary_example_id": "09b45bcb-f12d-5582-a779-90f6dc80212c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5067"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2027923,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/2027923"
+                },
+                "english": {
+                  "id": 58722,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/58722"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e3a5212cd37200339964b243ffb27bc1441feff09db97e81a1c3f76f766dd1ae",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5067-2",
@@ -842,7 +921,9 @@
               "hanzi": "新款手机采用了更轻的材料。",
               "pinyin": "Xīnkuǎn shǒujī cǎiyòng le gèng qīng de cáiliào.",
               "english": "The new phone model uses lighter materials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0512ac61-6d46-5b1f-8f6a-7857e7e245af",
+              "vocabulary_example_id": "13636da5-cbd6-5279-939f-7f17a51bd585"
             }
           ]
         },
@@ -878,7 +959,42 @@
               "hanzi": "卷起你的袖子。",
               "pinyin": "Juǎnqǐ nǐ de xiùzi.",
               "english": "Roll up your sleeve.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "372cd1fb-9c99-5923-bbfa-a8e5d28ec231",
+              "vocabulary_example_id": "ea872968-5c17-54bf-b387-b32f20228650",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5083"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10699365,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10699365"
+                },
+                "english": {
+                  "id": 7765030,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/7765030"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8006f7837ac1bb111f720929b7886884209b1325dff0dbcb26d3a6fe83788d7c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5083-2",
@@ -887,7 +1003,9 @@
               "hanzi": "她卷起袖子，开始清洗餐具。",
               "pinyin": "Tā juǎnqǐ xiùzi, kāishǐ qīngxǐ cānjù.",
               "english": "She rolled up her sleeves and started washing the dishes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "372cd1fb-9c99-5923-bbfa-a8e5d28ec231",
+              "vocabulary_example_id": "065763f6-5424-551c-ba6f-23d70193e03f"
             }
           ]
         },
@@ -955,8 +1073,7 @@
     ],
     "featured_example_ids": [
       "ex-3640-1",
-      "ex-3688-1",
-      "ex-3772-1"
+      "ex-3688-1"
     ],
     "practice": {
       "enabled": true,

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-using-the-internet",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -123,7 +123,17 @@
     "主": "Characters:主",
     "动": "Characters:动",
     "目": "Characters:目",
-    "词": "Characters:词"
+    "词": "Characters:词",
+    "下": "Characters:下",
+    "他": "Characters:他",
+    "啊": "Characters:啊",
+    "坏": "Characters:坏",
+    "总": "Characters:总",
+    "意": "Characters:意",
+    "没": "Characters:没",
+    "用": "Characters:用",
+    "部": "Characters:部",
+    "随": "Characters:随"
   },
   "sections": {
     "overview": {
@@ -200,7 +210,9 @@
               "hanzi": "你在网上买的吗？",
               "pinyin": "nǐ zài wǎngshang mǎi de ma?",
               "english": "Did you buy it online?",
-              "teaching_note": "A short spoken example using 网上."
+              "teaching_note": "A short spoken example using 网上.",
+              "vocabulary_entry_id": "f62a12a0-826a-411a-a589-469f1eb6e6c8",
+              "vocabulary_example_id": "a4165db4-77bc-56f5-b247-0fc8a5261151"
             },
             {
               "id": "ex-451-2",
@@ -209,7 +221,66 @@
               "hanzi": "网上有很多中文书。",
               "pinyin": "wǎngshang yǒu hěn duō Zhōngwén shū.",
               "english": "There are many Chinese books online.",
-              "teaching_note": "A simple written example using 网上."
+              "teaching_note": "A simple written example using 网上.",
+              "vocabulary_entry_id": "f62a12a0-826a-411a-a589-469f1eb6e6c8",
+              "vocabulary_example_id": "f82240bb-8768-5d88-9804-3391978cac1b"
+            },
+            {
+              "id": "ex-tatoeba-864f560d-7738-5248-9e96-871c4708c0ab",
+              "hanzi": "他总是在网上。",
+              "pinyin": "Tā zǒngshì zài wǎngshàng.",
+              "english": "He is always online.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f62a12a0-826a-411a-a589-469f1eb6e6c8",
+              "vocabulary_example_id": "864f560d-7738-5248-9e96-871c4708c0ab",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3686664"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3686664,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/3686664"
+                },
+                "english": {
+                  "id": 3378258,
+                  "author": "_undertoad",
+                  "url": "https://tatoeba.org/en/sentences/show/3378258"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 zong3shi4 zai4 wang3shang4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "a465a9681f5493caa421d3436f517edd70c0382f21e84183446f57b89a00946f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -246,7 +317,9 @@
               "hanzi": "请给我打电话。",
               "pinyin": "qǐng gěi wǒ dǎ diànhuà.",
               "english": "Please give me a call.",
-              "teaching_note": "Short everyday instruction or request using 电话; the tone is polite or neutral."
+              "teaching_note": "Short everyday instruction or request using 电话; the tone is polite or neutral.",
+              "vocabulary_entry_id": "60b97887-c631-4ad4-85ad-27b00daedb37",
+              "vocabulary_example_id": "952e28c8-6942-5c18-bc0b-541577b4951b"
             },
             {
               "id": "ex-035-2",
@@ -255,7 +328,66 @@
               "hanzi": "这是学校的电话。",
               "pinyin": "zhè shì xuéxiào de diànhuà.",
               "english": "This is the school's phone number.",
-              "teaching_note": "School or study context showing 电话 in a simple description."
+              "teaching_note": "School or study context showing 电话 in a simple description.",
+              "vocabulary_entry_id": "60b97887-c631-4ad4-85ad-27b00daedb37",
+              "vocabulary_example_id": "e4074c28-245f-5d88-8f04-74017854a5e3"
+            },
+            {
+              "id": "ex-tatoeba-cd1970a1-dde1-5157-bab5-49227719d388",
+              "hanzi": "“可以用一下这部电话吗？”“请随意。”",
+              "pinyin": "\"Kěyǐ yòng yīxià zhè bù diànhuà ma?\" \"Qǐng suíyì.\"",
+              "english": "\"May I use this telephone?\" \"Go ahead.\"",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "60b97887-c631-4ad4-85ad-27b00daedb37",
+              "vocabulary_example_id": "cd1970a1-dde1-5157-bab5-49227719d388",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2003357"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2003357,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/2003357"
+                },
+                "english": {
+                  "id": 73902,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/73902"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "\"ke3yi3 yong4 yi1xia4 zhe4 bu4 dian4hua4 ma5?\"\"qing3 sui2yi4.\""
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "29603cacc5794be3b28f6a25d030d6eb6a43322183a9b2945e8569a5a12b014d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -291,7 +423,9 @@
               "hanzi": "我在电脑上学习。",
               "pinyin": "wǒ zài diànnǎo shàng xuéxí.",
               "english": "I study on the computer.",
-              "teaching_note": "Short beginner-level description illustrating 电脑 in context."
+              "teaching_note": "Short beginner-level description illustrating 电脑 in context.",
+              "vocabulary_entry_id": "0f42a458-efda-421b-a4ad-dd6dd87a45f5",
+              "vocabulary_example_id": "5c03b07d-d587-5e6b-b2fe-7da84d818b24"
             },
             {
               "id": "ex-036-2",
@@ -300,7 +434,66 @@
               "hanzi": "学校里有很多电脑。",
               "pinyin": "xuéxiào lǐ yǒu hěn duō diànnǎo.",
               "english": "There are many computers at school.",
-              "teaching_note": "School or study context showing 电脑 in a simple description."
+              "teaching_note": "School or study context showing 电脑 in a simple description.",
+              "vocabulary_entry_id": "0f42a458-efda-421b-a4ad-dd6dd87a45f5",
+              "vocabulary_example_id": "5b173133-9b2b-5eee-a19a-2fa9602e30a8"
+            },
+            {
+              "id": "ex-tatoeba-428f9113-92a9-56d4-b004-e7a2caf70026",
+              "hanzi": "啊！我的电脑坏了！",
+              "pinyin": "Ā! Wǒ de diànnǎo huài le!",
+              "english": "Aaah!! My computer is broken!",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "0f42a458-efda-421b-a4ad-dd6dd87a45f5",
+              "vocabulary_example_id": "428f9113-92a9-56d4-b004-e7a2caf70026",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "502884"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 502884,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/502884"
+                },
+                "english": {
+                  "id": 1910,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/1910"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "A1! wo3 de5 dian4nao3 huai4le5!"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "309848a79902c06d1e66d73c2b6cb877633b5a8ec8a752937c199d6ac6bf6dab",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -338,7 +531,9 @@
               "hanzi": "这是我的手机。",
               "pinyin": "zhè shì wǒ de shǒujī.",
               "english": "This is my mobile phone.",
-              "teaching_note": "手机 is a mobile phone; 这 points to the device being identified."
+              "teaching_note": "手机 is a mobile phone; 这 points to the device being identified.",
+              "vocabulary_entry_id": "2a832bcc-5e97-4e8b-8c6d-24ff9971abc7",
+              "vocabulary_example_id": "9193871d-0edd-4388-b879-95ca093148f7"
             },
             {
               "id": "ex-189-2",
@@ -347,7 +542,66 @@
               "hanzi": "上课的时候请不要玩手机。",
               "pinyin": "shàngkè de shíhou qǐng búyào wán shǒujī.",
               "english": "Please don't play with your phone during class.",
-              "teaching_note": "Short everyday instruction or request using 手机; the tone is polite or neutral."
+              "teaching_note": "Short everyday instruction or request using 手机; the tone is polite or neutral.",
+              "vocabulary_entry_id": "2a832bcc-5e97-4e8b-8c6d-24ff9971abc7",
+              "vocabulary_example_id": "bc873b32-6462-5b47-8d6e-4c7e65e75c63"
+            },
+            {
+              "id": "ex-tatoeba-27a3e812-b166-5106-b5c6-3d4d636a9e3c",
+              "hanzi": "我的手机没电了。",
+              "pinyin": "Wǒ de shǒujī méi diàn le.",
+              "english": "My phone died.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "2a832bcc-5e97-4e8b-8c6d-24ff9971abc7",
+              "vocabulary_example_id": "27a3e812-b166-5106-b5c6-3d4d636a9e3c",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "984472"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 984472,
+                  "author": "hsuan07",
+                  "url": "https://tatoeba.org/en/sentences/show/984472"
+                },
+                "english": {
+                  "id": 3346184,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/3346184"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 de5 shou3ji1 mei2dian4 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "f164707aaefce2f9a072ab7ee08421f2f309e495c7b6113ba22ac108cbe86591",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

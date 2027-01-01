@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-choosing-drinks-and-food",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -281,7 +281,9 @@
               "hanzi": "你喜欢喝咖啡吗？",
               "pinyin": "nǐ xǐhuan hē kāfēi ma?",
               "english": "Do you like drinking coffee?",
-              "teaching_note": "A short spoken example using 咖啡."
+              "teaching_note": "A short spoken example using 咖啡.",
+              "vocabulary_entry_id": "85fc88e9-6bd7-4a6f-912d-97ff6688e599",
+              "vocabulary_example_id": "fee34aa5-8731-5654-864f-c666018c46bb"
             },
             {
               "id": "ex-377-2",
@@ -290,7 +292,66 @@
               "hanzi": "这家饭馆也卖咖啡。",
               "pinyin": "zhè jiā fànguǎn yě mài kāfēi.",
               "english": "This restaurant also sells coffee.",
-              "teaching_note": "A simple written example using 咖啡."
+              "teaching_note": "A simple written example using 咖啡.",
+              "vocabulary_entry_id": "85fc88e9-6bd7-4a6f-912d-97ff6688e599",
+              "vocabulary_example_id": "c1fa5d26-5029-5a30-975c-803c41250815"
+            },
+            {
+              "id": "ex-tatoeba-0417c2cc-0409-5b9d-8638-86ffe463aa4e",
+              "hanzi": "你喝咖啡吗？",
+              "pinyin": "Nǐ hē kāfēi ma?",
+              "english": "Do you drink coffee?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "85fc88e9-6bd7-4a6f-912d-97ff6688e599",
+              "vocabulary_example_id": "0417c2cc-0409-5b9d-8638-86ffe463aa4e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "924920"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 924920,
+                  "author": "Covered",
+                  "url": "https://tatoeba.org/en/sentences/show/924920"
+                },
+                "english": {
+                  "id": 449095,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/449095"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ni3 he1 ka1fei1 ma5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "da84c219576a73b468446e2cf7a8e6567bda3607b10463fdce3179f1dd5f213e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

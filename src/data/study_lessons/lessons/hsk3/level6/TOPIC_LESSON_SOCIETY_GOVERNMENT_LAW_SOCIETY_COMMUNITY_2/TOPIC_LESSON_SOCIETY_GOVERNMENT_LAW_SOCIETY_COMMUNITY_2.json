@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-society-government-law-society-community-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -383,7 +383,12 @@
     "题": "Characters:题",
     "饰": "Characters:饰",
     "首": "Characters:首",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "世": "Characters:世",
+    "希": "Characters:希",
+    "望": "Characters:望",
+    "界": "Characters:界",
+    "谁": "Characters:谁"
   },
   "sections": {
     "overview": {
@@ -463,22 +468,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4076-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他是一位前无古人的大科学家。",
-              "pinyin": "Tā shì yī wèi qián wú gǔrén de dà kēxuéjiā.",
-              "english": "He is as great a scientist as ever lived.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4076-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "古人利用星象判断季节变化。",
               "pinyin": "Gǔrén lìyòng xīngxiàng pànduàn jìjié biànhuà.",
               "english": "People in ancient times used the stars to identify seasonal changes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "31472b3c-0e76-54c5-b275-0a043b55d06f",
+              "vocabulary_example_id": "6230be2a-9842-50ef-802e-21b6ec2e3052"
             }
           ]
         },
@@ -604,7 +602,9 @@
               "hanzi": "你会唱这首国歌吗？",
               "pinyin": "Nǐ huì chàng zhè shǒu guógē ma?",
               "english": "Can you sing this national anthem?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "911fb3ba-7118-5fd0-a51c-cc7758fcfea3",
+              "vocabulary_example_id": "b3dd0803-ade3-570a-90f3-d0f11d571cb8"
             },
             {
               "id": "ex-4109-2",
@@ -613,7 +613,42 @@
               "hanzi": "爱沙尼亚有它自己的国歌。",
               "pinyin": "Àishāníyà yǒu tā zìjǐ de guógē.",
               "english": "Estonia has its own national anthem.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "911fb3ba-7118-5fd0-a51c-cc7758fcfea3",
+              "vocabulary_example_id": "0d09f5a7-90b2-5ba7-8126-c30445cc7bc2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4109"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10695982,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10695982"
+                },
+                "english": {
+                  "id": 719181,
+                  "author": "Eldad",
+                  "url": "https://tatoeba.org/en/sentences/show/719181"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2660384a6865af4e41ea7e40cd3f13141e439f6810841edb31c3d591f69a173c",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -688,22 +723,69 @@
           ],
           "examples": [
             {
-              "id": "ex-4139-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "难道和平就永远无法降临吗？",
-              "pinyin": "Nándào hépíng jiù yǒngyuǎn wúfǎ jiànglín ma?",
-              "english": "Will peace never even come?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4139-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "双方过去是敌人，如今已经恢复了和平。",
               "pinyin": "Shuāngfāng guòqù shì dírén, rújīn yǐjīng huīfù le hépíng.",
               "english": "The two sides were formerly enemies but have now restored peace.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "775b4903-1750-570e-a6cc-49e34b2bbab6",
+              "vocabulary_example_id": "b3294f4f-9a54-5069-869a-897033c055f8"
+            },
+            {
+              "id": "ex-tatoeba-37cacb67-3051-5e7b-a0f5-be7f1444e8b4",
+              "hanzi": "谁都希望世界和平。",
+              "pinyin": "Shéi dōu xīwàng shìjiè hépíng.",
+              "english": "We are all longing for peace in the world.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "775b4903-1750-570e-a6cc-49e34b2bbab6",
+              "vocabulary_example_id": "37cacb67-3051-5e7b-a0f5-be7f1444e8b4",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2029473"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2029473,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2029473"
+                },
+                "english": {
+                  "id": 276550,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/276550"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Shei2 dou1 xi1wang4 shi4jie4he2ping2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "3e886ee6d1453bfddb8b5811e22d7e40924f276568238226ae60cb3ab45c443c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -739,7 +821,42 @@
               "hanzi": "我们必须学会与自然和谐共处。",
               "pinyin": "Wǒmen bìxū xuéhuì yǔ zìrán héxié gòngchǔ.",
               "english": "We must learn to live in harmony with nature.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9bdad20d-2c52-53a8-a7d6-0310465497ae",
+              "vocabulary_example_id": "9bed9535-05a1-5697-8dea-a2e2ca070b67",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4140"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5613678,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5613678"
+                },
+                "english": {
+                  "id": 248821,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/248821"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "83d2418373a019ba1ca11b9681f0ff7137bbf72ee0202f2e683462ae8cd3a3e7",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4140-2",
@@ -748,7 +865,9 @@
               "hanzi": "居民共同努力建设和谐社区。",
               "pinyin": "Jūmín gòngtóng nǔlì jiànshè héxié shèqū.",
               "english": "Residents worked together to build a harmonious community.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9bdad20d-2c52-53a8-a7d6-0310465497ae",
+              "vocabulary_example_id": "9e066c5a-20ee-526c-ab1e-6ca2d84a2498"
             }
           ]
         },
@@ -778,22 +897,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4180-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "皇帝的生日在星期日。",
-              "pinyin": "Huángdì de shēngrì zài xīngqīrì.",
-              "english": "The Emperor's Birthday fell on Sunday.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4180-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "皇帝命人修复受损的城墙。",
               "pinyin": "Huángdì mìngrén xiūfù shòusǔn de chéngqiáng.",
               "english": "The emperor ordered the damaged city wall to be repaired.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cda48064-21ed-5c8f-9170-bdc69e15da1e",
+              "vocabulary_example_id": "099060fc-d217-5a1f-91a5-0c9d995e16ad"
             }
           ]
         },
@@ -1009,7 +1121,42 @@
               "hanzi": "不是所有国家都加入了联合国。",
               "pinyin": "Bùshi suǒyǒu guójiā dōu jiārù le Liánhéguó.",
               "english": "Not every country belongs to the U.N.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "905aa938-b619-5f37-9adf-353246d222a6",
+              "vocabulary_example_id": "26b9e8ff-eef8-5e65-b877-fbcb08090817",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4443"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1891588,
+                  "author": "Venki",
+                  "url": "https://tatoeba.org/en/sentences/show/1891588"
+                },
+                "english": {
+                  "id": 1682839,
+                  "author": "gleki",
+                  "url": "https://tatoeba.org/en/sentences/show/1682839"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "58d22a980b845b2083ecf3696519acbf0b0dee2a620f78bf989f83631d368be4",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4443-2",
@@ -1018,7 +1165,9 @@
               "hanzi": "联合国代表参加了此次会议。",
               "pinyin": "Liánhéguó dàibiǎo cānjiā le cǐcì huìyì.",
               "english": "United Nations representatives attended this meeting.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "905aa938-b619-5f37-9adf-353246d222a6",
+              "vocabulary_example_id": "d543af3d-af33-5faa-a502-e89b93d3ae69"
             }
           ]
         },
@@ -1048,22 +1197,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4513-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你就是要面子。",
-              "pinyin": "Nǐ jiùshì yào miànzi.",
-              "english": "You're only saving face!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4513-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他承认了错误，没有为了面子而掩饰。",
               "pinyin": "Tā chéngrèn le cuòwù, méiyǒu wèile miànzi ér yǎnshì.",
               "english": "He admitted his mistake instead of hiding it to save face.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "943c1583-62b6-56b8-beee-638c03998cb9",
+              "vocabulary_example_id": "2570ad70-f3f7-55e6-bcf2-d80bf0c211a5"
             }
           ]
         },
@@ -1170,13 +1312,11 @@
       {
         "id": "gp-2",
         "title": "Using 古人 (gǔrén)",
-        "explanation": "古人 (gǔrén) means “people of ancient times; the ancients; extinct human species such as Homo erectus or Homo neanderthalensis” (noun).",
-        "example_id": "ex-4076-1"
+        "explanation": "古人 (gǔrén) means “people of ancient times; the ancients; extinct human species such as Homo erectus or Homo neanderthalensis” (noun)."
       }
     ],
     "featured_example_ids": [
       "ex-4075-1",
-      "ex-4076-1",
       "ex-4092-1"
     ],
     "practice": {

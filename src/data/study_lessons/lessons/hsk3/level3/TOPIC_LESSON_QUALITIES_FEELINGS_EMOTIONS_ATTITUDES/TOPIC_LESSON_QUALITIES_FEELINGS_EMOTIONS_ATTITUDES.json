@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-feelings-and-attitudes",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -252,7 +252,9 @@
     "馆": "Characters:馆",
     "首": "Characters:首",
     "高": "Characters:高",
-    "鼓": "Characters:鼓"
+    "鼓": "Characters:鼓",
+    "摄": "Characters:摄",
+    "蛇": "Characters:蛇"
   },
   "sections": {
     "overview": {
@@ -376,7 +378,9 @@
               "hanzi": "你对什么感兴趣？",
               "pinyin": "nǐ duì shénme gǎn xìngqù?",
               "english": "What are you interested in?",
-              "teaching_note": "Short everyday spoken use of 感兴趣."
+              "teaching_note": "Short everyday spoken use of 感兴趣.",
+              "vocabulary_entry_id": "368d5db7-0dfd-5470-9cbf-c13044f80503",
+              "vocabulary_example_id": "9becb58b-6889-5611-89bb-078ab39c7f30"
             },
             {
               "id": "ex-0639-2",
@@ -385,7 +389,66 @@
               "hanzi": "姐姐对中国历史感兴趣。",
               "pinyin": "jiějie duì Zhōngguó lìshǐ gǎn xìngqù.",
               "english": "My older sister is interested in Chinese history.",
-              "teaching_note": "Simple descriptive or narrative use of 感兴趣."
+              "teaching_note": "Simple descriptive or narrative use of 感兴趣.",
+              "vocabulary_entry_id": "368d5db7-0dfd-5470-9cbf-c13044f80503",
+              "vocabulary_example_id": "82298157-a6ca-5e5d-a3ed-acd5d7f79a77"
+            },
+            {
+              "id": "ex-tatoeba-b7009785-57b8-57e8-a147-e8abf34f589b",
+              "hanzi": "我对摄影感兴趣。",
+              "pinyin": "Wǒ duì shèyǐng gǎnxìngqù.",
+              "english": "I'm interested in photography.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "368d5db7-0dfd-5470-9cbf-c13044f80503",
+              "vocabulary_example_id": "b7009785-57b8-57e8-a147-e8abf34f589b",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "332751"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332751,
+                  "author": "popolady",
+                  "url": "https://tatoeba.org/en/sentences/show/332751"
+                },
+                "english": {
+                  "id": 11339281,
+                  "author": "ddnktr",
+                  "url": "https://tatoeba.org/en/sentences/show/11339281"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 dui4 she4ying3 gan3xing4qu4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "705dae3fed2d82f8860202de0f7bfe075401fc0877a18f962b954150ba87ce49",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -421,7 +484,9 @@
               "hanzi": "我有点害怕。",
               "pinyin": "wǒ yǒudiǎn hàipà.",
               "english": "I'm a little scared.",
-              "teaching_note": "Short everyday spoken use of 害怕."
+              "teaching_note": "Short everyday spoken use of 害怕.",
+              "vocabulary_entry_id": "fc4fce25-fed6-50c6-8f47-7ab3ac83e896",
+              "vocabulary_example_id": "76fce75f-a4f1-58fa-b180-94d5b82f9f47"
             },
             {
               "id": "ex-0662-2",
@@ -430,7 +495,66 @@
               "hanzi": "小孩子害怕一个人睡觉。",
               "pinyin": "xiǎo háizi hàipà yí ge rén shuìjiào.",
               "english": "The child is afraid of sleeping alone.",
-              "teaching_note": "Simple descriptive or narrative use of 害怕."
+              "teaching_note": "Simple descriptive or narrative use of 害怕.",
+              "vocabulary_entry_id": "fc4fce25-fed6-50c6-8f47-7ab3ac83e896",
+              "vocabulary_example_id": "c7c78cb7-fb16-5e90-966d-3f65d5dd990b"
+            },
+            {
+              "id": "ex-tatoeba-43cfbb9e-9b2c-57ed-87fe-418d103e7c82",
+              "hanzi": "他害怕蛇。",
+              "pinyin": "Tā hàipà shé.",
+              "english": "He's afraid of snakes.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "fc4fce25-fed6-50c6-8f47-7ab3ac83e896",
+              "vocabulary_example_id": "43cfbb9e-9b2c-57ed-87fe-418d103e7c82",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2084022"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2084022,
+                  "author": "egg0073",
+                  "url": "https://tatoeba.org/en/sentences/show/2084022"
+                },
+                "english": {
+                  "id": 2234595,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/2234595"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 hai4pa4 she2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "489e2fdf75a2384dc9245f9756878f13a07ac74d7a9b1770e1b2c711b2f44291",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-appearance-and-comparison",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -231,7 +231,8 @@
     "饭": "Characters:饭",
     "馆": "Characters:馆",
     "高": "Characters:高",
-    "黄": "Characters:黄"
+    "黄": "Characters:黄",
+    "猜": "Characters:猜"
   },
   "sections": {
     "overview": {
@@ -440,7 +441,9 @@
               "hanzi": "我们差不多到了。",
               "pinyin": "wǒmen chàbuduō dào le.",
               "english": "We're almost there.",
-              "teaching_note": "Short everyday spoken use of 差不多."
+              "teaching_note": "Short everyday spoken use of 差不多.",
+              "vocabulary_entry_id": "3be3fcd8-a6e2-5660-b480-0536ee2b98b0",
+              "vocabulary_example_id": "a3bfb51e-455d-5dd2-8803-4461bc6b407c"
             },
             {
               "id": "ex-0552-2",
@@ -449,7 +452,66 @@
               "hanzi": "这两个孩子差不多高。",
               "pinyin": "zhè liǎng gè háizi chàbuduō gāo.",
               "english": "The two children are about the same height.",
-              "teaching_note": "Simple descriptive or narrative use of 差不多."
+              "teaching_note": "Simple descriptive or narrative use of 差不多.",
+              "vocabulary_entry_id": "3be3fcd8-a6e2-5660-b480-0536ee2b98b0",
+              "vocabulary_example_id": "43e3f2e9-b535-50c4-b2b0-08733a7deb68"
+            },
+            {
+              "id": "ex-tatoeba-865e87cd-2a2f-5f08-880b-e929220f9698",
+              "hanzi": "你差不多猜对了。",
+              "pinyin": "Nǐ chàbuduō cāi duì le.",
+              "english": "Your guess is almost right.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "3be3fcd8-a6e2-5660-b480-0536ee2b98b0",
+              "vocabulary_example_id": "865e87cd-2a2f-5f08-880b-e929220f9698",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "476678"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 476678,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/476678"
+                },
+                "english": {
+                  "id": 17173,
+                  "author": "Zifre",
+                  "url": "https://tatoeba.org/en/sentences/show/17173"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ni3 cha4bu5duo1 cai1 dui4le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "bc50e6d312c9ea56098ed51e7f693ac4c72ece43173547f37ab226efc7ea5688",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -575,7 +637,9 @@
               "hanzi": "房间很干净！",
               "pinyin": "fángjiān hěn gānjìng!",
               "english": "The room is very clean!",
-              "teaching_note": "Short everyday spoken use of 干净."
+              "teaching_note": "Short everyday spoken use of 干净.",
+              "vocabulary_entry_id": "89ca964b-32f6-5069-9bbd-1c25b16cb0d6",
+              "vocabulary_example_id": "451542a6-70b1-50ba-9c74-2696365ac6ac"
             },
             {
               "id": "ex-0636-2",
@@ -584,7 +648,66 @@
               "hanzi": "教室打扫得很干净。",
               "pinyin": "jiàoshì dǎsǎo de hěn gānjìng.",
               "english": "The classroom has been cleaned thoroughly.",
-              "teaching_note": "Simple descriptive or narrative use of 干净."
+              "teaching_note": "Simple descriptive or narrative use of 干净.",
+              "vocabulary_entry_id": "89ca964b-32f6-5069-9bbd-1c25b16cb0d6",
+              "vocabulary_example_id": "ee270a45-1ac7-5029-ad5a-cd0bf2acacff"
+            },
+            {
+              "id": "ex-tatoeba-b2b1215e-8637-5ff1-80f1-7bdf477dd555",
+              "hanzi": "下午你把房间收拾干净。",
+              "pinyin": "Xiàwǔ nǐ bǎ fángjiān shōushi gānjìng.",
+              "english": "Clean up the room in the afternoon.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "89ca964b-32f6-5069-9bbd-1c25b16cb0d6",
+              "vocabulary_example_id": "b2b1215e-8637-5ff1-80f1-7bdf477dd555",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "9962473"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9962473,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9962473"
+                },
+                "english": {
+                  "id": 13805333,
+                  "author": "haohao",
+                  "url": "https://tatoeba.org/en/sentences/show/13805333"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Xia4wu3 ni3 ba3 fang2jian1 shou1shi5 gan1jing4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "255063522c6b2dba354ac3527f4c6f77019d9239cb05d9a1a1d331d77a66bb78",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -1160,7 +1283,9 @@
               "hanzi": "见到你很高兴。",
               "pinyin": "jiàndào nǐ hěn gāoxìng.",
               "english": "Nice to meet you.",
-              "teaching_note": "见到你很高兴 is a conventional greeting on meeting someone."
+              "teaching_note": "见到你很高兴 is a conventional greeting on meeting someone.",
+              "vocabulary_entry_id": "6784b97e-cb67-42ee-a7dd-45ad3f668ce5",
+              "vocabulary_example_id": "0fab5e96-1487-4268-82c5-4b1780f34d13"
             },
             {
               "id": "ex-0057-2",
@@ -1169,7 +1294,66 @@
               "hanzi": "学生们今天非常高兴。",
               "pinyin": "xuéshēngmen jīntiān fēicháng gāoxìng.",
               "english": "The students are very happy today.",
-              "teaching_note": "School or study context showing 高兴 in a simple description."
+              "teaching_note": "School or study context showing 高兴 in a simple description.",
+              "vocabulary_entry_id": "6784b97e-cb67-42ee-a7dd-45ad3f668ce5",
+              "vocabulary_example_id": "885af24c-ee01-5ed5-b8dd-16d8ba3848ec"
+            },
+            {
+              "id": "ex-tatoeba-be9124eb-b7f1-5f95-9b2c-3e234b2e22ff",
+              "hanzi": "很高兴见到你。",
+              "pinyin": "Hěn gāoxìng jiàndào nǐ.",
+              "english": "Nice to see you.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "6784b97e-cb67-42ee-a7dd-45ad3f668ce5",
+              "vocabulary_example_id": "be9124eb-b7f1-5f95-9b2c-3e234b2e22ff",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "349262"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 349262,
+                  "author": "zhouj1955",
+                  "url": "https://tatoeba.org/en/sentences/show/349262"
+                },
+                "english": {
+                  "id": 32688,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/32688"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Hen3 gao1xing4 jian4dao4 ni3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "96821f4bbf584c0191f7cc6a1cbdd443c473b6acdbe3c8b02eae6110d9e9ef2c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

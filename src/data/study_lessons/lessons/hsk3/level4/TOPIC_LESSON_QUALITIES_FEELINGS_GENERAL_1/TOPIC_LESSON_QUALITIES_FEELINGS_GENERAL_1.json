@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-character-traits-and-manners",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -315,7 +315,9 @@
     "非": "Characters:非",
     "面": "Characters:面",
     "顾": "Characters:顾",
-    "题": "Characters:题"
+    "题": "Characters:题",
+    "居": "Characters:居",
+    "邻": "Characters:邻"
   },
   "sections": {
     "overview": {
@@ -1302,7 +1304,9 @@
               "hanzi": "你们是什么关系？",
               "pinyin": "nǐmen shì shénme guānxì?",
               "english": "What is your relationship?",
-              "teaching_note": "Short everyday spoken use of 关系."
+              "teaching_note": "Short everyday spoken use of 关系.",
+              "vocabulary_entry_id": "02a3e306-bf3f-5dd7-ba20-3587c5ca63fc",
+              "vocabulary_example_id": "bed440e5-ccb0-5641-bedb-88ebee088b7a"
             },
             {
               "id": "ex-0654-2",
@@ -1311,7 +1315,66 @@
               "hanzi": "他们的关系很好。",
               "pinyin": "tāmen de guānxì hěn hǎo.",
               "english": "They have a good relationship.",
-              "teaching_note": "Simple descriptive or narrative use of 关系."
+              "teaching_note": "Simple descriptive or narrative use of 关系.",
+              "vocabulary_entry_id": "02a3e306-bf3f-5dd7-ba20-3587c5ca63fc",
+              "vocabulary_example_id": "22e0efb8-4ac0-573c-8642-7e1816295107"
+            },
+            {
+              "id": "ex-tatoeba-d58014a6-9428-52b9-8efa-8de3d93d7a41",
+              "hanzi": "我和我的邻居关系很好。",
+              "pinyin": "Wǒ hé wǒ de línjū guānxi hěn hǎo.",
+              "english": "I'm on good terms with the neighbors.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "02a3e306-bf3f-5dd7-ba20-3587c5ca63fc",
+              "vocabulary_example_id": "d58014a6-9428-52b9-8efa-8de3d93d7a41",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "346808"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 346808,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/346808"
+                },
+                "english": {
+                  "id": 256959,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/256959"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 he2 wo3 de5 lin2ju1 guan1xi5 hen3 hao3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "8ef9974f4bc99107dc5037493dbdfdbd51469158d934f60eba86efe1870a339c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-communication-social-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -562,22 +562,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3720-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "她有勇气去查询考试的结果。",
-              "pinyin": "Tā yǒu yǒngqì qù cháxún kǎoshì de jiéguǒ.",
-              "english": "She had the courage to go and inquire about the results of the exam.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3720-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "旅客可在网站查询列车时刻。",
               "pinyin": "Lǚkè kě zài wǎngzhàn cháxún lièchē shíkè.",
               "english": "Passengers can check train times on the website.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8e2efcf5-90c9-516a-98eb-666ab828ebf4",
+              "vocabulary_example_id": "ccb9a970-ce6a-500f-acab-0eaa2998bd80"
             }
           ]
         },
@@ -611,7 +604,42 @@
               "hanzi": "我不喜欢你嘲笑她的方式。",
               "pinyin": "Wǒ bù xǐhuan nǐ cháoxiào tā de fāngshì.",
               "english": "I don't like the way you laugh at her.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2f2edcce-f1df-5964-a5d2-9008cc213019",
+              "vocabulary_example_id": "fcfa598c-0f5e-58d9-824d-a66ba24ce264",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3743"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333671,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333671"
+                },
+                "english": {
+                  "id": 252706,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/252706"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5d9f81d60e583ddd323b6a525e3c2db17d4a7c91155bb062da9da09263bdc67e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3743-2",
@@ -620,7 +648,9 @@
               "hanzi": "他没有嘲笑同伴的失误。",
               "pinyin": "Tā méiyǒu cháoxiào tóngbàn de shīwù.",
               "english": "He did not mock his companion's mistake.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2f2edcce-f1df-5964-a5d2-9008cc213019",
+              "vocabulary_example_id": "015eb824-e48c-5f4e-8e09-ea98d37462f0"
             }
           ]
         },
@@ -654,7 +684,42 @@
               "hanzi": "你知道吗，他们又在吵架。",
               "pinyin": "Nǐ zhīdào ma, tāmen yòu zài chǎojià.",
               "english": "They're arguing again, you know.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0bfe7363-9ebb-5223-8bc0-fa5476abdb59",
+              "vocabulary_example_id": "e08f4fcb-bd99-5642-a224-a7c903f29b1d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3746"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9955754,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9955754"
+                },
+                "english": {
+                  "id": 10540358,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/10540358"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "da3cb7cf66c3445d78a657dbd7755954d0975568cdcf2fc51d77bc4a5759ffa7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3746-2",
@@ -663,7 +728,42 @@
               "hanzi": "他们总是为了小事吵架。",
               "pinyin": "Tāmen zǒngshì wèile xiǎoshì chǎojià.",
               "english": "They always fight over little things.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0bfe7363-9ebb-5223-8bc0-fa5476abdb59",
+              "vocabulary_example_id": "41c71303-e3db-5409-a719-304a1c137210",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3746"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8744878,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8744878"
+                },
+                "english": {
+                  "id": 8742932,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/8742932"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9b5caad6035fe5eeaba6746518fcd8f282bf8f2be6eee0178740dd051bb5c333",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -741,7 +841,42 @@
               "hanzi": "第一次听到弟弟称呼我姐姐。",
               "pinyin": "Dìyīcì tīngdào dìdi chēnghu wǒ jiějie.",
               "english": "This is the first time I've heard my little brother call me \"big sister.\"",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a8bc6412-d76b-5436-9333-07b01c2b381e",
+              "vocabulary_example_id": "c1618177-b4d9-59ec-a582-dbc4001cad5b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3753"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8588296,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8588296"
+                },
+                "english": {
+                  "id": 10251190,
+                  "author": "bekindtoall",
+                  "url": "https://tatoeba.org/en/sentences/show/10251190"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a61a51c8ded3ae7f1f6622018967580b51b25595df05eb765a827709e96dac35",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3753-2",
@@ -750,7 +885,9 @@
               "hanzi": "这种亲切的称呼拉近了彼此的距离。",
               "pinyin": "Zhèzhǒng qīnqiè de chēnghu lājìn le bǐcǐ de jùlí.",
               "english": "This friendly form of address brought them closer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a8bc6412-d76b-5436-9333-07b01c2b381e",
+              "vocabulary_example_id": "6df81327-f9e9-56de-8846-1961950a5277"
             }
           ]
         },
@@ -819,26 +956,7 @@
               "entry_id": 3764
             }
           ],
-          "examples": [
-            {
-              "id": "ex-3764-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "她接下来说你应该遵守你的承诺。",
-              "pinyin": "Tā jiēxiàlái shuō nǐ yīnggāi zūnshǒu nǐ de chéngnuò.",
-              "english": "She continued that you should keep your promise.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3764-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "朋友之间的承诺自然会奉行到底。",
-              "pinyin": "Péngyou zhījiān de chéngnuò zìrán huì fèngxíng dàodǐ.",
-              "english": "A promise between friends naturally will be carried out to the end.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-3802",
@@ -913,7 +1031,42 @@
               "hanzi": "收到此邮件后请尽快给我答复。",
               "pinyin": "Shōudào cǐ yóujiàn hòu qǐng jǐnkuài gěi wǒ dáfù.",
               "english": "Please send me a reply as soon as you receive this mail.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "471b0d95-56cb-5dba-87f0-759496420284",
+              "vocabulary_example_id": "1dbcb214-87e9-520b-8dbc-71c1705376bb",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3835"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 528038,
+                  "author": "biglion",
+                  "url": "https://tatoeba.org/en/sentences/show/528038"
+                },
+                "english": {
+                  "id": 54950,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/54950"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0d88c43c5354400923a96ade7f06add74144b604bed7bd9744a476adca67bcf7",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3835-2",
@@ -922,7 +1075,9 @@
               "hanzi": "委员会将在审核后给予正式答复。",
               "pinyin": "Wěiyuánhuì jiāng zài shěnhé hòu jǐyǔ zhèngshì dáfù.",
               "english": "The committee will give a formal reply after its review.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "471b0d95-56cb-5dba-87f0-759496420284",
+              "vocabulary_example_id": "2bb3699f-b144-5887-ae6c-9987737ee1ce"
             }
           ]
         },
@@ -1044,7 +1199,42 @@
               "hanzi": "那个日文词汇没有对应的英文。",
               "pinyin": "Nàge rìwén cíhuì méiyǒu duìyìng de yīngwén.",
               "english": "That Japanese word has no equivalent in English.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "839f991a-1090-5b6a-8c2f-8ef090689293",
+              "vocabulary_example_id": "983f3413-e79f-526a-95ee-b7e8b6cbb320",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3933"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3380491,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/3380491"
+                },
+                "english": {
+                  "id": 44570,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/44570"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f8cf387678281a368ff449ee46ea8089c112b609ebff580044788ed7fa014f2b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3933-2",
@@ -1053,7 +1243,9 @@
               "hanzi": "图例中的颜色与地图一一对应。",
               "pinyin": "Túlì zhōng de yánsè yǔ dìtú yīyī duìyìng.",
               "english": "The colors in the legend correspond to those on the map.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "839f991a-1090-5b6a-8c2f-8ef090689293",
+              "vocabulary_example_id": "3ca111d1-f892-561e-a0f6-8b638cf9aaa9"
             }
           ]
         },
@@ -1087,7 +1279,42 @@
               "hanzi": "多亏有了他，我们才能在这里。",
               "pinyin": "Duōkuī yǒule tā, wǒmen cáinéng zài zhèlǐ.",
               "english": "Thanks to him, we're here.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2fa96e80-3db7-5b4e-8146-df8ca9c1a569",
+              "vocabulary_example_id": "95fe9edf-4638-5f23-b3e7-2a414b5a9159",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3937"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9479766,
+                  "author": "jin1",
+                  "url": "https://tatoeba.org/en/sentences/show/9479766"
+                },
+                "english": {
+                  "id": 10754019,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/10754019"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6d2672fb763cb3d01f9cc0e10a5f4c41dd821778472b2a33b64810c48db4bfc7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3937-2",
@@ -1096,7 +1323,9 @@
               "hanzi": "多亏大家协助，任务顺利完成。",
               "pinyin": "Duōkuī dàjiā xiézhù, rènwu shùnlì wánchéng.",
               "english": "Thanks to everyone's help, the task was completed smoothly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2fa96e80-3db7-5b4e-8146-df8ca9c1a569",
+              "vocabulary_example_id": "a0cbd446-3bfc-5864-91dd-488e17f247f7"
             }
           ]
         },
@@ -1217,7 +1446,42 @@
               "hanzi": "你干脆也来吧。",
               "pinyin": "Nǐ gāncuì yě lái ba.",
               "english": "You might as well come, too.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5b067b78-ac61-51b3-9d8f-81a2fc9da58f",
+              "vocabulary_example_id": "567aea06-0297-54a5-87a1-8ee0521e2154",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4017"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9423281,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9423281"
+                },
+                "english": {
+                  "id": 8952157,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/8952157"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "98cd4a0895c6387d06513d17a73bec9cc34cd40fdd3f8a3e9445d53fa485d166",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4017-2",
@@ -1226,7 +1490,42 @@
               "hanzi": "他跟他们干脆地断绝来往了。",
               "pinyin": "Tā gēn tāmen gāncuì de duànjué láiwǎng le.",
               "english": "He made a clean break with them.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5b067b78-ac61-51b3-9d8f-81a2fc9da58f",
+              "vocabulary_example_id": "4d47fb42-4865-51ef-b56c-299ac792a6e2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4017"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5595117,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5595117"
+                },
+                "english": {
+                  "id": 302528,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/302528"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3630a6cae8414314bbb98fdef75f538363b6755854ba4854b5f0b4387a791b7d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-home-objects-everyday-objects-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -440,7 +440,42 @@
               "hanzi": "他打了墙壁一拳。",
               "pinyin": "Tā dǎ le qiángbì yī quán.",
               "english": "He hit the wall with his fist.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f96ab312-2845-5411-b022-e2ca6d6108d0",
+              "vocabulary_example_id": "33392cc8-a8af-5404-932d-3ecc7267fda7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4643"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9400797,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9400797"
+                },
+                "english": {
+                  "id": 7388585,
+                  "author": "CH",
+                  "url": "https://tatoeba.org/en/sentences/show/7388585"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "da6641cc4208aee07ee72e3b48fe7623ff2e13f4e3a2dd6526d645a757642f55",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4643-2",
@@ -449,7 +484,9 @@
               "hanzi": "工程师测量了墙壁的厚度。",
               "pinyin": "Gōngchéngshī cèliáng le qiángbì de hòudù.",
               "english": "The engineer measured the thickness of the wall.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f96ab312-2845-5411-b022-e2ca6d6108d0",
+              "vocabulary_example_id": "319e7588-98ff-5790-a347-d2bc5c14e155"
             }
           ]
         },
@@ -530,7 +567,42 @@
               "hanzi": "别躺在水泥地上。",
               "pinyin": "Bié tǎng zài shuǐní dìshang.",
               "english": "Don't lie on the cement floor.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "09278759-a214-5205-8915-52506646f368",
+              "vocabulary_example_id": "992113cc-5076-5c20-ae0b-5d9cbc4a0f71",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4837"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 11019967,
+                  "author": "xjjAstrus",
+                  "url": "https://tatoeba.org/en/sentences/show/11019967"
+                },
+                "english": {
+                  "id": 11149232,
+                  "author": "cypherpartiv",
+                  "url": "https://tatoeba.org/en/sentences/show/11149232"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6ef12d818dfe81a0a59878fd342cf38b0b5b3ef962e167d480f6d8985641599e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4837-2",
@@ -539,7 +611,9 @@
               "hanzi": "工人将搅拌好的水泥用于修补路面。",
               "pinyin": "Gōngrén jiāng jiǎobàn hǎo de shuǐní yòngyú xiūbǔ lùmiàn.",
               "english": "The workers used the mixed cement to repair the road surface.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "09278759-a214-5205-8915-52506646f368",
+              "vocabulary_example_id": "842cc672-d368-5b19-b5b7-b99b8f9e5502"
             }
           ]
         },
@@ -575,7 +649,42 @@
               "hanzi": "墨汁用作染料时会产生有趣的图案。",
               "pinyin": "Mòzhī yòngzuò rǎnliào shí huì chǎnshēng yǒuqù de tú’àn.",
               "english": "India ink produces an interesting pattern when used as a dye.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fac5c3eb-b2e7-5319-bf0d-d12bed6a5756",
+              "vocabulary_example_id": "4d643c2c-f505-5a55-97ed-48280789e203",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4928"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10201155,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/10201155"
+                },
+                "english": {
+                  "id": 322032,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/322032"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "85344ae25ab362c090843dc91c279ba26c6ddff372bd906328481eb7d061af57",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4928-2",
@@ -584,7 +693,9 @@
               "hanzi": "设计师在图案中采用了圆和方两种形状。",
               "pinyin": "Shèjìshī zài tú’àn zhōng cǎiyòng le yuán hé fāng liǎng zhǒng xíngzhuàng.",
               "english": "The designer used both circular and square shapes in the pattern.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fac5c3eb-b2e7-5319-bf0d-d12bed6a5756",
+              "vocabulary_example_id": "3a8840b0-0b25-5c09-a962-2e77ccdd5a2c"
             }
           ]
         },
@@ -801,7 +912,42 @@
               "hanzi": "我借了你的枕头。",
               "pinyin": "Wǒ jiè le nǐ de zhěntou.",
               "english": "I borrowed your pillow.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "53d6c3a4-c60f-52fb-a285-e8652bc03663",
+              "vocabulary_example_id": "f6dca63b-bd08-5101-bbf9-29262cca6707",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5279"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8903300,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/8903300"
+                },
+                "english": {
+                  "id": 3074818,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/3074818"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "cf3ed2b2f42bf9f75cefa2746bbd391f7983f6432377f137ce4f559791a92914",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5279-2",
@@ -810,7 +956,9 @@
               "hanzi": "她把柔软的枕头放在床头。",
               "pinyin": "Tā bǎ róuruǎn de zhěntou fàng zài chuáng tóu.",
               "english": "She placed the soft pillow at the head of the bed.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "53d6c3a4-c60f-52fb-a285-e8652bc03663",
+              "vocabulary_example_id": "12099ef9-c9e1-57aa-861a-05924bb1f99b"
             }
           ]
         },
@@ -981,7 +1129,42 @@
               "hanzi": "那个穿棕色大衣的女人是谁？",
               "pinyin": "Nàge chuān zōngsè dàyī de nǚrén shì shéi?",
               "english": "Who's the woman in the brown coat?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6b58a58a-7d52-5abe-ae74-5eff8dbc3f92",
+              "vocabulary_example_id": "d4576537-7f99-502f-b577-590e668604e6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5386"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333078,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333078"
+                },
+                "english": {
+                  "id": 7824132,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/7824132"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "be3324019c5915b1002d407c9ab1c632e01fbe27547acbe659609e633efd66fe",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5386-2",
@@ -990,7 +1173,42 @@
               "hanzi": "我想要棕色的鞋，不是黑色的。",
               "pinyin": "Wǒ xiǎngyào zōngsè de xié, bùshi hēisè de.",
               "english": "I want brown shoes, not black ones.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6b58a58a-7d52-5abe-ae74-5eff8dbc3f92",
+              "vocabulary_example_id": "5bf7c0ee-3e3a-57ec-ae87-abe2f1321425",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5386"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3667817,
+                  "author": "tmzg",
+                  "url": "https://tatoeba.org/en/sentences/show/3667817"
+                },
+                "english": {
+                  "id": 259432,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/259432"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6b93b45cc974bc0fa4929b00dee639eddc94e94fda5d961aae744dd6af987918",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

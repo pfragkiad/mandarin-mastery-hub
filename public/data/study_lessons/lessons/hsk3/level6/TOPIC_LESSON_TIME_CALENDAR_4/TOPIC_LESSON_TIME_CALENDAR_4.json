@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-time-calendar-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -619,7 +619,42 @@
               "hanzi": "我一辈子都是个流浪者。",
               "pinyin": "Wǒ yíbèizi dōu shì gè liúlàngzhě.",
               "english": "I'm a nomad for life.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bfc46d3c-e808-5b62-9f48-4752b4136ed8",
+              "vocabulary_example_id": "7ad680ed-222f-550b-9143-421a6037f6c8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5136"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 427003,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/427003"
+                },
+                "english": {
+                  "id": 427002,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/427002"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "76a27cbe46ad077b94d175d8de5fbe0e15f1457195988bbbd94568e39269ff5b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5136-2",
@@ -628,7 +663,9 @@
               "hanzi": "他把一辈子的精力投入教育。",
               "pinyin": "Tā bǎ yíbèizi de jīnglì tóurù jiàoyù.",
               "english": "He devoted a lifetime of energy to education.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bfc46d3c-e808-5b62-9f48-4752b4136ed8",
+              "vocabulary_example_id": "46c6615c-fc42-53f2-9546-0b7167b5cc7c"
             }
           ]
         },
@@ -749,7 +786,42 @@
               "hanzi": "我一向都早睡早起。",
               "pinyin": "Wǒ yíxiàng dōu zǎoshuìzǎoqǐ.",
               "english": "I make it a rule to keep early hours.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6e593e97-f748-5ad7-9436-ef8a7fcff096",
+              "vocabulary_example_id": "5b0cb37a-9ed0-5ea1-88a3-a3803cb39974",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5149"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 432923,
+                  "author": "aliene",
+                  "url": "https://tatoeba.org/en/sentences/show/432923"
+                },
+                "english": {
+                  "id": 253103,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/253103"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "85686e577ccf1ee2dc815d796f19c09483620c862d4262f88ca42e323861d7d0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5149-2",
@@ -758,7 +830,9 @@
               "hanzi": "她一向重视工作中的细节。",
               "pinyin": "Tā yíxiàng zhòngshì gōngzuò zhōng de xìjié.",
               "english": "She has always valued attention to detail at work.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6e593e97-f748-5ad7-9436-ef8a7fcff096",
+              "vocabulary_example_id": "98d89722-5f34-5358-86ab-d6cb47709f85"
             }
           ]
         },
@@ -792,7 +866,42 @@
               "hanzi": "他不顾我们的一再劝告。",
               "pinyin": "Tā búgù wǒmen de yízài quàngào.",
               "english": "He ignored all of our warnings.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e4fed18b-d80f-5983-b19f-67f857321ea4",
+              "vocabulary_example_id": "702b03d1-bad2-52a6-b94a-44afacccddd1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5151"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10498055,
+                  "author": "SecondInstance",
+                  "url": "https://tatoeba.org/en/sentences/show/10498055"
+                },
+                "english": {
+                  "id": 11545915,
+                  "author": "Aphima",
+                  "url": "https://tatoeba.org/en/sentences/show/11545915"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b6819cc051f918735a1da38722904b9674fc8e60ea9c09f087693810a78a2e1a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5151-2",
@@ -801,7 +910,9 @@
               "hanzi": "工作人员一再提醒游客注意安全。",
               "pinyin": "Gōngzuòrényuán yízài tíxǐng yóukè zhùyì ānquán.",
               "english": "Staff repeatedly reminded visitors to stay safe.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e4fed18b-d80f-5983-b19f-67f857321ea4",
+              "vocabulary_example_id": "f4b5f5cb-c083-54f8-b48a-195999b45365"
             }
           ]
         },
@@ -835,7 +946,42 @@
               "hanzi": "今年将会不同以往吗？",
               "pinyin": "Jīnnián jiānghuì bù tóng yǐwǎng ma?",
               "english": "Will this year be different?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8a2a356b-8a80-50ff-845f-82188b316502",
+              "vocabulary_example_id": "9dee2ab1-4a2e-50ec-ba6e-3b17723159e7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5167"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5094948,
+                  "author": "mirrorvan",
+                  "url": "https://tatoeba.org/en/sentences/show/5094948"
+                },
+                "english": {
+                  "id": 5094810,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/5094810"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6a1f8ed989a1178dd2e2ceda20e0e837aeb38b1d457470923ba198d893b90ff6",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5167-2",
@@ -844,7 +990,9 @@
               "hanzi": "她大胆提出了与以往不同的观点。",
               "pinyin": "Tā dàdǎn tíchū le yǔ yǐwǎng bù tóng de guāndiǎn.",
               "english": "She boldly proposed a view different from previous ones.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8a2a356b-8a80-50ff-845f-82188b316502",
+              "vocabulary_example_id": "a74f044c-4fe0-54c5-93ee-7cb82a40df60"
             }
           ]
         },
@@ -878,7 +1026,42 @@
               "hanzi": "要不是被绊了一下，我原本能赢的。",
               "pinyin": "Yàobúshì bèi bàn le yíxià, wǒ yuánběn néng yíng de.",
               "english": "I would've won if I hadn't tripped.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c45e18d6-4dd1-500c-9cb7-97c64d6fa9ba",
+              "vocabulary_example_id": "14e7ce03-5684-51b7-9649-166b0a38c25d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5218"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 14008558,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/14008558"
+                },
+                "english": {
+                  "id": 6335928,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/6335928"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "afa1cbc185518f12dc294eb1e1a7b2cd9c5fa23760beec24261b648cc16a9d60",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5218-2",
@@ -887,7 +1070,9 @@
               "hanzi": "新发现改变了原本的计划。",
               "pinyin": "Xīn fāxiàn gǎibiàn le yuánběn de jìhuà.",
               "english": "The new discovery changed the original plan.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c45e18d6-4dd1-500c-9cb7-97c64d6fa9ba",
+              "vocabulary_example_id": "e81bf3d3-0a3b-5a22-9fe6-124197cb2c24"
             }
           ]
         },
@@ -964,7 +1149,42 @@
               "hanzi": "我再三申明无罪，但是没人听我讲。",
               "pinyin": "Wǒ zàisān shēnmíng wúzuì, dànshì méi rén tīng wǒ jiǎng.",
               "english": "I keep saying that I'm innocent, but no one will listen.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "35ff2f86-ddb8-514d-bcb3-bc090fb10f0e",
+              "vocabulary_example_id": "f6504530-f206-5c87-b7ec-63bf0e02796e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5243"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 755871,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/755871"
+                },
+                "english": {
+                  "id": 752995,
+                  "author": "darinmex",
+                  "url": "https://tatoeba.org/en/sentences/show/752995"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4854a32e44f346892ddab912070fad83f97972239d482d08f993edcab62c6876",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5243-2",
@@ -973,7 +1193,9 @@
               "hanzi": "工作人员再三核对了名单。",
               "pinyin": "Gōngzuòrényuán zàisān héduì le míngdān.",
               "english": "Staff checked the list repeatedly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "35ff2f86-ddb8-514d-bcb3-bc090fb10f0e",
+              "vocabulary_example_id": "0e64299e-97d5-5c07-923f-05bcc87d6b44"
             }
           ]
         },
@@ -1050,7 +1272,42 @@
               "hanzi": "我女儿每天睡八个钟头。",
               "pinyin": "Wǒ nǚ'ér měitiān shuì bā gè zhōngtóu.",
               "english": "My daughter sleeps eight hours a day.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "686f1e1f-ca36-5f72-a28c-ea7ab03746f1",
+              "vocabulary_example_id": "246c295d-b22a-5a32-9e94-ea6eddcd9a5a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5326"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1216097,
+                  "author": "Takuya",
+                  "url": "https://tatoeba.org/en/sentences/show/1216097"
+                },
+                "english": {
+                  "id": 1230535,
+                  "author": "alec",
+                  "url": "https://tatoeba.org/en/sentences/show/1230535"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "50402e9b017917683ee7ebec2ab7890775a103983408194717883a83a7cf2461",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5326-2",
@@ -1059,7 +1316,9 @@
               "hanzi": "队员们步行了整整三个钟头。",
               "pinyin": "Duìyuánmen bùxíng le zhěngzhěng sān ge zhōngtóu.",
               "english": "The team members walked for three full hours.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "686f1e1f-ca36-5f72-a28c-ea7ab03746f1",
+              "vocabulary_example_id": "15b25c63-2796-5b41-a13e-a7da7f90d991"
             }
           ]
         },
@@ -1136,7 +1395,42 @@
               "hanzi": "总算到星期五了。",
               "pinyin": "Zǒngsuàn dào xīngqīwǔ le.",
               "english": "Finally, it's Friday.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "21c42934-45c0-5d33-ba44-c7b98618a55d",
+              "vocabulary_example_id": "944f5c52-15c4-5ab7-8dce-6a447591b266",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5390"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1516173,
+                  "author": "gonnastop",
+                  "url": "https://tatoeba.org/en/sentences/show/1516173"
+                },
+                "english": {
+                  "id": 433868,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/433868"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4f9bec4b38dc4f727493edd2a3fd7d576767aa6551b18ef422cfe9bf0d9e0356",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5390-2",
@@ -1145,7 +1439,9 @@
               "hanzi": "经过反复试验，团队总算找到了原因。",
               "pinyin": "Jīngguò fǎnfù shìyàn, tuánduì zǒngsuàn zhǎodào le yuányīn.",
               "english": "After repeated experiments, the team finally found the cause.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "21c42934-45c0-5d33-ba44-c7b98618a55d",
+              "vocabulary_example_id": "736b663e-1ab4-54b0-aa9f-a754cb457d41"
             }
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-science-technology-science-research-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -467,22 +467,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3807-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "您能把地图传真给我吗？",
-              "pinyin": "Nín néng bǎ dìtú chuánzhēn gěi wǒ ma?",
-              "english": "Could you send me a map by facsimile?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3807-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "对方通过传真发送了合同。",
               "pinyin": "Duìfāng tōngguò chuánzhēn fāsòng le hétóng.",
               "english": "The other party sent the contract by fax.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b0515b40-0451-58ed-b03e-29dc1a852d82",
+              "vocabulary_example_id": "6f6e9a3d-d6c7-5297-9c68-b248ab8ae0c0"
             }
           ]
         },
@@ -960,26 +953,7 @@
               "entry_id": 4082
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4082-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我的笔记本电脑发生故障了。",
-              "pinyin": "Wǒ de bǐjìběndiànnǎo fāshēng gùzhàng le.",
-              "english": "My laptop crashed.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4082-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "我的电视机出故障了，所以我不得不拿去修。",
-              "pinyin": "Wǒ de diànshìjī chū gùzhàng le, suǒyǐ wǒ bùdébù ná qù xiū.",
-              "english": "My television was broken down, so I had to get it repaired.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4095",
@@ -1103,7 +1077,42 @@
               "hanzi": "褐煤是一种化石燃料。",
               "pinyin": "Hèméi shì yīzhǒng huàshí ránliào.",
               "english": "Lignite is a fossil fuel.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "20927643-469c-5618-a83c-c4934e8895a7",
+              "vocabulary_example_id": "90336a2b-ddaf-5930-9a8f-45e786bd314c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4166"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2028045,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2028045"
+                },
+                "english": {
+                  "id": 797339,
+                  "author": "rul",
+                  "url": "https://tatoeba.org/en/sentences/show/797339"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f89e070ba71157fdbdce72c77933961594b8108fcbc370bc0deca6fc4307f4ae",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4166-2",
@@ -1112,7 +1121,9 @@
               "hanzi": "岩层中发现了保存完整的鱼类化石。",
               "pinyin": "Yáncéng zhōng fāxiàn le bǎocún wánzhěng de yúlèi huàshí.",
               "english": "A well-preserved fish fossil was found in the rock layer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "20927643-469c-5618-a83c-c4934e8895a7",
+              "vocabulary_example_id": "3f776ad7-961e-5b86-aee3-7b2adae5c589"
             }
           ]
         },
@@ -1148,7 +1159,42 @@
               "hanzi": "她用手捂住了电话的话筒。",
               "pinyin": "Tā yòng shǒu wǔzhù le diànhuà de huàtǒng.",
               "english": "She covered the mouthpiece of the phone with her hand.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "217c5a8d-2986-5788-8f0e-476d0284d546",
+              "vocabulary_example_id": "1a45b70d-e5fb-5c77-992f-a30d1219c6f4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4170"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8775850,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8775850"
+                },
+                "english": {
+                  "id": 315944,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/315944"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fda8e3ba0cf2cdc6457e2d9f9f306c60ee337171277d31f848dda158c8b26336",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4170-2",
@@ -1157,7 +1203,9 @@
               "hanzi": "主持人拿起话筒介绍来宾。",
               "pinyin": "Zhǔchí rén ná qǐ huàtǒng jièshào láibīn.",
               "english": "The host picked up the microphone to introduce the guests.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "217c5a8d-2986-5788-8f0e-476d0284d546",
+              "vocabulary_example_id": "2313cbc6-57ce-5c35-ac06-4978fd26fcac"
             }
           ]
         },
@@ -1310,13 +1358,11 @@
       {
         "id": "gp-2",
         "title": "Using 传真 (chuánzhēn)",
-        "explanation": "传真 (chuánzhēn) means “a fax” (noun).",
-        "example_id": "ex-3807-1"
+        "explanation": "传真 (chuánzhēn) means “a fax” (noun)."
       }
     ],
     "featured_example_ids": [
       "ex-3806-1",
-      "ex-3807-1",
       "ex-3866-1"
     ],
     "practice": {

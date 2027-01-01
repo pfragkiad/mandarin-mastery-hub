@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-places-directions-geography-places-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -404,7 +404,8 @@
     "非": "Characters:非",
     "面": "Characters:面",
     "题": "Characters:题",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "哥": "Characters:哥"
   },
   "sections": {
     "overview": {
@@ -666,22 +667,69 @@
           ],
           "examples": [
             {
-              "id": "ex-3829-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们成了整个村庄的笑柄。",
-              "pinyin": "Wǒmen chéngle zhěnggè cūnzhuāng de xiàobǐng.",
-              "english": "We've become a mockery to the whole village.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3829-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "清晨，炊烟在村庄上空升起。",
               "pinyin": "Qīngchén, chuīyān zài cūnzhuāng shàng kōng shēngqǐ.",
               "english": "Cooking smoke rose above the village at dawn.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1289867b-2bc8-54de-ae74-fef60c1ca48c",
+              "vocabulary_example_id": "df4deffa-9711-59f3-8ea0-a1c34596672e"
+            },
+            {
+              "id": "ex-tatoeba-5f022b5f-1eb7-5f65-a0f0-a24eb3438b03",
+              "hanzi": "我哥住在一座小村庄里。",
+              "pinyin": "Wǒ gē zhù zài yí zuò xiǎo cūnzhuāng lǐ.",
+              "english": "My brother lives in a small village.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "1289867b-2bc8-54de-ae74-fef60c1ca48c",
+              "vocabulary_example_id": "5f022b5f-1eb7-5f65-a0f0-a24eb3438b03",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "10252141"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10252141,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10252141"
+                },
+                "english": {
+                  "id": 250687,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/250687"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 ge1 zhu4 zai4 yi1 zuo4 xiao3 cun1zhuang1 li3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "6fc9927f0a49fe6679d157b70756b47b174c7c0b374b26fd447b053c0736b9b3",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -717,7 +765,42 @@
               "hanzi": "澳大利亚是大洋洲最大的国家。",
               "pinyin": "Àodàlìyà shì Dàyángzhōu zuì dà de guójiā.",
               "english": "Australia is the largest country in Oceania.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cd4cf8de-42d0-549d-bccb-a0e78020685e",
+              "vocabulary_example_id": "acb1476f-5558-54ba-a0bf-dc0ed075d05e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3853"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1944843,
+                  "author": "bigfatpanda",
+                  "url": "https://tatoeba.org/en/sentences/show/1944843"
+                },
+                "english": {
+                  "id": 1815532,
+                  "author": "Amastan",
+                  "url": "https://tatoeba.org/en/sentences/show/1815532"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "13c5dd64fc4a41d49a2037fc4787324a41b3c43ddc31820226b31f9c8773350d",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3853-2",
@@ -726,7 +809,9 @@
               "hanzi": "大洋洲分布着许多岛屿。",
               "pinyin": "Dàyángzhōu fēnbù zhe xǔduō dǎoyǔ.",
               "english": "Many islands are scattered across Oceania.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cd4cf8de-42d0-549d-bccb-a0e78020685e",
+              "vocabulary_example_id": "55c84b37-587e-53eb-9a48-f8516bc4b90f"
             }
           ]
         },
@@ -936,22 +1021,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3924-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他强调都市生活的便利方面。",
-              "pinyin": "Tā qiángdiào dūshì shēnghuó de biànlì fāngmiàn.",
-              "english": "He stressed the convenient aspects of city life.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3924-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这座现代化都市吸引了众多青年才俊。",
               "pinyin": "Zhè zuò xiàndàihuà dūshì xīyǐn le zhòngduō qīngnián cáijùn.",
               "english": "This modern metropolis attracted many talented young people.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5c01a763-307f-5e0d-b844-b19f4b281a54",
+              "vocabulary_example_id": "67c26270-22f8-531c-bf57-ff297fad3987"
             }
           ]
         },
@@ -1032,7 +1110,42 @@
               "hanzi": "你认为日本第二高峰是哪座山？",
               "pinyin": "Nǐ rènwéi rìběn dì'èr gāofēng shì nǎ zuò shān?",
               "english": "What mountain do you think is the second highest in Japan?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "986f556c-a510-5bbf-bcd1-c7d4ede3d816",
+              "vocabulary_example_id": "c9a740d2-ca46-5789-9c24-55e54130e6d2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4034"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1358057,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1358057"
+                },
+                "english": {
+                  "id": 281175,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/281175"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "362018da4ac690533b3a3d38fe066798361e6d6ce917a9100bace556f6ddc79b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4034-2",
@@ -1041,7 +1154,9 @@
               "hanzi": "早高峰时乘客常常挤在车门旁边。",
               "pinyin": "Zǎo gāofēng shí chéngkè chángcháng jǐ zài chēmén pángbiān.",
               "english": "During rush hour, passengers often crowd around train doors.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "986f556c-a510-5bbf-bcd1-c7d4ede3d816",
+              "vocabulary_example_id": "3f30908f-f663-5fa8-8f6f-e42b4413cccc"
             }
           ]
         },
@@ -1122,7 +1237,42 @@
               "hanzi": "我不确定该前进还是后退。",
               "pinyin": "Wǒ bù quèdìng gāi qiánjìn háishi hòutuì.",
               "english": "I was uncertain whether to advance or to retreat.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "998ef753-42ba-5eeb-8bc2-b7210e5099a6",
+              "vocabulary_example_id": "daa370ec-81f7-5dac-8e6d-f03c0d510215",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4154"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 829717,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/829717"
+                },
+                "english": {
+                  "id": 269844,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/269844"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9f52861248f94c99c5738d641c014d2f5f504c727b3c7d5b1077eebe8c584c70",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4154-2",
@@ -1131,7 +1281,42 @@
               "hanzi": "有时候，我们应该后退一步想一想。",
               "pinyin": "Yǒushíhou, wǒmen yīnggāi hòutuì yī bù xiǎng yī xiǎng.",
               "english": "Once in a while, we should take a step back and think.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "998ef753-42ba-5eeb-8bc2-b7210e5099a6",
+              "vocabulary_example_id": "4c62a81d-980f-53c6-a856-782f8447932d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4154"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 829720,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/829720"
+                },
+                "english": {
+                  "id": 1159888,
+                  "author": "tinytina",
+                  "url": "https://tatoeba.org/en/sentences/show/1159888"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3e8c59bd32e5ca43a943d7bb6976cfeff8426d8ddfb4165540a8702915a3a78b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-society-government-law-society-community-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -517,7 +517,42 @@
               "hanzi": "玛雅文明繁荣了多久？",
               "pinyin": "Mǎyǎ wénmíng fánróng le duōjiǔ?",
               "english": "For how long did the Maya culture flourish?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "54e9d416-1b40-51a8-875f-d5b06fc531f3",
+              "vocabulary_example_id": "b95fa166-8fc9-5607-b16e-44ec55c4c6ca",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4989"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1948457,
+                  "author": "bigfatpanda",
+                  "url": "https://tatoeba.org/en/sentences/show/1948457"
+                },
+                "english": {
+                  "id": 32407,
+                  "author": "carlosalberto",
+                  "url": "https://tatoeba.org/en/sentences/show/32407"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ebf0cbbccaa82da1c1b53ba1b65ada7dfa0ea6ffdc0a4fdeaedd567f4ca5ffa6",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4989-2",
@@ -526,7 +561,9 @@
               "hanzi": "不文明行为可能影响公共环境。",
               "pinyin": "Bù wénmíng xíngwéi kěnéng yǐngxiǎng gōnggòng huánjìng.",
               "english": "Uncivil behavior may affect public spaces.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "54e9d416-1b40-51a8-875f-d5b06fc531f3",
+              "vocabulary_example_id": "9d190f99-1c72-5164-a40e-04fc29fdc18e"
             }
           ]
         },
@@ -599,26 +636,7 @@
               "entry_id": 5047
             }
           ],
-          "examples": [
-            {
-              "id": "ex-5047-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "消防车到达之前，房子就全烧了。",
-              "pinyin": "Xiāofáng chē dàodá zhīqián, fángzi jiù quán shāo le.",
-              "english": "The house burned to the ground before the fire truck arrived.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5047-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "消防员一眨眼的功夫就把火给灭了。",
-              "pinyin": "Xiāofáng yuán yīzhǎyǎn de gōngfu jiù bǎ huǒ gěi miè le.",
-              "english": "The firefighters put out the fire in the blink of an eye.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-5056",
@@ -652,7 +670,42 @@
               "hanzi": "不可以强迫任何人加入某个协会。",
               "pinyin": "Bùkěyǐ qiǎngpò rènhé rén jiārù mǒu gè xiéhuì.",
               "english": "No one may be compelled to belong to an association.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e63864a8-b986-5223-9add-c9e31e509fdb",
+              "vocabulary_example_id": "4758f51d-9963-5b48-be20-8e68666d331b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5056"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9961259,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9961259"
+                },
+                "english": {
+                  "id": 554848,
+                  "author": "jakov",
+                  "url": "https://tatoeba.org/en/sentences/show/554848"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f170546b8026d07d125280c4f9e5d58cf31b33fed19664d206be92d5ba92a770",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5056-2",
@@ -661,7 +714,9 @@
               "hanzi": "协会为年轻画家举办了展览。",
               "pinyin": "Xiéhuì wèi niánqīng huàjiā jǔbàn le zhǎnlǎn.",
               "english": "The association held an exhibition for young painters.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e63864a8-b986-5223-9add-c9e31e509fdb",
+              "vocabulary_example_id": "b704ad8f-6993-52b2-8d85-bcaf88d0d20a"
             }
           ]
         },
@@ -691,22 +746,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5089-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们必须学会优雅地面对逆境。",
-              "pinyin": "Wǒmen bìxū xuéhuì yōuyǎ dìmiàn duì nìjìng.",
-              "english": "We must learn to meet adversity gracefully.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5089-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "同事之间应当学会相处与合作。",
               "pinyin": "Tóngshì zhījiān yīngdāng xuéhuì xiāngchǔ yǔ hézuò.",
               "english": "Colleagues should learn to get along and cooperate.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cf4cd667-2b81-5c3f-9b1a-7b805eeac670",
+              "vocabulary_example_id": "87f9b73d-bf75-5a4e-8890-6ff9eea900ec"
             }
           ]
         },
@@ -781,22 +829,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5158-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我上个月组织了一个结婚仪式。",
-              "pinyin": "Wǒ shànggèyuè zǔzhī le yīge jiéhūn yíshì.",
-              "english": "I held a wedding ceremony last month.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5158-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "新馆开幕仪式吸引了众多来宾。",
               "pinyin": "Xīnguǎn kāimù yíshì xīyǐn le zhòngduō láibīn.",
               "english": "The new gallery's opening ceremony attracted many guests.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "14b63621-c2f9-5663-836b-a3542484fecf",
+              "vocabulary_example_id": "dc0f99e0-3cd8-5c29-a840-040a4d484427"
             }
           ]
         },
@@ -1012,7 +1053,9 @@
               "hanzi": "我们要维持秩序。",
               "pinyin": "Wǒmen yào wéichí zhìxù.",
               "english": "We need to maintain order.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "309fd1fa-0952-5fa5-ab9e-bf45134032c3",
+              "vocabulary_example_id": "0eedf5f0-c28a-554b-93ab-b80f22a7c6fd"
             },
             {
               "id": "ex-5318-2",
@@ -1021,7 +1064,42 @@
               "hanzi": "经过几十年的内战，秩序恢复了。",
               "pinyin": "Jīngguò jǐ shí nián de nèizhàn, zhìxù huīfù le.",
               "english": "After decades of civil war, order was restored.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "309fd1fa-0952-5fa5-ab9e-bf45134032c3",
+              "vocabulary_example_id": "845c7757-ffe3-5fe4-8f47-20de93280ad2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5318"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10189727,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/10189727"
+                },
+                "english": {
+                  "id": 271031,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/271031"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5e9e5190261f73532b066d1ae5a76ff80afdc5e06973420d4e5f239192c071c8",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1102,7 +1180,42 @@
               "hanzi": "我们决心保卫祖国。",
               "pinyin": "Wǒmen juéxīn bǎowèi zǔguó.",
               "english": "We are determined to protect the motherland.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bb70bdfb-f23a-558f-be7f-dbd2416f2e08",
+              "vocabulary_example_id": "ac36349e-1a3e-50fa-bbb2-de521ff8b4f3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5397"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5595122,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5595122"
+                },
+                "english": {
+                  "id": 890460,
+                  "author": "Scott",
+                  "url": "https://tatoeba.org/en/sentences/show/890460"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "49fade10220bd69b7eeee6b6f5781bfe36c2f9120008a376a74a55247a6016a4",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5397-2",
@@ -1111,7 +1224,9 @@
               "hanzi": "她学成后回到祖国从事研究。",
               "pinyin": "Tā xuéchéng hòu huídào zǔguó cóngshì yánjiū.",
               "english": "She returned to her homeland to conduct research after finishing her studies.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bb70bdfb-f23a-558f-be7f-dbd2416f2e08",
+              "vocabulary_example_id": "55f7c741-299f-559d-975f-5cc3860b8d2b"
             }
           ]
         }

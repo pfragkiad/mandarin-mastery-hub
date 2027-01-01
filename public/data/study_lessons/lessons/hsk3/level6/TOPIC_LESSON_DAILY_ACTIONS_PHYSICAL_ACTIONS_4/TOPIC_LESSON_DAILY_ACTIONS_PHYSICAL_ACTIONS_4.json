@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-physical-actions-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -514,7 +514,42 @@
               "hanzi": "他们奋斗的目标是消灭天花。",
               "pinyin": "Tāmen fèndòu de mùbiāo shì xiāomiè tiānhuā.",
               "english": "They are struggling with the goal of wiping out smallpox.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "75fd89ea-1360-5751-bdde-d1b5da9a3151",
+              "vocabulary_example_id": "2e530da7-cd13-5ac9-9c99-bf79ac071de4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5049"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3576063,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3576063"
+                },
+                "english": {
+                  "id": 7819927,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7819927"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d9553ee417ae066cf64217fd5f5d3b0823df547727176e06a87090e28a259f29",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5049-2",
@@ -523,7 +558,9 @@
               "hanzi": "消防人员彻底消灭了残余火源。",
               "pinyin": "Xiāofáng rényuán chèdǐ xiāomiè le cányú huǒ yuán.",
               "english": "Firefighters completely eliminated the remaining sources of fire.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "75fd89ea-1360-5751-bdde-d1b5da9a3151",
+              "vocabulary_example_id": "fdc51e86-cc66-50e2-8bbc-0cd83e1e541d"
             }
           ]
         },
@@ -604,7 +641,42 @@
               "hanzi": "这电子辞典的好处就是便于携带。",
               "pinyin": "Zhè diànzǐ cídiǎn de hǎochù jiùshì biànyú xiédài.",
               "english": "The good thing about this electronic dictionary is that it's easy to carry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "29ec556f-1c42-5821-8f81-d4311e9999f6",
+              "vocabulary_example_id": "c200806b-4d58-5156-b3c4-f83bbe8b2897",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5059"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 794251,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/794251"
+                },
+                "english": {
+                  "id": 326992,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/326992"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b3a70322baeb4253e8a518c971ac44738071ea7f9cdaa016e052ec1bb38637b2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5059-2",
@@ -613,7 +685,9 @@
               "hanzi": "旅客不得携带易燃物品上车。",
               "pinyin": "Lǚkè bùdé xiédài yìránwùpǐn shàngchē.",
               "english": "Passengers must not bring flammable items aboard.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "29ec556f-1c42-5821-8f81-d4311e9999f6",
+              "vocabulary_example_id": "a1b5c5d6-9c79-5560-9d4e-37f7c81f03cb"
             }
           ]
         },
@@ -959,22 +1033,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5351-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "中国主张钓鱼岛的主权。",
-              "pinyin": "Zhōngguó zhǔzhāng diàoyúdǎo de zhǔquán.",
-              "english": "China is an advocate for the Diaoyu Islands' sovereignty.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5351-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她主张通过协商解决分歧。",
               "pinyin": "Tā zhǔzhāng tōngguò xiéshāng jiějué fēnqí.",
               "english": "She advocates resolving differences through negotiation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ddcd1593-6ce5-5d7d-9c4d-c9a7ac29162f",
+              "vocabulary_example_id": "ed13c75c-ac59-5f95-876d-70b4794e73fc"
             }
           ]
         },
@@ -1055,7 +1122,42 @@
               "hanzi": "她慢慢转动门把手。",
               "pinyin": "Tā mànmàn zhuàndòng ménbǎshou.",
               "english": "She turned the doorknob slowly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "56e6e276-24b8-5271-a4bb-6ad54b3a12f3",
+              "vocabulary_example_id": "5ad91ceb-89d9-5ca4-9f22-72303a67a823",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5370"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3593475,
+                  "author": "bwpanda",
+                  "url": "https://tatoeba.org/en/sentences/show/3593475"
+                },
+                "english": {
+                  "id": 312386,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/312386"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1890562b3435b40122d23c022c4ba6e6c7f5636bf2eb8d96b9de583f1db2e819",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5370-2",
@@ -1064,7 +1166,9 @@
               "hanzi": "微风中，风车缓缓转动。",
               "pinyin": "Wēifēng zhōng, fēngchē huǎnhuǎn zhuàndòng.",
               "english": "The windmill turned slowly in the breeze.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "56e6e276-24b8-5271-a4bb-6ad54b3a12f3",
+              "vocabulary_example_id": "a6583564-fb89-5ae0-88ee-d739b70ee2c7"
             }
           ]
         },

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-studying-and-language",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -135,7 +135,27 @@
     "宾": "Characters:宾",
     "技": "Characters:技",
     "能": "Characters:能",
-    "词": "Characters:词"
+    "词": "Characters:词",
+    "专": "Characters:专",
+    "于": "Characters:于",
+    "分": "Characters:分",
+    "前": "Characters:前",
+    "半": "Characters:半",
+    "叫": "Characters:叫",
+    "商": "Characters:商",
+    "太": "Characters:太",
+    "始": "Characters:始",
+    "年": "Characters:年",
+    "心": "Characters:心",
+    "快": "Characters:快",
+    "想": "Characters:想",
+    "明": "Characters:明",
+    "猫": "Characters:猫",
+    "离": "Characters:离",
+    "货": "Characters:货",
+    "还": "Characters:还",
+    "钟": "Characters:钟",
+    "龙": "Characters:龙"
   },
   "sections": {
     "overview": {
@@ -252,7 +272,9 @@
               "hanzi": "我正在学汉语。",
               "pinyin": "wǒ zhèngzài xué Hànyǔ.",
               "english": "I am learning Chinese.",
-              "teaching_note": "正在 explicitly indicates an action currently in progress."
+              "teaching_note": "正在 explicitly indicates an action currently in progress.",
+              "vocabulary_entry_id": "5c6b65e8-702e-4774-b116-1488e5ed25a0",
+              "vocabulary_example_id": "3b67fefb-909c-416c-8883-1cae9ce71835"
             },
             {
               "id": "ex-069-2",
@@ -261,7 +283,66 @@
               "hanzi": "学校里有汉语课。",
               "pinyin": "xuéxiào lǐ yǒu Hànyǔ kè.",
               "english": "The school has Chinese-language classes.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "5c6b65e8-702e-4774-b116-1488e5ed25a0",
+              "vocabulary_example_id": "b76106b8-450a-5ebd-a6fe-89d548cc7978"
+            },
+            {
+              "id": "ex-tatoeba-d335a2ac-b5b5-5ddb-9a9b-67ec663cc1e6",
+              "hanzi": "我明年想学汉语.",
+              "pinyin": "Wǒ míngnián xiǎng xué Hànyǔ.",
+              "english": "I want to learn Chinese next year.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "5c6b65e8-702e-4774-b116-1488e5ed25a0",
+              "vocabulary_example_id": "d335a2ac-b5b5-5ddb-9a9b-67ec663cc1e6",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "333627"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333627,
+                  "author": "al",
+                  "url": "https://tatoeba.org/en/sentences/show/333627"
+                },
+                "english": {
+                  "id": 409536,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/409536"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 ming2nian2 xiang3 xue2 Han4yu3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "dc8d43e2ab042a6fbbc39828a384b5d2daf1266e5b9479f4862bc156f5204f18",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -383,7 +464,9 @@
               "hanzi": "我们的老师很好。",
               "pinyin": "wǒmen de lǎoshī hěn hǎo.",
               "english": "Our teacher is very good.",
-              "teaching_note": "老师 denotes a teacher; 我们的 specifies the group’s teacher."
+              "teaching_note": "老师 denotes a teacher; 我们的 specifies the group’s teacher.",
+              "vocabulary_entry_id": "a960dc1c-23bc-472e-b07a-9203bca99aa9",
+              "vocabulary_example_id": "4481dbb3-cf94-4e00-a5ac-f1d535c00d92"
             },
             {
               "id": "ex-107-2",
@@ -392,7 +475,66 @@
               "hanzi": "老师在教室里。",
               "pinyin": "lǎoshī zài jiàoshì lǐ.",
               "english": "The teacher is in the classroom.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "a960dc1c-23bc-472e-b07a-9203bca99aa9",
+              "vocabulary_example_id": "ac8e9e92-0df1-5295-9414-8286af1cd07d"
+            },
+            {
+              "id": "ex-tatoeba-d978777c-5daf-57d3-a631-1d097f125f6f",
+              "hanzi": "我是老师。",
+              "pinyin": "Wǒ shì lǎoshī.",
+              "english": "I'm a teacher.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a960dc1c-23bc-472e-b07a-9203bca99aa9",
+              "vocabulary_example_id": "d978777c-5daf-57d3-a631-1d097f125f6f",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1050441"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1050441,
+                  "author": "tatomeimei",
+                  "url": "https://tatoeba.org/en/sentences/show/1050441"
+                },
+                "english": {
+                  "id": 256929,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/256929"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 shi4 lao3shi1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "334f24ed8f5e8dea9eeb179b901bff827b5e833b36fddde2213ad56e4637cbdb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -426,7 +568,9 @@
               "hanzi": "我们九点上课。",
               "pinyin": "wǒmen jiǔ diǎn shàngkè.",
               "english": "We start class at nine.",
-              "teaching_note": "上课 means start or attend class; the time gives when it begins."
+              "teaching_note": "上课 means start or attend class; the time gives when it begins.",
+              "vocabulary_entry_id": "3655f86a-1242-42e9-8f2c-109bc29bafdd",
+              "vocabulary_example_id": "7e36ea8f-66dd-4010-a7d7-c852db6d555c"
             },
             {
               "id": "ex-177-2",
@@ -435,7 +579,66 @@
               "hanzi": "学生们每天上午九点上课。",
               "pinyin": "xuéshēngmen měitiān shàngwǔ jiǔ diǎn shàngkè.",
               "english": "The students have class at nine every morning.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "3655f86a-1242-42e9-8f2c-109bc29bafdd",
+              "vocabulary_example_id": "480cc540-f280-544b-a22e-4cc66902699a"
+            },
+            {
+              "id": "ex-tatoeba-0290896e-21ae-5239-a73c-ba400eddebe4",
+              "hanzi": "学校8点半开始上课。",
+              "pinyin": "Xuéxiào bā diǎn bàn kāishǐ shàngkè.",
+              "english": "School begins at 8:30 a.m.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "3655f86a-1242-42e9-8f2c-109bc29bafdd",
+              "vocabulary_example_id": "0290896e-21ae-5239-a73c-ba400eddebe4",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "332951"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332951,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332951"
+                },
+                "english": {
+                  "id": 266228,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/266228"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Xue2xiao4 ba1 dian3 ban4 kai1shi3 shang4ke4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "a7e0067d2f582ad504df6924abf9adb374c9ed23b8ebd3f838ba4f5a01707c2a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "unavailable; whole text/pinyin retained without guessed character bindings"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -514,7 +717,9 @@
               "hanzi": "书店在学校旁边。",
               "pinyin": "shūdiàn zài xuéxiào pángbiān.",
               "english": "The bookstore is next to the school.",
-              "teaching_note": "旁边 expresses the shop’s location beside the school."
+              "teaching_note": "旁边 expresses the shop’s location beside the school.",
+              "vocabulary_entry_id": "2348f73c-7353-419a-b3cf-01878943c850",
+              "vocabulary_example_id": "6263c265-8362-4e18-bb35-f8893fa7dff1"
             },
             {
               "id": "ex-191-2",
@@ -523,7 +728,66 @@
               "hanzi": "书店每天早上九点开门。",
               "pinyin": "shūdiàn měitiān zǎoshang jiǔ diǎn kāimén.",
               "english": "The bookstore opens at nine every morning.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "2348f73c-7353-419a-b3cf-01878943c850",
+              "vocabulary_example_id": "35f089b5-9163-5341-90c7-02ea96b5d71a"
+            },
+            {
+              "id": "ex-tatoeba-20945f28-a7b8-5c4b-9144-49ddedce569f",
+              "hanzi": "百货商店前有个书店。",
+              "pinyin": "Bǎihuò shāngdiàn qián yǒu ge shūdiàn.",
+              "english": "There is a bookstore in front of the department store.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "2348f73c-7353-419a-b3cf-01878943c850",
+              "vocabulary_example_id": "20945f28-a7b8-5c4b-9144-49ddedce569f",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "394454"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 394454,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/394454"
+                },
+                "english": {
+                  "id": 50232,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/50232"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Bai3huo4shang1dian4 qian2 you3 ge4 shu1dian4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "5cff22b3449e95132c4551ad72097fe21743eb3ee62ff4e0f5d105f2af827827",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -602,7 +866,9 @@
               "hanzi": "你不要说话了，老师来了。",
               "pinyin": "nǐ bú yào shuōhuà le, lǎoshī lái le.",
               "english": "Stop talking. The teacher is here.",
-              "teaching_note": "The second clause explains why the speaker asks the listener to stop talking."
+              "teaching_note": "The second clause explains why the speaker asks the listener to stop talking.",
+              "vocabulary_entry_id": "4ceaeb0b-8fdc-453e-a1fd-c88c7555bb4f",
+              "vocabulary_example_id": "e8bacde6-ac11-54d8-baf3-0e110fd6bbef"
             },
             {
               "id": "ex-197-2",
@@ -611,7 +877,66 @@
               "hanzi": "上课的时候请不要说话。",
               "pinyin": "shàngkè de shíhou qǐng búyào shuōhuà.",
               "english": "Please don't talk during class.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "4ceaeb0b-8fdc-453e-a1fd-c88c7555bb4f",
+              "vocabulary_example_id": "be5f39f7-d913-59b8-b473-c1bc2d5c7780"
+            },
+            {
+              "id": "ex-tatoeba-77a98909-6422-53d4-aefa-20d368770382",
+              "hanzi": "他说话太快了。",
+              "pinyin": "Tā shuōhuà tài kuài le.",
+              "english": "He talks too fast.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "4ceaeb0b-8fdc-453e-a1fd-c88c7555bb4f",
+              "vocabulary_example_id": "77a98909-6422-53d4-aefa-20d368770382",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4270105"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4270105,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4270105"
+                },
+                "english": {
+                  "id": 288819,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/288819"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 shuo1hua4 tai4 kuai4 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "864cc8fa4e8f2f4858d748432f4cf97a0d21c26a45ecd6fbffb9c7886c8dd119",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -690,7 +1015,9 @@
               "hanzi": "我听见你说话了。",
               "pinyin": "wǒ tīngjiàn nǐ shuōhuà le.",
               "english": "I heard you speaking.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "050e1f42-4ef4-46d9-8b7e-2f4d2de6d45b",
+              "vocabulary_example_id": "669af3b0-7921-5498-9f14-bd4e9bd231ac"
             },
             {
               "id": "ex-210-2",
@@ -699,7 +1026,66 @@
               "hanzi": "在这里可以听见老师说话。",
               "pinyin": "zài zhèlǐ kěyǐ tīngjiàn lǎoshī shuōhuà.",
               "english": "You can hear the teacher speaking here.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "050e1f42-4ef4-46d9-8b7e-2f4d2de6d45b",
+              "vocabulary_example_id": "106a3437-ca84-5e55-b87c-f724f370054b"
+            },
+            {
+              "id": "ex-tatoeba-6ceca95b-ccbc-5a05-b17e-20acea903efb",
+              "hanzi": "他没听见有人叫他的名字。",
+              "pinyin": "Tā méi tīngjiàn yǒurén jiào tā de míngzi.",
+              "english": "He didn't hear his name called.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "050e1f42-4ef4-46d9-8b7e-2f4d2de6d45b",
+              "vocabulary_example_id": "6ceca95b-ccbc-5a05-b17e-20acea903efb",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "819717"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 819717,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/819717"
+                },
+                "english": {
+                  "id": 298851,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/298851"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 mei2 ting1jian4 you3ren2 jiao4 ta1 de5 ming2zi5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "dbf02b837a2262a4b67d72c69ded636a883ea49285abeefa234a226b019d11f5",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -734,7 +1120,9 @@
               "hanzi": "我们四点下课。",
               "pinyin": "wǒmen sì diǎn xiàkè.",
               "english": "We finish class at four.",
-              "teaching_note": "下课 means class has ended or is dismissed, here at four."
+              "teaching_note": "下课 means class has ended or is dismissed, here at four.",
+              "vocabulary_entry_id": "06116243-4413-4950-9ad1-f5889b6c0a07",
+              "vocabulary_example_id": "c8d1a4a4-f0c1-442e-bb67-ba617b7ad052"
             },
             {
               "id": "ex-229-2",
@@ -743,7 +1131,66 @@
               "hanzi": "下课后，我们去超市。",
               "pinyin": "xiàkè hòu, wǒmen qù chāoshì.",
               "english": "After class, we go to the supermarket.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "06116243-4413-4950-9ad1-f5889b6c0a07",
+              "vocabulary_example_id": "55e966f9-4c9c-584e-abc9-9108cf7edfb1"
+            },
+            {
+              "id": "ex-tatoeba-4d0d8b29-ca7f-5dce-aa2e-bc86e4b2253f",
+              "hanzi": "离下课还有十分钟。",
+              "pinyin": "Lí xiàkè háiyǒu shí fēnzhōng.",
+              "english": "Ten minutes remained until the end of the lesson.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "06116243-4413-4950-9ad1-f5889b6c0a07",
+              "vocabulary_example_id": "4d0d8b29-ca7f-5dce-aa2e-bc86e4b2253f",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4265057"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4265057,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4265057"
+                },
+                "english": {
+                  "id": 1215966,
+                  "author": "Kristinka",
+                  "url": "https://tatoeba.org/en/sentences/show/1215966"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Li2 xia4ke4 hai2you3 shi2 fen1zhong1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "b86a8e1f72fed068b3a45923f7bbebd564d136f4c16489de75901ddee43546c8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -866,7 +1313,9 @@
               "hanzi": "我每天学习汉语。",
               "pinyin": "wǒ měitiān xuéxí Hànyǔ.",
               "english": "I study Chinese every day.",
-              "teaching_note": "学习 refers to studying or learning; 每天 makes it a repeated practice."
+              "teaching_note": "学习 refers to studying or learning; 每天 makes it a repeated practice.",
+              "vocabulary_entry_id": "75fedfcf-59a6-444e-87a5-77b3250a4d57",
+              "vocabulary_example_id": "52325ef4-0a37-4ea3-9d76-6d0882d8ec56"
             },
             {
               "id": "ex-249-2",
@@ -875,7 +1324,66 @@
               "hanzi": "学生们每天在这里学习。",
               "pinyin": "xuéshēngmen měitiān zài zhèlǐ xuéxí.",
               "english": "The students study here every day.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "75fedfcf-59a6-444e-87a5-77b3250a4d57",
+              "vocabulary_example_id": "36596be3-b12f-5b13-9554-d9e0d9766077"
+            },
+            {
+              "id": "ex-tatoeba-7e33b1aa-ca6e-5881-ae46-d00812e8e17a",
+              "hanzi": "他专心于学习。",
+              "pinyin": "Tā zhuānxīn yú xuéxí.",
+              "english": "He focused on his studies.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "75fedfcf-59a6-444e-87a5-77b3250a4d57",
+              "vocabulary_example_id": "7e33b1aa-ca6e-5881-ae46-d00812e8e17a",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1964261"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1964261,
+                  "author": "bigfatpanda",
+                  "url": "https://tatoeba.org/en/sentences/show/1964261"
+                },
+                "english": {
+                  "id": 2755171,
+                  "author": "verdulo",
+                  "url": "https://tatoeba.org/en/sentences/show/2755171"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 zhuan1xin1 yu2 xue2xi2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "28fa5ce4dc90dc8375e14d99e5bd41f5e71269f71e6b76b1795f8fa09b5c91bb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -909,7 +1417,9 @@
               "hanzi": "我会说中文。",
               "pinyin": "wǒ huì shuō Zhōngwén.",
               "english": "I can speak Chinese.",
-              "teaching_note": "中文 refers to the Chinese language or writing; 会说 indicates speaking ability."
+              "teaching_note": "中文 refers to the Chinese language or writing; 会说 indicates speaking ability.",
+              "vocabulary_entry_id": "8e71dd8f-1032-4cbc-9484-7a6efd83c50b",
+              "vocabulary_example_id": "d0c87298-f960-48c5-ae0d-0a96cf59173d"
             },
             {
               "id": "ex-290-2",
@@ -918,7 +1428,66 @@
               "hanzi": "这里有很多中文书。",
               "pinyin": "zhèlǐ yǒu hěn duō Zhōngwén shū.",
               "english": "There are many Chinese-language books here.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "8e71dd8f-1032-4cbc-9484-7a6efd83c50b",
+              "vocabulary_example_id": "c5b2a95c-1bfb-5d8e-b8e3-99736a50af9e"
+            },
+            {
+              "id": "ex-tatoeba-aa62e408-23bd-56f1-b3a1-96b3510d4c3b",
+              "hanzi": "龙猫说： “我不会说中文。”",
+              "pinyin": "Lóngmāo shuō: \"Wǒ bù huì shuō Zhōngwén.\"",
+              "english": "Totoro says: \"I can't speak Chinese.\"",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "8e71dd8f-1032-4cbc-9484-7a6efd83c50b",
+              "vocabulary_example_id": "aa62e408-23bd-56f1-b3a1-96b3510d4c3b",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2107438"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2107438,
+                  "author": "Vortarulo",
+                  "url": "https://tatoeba.org/en/sentences/show/2107438"
+                },
+                "english": {
+                  "id": 2055831,
+                  "author": "naganogreen",
+                  "url": "https://tatoeba.org/en/sentences/show/2055831"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Long2mao1 shuo1: \"wo3 bu4 hui4 shuo1 Zhong1wen2.\""
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ad0477c0fa8cd1a9c1cefcc98aa973044aef5bd401219e73e1c3d98fe574b546",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

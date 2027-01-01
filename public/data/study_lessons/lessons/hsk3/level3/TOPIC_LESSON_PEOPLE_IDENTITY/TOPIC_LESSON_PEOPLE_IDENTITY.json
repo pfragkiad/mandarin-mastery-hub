@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-people-and-backgrounds",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -187,7 +187,18 @@
     "长": "Characters:长",
     "陈": "Characters:陈",
     "青": "Characters:青",
-    "黑": "Characters:黑"
+    "黑": "Characters:黑",
+    "会": "Characters:会",
+    "宝": "Characters:宝",
+    "总": "Characters:总",
+    "挑": "Characters:挑",
+    "斯": "Characters:斯",
+    "毛": "Characters:毛",
+    "琼": "Characters:琼",
+    "病": "Characters:病",
+    "英": "Characters:英",
+    "话": "Characters:话",
+    "语": "Characters:语"
   },
   "sections": {
     "overview": {
@@ -219,7 +230,9 @@
               "hanzi": "别人的书别拿。",
               "pinyin": "biérén de shū bié ná.",
               "english": "Don't take other people's books.",
-              "teaching_note": "Short everyday spoken use of 别人."
+              "teaching_note": "Short everyday spoken use of 别人.",
+              "vocabulary_entry_id": "e42d9c89-b317-5b2d-b032-540e4577b1ff",
+              "vocabulary_example_id": "ed7b3b0b-836d-540c-af6c-624cef8f27cd"
             },
             {
               "id": "ex-0532-2",
@@ -228,7 +241,66 @@
               "hanzi": "我们应该帮助别人。",
               "pinyin": "wǒmen yīnggāi bāngzhù biérén.",
               "english": "We should help others.",
-              "teaching_note": "Simple descriptive or narrative use of 别人."
+              "teaching_note": "Simple descriptive or narrative use of 别人.",
+              "vocabulary_entry_id": "e42d9c89-b317-5b2d-b032-540e4577b1ff",
+              "vocabulary_example_id": "150ecb0b-0db4-5c60-90b8-9b4e62a194c0"
+            },
+            {
+              "id": "ex-tatoeba-cdf51c0b-feb3-5e39-b7df-08a43b7bb6ee",
+              "hanzi": "他总是挑别人的毛病。",
+              "pinyin": "Tā zǒngshì tiāo biérén de máobìng.",
+              "english": "He is constantly finding fault with other people.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "e42d9c89-b317-5b2d-b032-540e4577b1ff",
+              "vocabulary_example_id": "cdf51c0b-feb3-5e39-b7df-08a43b7bb6ee",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "6822541"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 6822541,
+                  "author": "basilhan",
+                  "url": "https://tatoeba.org/en/sentences/show/6822541"
+                },
+                "english": {
+                  "id": 291601,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/291601"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "basilhan",
+                    "markedReviewed": true,
+                    "text": "Ta1 zong3shi4 tiao1 bie2ren2 de5 mao2bing4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "405c97061b2519bdcd4d20db9e9eda056b7b5cd027fb04975139a8a82a177d68",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -262,7 +334,9 @@
               "hanzi": "你在哪儿出生的？",
               "pinyin": "nǐ zài nǎr chūshēng de?",
               "english": "Where were you born?",
-              "teaching_note": "Short everyday spoken use of 出生."
+              "teaching_note": "Short everyday spoken use of 出生.",
+              "vocabulary_entry_id": "303ad9a0-53cd-593b-bd2d-6a81793bebff",
+              "vocabulary_example_id": "e5f34e33-87be-5d13-a649-69786ac2077f"
             },
             {
               "id": "ex-0563-2",
@@ -271,7 +345,66 @@
               "hanzi": "他出生在中国。",
               "pinyin": "tā chūshēng zài Zhōngguó.",
               "english": "He was born in China.",
-              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense."
+              "teaching_note": "Editorially revised for a cumulative HSK 1–3 vocabulary ceiling while preserving the intended headword sense.",
+              "vocabulary_entry_id": "303ad9a0-53cd-593b-bd2d-6a81793bebff",
+              "vocabulary_example_id": "981d2674-e9fa-5440-b4e3-f39342f6bb32"
+            },
+            {
+              "id": "ex-tatoeba-bfb5eff5-421c-5cb2-a5b3-0f11edba0a4b",
+              "hanzi": "我出生在宝山区。",
+              "pinyin": "Wǒ chūshēng zài Bǎoshānqū.",
+              "english": "I was born in Baoshan District.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "303ad9a0-53cd-593b-bd2d-6a81793bebff",
+              "vocabulary_example_id": "bfb5eff5-421c-5cb2-a5b3-0f11edba0a4b",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "10024452"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10024452,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10024452"
+                },
+                "english": {
+                  "id": 10259098,
+                  "author": "bekindtoall",
+                  "url": "https://tatoeba.org/en/sentences/show/10259098"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 chu1sheng1 zai4 Bao3shan1qu1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "92e0ddd522a82603e02027281983af6f84da1f0c068101a4ad500d5bd86d0571",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -867,7 +1000,9 @@
               "hanzi": "这位先生是医生。",
               "pinyin": "zhè wèi xiānsheng shì yīshēng.",
               "english": "This gentleman is a doctor.",
-              "teaching_note": "Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2."
+              "teaching_note": "Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2.",
+              "vocabulary_entry_id": "ddb9ee86-b3f9-4a65-bd94-52ac6ba7df60",
+              "vocabulary_example_id": "1777bd2e-af9e-5adf-b5be-cdaed56f3485"
             },
             {
               "id": "ex-0231-2",
@@ -876,7 +1011,66 @@
               "hanzi": "那位先生在学校工作。",
               "pinyin": "nà wèi xiānsheng zài xuéxiào gōngzuò.",
               "english": "That gentleman works at the school.",
-              "teaching_note": "Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2."
+              "teaching_note": "Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2.",
+              "vocabulary_entry_id": "ddb9ee86-b3f9-4a65-bd94-52ac6ba7df60",
+              "vocabulary_example_id": "97e3a638-7bcf-5e5e-b54c-a7c38a1fc657"
+            },
+            {
+              "id": "ex-tatoeba-f06e75fd-df75-5ae9-9432-ce102d3bf9f0",
+              "hanzi": "琼斯先生教我们英语会话。",
+              "pinyin": "Qióngsī xiānsheng jiāo wǒmen Yīngyǔ huìhuà.",
+              "english": "Mr Jones teaches us English conversation.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ddb9ee86-b3f9-4a65-bd94-52ac6ba7df60",
+              "vocabulary_example_id": "f06e75fd-df75-5ae9-9432-ce102d3bf9f0",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "791671"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 791671,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/791671"
+                },
+                "english": {
+                  "id": 52885,
+                  "author": "Eldad",
+                  "url": "https://tatoeba.org/en/sentences/show/52885"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Qiong2si1 xian1sheng5 jiao1 wo3men5 Ying1yu3 hui4hua4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "d227a0992bd13f812d43083c57e62cd065c3342dd53236f4495418abca6d32d9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-shopping-money-money-finance-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -483,7 +483,42 @@
               "hanzi": "我是个会计师。",
               "pinyin": "Wǒ shì gè kuàijì shī.",
               "english": "I'm an accountant.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "23fec5f4-0293-52d7-8b72-55a2a597ffeb",
+              "vocabulary_example_id": "c3c35fc2-4cae-5dd5-adae-bba8c5bfa1c3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4403"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10193684,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/10193684"
+                },
+                "english": {
+                  "id": 2247916,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2247916"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "066a169139f7343ab728f90340023c0525fc415c1550b58dc8f4336d5d12b0c9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4403-2",
@@ -492,7 +527,9 @@
               "hanzi": "会计核对了本月的收支记录。",
               "pinyin": "Kuàijì héduì le běnyuè de shōuzhī jìlù.",
               "english": "The accountant checked this month's income and expenditure records.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "23fec5f4-0293-52d7-8b72-55a2a597ffeb",
+              "vocabulary_example_id": "43bf0cdd-305d-52b8-8182-6b2493208cd5"
             }
           ]
         },
@@ -799,7 +836,42 @@
               "hanzi": "他被宣告破产。",
               "pinyin": "Tā bèi xuāngào pòchǎn.",
               "english": "He was declared bankrupt.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3cc153c6-5e6e-53b2-8cd2-de9fe11133bd",
+              "vocabulary_example_id": "55a3ed09-4355-5e05-a312-554e0b6813bd",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4607"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9959081,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9959081"
+                },
+                "english": {
+                  "id": 919006,
+                  "author": "Shiawase",
+                  "url": "https://tatoeba.org/en/sentences/show/919006"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "57fba847207fc8e1dd060d40d382e7422da9cd488768d2cb28dea5ecd02bfe38",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4607-2",
@@ -808,7 +880,9 @@
               "hanzi": "这家企业因经营不善而破产。",
               "pinyin": "Zhè jiā qǐyè yīn jīngyíng bú shàn ér pòchǎn.",
               "english": "This company went bankrupt because of poor management.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3cc153c6-5e6e-53b2-8cd2-de9fe11133bd",
+              "vocabulary_example_id": "12c4ef92-a057-5551-9345-757a5e605587"
             }
           ]
         },
@@ -980,7 +1054,42 @@
               "hanzi": "她从姜黄里提取美丽色彩。",
               "pinyin": "Tā cóng jiānghuáng lǐ tíqǔ měilì sècǎi.",
               "english": "She extracts beautiful colors from turmeric.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "78caf39b-a8e8-5050-a961-2519e7faa00f",
+              "vocabulary_example_id": "87f7b4f4-cada-5738-8c30-e376997aefd9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4881"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10021235,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10021235"
+                },
+                "english": {
+                  "id": 8257459,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/8257459"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3c66c40ef9c239110ebb2d61835f6f210f2b5d0c29b8cade48f12a82e096ebbb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4881-2",
@@ -989,7 +1098,9 @@
               "hanzi": "研究人员从植物中提取了样本。",
               "pinyin": "Yánjiū rényuán cóng zhíwù zhōng tíqǔ le yàngběn.",
               "english": "Researchers extracted samples from the plant.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "78caf39b-a8e8-5050-a961-2519e7faa00f",
+              "vocabulary_example_id": "ede1bbc8-97d4-58c3-bc9b-1e550d7ca0c7"
             }
           ]
         },
@@ -1020,22 +1131,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4921-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "谁来为风险投资提供资金？",
-              "pinyin": "Shéi lái wèi fēngxiǎn tóuzī tígōng zījīn?",
-              "english": "Who will provide capital for the venture?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4921-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这项投资有利于公司的长远发展。",
               "pinyin": "Zhè xiàng tóuzī yǒulìyú gōngsī de chángyuǎn fāzhǎn.",
               "english": "This investment benefits the company's long-term development.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f2248f2d-df8d-5093-94c3-401f586914dd",
+              "vocabulary_example_id": "fe2d2422-a6b4-5643-befe-bdc28cfacd44"
             }
           ]
         },
@@ -1116,7 +1220,42 @@
               "hanzi": "你们有现货吗？",
               "pinyin": "Nǐmen yǒu xiànhuò ma?",
               "english": "Have you got that in stock?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "855f426b-2ac0-54c1-a73b-23ea8b60f258",
+              "vocabulary_example_id": "976bd9e5-cfab-5585-9f35-d174ad7e5892",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5027"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9012189,
+                  "author": "jacintoo",
+                  "url": "https://tatoeba.org/en/sentences/show/9012189"
+                },
+                "english": {
+                  "id": 714953,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/714953"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a893ff81b1c17fd3be89c90a284c894481f1e64c87785e665583e14556b7af51",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5027-2",
@@ -1125,7 +1264,9 @@
               "hanzi": "商家承诺所有现货将在当天发出。",
               "pinyin": "Shāngjiā chéngnuò suǒyǒu xiànhuò jiāng zài dàngtiān fāchū.",
               "english": "The seller promised to ship all in-stock items that day.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "855f426b-2ac0-54c1-a73b-23ea8b60f258",
+              "vocabulary_example_id": "15ac6788-f9f1-54d8-ba55-f456f6aac836"
             }
           ]
         },
@@ -1161,7 +1302,42 @@
               "hanzi": "你为什么对我这么小气？",
               "pinyin": "Nǐ wèi shénme duì wǒ zhème xiǎoqi?",
               "english": "Why are you so mean to me?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4181bb12-399d-5714-8c69-4411303fb5de",
+              "vocabulary_example_id": "dc6a99bd-6d78-5838-b7b3-8b76ffaf0119",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5051"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5715195,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5715195"
+                },
+                "english": {
+                  "id": 3822538,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/3822538"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "868576f8b000cef9f621829c97e603ed2b968c8dfda8556a222782887b5009f7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5051-2",
@@ -1170,7 +1346,9 @@
               "hanzi": "他并不小气，常主动帮助别人。",
               "pinyin": "Tā bìng bù xiǎoqi, cháng zhǔdòng bāngzhù biérén.",
               "english": "He is not stingy and often takes the initiative to help others.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4181bb12-399d-5714-8c69-4411303fb5de",
+              "vocabulary_example_id": "0c247c6b-a9c3-5b97-a5e9-ae6f756f7ff2"
             }
           ]
         },
@@ -1206,7 +1384,42 @@
               "hanzi": "我想跟她谈谈我的薪水问题。",
               "pinyin": "Wǒ xiǎng gēn tā tántán wǒ de xīnshui wèntí.",
               "english": "I want to speak to her in the matter of my salary.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f3208e7-cec3-5a66-b548-982e265db338",
+              "vocabulary_example_id": "99c34d94-5f6e-5b99-8987-c0947781d487",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5072"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3304650,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3304650"
+                },
+                "english": {
+                  "id": 3304651,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3304651"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6550f9bb37bbb2d35fe1f6828ec70d30c5964f043fdec3c397daacaf5994af0a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5072-2",
@@ -1215,7 +1428,42 @@
               "hanzi": "凭着节俭，她设法以自己微薄的薪水生活。",
               "pinyin": "Píng zhe jiéjiǎn, tā shèfǎ yǐ zìjǐ wēibó de xīnshui shēnghuó.",
               "english": "By frugality she managed to get along on her small salary.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f3208e7-cec3-5a66-b548-982e265db338",
+              "vocabulary_example_id": "48dcd294-825f-5432-90a3-066ce9d82413",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5072"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3534643,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3534643"
+                },
+                "english": {
+                  "id": 3534644,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3534644"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ab433682a52058f67d1b6c04f6bd6dc2cc22be5c0c8dd895ba74976bcf418fd4",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1296,7 +1544,42 @@
               "hanzi": "健康是我唯一的资本。",
               "pinyin": "Jiànkāng shì wǒ wéiyī de zīběn.",
               "english": "My health is my only capital.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c3f35698-56b4-5211-a219-72a1d0b0217f",
+              "vocabulary_example_id": "0c2fed72-318a-5994-a93a-2742a5df1162",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5375"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2023470,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/2023470"
+                },
+                "english": {
+                  "id": 238928,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/238928"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8c4dc7006466a0dcbdfc6446eab6aacc457cf639d38c32903128d7e8ec9c8307",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5375-2",
@@ -1305,7 +1588,9 @@
               "hanzi": "企业将部分资本投入研发。",
               "pinyin": "Qǐyè jiāng bùfen zīběn tóurù yánfā.",
               "english": "The company invested part of its capital in research and development.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c3f35698-56b4-5211-a219-72a1d0b0217f",
+              "vocabulary_example_id": "7a74e9cf-4f94-58de-8b5a-3cca2e6e0b1a"
             }
           ]
         }

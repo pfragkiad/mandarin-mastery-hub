@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-food-and-meals",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -119,7 +119,23 @@
     "料": "Characters:料",
     "物": "Characters:物",
     "食": "Characters:食",
-    "饮": "Characters:饮"
+    "饮": "Characters:饮",
+    "为": "Characters:为",
+    "主": "Characters:主",
+    "买": "Characters:买",
+    "以": "Characters:以",
+    "分": "Characters:分",
+    "去": "Characters:去",
+    "大": "Characters:大",
+    "日": "Characters:日",
+    "是": "Characters:是",
+    "最": "Characters:最",
+    "本": "Characters:本",
+    "能": "Characters:能",
+    "蕉": "Characters:蕉",
+    "部": "Characters:部",
+    "都": "Characters:都",
+    "香": "Characters:香"
   },
   "sections": {
     "overview": {
@@ -409,7 +425,9 @@
               "hanzi": "这个苹果很好吃。",
               "pinyin": "zhège píngguǒ hěn hǎochī.",
               "english": "This apple tastes good.",
-              "teaching_note": "好吃 evaluates the taste of food, not its appearance."
+              "teaching_note": "好吃 evaluates the taste of food, not its appearance.",
+              "vocabulary_entry_id": "ab8eae33-90dc-4b9c-90d9-fcda766994ad",
+              "vocabulary_example_id": "f01a382d-9033-429c-b7ef-0a5e9fcf5267"
             },
             {
               "id": "ex-072-2",
@@ -418,7 +436,66 @@
               "hanzi": "这家饭店的面条很好吃。",
               "pinyin": "zhè jiā fàndiàn de miàntiáo hěn hǎochī.",
               "english": "The noodles at this restaurant are delicious.",
-              "teaching_note": "The adjective describes how the noodles taste."
+              "teaching_note": "The adjective describes how the noodles taste.",
+              "vocabulary_entry_id": "ab8eae33-90dc-4b9c-90d9-fcda766994ad",
+              "vocabulary_example_id": "a638c67d-3ef1-5394-a239-bd636d0c3e50"
+            },
+            {
+              "id": "ex-tatoeba-5ccdd14e-ef38-57fe-8549-983269a54b26",
+              "hanzi": "香蕉很好吃。",
+              "pinyin": "Xiāngjiāo hěn hǎochī.",
+              "english": "Bananas are delicious.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ab8eae33-90dc-4b9c-90d9-fcda766994ad",
+              "vocabulary_example_id": "5ccdd14e-ef38-57fe-8549-983269a54b26",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2062924"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2062924,
+                  "author": "mrtaistoi",
+                  "url": "https://tatoeba.org/en/sentences/show/2062924"
+                },
+                "english": {
+                  "id": 1098563,
+                  "author": "cntrational",
+                  "url": "https://tatoeba.org/en/sentences/show/1098563"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Xiang1jiao1 hen3 hao3chi1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "e5ec8374b109fabdf5fac9949237d8f0baeecc3611f80b8f360295840893ce0c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -496,7 +573,9 @@
               "hanzi": "我早饭吃鸡蛋。",
               "pinyin": "wǒ zǎofàn chī jīdàn.",
               "english": "I eat eggs for breakfast.",
-              "teaching_note": "早饭 establishes the meal; 吃鸡蛋 names the food eaten."
+              "teaching_note": "早饭 establishes the meal; 吃鸡蛋 names the food eaten.",
+              "vocabulary_entry_id": "dc0c54d6-8790-4b7f-b0f0-09f3b004c3ec",
+              "vocabulary_example_id": "10c4e463-199c-414a-9e12-451eb81c8893"
             },
             {
               "id": "ex-084-2",
@@ -505,7 +584,66 @@
               "hanzi": "今天的早饭有鸡蛋。",
               "pinyin": "jīntiān de zǎofàn yǒu jīdàn.",
               "english": "There are eggs for breakfast today.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "dc0c54d6-8790-4b7f-b0f0-09f3b004c3ec",
+              "vocabulary_example_id": "3892847d-3da5-5d10-baf1-42c07f768a84"
+            },
+            {
+              "id": "ex-tatoeba-a6accddb-b522-5e0f-b99a-ac7ecc937933",
+              "hanzi": "我不喜欢鸡蛋。",
+              "pinyin": "Wǒ bù xǐhuan jīdàn.",
+              "english": "I dislike eggs.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "dc0c54d6-8790-4b7f-b0f0-09f3b004c3ec",
+              "vocabulary_example_id": "a6accddb-b522-5e0f-b99a-ac7ecc937933",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4673809"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4673809,
+                  "author": "McMeao",
+                  "url": "https://tatoeba.org/en/sentences/show/4673809"
+                },
+                "english": {
+                  "id": 593244,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/593244"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Wo3 bu4 xi3huan5 ji1dan4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "dc0ceebe022bc7a2de4375e6da2c38b52873bc9d5c9e640cf80a599140224f11",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -582,7 +720,9 @@
               "hanzi": "我中午吃米饭。",
               "pinyin": "wǒ zhōngwǔ chī mǐfàn.",
               "english": "I eat rice at noon.",
-              "teaching_note": "米饭 usually means cooked rice, not raw rice."
+              "teaching_note": "米饭 usually means cooked rice, not raw rice.",
+              "vocabulary_entry_id": "7b2d7d12-09c3-4373-8704-4092e1ef82a9",
+              "vocabulary_example_id": "c8e260a5-16a4-44b7-8f7a-782c3b68261c"
             },
             {
               "id": "ex-125-2",
@@ -591,7 +731,66 @@
               "hanzi": "这家饭店中午有米饭。",
               "pinyin": "zhè jiā fàndiàn zhōngwǔ yǒu mǐfàn.",
               "english": "This restaurant serves rice at lunchtime.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "7b2d7d12-09c3-4373-8704-4092e1ef82a9",
+              "vocabulary_example_id": "2fecc5fa-7954-5385-a5b8-32a148f4c31c"
+            },
+            {
+              "id": "ex-tatoeba-e4993084-6039-539f-b283-4eeb15e13fda",
+              "hanzi": "大部分日本人都以米饭为主食。",
+              "pinyin": "Dàbùfen Rìběnrén dōu yǐ mǐfàn wéi zhǔshí.",
+              "english": "Most Japanese live on rice.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "7b2d7d12-09c3-4373-8704-4092e1ef82a9",
+              "vocabulary_example_id": "e4993084-6039-539f-b283-4eeb15e13fda",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2029308"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2029308,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2029308"
+                },
+                "english": {
+                  "id": 41168,
+                  "author": "Swift",
+                  "url": "https://tatoeba.org/en/sentences/show/41168"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Da4bu4fen5 Ri4ben3ren2 dou1 yi3 mi3fan4 wei2 zhu3shi2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "a5b42999396d787bfe8662eb1e96b5e245af552717f4d1ac4b0dc7e2c81028bc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -625,7 +824,9 @@
               "hanzi": "早饭我吃面包。",
               "pinyin": "zǎofàn wǒ chī miànbāo.",
               "english": "I eat bread for breakfast.",
-              "teaching_note": "面包 means bread; 早饭 places the action at breakfast."
+              "teaching_note": "面包 means bread; 早饭 places the action at breakfast.",
+              "vocabulary_entry_id": "d954da9d-8810-4ae8-ba37-5de5185482a2",
+              "vocabulary_example_id": "9cfefc4b-5fb6-4aaa-8d3d-16f7a9bebba1"
             },
             {
               "id": "ex-126-2",
@@ -634,7 +835,66 @@
               "hanzi": "早饭有面包和牛奶。",
               "pinyin": "zǎofàn yǒu miànbāo hé niúnǎi.",
               "english": "There is bread and milk for breakfast.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "d954da9d-8810-4ae8-ba37-5de5185482a2",
+              "vocabulary_example_id": "bd4f7622-1b15-5e69-ba5b-ceac4e47df27"
+            },
+            {
+              "id": "ex-tatoeba-50168b40-d6be-567d-80fc-98ff61a79b32",
+              "hanzi": "我去买面包。",
+              "pinyin": "Wǒ qù mǎi miànbāo.",
+              "english": "I'm going to buy some bread.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "d954da9d-8810-4ae8-ba37-5de5185482a2",
+              "vocabulary_example_id": "50168b40-d6be-567d-80fc-98ff61a79b32",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2147632"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2147632,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/2147632"
+                },
+                "english": {
+                  "id": 2147637,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/2147637"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3qu4 mai3 mian4bao1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "d6c19efbc8957cc7f5edfcf2b9109389f916c01d7254578d225004bb59d7196d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -711,7 +971,9 @@
               "hanzi": "我每天喝牛奶。",
               "pinyin": "wǒ měitiān hē niúnǎi.",
               "english": "I drink milk every day.",
-              "teaching_note": "每天 marks a daily routine; 喝牛奶 is a common verb-object phrase."
+              "teaching_note": "每天 marks a daily routine; 喝牛奶 is a common verb-object phrase.",
+              "vocabulary_entry_id": "ca6f3d0f-c4d9-486f-8b82-b9d2af1722aa",
+              "vocabulary_example_id": "38372479-7215-4621-b9c3-200f172b0e97"
             },
             {
               "id": "ex-151-2",
@@ -720,7 +982,66 @@
               "hanzi": "早饭有牛奶和面包。",
               "pinyin": "zǎofàn yǒu niúnǎi hé miànbāo.",
               "english": "There is milk and bread for breakfast.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "ca6f3d0f-c4d9-486f-8b82-b9d2af1722aa",
+              "vocabulary_example_id": "5c3b70ba-073d-5560-baea-ee763787e40b"
+            },
+            {
+              "id": "ex-tatoeba-f5350546-0cc6-5567-9294-6d9439636524",
+              "hanzi": "我不能喝牛奶。",
+              "pinyin": "Wǒ bù néng hē niúnǎi.",
+              "english": "I can't drink milk.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ca6f3d0f-c4d9-486f-8b82-b9d2af1722aa",
+              "vocabulary_example_id": "f5350546-0cc6-5567-9294-6d9439636524",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2147887"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2147887,
+                  "author": "egg0073",
+                  "url": "https://tatoeba.org/en/sentences/show/2147887"
+                },
+                "english": {
+                  "id": 1084522,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1084522"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Wo3 bu4 neng2 he1 niu2nai3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "b8d36798c899eec3f63a897fbc89ebb80b4d642a045d63a686e914968231255a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -754,7 +1075,9 @@
               "hanzi": "我每天吃一个苹果。",
               "pinyin": "wǒ měitiān chī yí ge píngguǒ.",
               "english": "I eat an apple every day.",
-              "teaching_note": "一个苹果 counts one apple; 每天 makes the action habitual."
+              "teaching_note": "一个苹果 counts one apple; 每天 makes the action habitual.",
+              "vocabulary_entry_id": "e042e8de-f355-4606-8307-0564dcd396f0",
+              "vocabulary_example_id": "85cd20b2-0cba-4aaf-b5eb-9bfaf6021fb2"
             },
             {
               "id": "ex-159-2",
@@ -763,7 +1086,66 @@
               "hanzi": "这家店的苹果很便宜。",
               "pinyin": "zhè jiā diàn de píngguǒ hěn piányi.",
               "english": "The apples at this shop are very cheap.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "e042e8de-f355-4606-8307-0564dcd396f0",
+              "vocabulary_example_id": "20bd741e-1d06-550c-921f-d25540e00ab0"
+            },
+            {
+              "id": "ex-tatoeba-431e78c4-cccf-59e0-98ab-e3e8b4e62f8e",
+              "hanzi": "你喜欢苹果吗？",
+              "pinyin": "Nǐ xǐhuan píngguǒ ma?",
+              "english": "Do you like apples?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "e042e8de-f355-4606-8307-0564dcd396f0",
+              "vocabulary_example_id": "431e78c4-cccf-59e0-98ab-e3e8b4e62f8e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1323682"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1323682,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1323682"
+                },
+                "english": {
+                  "id": 29617,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/29617"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ni3 xi3huan5 ping2guo3 ma5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "76d3b2e93287df0808c28463a1a0f23a11c46c58d4580f08d193d03987f6271a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -841,7 +1223,9 @@
               "hanzi": "我喜欢吃水果。",
               "pinyin": "wǒ xǐhuan chī shuǐguǒ.",
               "english": "I like eating fruit.",
-              "teaching_note": "水果 refers to fruit as a food category, not necessarily a single piece."
+              "teaching_note": "水果 refers to fruit as a food category, not necessarily a single piece.",
+              "vocabulary_entry_id": "d9ee3408-28f7-4028-a515-1009fa23ffbd",
+              "vocabulary_example_id": "98de11b8-546e-40d8-b5f1-d03ca08c4278"
             },
             {
               "id": "ex-193-2",
@@ -850,7 +1234,66 @@
               "hanzi": "这家超市卖很多水果。",
               "pinyin": "zhè jiā chāoshì mài hěn duō shuǐguǒ.",
               "english": "This supermarket sells lots of fruit.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "d9ee3408-28f7-4028-a515-1009fa23ffbd",
+              "vocabulary_example_id": "b57904b7-b3f1-500c-8402-a3e5f495ed46"
+            },
+            {
+              "id": "ex-tatoeba-18bba6b3-6ad5-561c-8d8a-0114a654d4fa",
+              "hanzi": "你最喜欢什么水果？",
+              "pinyin": "Nǐ zuì xǐhuan shénme shuǐguǒ?",
+              "english": "What fruit do you like the most?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "d9ee3408-28f7-4028-a515-1009fa23ffbd",
+              "vocabulary_example_id": "18bba6b3-6ad5-561c-8d8a-0114a654d4fa",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "336927"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 336927,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/336927"
+                },
+                "english": {
+                  "id": 13573029,
+                  "author": "LeviHighway",
+                  "url": "https://tatoeba.org/en/sentences/show/13573029"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "LeviHighway",
+                    "markedReviewed": true,
+                    "text": "Ni3 zui4 xi3huan5 shen2me5 shui3guo3?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "18bdca69040301143955ee36fce59491091979d621298d2c44a0a6117ce9239c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -927,7 +1370,9 @@
               "hanzi": "我们十二点吃午饭。",
               "pinyin": "wǒmen shí'èr diǎn chī wǔfàn.",
               "english": "We eat lunch at twelve.",
-              "teaching_note": "午饭 means lunch, usually eaten around the middle of the day."
+              "teaching_note": "午饭 means lunch, usually eaten around the middle of the day.",
+              "vocabulary_entry_id": "76221e64-2bfc-458d-bef0-5184d09737c4",
+              "vocabulary_example_id": "bd016a0b-60b0-40c4-9b6d-4a522128877e"
             },
             {
               "id": "ex-224-2",
@@ -936,7 +1381,66 @@
               "hanzi": "学生中午十二点吃午饭。",
               "pinyin": "xuéshēng zhōngwǔ shí èr diǎn chī wǔfàn.",
               "english": "The students eat lunch at twelve noon.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "76221e64-2bfc-458d-bef0-5184d09737c4",
+              "vocabulary_example_id": "2f017969-8100-5d79-abf1-ac9396fc8b9e"
+            },
+            {
+              "id": "ex-tatoeba-424a4e8c-85f7-5183-b60f-78dae80e4fab",
+              "hanzi": "这是你的午饭吗？",
+              "pinyin": "Zhè shì nǐ de wǔfàn ma?",
+              "english": "Is this your lunch?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "76221e64-2bfc-458d-bef0-5184d09737c4",
+              "vocabulary_example_id": "424a4e8c-85f7-5183-b60f-78dae80e4fab",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "6956996"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 6956996,
+                  "author": "znc",
+                  "url": "https://tatoeba.org/en/sentences/show/6956996"
+                },
+                "english": {
+                  "id": 6953181,
+                  "author": "Eccles17",
+                  "url": "https://tatoeba.org/en/sentences/show/6953181"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4 shi4 ni3 de5 wu3fan4 ma5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "6c25fc7aa970a44b48181fc44249012133c9842a927e90be7c6411d5ca037d49",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

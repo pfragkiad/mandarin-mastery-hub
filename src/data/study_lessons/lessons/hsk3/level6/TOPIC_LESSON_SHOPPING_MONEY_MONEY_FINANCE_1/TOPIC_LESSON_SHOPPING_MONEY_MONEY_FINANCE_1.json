@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-shopping-money-money-finance-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -771,16 +771,9 @@
               "hanzi": "这里出入方便吗？",
               "pinyin": "Zhèlǐ chūrù fāngbiàn ma?",
               "english": "Is it easy to get in and out here?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3788-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他有权出入美国大使馆。",
-              "pinyin": "Tā yǒuquán chūrù měiguó dàshǐguǎn.",
-              "english": "He has access to the American Embassy.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8f8e0655-5887-551f-b2de-456355492770",
+              "vocabulary_example_id": "e4e3e8ab-09b4-5427-a3b6-dde94757c01b"
             }
           ]
         },
@@ -811,22 +804,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3798-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我想开个储蓄帐户。",
-              "pinyin": "Wǒ xiǎngkāi gè chǔxù zhànghù.",
-              "english": "I'd like to open a savings account.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3798-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她每月将部分收入存入储蓄账户。",
               "pinyin": "Tā měiyuè jiāng bùfen shōurù cúnrù chǔxù zhànghù.",
               "english": "She deposits part of her income in a savings account each month.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "993f2578-22c1-564a-86d4-f4ec3c5e22d0",
+              "vocabulary_example_id": "c00a2ea7-6937-5abd-98b8-0cb7bd445a3f"
             }
           ]
         },
@@ -862,7 +848,9 @@
               "hanzi": "修好这辆车代价太大了。",
               "pinyin": "Xiūhǎo zhè liàng chē dàijià tài dà le.",
               "english": "Repairing this car would cost too much.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "70ad9a3e-c19b-5186-802b-928580f52450",
+              "vocabulary_example_id": "21a5cb50-21e0-5285-b17a-dbd30ba86b48"
             },
             {
               "id": "ex-3856-2",
@@ -871,7 +859,42 @@
               "hanzi": "他以牺牲自己的健康为代价完成了这项工作。",
               "pinyin": "Tā yǐ xīshēng zìjǐ de jiànkāng wèi dàijià wánchéng le zhè xiàng gōngzuò.",
               "english": "He did it at the expense of his health.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "70ad9a3e-c19b-5186-802b-928580f52450",
+              "vocabulary_example_id": "da9c0afe-5b6e-5094-9f8e-234ecfe18982",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3856"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333400,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333400"
+                },
+                "english": {
+                  "id": 295939,
+                  "author": "Zifre",
+                  "url": "https://tatoeba.org/en/sentences/show/295939"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1f5e1f4c784441063c22d25241808d40b370e489948a92f4a0565998254fb247",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -908,7 +931,42 @@
               "hanzi": "你可以从银行贷款。",
               "pinyin": "Nǐ kěyǐ cóng yínháng dàikuǎn.",
               "english": "You can get a loan from a bank.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "04a36a80-b335-502a-82d4-9e12d667faf3",
+              "vocabulary_example_id": "dce77c01-9867-5e13-a2fe-ba9faf258dbb",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3859"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1992652,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1992652"
+                },
+                "english": {
+                  "id": 16201,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/16201"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "50fcb160665698f04ed37b4c16fce0bf62a39ac3a76ae365b9b8bc0f536deffa",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3859-2",
@@ -917,7 +975,9 @@
               "hanzi": "他欠银行的贷款还没有还清。",
               "pinyin": "Tā qiàn yínháng de dàikuǎn hái méiyǒu huánqīng.",
               "english": "He has not yet repaid the loan he owes the bank.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "04a36a80-b335-502a-82d4-9e12d667faf3",
+              "vocabulary_example_id": "0cc73438-14fc-5f03-9544-e88880e4614a"
             }
           ]
         },
@@ -953,7 +1013,9 @@
               "hanzi": "那家餐馆已经倒闭了？",
               "pinyin": "Nà jiā cānguǎn yǐjīng dǎobì le?",
               "english": "Has that restaurant already closed down?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d8eb99cd-bc13-5d5c-8733-27e0f83895bc",
+              "vocabulary_example_id": "ded6173e-e38b-55ef-b7a4-04e73861e6ad"
             },
             {
               "id": "ex-3878-2",
@@ -962,7 +1024,42 @@
               "hanzi": "公司很快就要倒闭了。",
               "pinyin": "Gōngsī hěn kuài jiùyào dǎobì le.",
               "english": "The company will soon go bankrupt.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d8eb99cd-bc13-5d5c-8733-27e0f83895bc",
+              "vocabulary_example_id": "96b25bd5-a982-50d7-a97f-fe4dd9a4b772",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3878"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335883,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335883"
+                },
+                "english": {
+                  "id": 49100,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/49100"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8aae239f230b41b307bfb1e45eb5f6b157159b966f9f849f661cf5aec9db420a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1224,7 +1321,42 @@
               "hanzi": "他因滥用公共基金而被捕。",
               "pinyin": "Tā yīn lànyòng gōnggòng jījīn ér bèibǔ.",
               "english": "He was arrested for abusing public funds.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3acb0f23-d1ef-5e46-9950-6d69e04b76e7",
+              "vocabulary_example_id": "9351896c-c6b2-5414-8d93-6c95cb03406a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4209"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2033413,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/2033413"
+                },
+                "english": {
+                  "id": 296244,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/296244"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "eed685ecfa39692667adba43812ffc1fbc5a3d417e994a7f5a6b96ac5440ab03",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4209-2",
@@ -1233,7 +1365,9 @@
               "hanzi": "这项基金资助乡村学校建设。",
               "pinyin": "Zhè xiàng jījīn zīzhù xiāngcūn xuéxiào jiànshè.",
               "english": "This fund supports the construction of rural schools.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3acb0f23-d1ef-5e46-9950-6d69e04b76e7",
+              "vocabulary_example_id": "6b1d6727-2055-5895-ac12-b12495c8532d"
             }
           ]
         },
@@ -1263,22 +1397,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4300-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "总金额达到了两万日元。",
-              "pinyin": "Zǒng jīn’é dádào le liǎng wàn rìyuán.",
-              "english": "The sum came to over 20,000 yen.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4300-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "该项目的成本超了原定金额。",
               "pinyin": "Gāi xiàngmù de chéngběn chāo le yuándìng jīn’é.",
               "english": "The project's cost exceeded the original amount.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fbfb3785-74cb-5790-938f-0db8308acace",
+              "vocabulary_example_id": "e48990f9-17ae-5b9b-b0e1-78d10584ca32"
             }
           ]
         },
@@ -1314,7 +1441,42 @@
               "hanzi": "我知道金钱不是万能的。",
               "pinyin": "Wǒ zhīdào jīnqián bùshi wànnéng de.",
               "english": "I know that money isn't everything.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "96ed82a6-df58-5fc6-9ea7-730b52ca0743",
+              "vocabulary_example_id": "7f73fc73-2e23-5268-8f4f-cd0c4976ca8a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4302"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 476794,
+                  "author": "biglion",
+                  "url": "https://tatoeba.org/en/sentences/show/476794"
+                },
+                "english": {
+                  "id": 253262,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/253262"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0a7e77210896238015a9e912386c0e8bf4168d219e7388a3a4b305e43f3c0732",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4302-2",
@@ -1323,7 +1485,42 @@
               "hanzi": "她失去了她的金钱，她的家人，她的朋友。",
               "pinyin": "Tā shīqù le tā de jīnqián, tā de jiārén, tā de péngyou.",
               "english": "She lost her money, her family, her friends.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "96ed82a6-df58-5fc6-9ea7-730b52ca0743",
+              "vocabulary_example_id": "5b04f270-a9a1-5a04-ad87-864ebe0df1ad",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4302"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10081577,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10081577"
+                },
+                "english": {
+                  "id": 383297,
+                  "author": "ver",
+                  "url": "https://tatoeba.org/en/sentences/show/383297"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "46c9e4a8b56829de4b3e3f044fd26dda39ca559fad9966f73f0d5c4e9b2f7e24",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

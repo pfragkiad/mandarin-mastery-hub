@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-money-income-and-saving",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -1347,7 +1347,9 @@
               "hanzi": "我们去商店买水。",
               "pinyin": "wǒmen qù shāngdiàn mǎi shuǐ.",
               "english": "We go to the store to buy water.",
-              "teaching_note": "去商店买水 expresses purpose: go to the shop to buy water."
+              "teaching_note": "去商店买水 expresses purpose: go to the shop to buy water.",
+              "vocabulary_entry_id": "2166bd5e-8b80-4df6-abd9-e571210abdb3",
+              "vocabulary_example_id": "5589a5f1-fd9d-40b1-ad9e-e543bc3e987e"
             },
             {
               "id": "ex-0174-2",
@@ -1356,7 +1358,66 @@
               "hanzi": "商店上午九点开门。",
               "pinyin": "shāngdiàn shàngwǔ jiǔ diǎn kāimén.",
               "english": "The shop opens at nine in the morning.",
-              "teaching_note": "Daily time or schedule context illustrating 商店 in a straightforward sentence."
+              "teaching_note": "Daily time or schedule context illustrating 商店 in a straightforward sentence.",
+              "vocabulary_entry_id": "2166bd5e-8b80-4df6-abd9-e571210abdb3",
+              "vocabulary_example_id": "f1b284bd-f518-584b-ae0c-4080e0d98296"
+            },
+            {
+              "id": "ex-tatoeba-58c504aa-bada-54c7-92bd-c61661fb0b37",
+              "hanzi": "这里以前有个商店。",
+              "pinyin": "Zhèlǐ yǐqián yǒu ge shāngdiàn.",
+              "english": "There used to be a store right here.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "2166bd5e-8b80-4df6-abd9-e571210abdb3",
+              "vocabulary_example_id": "58c504aa-bada-54c7-92bd-c61661fb0b37",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "5983642"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5983642,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5983642"
+                },
+                "english": {
+                  "id": 28358,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/28358"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4li3 yi3qian2 you3 ge4 shang1dian4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "f1b2166549ef61e53458f9225025f8ccf8be24a8cd2ca1cd59603159d84e064d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

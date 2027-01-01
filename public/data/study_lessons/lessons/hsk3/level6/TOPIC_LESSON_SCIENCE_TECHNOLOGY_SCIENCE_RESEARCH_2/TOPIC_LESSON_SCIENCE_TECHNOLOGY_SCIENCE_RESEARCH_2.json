@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-science-technology-science-research-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -432,22 +432,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4210-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们应该对人使用基因编辑吗？",
-              "pinyin": "Wǒmen yīnggāi duì rén shǐyòng jīyīn biānjí ma?",
-              "english": "Should we use genetic engineering on people?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4210-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "实验比较了样本的基因差异。",
               "pinyin": "Shíyàn bǐjiào le yàng běn de jīyīn chāyì.",
               "english": "The experiment compared genetic differences between the samples.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "58adb3e9-4bc2-5da2-a798-45f3d2721adc",
+              "vocabulary_example_id": "733c1ce7-a0a5-5ff5-b7eb-77e5db8eab97"
             }
           ]
         },
@@ -618,7 +611,42 @@
               "hanzi": "酸会和金属物质起化学反应。",
               "pinyin": "Suān huì hé jīnshǔ wùzhì qǐ huàxuéfǎnyìng.",
               "english": "Acids react chemically with metals.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9c772129-7f12-578e-a4c9-2f8644d81d20",
+              "vocabulary_example_id": "77073ee3-f4a5-5625-ac69-0588245b1886",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4304"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333275,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333275"
+                },
+                "english": {
+                  "id": 13547944,
+                  "author": "LeviHighway",
+                  "url": "https://tatoeba.org/en/sentences/show/13547944"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "65632e8f39b73718fc1863ba25aabeb2a0df30c8f9a586fbe05e594704f1dd8e",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4304-2",
@@ -627,7 +655,9 @@
               "hanzi": "黄金一直被视为具有价值的贵金属。",
               "pinyin": "Huángjīn yìzhí bèi shìwéi jùyǒu jiàzhí de guì jīnshǔ.",
               "english": "Gold has long been considered a valuable precious metal.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9c772129-7f12-578e-a4c9-2f8644d81d20",
+              "vocabulary_example_id": "f740a660-acb3-5370-a25d-6262669676ad"
             }
           ]
         },
@@ -663,7 +693,42 @@
               "hanzi": "他非常喜欢科幻小说。",
               "pinyin": "Tā fēicháng xǐhuan kēhuàn xiǎoshuō.",
               "english": "He's very fond of science fiction.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "42be1d94-0519-5034-8d22-ffa16e088cc5",
+              "vocabulary_example_id": "e73148ea-8c1d-5784-ada6-96d1a44e30d5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4380"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4770712,
+                  "author": "ryanwoo",
+                  "url": "https://tatoeba.org/en/sentences/show/4770712"
+                },
+                "english": {
+                  "id": 288674,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/288674"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "beca37a90e38154550ae19802b5b7c0a832835c59cb9babecd632a0fb6849714",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4380-2",
@@ -672,7 +737,9 @@
               "hanzi": "这部科幻小说描绘了未来城市的生活。",
               "pinyin": "Zhè bù kēhuàn xiǎoshuō miáohuì le wèilái chéngshì de shēnghuó.",
               "english": "This science-fiction novel depicts life in a future city.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "42be1d94-0519-5034-8d22-ffa16e088cc5",
+              "vocabulary_example_id": "a0efdaf9-fc3b-5a80-af4d-aa3d7bd735ea"
             }
           ]
         },
@@ -753,7 +820,42 @@
               "hanzi": "不要点击那个链接。",
               "pinyin": "Búyào diǎnjī nàge liànjiē.",
               "english": "Don't click on that link.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "abc57adc-ba64-54e6-aa3f-e5dac19e9f9e",
+              "vocabulary_example_id": "c508e983-b78b-57f1-8515-58eab35d7872",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4446"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10734052,
+                  "author": "megamanenm",
+                  "url": "https://tatoeba.org/en/sentences/show/10734052"
+                },
+                "english": {
+                  "id": 10734044,
+                  "author": "megamanenm",
+                  "url": "https://tatoeba.org/en/sentences/show/10734044"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a0791884e2eb32bedc0bae65057e7b6498510cfe523ea6492909b95266208f2a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4446-2",
@@ -762,7 +864,9 @@
               "hanzi": "网页提供了相关资料的下载链接。",
               "pinyin": "Wǎngyè tígōng le xiāngguān zīliào de xiàzài liànjiē.",
               "english": "The webpage provides download links for related materials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "abc57adc-ba64-54e6-aa3f-e5dac19e9f9e",
+              "vocabulary_example_id": "3654e749-5d68-561b-951d-10aecb9a6c0d"
             }
           ]
         },
@@ -799,7 +903,42 @@
               "hanzi": "我们落后于原定计划。",
               "pinyin": "Wǒmen luòhòu yú yuándìng jìhuà.",
               "english": "We are behind schedule.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d8ad47b5-e86f-5778-ab1e-b0b638df7e7c",
+              "vocabulary_example_id": "60125988-0820-5a5f-8744-caa610dc2749",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4482"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9974944,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9974944"
+                },
+                "english": {
+                  "id": 1186660,
+                  "author": "CC",
+                  "url": "https://tatoeba.org/en/sentences/show/1186660"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "aabc317b28e5781f4d13573f4ff7d0f75ae0ba7a97c788fd5b645e956f5cd69b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4482-2",
@@ -808,7 +947,9 @@
               "hanzi": "新技术改变了原来落后的工艺。",
               "pinyin": "Xīn jìshù gǎibiàn le yuánlái luòhòu de gōngyì.",
               "english": "New technology transformed the previously outdated production process.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d8ad47b5-e86f-5778-ab1e-b0b638df7e7c",
+              "vocabulary_example_id": "96f68cda-df6b-5048-853a-1adc5a7dad04"
             }
           ]
         },
@@ -844,7 +985,42 @@
               "hanzi": "探头配有麦克风。",
               "pinyin": "Tàntóu pèiyǒu màikèfēng.",
               "english": "The probe is equipped with a microphone.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8e4708f0-d2de-5907-bd4b-57646eb2bff6",
+              "vocabulary_example_id": "0e9a8348-10b9-54d4-842a-bf2e3ce6256b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4489"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9956043,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9956043"
+                },
+                "english": {
+                  "id": 9779148,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/9779148"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4f232e00b19c147ccf5b6c7e43987354890d8c65fb0be961ae500d527c87f45c",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4489-2",
@@ -853,7 +1029,9 @@
               "hanzi": "演讲者调整了麦克风的高度。",
               "pinyin": "Yǎnjiǎng zhě tiáozhěng le màikèfēng de gāodù.",
               "english": "The speaker adjusted the microphone's height.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8e4708f0-d2de-5907-bd4b-57646eb2bff6",
+              "vocabulary_example_id": "1fca4760-03ed-5c63-9de3-95e45b1f85f8"
             }
           ]
         },
@@ -934,7 +1112,42 @@
               "hanzi": "日本的人口密度很高。",
               "pinyin": "Rìběn de rénkǒu mìdù hěn gāo.",
               "english": "Japan has a high population density.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1d0e0efc-cbe9-5fd3-8964-92a3dc974d37",
+              "vocabulary_example_id": "60db9fa0-61a1-5e7e-9827-fc6a6abbdc1f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4503"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 390850,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/390850"
+                },
+                "english": {
+                  "id": 281553,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/281553"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a785d14ee7c60e903e80254a254d4389174c980dd654defc676da4538fb2a710",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4503-2",
@@ -943,7 +1156,9 @@
               "hanzi": "不同地区的人口密度差异明显。",
               "pinyin": "Bù tóng dìqū de rénkǒu mìdù chāyì míngxiǎn.",
               "english": "Population density varies noticeably between regions.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1d0e0efc-cbe9-5fd3-8964-92a3dc974d37",
+              "vocabulary_example_id": "4c33c35d-bb8b-50bc-8fa2-e4fa89350525"
             }
           ]
         },
@@ -973,22 +1188,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4532-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "未来飞行员将在模拟操作室中训练。",
-              "pinyin": "Wèilái fēixíngyuán jiāng zài mónǐ cāozuò shì zhōng xùnliàn.",
-              "english": "The future pilot is trained in a mock cockpit.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4532-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "学生通过模拟会议练习讨论和协商。",
               "pinyin": "Xuéshēng tōngguò mónǐ huìyì liànxí tǎolùn hé xiéshāng.",
               "english": "The students practiced discussion and negotiation through a simulated meeting.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e4ee3b95-736f-594c-99f6-5a316163aeac",
+              "vocabulary_example_id": "e3d285f2-dee5-5b86-8148-b5ff0a777530"
             }
           ]
         },
@@ -1024,7 +1232,42 @@
               "hanzi": "小明很喜欢飞机模型。",
               "pinyin": "Xiǎo míng hěn xǐhuan fēijī móxíng.",
               "english": "Xiaoming really likes model airplanes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4a602f2e-cc55-5a39-b3b6-3a84afc0322d",
+              "vocabulary_example_id": "5d01e2be-a5ac-5b41-b093-e26b41b0c497",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4534"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2448822,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2448822"
+                },
+                "english": {
+                  "id": 11587821,
+                  "author": "timmartin",
+                  "url": "https://tatoeba.org/en/sentences/show/11587821"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4e95f07e888fcb57fd2a043a266cd09a528814e96e2c25972b0359ad61ad2da4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4534-2",
@@ -1033,7 +1276,42 @@
               "hanzi": "所有的模型都有错，不过有些还是有用的。",
               "pinyin": "Suǒyǒu de móxíng dōu yǒu cuò, búguò yǒuxiē háishi yǒuyòng de.",
               "english": "All models are wrong, but some are useful.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4a602f2e-cc55-5a39-b3b6-3a84afc0322d",
+              "vocabulary_example_id": "9054ad34-48a1-548a-a758-1a38f51fbd76",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4534"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 525011,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/525011"
+                },
+                "english": {
+                  "id": 525006,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/525006"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "54937dee888678722f1cd624d4c1996a7619fe92a451c6f66616dc2894f44cb7",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1159,7 +1437,42 @@
               "hanzi": "空气是气体的混合物。",
               "pinyin": "Kōngqì shì qìtǐ de hùnhéwù.",
               "english": "Air is a mixture of gases.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a839d9f0-9a27-5d94-8a6f-6f28d0eb1f47",
+              "vocabulary_example_id": "97040915-a840-549d-988e-f5399a8234f5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4626"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 414623,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/414623"
+                },
+                "english": {
+                  "id": 18235,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/18235"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "32719c52b118951d3e39d543fe237389c66c5b0c4334c097cd679de034909428",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4626-2",
@@ -1168,7 +1481,9 @@
               "hanzi": "实验装置收集了产生的气体。",
               "pinyin": "Shíyàn zhuāngzhì shōují le chǎnshēng de qìtǐ.",
               "english": "The apparatus collected the gas produced in the experiment.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a839d9f0-9a27-5d94-8a6f-6f28d0eb1f47",
+              "vocabulary_example_id": "4074c34b-c1f9-5386-91f2-b4d661130754"
             }
           ]
         },
@@ -1204,7 +1519,42 @@
               "hanzi": "这是什么气味？",
               "pinyin": "Zhè shì shénme qìwèi?",
               "english": "What's this smell?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2f42f1d9-9d2f-5ffb-ac54-42b74bc1c948",
+              "vocabulary_example_id": "eef92d57-560d-5d2d-9781-d90d458edfe7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4627"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8734974,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8734974"
+                },
+                "english": {
+                  "id": 610369,
+                  "author": "szaby78",
+                  "url": "https://tatoeba.org/en/sentences/show/610369"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8219a20cd10f4453dc602f72d219bd9650fca9bb7c2b92038382747797b346e4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4627-2",
@@ -1213,7 +1563,42 @@
               "hanzi": "这牛奶有特殊的气味。",
               "pinyin": "Zhè niúnǎi yǒu tèshū de qìwèi.",
               "english": "This milk has a peculiar smell.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2f42f1d9-9d2f-5ffb-ac54-42b74bc1c948",
+              "vocabulary_example_id": "75f97522-9e5f-5e76-8b5d-887271ca8c7c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4627"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 340643,
+                  "author": "aaroned",
+                  "url": "https://tatoeba.org/en/sentences/show/340643"
+                },
+                "english": {
+                  "id": 60454,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/60454"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0cc25b652094a70cadcd25d2336d549d18904e851b3fc748960199a3c76e220d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1249,7 +1634,42 @@
               "hanzi": "这个取暖装置用柴油作为燃料。",
               "pinyin": "Zhège qǔnuǎn zhuāngzhì yòng cháiyóu zuòwéi ránliào.",
               "english": "This heating equipment uses diesel as fuel.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f23c878-9eaa-5023-b37f-eb6bc6662acf",
+              "vocabulary_example_id": "ebb9b464-d1fd-5de7-9480-861fc61cf000",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4686"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 829651,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/829651"
+                },
+                "english": {
+                  "id": 7830225,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7830225"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "891a1792dcccee41105fc065a85d4c5ac4396341bdf994824b1d250896952aa8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4686-2",
@@ -1258,7 +1678,9 @@
               "hanzi": "船员出发前补充了燃料。",
               "pinyin": "Chuányuán chūfā qián bǔchōng le ránliào.",
               "english": "The crew replenished the fuel before departure.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f23c878-9eaa-5023-b37f-eb6bc6662acf",
+              "vocabulary_example_id": "a32c2fe2-42de-5dbd-bb38-c00da2adc18b"
             }
           ]
         },
@@ -1314,8 +1736,7 @@
       {
         "id": "gp-1",
         "title": "Using 基因 (jīyīn)",
-        "explanation": "基因 (jīyīn) means “gene (loanword)” (noun).",
-        "example_id": "ex-4210-1"
+        "explanation": "基因 (jīyīn) means “gene (loanword)” (noun)."
       },
       {
         "id": "gp-2",
@@ -1325,7 +1746,6 @@
       }
     ],
     "featured_example_ids": [
-      "ex-4210-1",
       "ex-4211-1",
       "ex-4248-1"
     ],

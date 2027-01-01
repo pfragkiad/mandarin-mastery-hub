@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-abstract-concepts-6",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -505,7 +505,9 @@
               "hanzi": "车轮陷入泥里了。",
               "pinyin": "Chēlún xiànrù ní lǐ le.",
               "english": "The wheel is stuck in the mud.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7e514499-f1b8-5ea9-9fbf-d4c6bc7d8cb2",
+              "vocabulary_example_id": "de18a925-1b30-536c-88b0-cdf07af309b8"
             },
             {
               "id": "ex-5033-2",
@@ -514,7 +516,42 @@
               "hanzi": "日历上画着红圈的截稿日期使我陷入了焦虑。",
               "pinyin": "Rìlì shàng huà zhe hóng quān de jiégǎo rìqī shǐ wǒ xiànrù le jiāolǜ.",
               "english": "The red circle on the calendar marking the deadline causes me to fall into anxiety.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7e514499-f1b8-5ea9-9fbf-d4c6bc7d8cb2",
+              "vocabulary_example_id": "95e72e04-c467-5c16-8763-1b3e421669bf",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5033"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10028092,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10028092"
+                },
+                "english": {
+                  "id": 11272813,
+                  "author": "Aphima",
+                  "url": "https://tatoeba.org/en/sentences/show/11272813"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4737d692f1098065257d4f26be3c13d8a882f94b51d132df4b60fb53e36c2c58",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -548,7 +585,42 @@
               "hanzi": "这条项链是我奶奶送给我的。",
               "pinyin": "Zhè tiáo xiàngliàn shì wǒ nǎinai sònggěi wǒ de.",
               "english": "My grandma gave me this necklace.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e2d54876-8606-58a8-9b1b-e7f5ffb066da",
+              "vocabulary_example_id": "0e70d637-7779-5f41-af51-89225f6d9201",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5042"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2737442,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/2737442"
+                },
+                "english": {
+                  "id": 2737507,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/2737507"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "35c400dbaa168ba1b12805958be144b355c6d0556e276ca708412b5af58f0871",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5042-2",
@@ -557,7 +629,9 @@
               "hanzi": "展柜里陈列着一条珍珠项链。",
               "pinyin": "Zhǎnguì lǐ chénliè zhe yī tiáo zhēnzhū xiàngliàn.",
               "english": "A pearl necklace was displayed in the cabinet.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e2d54876-8606-58a8-9b1b-e7f5ffb066da",
+              "vocabulary_example_id": "3c6320ab-d69d-502b-aba9-8dd582b45a69"
             }
           ]
         },
@@ -671,22 +745,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5076-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "生气是一种疯狂的形态。",
-              "pinyin": "Shēngqì shì yīzhǒng fēngkuáng de xíngtài.",
-              "english": "Anger is a form of madness.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5076-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "画家仔细观察了叶片的形态。",
               "pinyin": "Huàjiā zǐxì guānchá le yèpiàn de xíngtài.",
               "english": "The painter carefully observed the shape of the leaves.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d8610166-ccdf-5d48-824c-4ca54bdcef1b",
+              "vocabulary_example_id": "81689679-4c02-5485-942b-2c4bd093cd03"
             }
           ]
         },
@@ -763,7 +830,42 @@
               "hanzi": "你和你哥哥长得一模一样。",
               "pinyin": "Nǐ hé nǐ gēge zhǎngde yìmú yíyàng.",
               "english": "You look just like your big brother.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "70e28804-206a-5dc2-9be6-c990d177b36d",
+              "vocabulary_example_id": "1f3e0ac9-08ea-51a9-b520-ed235ff67d55",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5144"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8850438,
+                  "author": "morningstar",
+                  "url": "https://tatoeba.org/en/sentences/show/8850438"
+                },
+                "english": {
+                  "id": 16743,
+                  "author": "Swift",
+                  "url": "https://tatoeba.org/en/sentences/show/16743"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5da5adec518fffbcaf12e9208b4e897f6632da0b5ffac3d1c9b4efb92d0687ce",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5144-2",
@@ -772,7 +874,42 @@
               "hanzi": "那个男人和报纸上描述的一模一样。",
               "pinyin": "Nàge nánrén hé bàozhǐ shàng miáoshù de yìmú yíyàng.",
               "english": "The man answers to the description in the newspaper.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "70e28804-206a-5dc2-9be6-c990d177b36d",
+              "vocabulary_example_id": "d5035402-f7f2-508a-addd-e6bcbe6efb85",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5144"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 13922482,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/13922482"
+                },
+                "english": {
+                  "id": 67964,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/67964"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "25d7f38cc600b4b154981f66228eaa354c7f90e20485049529d530d842a921d4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -886,22 +1023,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5179-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "检察官问了我一个引导性的问题。",
-              "pinyin": "Jiǎncháguān wèn le wǒ yīge yǐndǎo xìng de wèntí.",
-              "english": "The prosecutor asked me a leading question.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5179-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "志愿者引导来宾找到座位。",
               "pinyin": "Zhìyuànzhě yǐndǎo láibīn zhǎodào zuòwèi.",
               "english": "Volunteers guided the guests to their seats.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "53b9021f-9ab0-5bd6-9adb-7bf72150ad47",
+              "vocabulary_example_id": "5f7586c4-5afe-582d-b07a-57e708b3964c"
             }
           ]
         },
@@ -1022,7 +1152,42 @@
               "hanzi": "女士优先。",
               "pinyin": "Nǚshì yōuxiān.",
               "english": "Ladies first.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dd0b6625-957e-529c-a6d5-a0df41eaaae8",
+              "vocabulary_example_id": "b6ee17a9-1e00-52a7-94d1-7bd5e4476205",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5198"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 352011,
+                  "author": "zhouj1955",
+                  "url": "https://tatoeba.org/en/sentences/show/352011"
+                },
+                "english": {
+                  "id": 54331,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/54331"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "061657cbb6d299db4af7d6d516e223949ecb075437f68078f9ad13a2db84d6e2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5198-2",
@@ -1031,7 +1196,9 @@
               "hanzi": "急需救治的患者应优先安排。",
               "pinyin": "Jíxū jiùzhì de huànzhě yīng yōuxiān ānpái.",
               "english": "Patients needing urgent treatment should receive priority.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dd0b6625-957e-529c-a6d5-a0df41eaaae8",
+              "vocabulary_example_id": "f59288da-ab9c-5be3-b95d-a3c4b3d5c1aa"
             }
           ]
         },
@@ -1152,7 +1319,42 @@
               "hanzi": "结果与我们预期的相反。",
               "pinyin": "Jiéguǒ yǔ wǒmen yùqī de xiāngfǎn.",
               "english": "The result is opposite to what we expected.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb8fd9e1-3e90-5b4c-8228-a76c03eed23e",
+              "vocabulary_example_id": "248ad9f2-cfa6-58b6-862c-f1edf559278b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5213"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2915091,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/2915091"
+                },
+                "english": {
+                  "id": 2915092,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/2915092"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3b0eaa9e68fd8175ece4b89677df84f9a5f6ae569b9d0f3558634ae9016f2b43",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5213-2",
@@ -1161,7 +1363,9 @@
               "hanzi": "结果似乎与预期不同。",
               "pinyin": "Jiéguǒ sìhū yǔ yùqī bù tóng.",
               "english": "The results appear to differ from expectations.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb8fd9e1-3e90-5b4c-8228-a76c03eed23e",
+              "vocabulary_example_id": "b67d0fd0-9a2e-522b-928c-75c59ac5869c"
             }
           ]
         },

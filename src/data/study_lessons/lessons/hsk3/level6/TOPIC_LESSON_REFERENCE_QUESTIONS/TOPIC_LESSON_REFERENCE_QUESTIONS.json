@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-reference-questions",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -364,7 +364,42 @@
               "hanzi": "大伙儿玩得高兴吗？",
               "pinyin": "Dàhuǒr wán de gāoxìng ma?",
               "english": "Are you guys having fun?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "977ee249-6541-5cad-af94-ad38f07f01f1",
+              "vocabulary_example_id": "e458e5ac-e6ad-58d3-bba8-bf0dcebf8847",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3850"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2014981,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/2014981"
+                },
+                "english": {
+                  "id": 9501094,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/9501094"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "cfd007b1f60fba385b17a290be0d2a4a3e42a13e61a80e3553769b44f7b6ca4b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3850-2",
@@ -373,7 +408,9 @@
               "hanzi": "大伙儿齐心协力修好了屋顶。",
               "pinyin": "Dàhuǒr qíxīnxiélì xiūhǎo le wūdǐng.",
               "english": "Everyone worked together to repair the roof.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "977ee249-6541-5cad-af94-ad38f07f01f1",
+              "vocabulary_example_id": "90d97237-4f92-5852-ac81-6c02120d7cb0"
             }
           ]
         },
@@ -493,7 +530,42 @@
               "hanzi": "两者都可以，但是前者更简洁。",
               "pinyin": "Liǎngzhě dōu kěyǐ, dànshì qiánzhě gèng jiǎnjié.",
               "english": "Either one is fine, but the former is more concise.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7d57c031-cc84-5177-9302-43b43b679e7d",
+              "vocabulary_example_id": "5d0353fe-7e49-53db-bc19-553edfdf258a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4638"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3480115,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/3480115"
+                },
+                "english": {
+                  "id": 9981684,
+                  "author": "francaisr0wlet",
+                  "url": "https://tatoeba.org/en/sentences/show/9981684"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "49463bed785b97db1f91a54a1b01afbac5667618897852dfb3001cf22b622d51",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4638-2",
@@ -502,7 +574,9 @@
               "hanzi": "两种材料相比，前者更轻。",
               "pinyin": "Liǎng zhǒng cáiliào xiāngbǐ, qiánzhě gèng qīng.",
               "english": "Of the two materials, the former is lighter.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7d57c031-cc84-5177-9302-43b43b679e7d",
+              "vocabulary_example_id": "fa21d0c6-ec2e-5719-829a-ff41b03f70b6"
             }
           ]
         },
@@ -536,7 +610,42 @@
               "hanzi": "自我怀疑是聪明的第一标志。",
               "pinyin": "Zìwǒ huáiyí shì cōngmíng de dìyī biāozhì.",
               "english": "To have doubts about oneself is the first sign of intelligence.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d3772755-306d-5ff5-9659-c24ca64c402e",
+              "vocabulary_example_id": "d7f6ca77-7311-5df4-b85a-b7f0ac2dd8ab",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5381"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334205,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334205"
+                },
+                "english": {
+                  "id": 1582,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1582"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6091fe7be2e72b56f1014a31efa667b8895923a09df59d8aaa1ca4b1465bc02b",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5381-2",
@@ -545,7 +654,9 @@
               "hanzi": "他在反思中逐渐加深了自我认识。",
               "pinyin": "Tā zài fǎnsī zhōng zhújiàn jiāshēn le zìwǒ rènshi.",
               "english": "Through reflection, he gradually developed greater self-understanding.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d3772755-306d-5ff5-9659-c24ca64c402e",
+              "vocabulary_example_id": "c41b3415-9f70-53d4-bc4b-554f352c6ab0"
             }
           ]
         }

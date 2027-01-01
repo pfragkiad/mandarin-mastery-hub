@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-leisure-media-arts-entertainment-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -484,22 +484,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4992-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "她是文艺青年。",
-              "pinyin": "Tā shì wényì qīngnián.",
-              "english": "She is a young artist.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4992-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "社区组织了一场文艺演出。",
               "pinyin": "Shèqū zǔzhī le yī chǎng wényì yǎnchū.",
               "english": "The community organized an arts performance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0c709992-ff82-57cd-863e-ee13eb476215",
+              "vocabulary_example_id": "875344b6-995c-508f-8755-b2689af41351"
             }
           ]
         },
@@ -535,16 +528,9 @@
               "hanzi": "我们看个喜剧吧。",
               "pinyin": "Wǒmen kàn gè xǐjù ba.",
               "english": "Let's watch a comedy.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5006-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "咖啡师们该创造一个情景喜剧。",
-              "pinyin": "Kāfēishī men gāi chuàngzào yīge qíngjǐng xǐjù.",
-              "english": "Baristas need to make a sitcom.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6175d757-4f97-512a-be2e-eb70010e8baf",
+              "vocabulary_example_id": "5d18a4e9-0370-5634-ba2b-3a4ab8146f60"
             }
           ]
         },
@@ -715,7 +701,42 @@
               "hanzi": "我要为你演奏一首奏鸣曲。",
               "pinyin": "Wǒ yào wèi nǐ yǎnzòu yī shǒu zòumíngqǔ.",
               "english": "I'll play a sonata for you.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "42402fb0-3030-5326-840a-2f218e67fc29",
+              "vocabulary_example_id": "3ebd424d-ffe7-5f18-932b-8c515d34e6c4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5117"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 512208,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/512208"
+                },
+                "english": {
+                  "id": 50751,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/50751"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4ec94df00edf249f3327084730bc0282325f7a72ef94ab78b4fc90063e240111",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5117-2",
@@ -724,7 +745,9 @@
               "hanzi": "乐团演奏了多首经典作品。",
               "pinyin": "Yuètuán yǎnzòu le duō shǒu jīngdiǎn zuòpǐn.",
               "english": "The orchestra performed several classic works.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "42402fb0-3030-5326-840a-2f218e67fc29",
+              "vocabulary_example_id": "0f900bdf-90f4-564b-b766-8a440442a274"
             }
           ]
         },
@@ -850,7 +873,42 @@
               "hanzi": "我最喜欢的乐器是电吉他。",
               "pinyin": "Wǒ zuì xǐhuan de yuèqì shì diànjítā.",
               "english": "My favourite musical instrument is the electric guitar.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2a868e7d-85f0-5649-8b70-435889ad64c4",
+              "vocabulary_example_id": "88b6cb4e-b847-5c44-baf2-94c09f2a2ec5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5231"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9955399,
+                  "author": "Akh2403",
+                  "url": "https://tatoeba.org/en/sentences/show/9955399"
+                },
+                "english": {
+                  "id": 9955397,
+                  "author": "Akh2403",
+                  "url": "https://tatoeba.org/en/sentences/show/9955397"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "dc95b4b673f0248780722c5e5631a0371371867e06358f753363907a1d3b8989",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5231-2",
@@ -859,7 +917,9 @@
               "hanzi": "孩子们轮流试奏不同的乐器。",
               "pinyin": "Háizimen lúnliú shìzòu bùtóng de yuèqì.",
               "english": "The children took turns trying different musical instruments.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2a868e7d-85f0-5649-8b70-435889ad64c4",
+              "vocabulary_example_id": "c7d7b49e-5add-59b3-a973-899a146bfeaa"
             }
           ]
         },
@@ -1026,22 +1086,48 @@
           ],
           "examples": [
             {
-              "id": "ex-5348-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这次校庆时，他将第一次做主角。",
-              "pinyin": "Zhè cì xiàoqìng shí, tā jiāng dìyīcì zuò zhǔjué.",
-              "english": "He will play the leading role for the first time in the next school festival.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5348-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "小说以女主角的死告终。",
               "pinyin": "Xiǎoshuō yǐ nǚ zhǔjué de sǐ gàozhōng.",
               "english": "The novel ends with the heroine's death.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c77411b4-d74f-5f59-8281-ffec43320267",
+              "vocabulary_example_id": "edd67d08-2c1f-5f11-8b9b-ce41c7cb523f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5348"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 813482,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/813482"
+                },
+                "english": {
+                  "id": 46529,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/46529"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b9c76833a354a9e561a7933a3f8efff2fb3749054c8168c0c732ee38db5a3dcf",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1200,8 +1286,7 @@
     ],
     "featured_example_ids": [
       "ex-4990-1",
-      "ex-4991-1",
-      "ex-4992-1"
+      "ex-4991-1"
     ],
     "practice": {
       "enabled": true,

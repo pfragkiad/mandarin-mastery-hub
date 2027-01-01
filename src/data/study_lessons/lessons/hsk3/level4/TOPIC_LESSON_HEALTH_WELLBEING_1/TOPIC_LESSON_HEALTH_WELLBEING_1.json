@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-body-symptoms-and-care",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -272,7 +272,9 @@
     "非": "Characters:非",
     "音": "Characters:音",
     "顾": "Characters:顾",
-    "鼻": "Characters:鼻"
+    "鼻": "Characters:鼻",
+    "什": "Characters:什",
+    "可": "Characters:可"
   },
   "sections": {
     "overview": {
@@ -994,7 +996,9 @@
               "hanzi": "关于这件事，你怎么想？",
               "pinyin": "guānyú zhè jiàn shì, nǐ zěnme xiǎng?",
               "english": "What do you think about this matter?",
-              "teaching_note": "Short everyday spoken use of 关于."
+              "teaching_note": "Short everyday spoken use of 关于.",
+              "vocabulary_entry_id": "6350afb1-2dca-50a8-bcea-4fe2f6e190b4",
+              "vocabulary_example_id": "e27f7f2e-6543-5d4c-8694-cffda1cccaf7"
             },
             {
               "id": "ex-0656-2",
@@ -1003,7 +1007,66 @@
               "hanzi": "关于明天的比赛，我们已经准备好了。",
               "pinyin": "guānyú míngtiān de bǐsài, wǒmen yǐjīng zhǔnbèi hǎo le.",
               "english": "We are ready for tomorrow's match.",
-              "teaching_note": "Simple descriptive or narrative use of 关于."
+              "teaching_note": "Simple descriptive or narrative use of 关于.",
+              "vocabulary_entry_id": "6350afb1-2dca-50a8-bcea-4fe2f6e190b4",
+              "vocabulary_example_id": "3e3f94f4-1181-5a60-b99c-c7faf58a37b5"
+            },
+            {
+              "id": "ex-tatoeba-56a5d7a3-0f63-5b99-9ac1-d297e2fed380",
+              "hanzi": "关于这一点没什么可说的。",
+              "pinyin": "Guānyú zhè yīdiǎn méi shénme kě shuō de.",
+              "english": "Nothing much to say about that.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "6350afb1-2dca-50a8-bcea-4fe2f6e190b4",
+              "vocabulary_example_id": "56a5d7a3-0f63-5b99-9ac1-d297e2fed380",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "12892469"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 12892469,
+                  "author": "ErdemTan",
+                  "url": "https://tatoeba.org/en/sentences/show/12892469"
+                },
+                "english": {
+                  "id": 8390794,
+                  "author": "Amastan",
+                  "url": "https://tatoeba.org/en/sentences/show/8390794"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Guan1yu2 zhe4 yi1dian3 mei2shen2me5 ke3 shuo1 de5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "4dd3d5f854a807c64769a98ef7a59bf0a3e2ae5fa5d91715d841602e18af0ee7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

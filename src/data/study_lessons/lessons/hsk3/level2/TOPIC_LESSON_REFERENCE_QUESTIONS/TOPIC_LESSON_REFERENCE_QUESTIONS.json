@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-explaining-why-and-how",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -142,7 +142,22 @@
     "分": "Characters:分",
     "动": "Characters:动",
     "句": "Characters:句",
-    "短": "Characters:短"
+    "短": "Characters:短",
+    "义": "Characters:义",
+    "像": "Characters:像",
+    "吗": "Characters:吗",
+    "命": "Characters:命",
+    "她": "Characters:她",
+    "工": "Characters:工",
+    "心": "Characters:心",
+    "意": "Characters:意",
+    "拼": "Characters:拼",
+    "板": "Characters:板",
+    "汇": "Characters:汇",
+    "没": "Characters:没",
+    "率": "Characters:率",
+    "耐": "Characters:耐",
+    "难": "Characters:难"
   },
   "sections": {
     "overview": {
@@ -173,7 +188,9 @@
               "hanzi": "你怎么那么高兴？",
               "pinyin": "nǐ zěnme nàme gāoxìng?",
               "english": "Why are you so happy?",
-              "teaching_note": "那么 modifies degree here (so/that); the syllabus also labels it a demonstrative and a conjunction."
+              "teaching_note": "那么 modifies degree here (so/that); the syllabus also labels it a demonstrative and a conjunction.",
+              "vocabulary_entry_id": "a2fbe67b-bfac-4718-bfcc-9cda1bcfb0ed",
+              "vocabulary_example_id": "f717e626-3fb4-5553-a86f-72f5a5b4e490"
             },
             {
               "id": "ex-406-2",
@@ -182,7 +199,66 @@
               "hanzi": "天气那么冷，大家都在家。",
               "pinyin": "tiānqì nàme lěng, dàjiā dōu zài jiā.",
               "english": "The weather is so cold that everyone is at home.",
-              "teaching_note": "那么 modifies degree here (so/that); the syllabus also labels it a demonstrative and a conjunction."
+              "teaching_note": "那么 modifies degree here (so/that); the syllabus also labels it a demonstrative and a conjunction.",
+              "vocabulary_entry_id": "a2fbe67b-bfac-4718-bfcc-9cda1bcfb0ed",
+              "vocabulary_example_id": "4b299df5-11be-56c7-97e1-ac5bafc002bd"
+            },
+            {
+              "id": "ex-tatoeba-9a9a1961-9fce-520d-9ffb-51ab0bbd1be2",
+              "hanzi": "这有那么难吗？",
+              "pinyin": "Zhè yǒu nàme nán ma?",
+              "english": "Is this that hard?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a2fbe67b-bfac-4718-bfcc-9cda1bcfb0ed",
+              "vocabulary_example_id": "9a9a1961-9fce-520d-9ffb-51ab0bbd1be2",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4270132"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4270132,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4270132"
+                },
+                "english": {
+                  "id": 6292779,
+                  "author": "zzz",
+                  "url": "https://tatoeba.org/en/sentences/show/6292779"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4 you3 na4me5 nan2 ma5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "bdef6ffb1f3835666d9a8aad990f49378747ea4565f1eb57b5f1818a36ccb26c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -217,7 +293,9 @@
               "hanzi": "我不喜欢那样的衣服。",
               "pinyin": "wǒ bù xǐhuan nàyàng de yīfu.",
               "english": "I don't like clothes like that.",
-              "teaching_note": "A short spoken example using 那样."
+              "teaching_note": "A short spoken example using 那样.",
+              "vocabulary_entry_id": "4512d441-6fa7-465c-a25f-a81804912761",
+              "vocabulary_example_id": "a4effbfd-d320-520d-a02c-a96755a2d075"
             },
             {
               "id": "ex-407-2",
@@ -226,7 +304,66 @@
               "hanzi": "那样的书包很便宜。",
               "pinyin": "nàyàng de shūbāo hěn piányi.",
               "english": "That kind of schoolbag is inexpensive.",
-              "teaching_note": "A simple written example using 那样."
+              "teaching_note": "A simple written example using 那样.",
+              "vocabulary_entry_id": "4512d441-6fa7-465c-a25f-a81804912761",
+              "vocabulary_example_id": "4a4f86d5-81a8-5d43-a3a4-cd50fb1653ed"
+            },
+            {
+              "id": "ex-tatoeba-1d33adb9-751a-5b02-9cd9-51c339798920",
+              "hanzi": "她没像你那样有耐心。",
+              "pinyin": "Tā méi xiàng nǐ nàyàng yǒu nàixīn.",
+              "english": "She doesn't have as much patience as you do.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "4512d441-6fa7-465c-a25f-a81804912761",
+              "vocabulary_example_id": "1d33adb9-751a-5b02-9cd9-51c339798920",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1695526"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1695526,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1695526"
+                },
+                "english": {
+                  "id": 1442242,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1442242"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Ta1 mei2 xiang4 ni3 na4yang4 you3 nai4xin1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "6aba0edbe417f766569f66861a33db3c8b669baee9e28234a63adb4bdce74c40",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -305,7 +442,9 @@
               "hanzi": "怎么这么贵？",
               "pinyin": "zěnme zhème guì?",
               "english": "Why is it so expensive?",
-              "teaching_note": "这么 modifies degree here (so/this); its demonstrative use is retained in the POS tags."
+              "teaching_note": "这么 modifies degree here (so/this); its demonstrative use is retained in the POS tags.",
+              "vocabulary_entry_id": "406c9040-351e-4bf6-be18-7de4d4776207",
+              "vocabulary_example_id": "b00ddcdb-9f9b-52b9-a4e7-9286b9484b28"
             },
             {
               "id": "ex-488-2",
@@ -314,7 +453,66 @@
               "hanzi": "今天这么冷，大家都不出门。",
               "pinyin": "jīntiān zhème lěng, dàjiā dōu bù chūmén.",
               "english": "It's so cold today that no one is going out.",
-              "teaching_note": "这么 modifies degree here (so/this); its demonstrative use is retained in the POS tags."
+              "teaching_note": "这么 modifies degree here (so/this); its demonstrative use is retained in the POS tags.",
+              "vocabulary_entry_id": "406c9040-351e-4bf6-be18-7de4d4776207",
+              "vocabulary_example_id": "39e6d57a-7395-5826-ae7d-343b78e0589b"
+            },
+            {
+              "id": "ex-tatoeba-7ea0d776-2a81-5141-a8be-e8307374d18f",
+              "hanzi": "这么拼命工作有什么意义？",
+              "pinyin": "Zhème pīnmìng gōngzuò yǒu shénme yìyì?",
+              "english": "What's the sense of working so hard?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "406c9040-351e-4bf6-be18-7de4d4776207",
+              "vocabulary_example_id": "7ea0d776-2a81-5141-a8be-e8307374d18f",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1883656"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1883656,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1883656"
+                },
+                "english": {
+                  "id": 41476,
+                  "author": "Swift",
+                  "url": "https://tatoeba.org/en/sentences/show/41476"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4me5 pin1ming4 gong1zuo4 you3 shen2me5 yi4yi4?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "c0b1c0ace25e3eac6a65335eae1b664dde1bbc7b9bed7210cba7581cd0167d4a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -392,7 +590,9 @@
               "hanzi": "我自己来！",
               "pinyin": "wǒ zìjǐ lái!",
               "english": "I'll do it myself!",
-              "teaching_note": "A short spoken example using 自己."
+              "teaching_note": "A short spoken example using 自己.",
+              "vocabulary_entry_id": "d6bbd4e3-bb32-4353-9ddb-33ee736f549d",
+              "vocabulary_example_id": "ac7f81d2-0f77-586c-bb4d-e9502bff1d39"
             },
             {
               "id": "ex-494-2",
@@ -401,7 +601,66 @@
               "hanzi": "这个孩子能自己穿衣服。",
               "pinyin": "zhège háizi néng zìjǐ chuān yīfu.",
               "english": "This child can get dressed without help.",
-              "teaching_note": "A simple written example using 自己."
+              "teaching_note": "A simple written example using 自己.",
+              "vocabulary_entry_id": "d6bbd4e3-bb32-4353-9ddb-33ee736f549d",
+              "vocabulary_example_id": "f2473d82-b43b-5a89-b641-73f9f1a26a93"
+            },
+            {
+              "id": "ex-tatoeba-f5c377bc-8805-529a-881d-b1d0ccb7ac46",
+              "hanzi": "我喜欢做自己的老板。",
+              "pinyin": "Wǒ xǐhuan zuò zìjǐ de lǎobǎn.",
+              "english": "I like being my own boss.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "d6bbd4e3-bb32-4353-9ddb-33ee736f549d",
+              "vocabulary_example_id": "f5c377bc-8805-529a-881d-b1d0ccb7ac46",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3586059"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3586059,
+                  "author": "Tximist",
+                  "url": "https://tatoeba.org/en/sentences/show/3586059"
+                },
+                "english": {
+                  "id": 2377441,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2377441"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 xi3huan5 zuo4zi4ji3 de5 lao3ban3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "f9a2cb2829d8c8efc8f37d4ec9d1e457d4d98bf86fc61bf909872eb601874a3a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -480,7 +739,9 @@
               "hanzi": "这个多少钱？",
               "pinyin": "zhège duōshao qián?",
               "english": "How much does this cost?",
-              "teaching_note": "多少钱 is the routine shopping question for a price."
+              "teaching_note": "多少钱 is the routine shopping question for a price.",
+              "vocabulary_entry_id": "c7207cff-36fe-408e-92e5-2de1afde0a5a",
+              "vocabulary_example_id": "07088584-c2c4-4ca5-8512-ef096d5feeb3"
             },
             {
               "id": "ex-047-2",
@@ -489,7 +750,66 @@
               "hanzi": "这个班有多少学生？",
               "pinyin": "zhège bān yǒu duōshao xuéshēng?",
               "english": "How many students are in this class?",
-              "teaching_note": "School or study context showing 多少 in a simple description."
+              "teaching_note": "School or study context showing 多少 in a simple description.",
+              "vocabulary_entry_id": "c7207cff-36fe-408e-92e5-2de1afde0a5a",
+              "vocabulary_example_id": "b46628d5-b295-5b49-b169-68bb33e59a6a"
+            },
+            {
+              "id": "ex-tatoeba-966e4b70-9b4a-5d51-9607-39d18659786c",
+              "hanzi": "汇率是多少？",
+              "pinyin": "Huìlǜ shì duōshao?",
+              "english": "What is the exchange rate?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c7207cff-36fe-408e-92e5-2de1afde0a5a",
+              "vocabulary_example_id": "966e4b70-9b4a-5d51-9607-39d18659786c",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "465003"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 465003,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/465003"
+                },
+                "english": {
+                  "id": 464594,
+                  "author": "lukaszpp",
+                  "url": "https://tatoeba.org/en/sentences/show/464594"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Hui4lv4 shi4 duo1shao5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "1aa82895a4371047b76568928df8dadad8082b0c8442d3081312bb513c222a0c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

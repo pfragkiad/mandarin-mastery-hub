@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-quality-and-difficulty",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -235,7 +235,10 @@
     "题": "Characters:题",
     "饭": "Characters:饭",
     "馆": "Characters:馆",
-    "首": "Characters:首"
+    "首": "Characters:首",
+    "么": "Characters:么",
+    "什": "Characters:什",
+    "候": "Characters:候"
   },
   "sections": {
     "overview": {
@@ -313,7 +316,9 @@
               "hanzi": "你真聪明！",
               "pinyin": "nǐ zhēn cōngmíng!",
               "english": "You're so clever!",
-              "teaching_note": "Short everyday spoken use of 聪明."
+              "teaching_note": "Short everyday spoken use of 聪明.",
+              "vocabulary_entry_id": "a148705d-bb7c-5b93-9036-44f0d22e9b4f",
+              "vocabulary_example_id": "18ed98da-ff5e-5b02-ae1d-96e46250c281"
             },
             {
               "id": "ex-0570-2",
@@ -322,7 +327,66 @@
               "hanzi": "这个孩子很聪明。",
               "pinyin": "zhège háizi hěn cōngmíng.",
               "english": "This child is very intelligent.",
-              "teaching_note": "Simple descriptive or narrative use of 聪明."
+              "teaching_note": "Simple descriptive or narrative use of 聪明.",
+              "vocabulary_entry_id": "a148705d-bb7c-5b93-9036-44f0d22e9b4f",
+              "vocabulary_example_id": "3b42558b-d855-58b1-9fd4-2ae45249307d"
+            },
+            {
+              "id": "ex-tatoeba-e5b12e45-b16b-5877-9edd-00182c9f3123",
+              "hanzi": "猫很聪明。",
+              "pinyin": "Māo hěn cōngming.",
+              "english": "Cats are smart.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a148705d-bb7c-5b93-9036-44f0d22e9b4f",
+              "vocabulary_example_id": "e5b12e45-b16b-5877-9edd-00182c9f3123",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4080224"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4080224,
+                  "author": "jordanlucas",
+                  "url": "https://tatoeba.org/en/sentences/show/4080224"
+                },
+                "english": {
+                  "id": 2900859,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/2900859"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Mao1 hen3 cong1ming5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "0e23954ed17771de7816d582cd273c7eed56e0fa81f1ecafcc561c7d00cdbaa3",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -358,7 +422,9 @@
               "hanzi": "这里很方便。",
               "pinyin": "zhèlǐ hěn fāngbiàn.",
               "english": "It's convenient here.",
-              "teaching_note": "Short everyday spoken use of 方便."
+              "teaching_note": "Short everyday spoken use of 方便.",
+              "vocabulary_entry_id": "adbbbe60-61da-5546-9a36-c315c8b00c73",
+              "vocabulary_example_id": "a9b8f020-ac70-51a9-b959-f2c22986bb03"
             },
             {
               "id": "ex-0619-2",
@@ -367,7 +433,66 @@
               "hanzi": "坐地铁去公司很方便。",
               "pinyin": "zuò dìtiě qù gōngsī hěn fāngbiàn.",
               "english": "It's convenient to take the subway to work.",
-              "teaching_note": "Simple descriptive or narrative use of 方便."
+              "teaching_note": "Simple descriptive or narrative use of 方便.",
+              "vocabulary_entry_id": "adbbbe60-61da-5546-9a36-c315c8b00c73",
+              "vocabulary_example_id": "4f6e9d0d-a7e0-5dba-a9b3-baf0370faf7b"
+            },
+            {
+              "id": "ex-tatoeba-af5ca9f2-c762-5064-8a60-870864cbb5f1",
+              "hanzi": "你什么时候方便？",
+              "pinyin": "Nǐ shénme shíhou fāngbiàn?",
+              "english": "When is it convenient for you?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "adbbbe60-61da-5546-9a36-c315c8b00c73",
+              "vocabulary_example_id": "af5ca9f2-c762-5064-8a60-870864cbb5f1",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "811003"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 811003,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/811003"
+                },
+                "english": {
+                  "id": 24603,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/24603"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ni3 shen2me5shi2hou5 fang1bian4?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ed58418da42528b10f1a64e4e4c7476ad536f21350fa6761b959cb360a8106c8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

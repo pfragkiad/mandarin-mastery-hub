@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-sports-and-recreation",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -268,7 +268,10 @@
     "重": "Characters:重",
     "队": "Characters:队",
     "须": "Characters:须",
-    "馆": "Characters:馆"
+    "馆": "Characters:馆",
+    "怎": "Characters:怎",
+    "新": "Characters:新",
+    "样": "Characters:样"
   },
   "sections": {
     "overview": {
@@ -886,7 +889,9 @@
               "hanzi": "你在哪个班级？",
               "pinyin": "nǐ zài nǎge bānjí?",
               "english": "Which class are you in?",
-              "teaching_note": "Short everyday spoken use of 班级."
+              "teaching_note": "Short everyday spoken use of 班级.",
+              "vocabulary_entry_id": "da98455a-bd17-5e5a-9ae3-b953d8e33393",
+              "vocabulary_example_id": "9d4293bb-2da7-55f6-9d62-5550f949bed9"
             },
             {
               "id": "ex-0507-2",
@@ -895,7 +900,66 @@
               "hanzi": "我们班级有三十名学生。",
               "pinyin": "wǒmen bānjí yǒu sān shí míng xuéshēng.",
               "english": "Our class has thirty students.",
-              "teaching_note": "Simple descriptive or narrative use of 班级."
+              "teaching_note": "Simple descriptive or narrative use of 班级.",
+              "vocabulary_entry_id": "da98455a-bd17-5e5a-9ae3-b953d8e33393",
+              "vocabulary_example_id": "5c437d0f-6489-5bc3-ac94-044a3846b117"
+            },
+            {
+              "id": "ex-tatoeba-b1c5edb3-7e37-5c3a-bf70-ccddefa79b51",
+              "hanzi": "新的班级怎么样？",
+              "pinyin": "Xīn de bānjí zěnmeyàng?",
+              "english": "How is your new class?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "da98455a-bd17-5e5a-9ae3-b953d8e33393",
+              "vocabulary_example_id": "b1c5edb3-7e37-5c3a-bf70-ccddefa79b51",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "8756332"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8756332,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8756332"
+                },
+                "english": {
+                  "id": 3643166,
+                  "author": "boukensha",
+                  "url": "https://tatoeba.org/en/sentences/show/3643166"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Xin1 de5 ban1ji2 zen3me5yang4?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "3be522a82f21a0f32e1034294fabcd582ea10ab9e550e859ce06c395efc46dca",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

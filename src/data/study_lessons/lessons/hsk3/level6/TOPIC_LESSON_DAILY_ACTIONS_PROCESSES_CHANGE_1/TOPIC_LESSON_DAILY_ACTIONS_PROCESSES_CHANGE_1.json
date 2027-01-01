@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -1015,7 +1015,42 @@
               "hanzi": "特布恩能重建阿尔及利亚吗？",
               "pinyin": "Tè bù ēn néng chóngjiàn ā'ěrjílìyà ma?",
               "english": "Can Tebboune rebuild Algeria?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "94f737e2-40a8-5de1-b146-ebe0d37dcd5e",
+              "vocabulary_example_id": "5cfc93ca-8efb-5cdd-aba8-5a8b01a8aa17",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3777"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8746413,
+                  "author": "cxpadonis",
+                  "url": "https://tatoeba.org/en/sentences/show/8746413"
+                },
+                "english": {
+                  "id": 8566364,
+                  "author": "Amastan",
+                  "url": "https://tatoeba.org/en/sentences/show/8566364"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b9b101729aeb6f00d39040aa4ee6f83769041ed5af74d5c6c78a4d936b8d3bc0",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3777-2",
@@ -1024,7 +1059,42 @@
               "hanzi": "他们说人类要重建巴别塔，我对此不予评价。",
               "pinyin": "Tāmen shuō rénlèi yào chóngjiàn bābiétǎ, wǒ duì cǐ bùyǔ píngjià.",
               "english": "They said humanity needs to rebuild the Tower of Babel, I have no comment on this.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "94f737e2-40a8-5de1-b146-ebe0d37dcd5e",
+              "vocabulary_example_id": "0ccf2966-55da-573f-abb8-8902a523132e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3777"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9990111,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9990111"
+                },
+                "english": {
+                  "id": 11272752,
+                  "author": "Aphima",
+                  "url": "https://tatoeba.org/en/sentences/show/11272752"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c6670665985fe1038f31f546d47fec4f070f8dc12d36248b70c52ce8940e24f0",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1196,7 +1266,42 @@
               "hanzi": "他也出力了。",
               "pinyin": "Tā yě chūlì le.",
               "english": "He contributed as well.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "debc7bf3-b9ce-50cd-ad41-8b974e705fcf",
+              "vocabulary_example_id": "85168a36-efa2-5e5c-8273-b83a2bac7102",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3786"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 11833490,
+                  "author": "DaoSeng",
+                  "url": "https://tatoeba.org/en/sentences/show/11833490"
+                },
+                "english": {
+                  "id": 8808856,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/8808856"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "965312ef35208e03f0105b8140d083b8d22086756b68c79992d59ecdf4d81c7c",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3786-2",
@@ -1205,7 +1310,9 @@
               "hanzi": "村民纷纷出力修复受损的桥梁。",
               "pinyin": "Cūnmín fēnfēn chūlì xiūfù shòusǔn de qiáoliáng.",
               "english": "Villagers contributed their labor to repair the damaged bridge.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "debc7bf3-b9ce-50cd-ad41-8b974e705fcf",
+              "vocabulary_example_id": "8027fb4f-a3c4-55c5-8443-33b40afa5dec"
             }
           ]
         },
@@ -1235,22 +1342,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3789-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "请出示您的票子。",
-              "pinyin": "Qǐng chūshì nín de piàozi.",
-              "english": "Please show your ticket.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3789-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "进入会场时，参加者必须出示身份证明。",
               "pinyin": "Jìnrù huìchǎng shí, cānjiāzhě bìxū chūshì shēnfènzhèngmíng.",
               "english": "Participants must show proof of identity when entering the venue.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0d3d45d9-66bc-5c6f-8af5-ef62b1114256",
+              "vocabulary_example_id": "01bfb19a-6bed-56f6-94bc-37cdf395757e"
             }
           ]
         },

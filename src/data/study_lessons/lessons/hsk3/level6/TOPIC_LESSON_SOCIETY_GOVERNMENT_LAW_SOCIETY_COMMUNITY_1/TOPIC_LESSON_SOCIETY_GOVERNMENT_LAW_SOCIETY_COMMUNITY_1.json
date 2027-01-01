@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-society-government-law-society-community-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -557,7 +557,42 @@
               "hanzi": "学生们崇拜新的英语老师。",
               "pinyin": "Xuéshēng men chóngbài xīn de yīngyǔ lǎoshī.",
               "english": "The students adore the new English teacher.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "11d640e0-86ad-54fa-8ae2-0cdf541e6c9d",
+              "vocabulary_example_id": "c1a04047-3030-5800-b084-be5484b8fe73",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3778"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 918428,
+                  "author": "layu",
+                  "url": "https://tatoeba.org/en/sentences/show/918428"
+                },
+                "english": {
+                  "id": 271806,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/271806"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8b31e59db2b5c9c8475340729bc8979ba926566285c57958bde5ee711f69bb7d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3778-2",
@@ -566,7 +601,9 @@
               "hanzi": "孩子十分崇拜这位运动员。",
               "pinyin": "Háizi shífēn chóngbài zhè wèi yùndòngyuán.",
               "english": "The child greatly admired this athlete.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "11d640e0-86ad-54fa-8ae2-0cdf541e6c9d",
+              "vocabulary_example_id": "edfe001a-2cd0-50e7-bc1c-64ff9645af72"
             }
           ]
         },
@@ -596,22 +633,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3801-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们应当把文化传承到下一代。",
-              "pinyin": "Wǒmen yīngdāng bǎ wénhuà chuánchéng dào xiàyīdài.",
-              "english": "We should pass on our culture to the next generation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3801-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "当地学校通过课程传承传统技艺。",
               "pinyin": "Dāngdì xuéxiào tōngguò kèchéng chuánchéng chuántǒng jìyì.",
               "english": "Local schools pass on traditional crafts through their courses.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f4aac812-378d-5031-ae36-3ca23d0d13a3",
+              "vocabulary_example_id": "c8d5a4a6-9ea8-55b1-9647-7e202283347a"
             }
           ]
         },
@@ -738,7 +768,42 @@
               "hanzi": "为了救许多人牺牲一个人是否道德？",
               "pinyin": "Wèile jiù xǔduō rén xīshēng yīgèrén shìfǒu dàodé?",
               "english": "Would it be ethical to sacrifice one person to save many?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "07019c0d-8f40-512d-a1f9-d97f0e75d0a0",
+              "vocabulary_example_id": "beb1e0c0-832b-50d6-8e08-340f9cb4dabb",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3881"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 812366,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/812366"
+                },
+                "english": {
+                  "id": 652444,
+                  "author": "darinmex",
+                  "url": "https://tatoeba.org/en/sentences/show/652444"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ae35246686d21c6f36383b310a56f8e566602132ffd922690720c54269d98b03",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3881-2",
@@ -747,7 +812,42 @@
               "hanzi": "这个学校对学生的道德标准要求很高。",
               "pinyin": "Zhège xuéxiào duì xuéshēng de dàodé biāozhǔn yāoqiú hěn gāo.",
               "english": "This school sets high moral standards for pupils.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "07019c0d-8f40-512d-a1f9-d97f0e75d0a0",
+              "vocabulary_example_id": "9b7d1822-800f-5677-b4f5-ed72f1d23927",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3881"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8709503,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8709503"
+                },
+                "english": {
+                  "id": 271857,
+                  "author": "Scott",
+                  "url": "https://tatoeba.org/en/sentences/show/271857"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "94ac9064251a0c14abcc3e578b3d914715b3730d04772e14f04e59f6b758db10",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -783,7 +883,42 @@
               "hanzi": "我不想参加典礼。",
               "pinyin": "Wǒ bùxiǎng cānjiā diǎnlǐ.",
               "english": "I don't want to participate in the ceremony.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3656a9e1-12ca-5e39-9ba2-276dff6086ee",
+              "vocabulary_example_id": "ed072f4f-4b2f-52e5-8863-0982e0703b5e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3896"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 400984,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/400984"
+                },
+                "english": {
+                  "id": 254447,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/254447"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5f6116616e545b0708c957ad703acee15819d03b157fdfff1c7dbd6fc9915c43",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3896-2",
@@ -792,7 +927,9 @@
               "hanzi": "毕业典礼上，学生们向老师告别。",
               "pinyin": "Bìyè diǎnlǐ shàng, xuéshēng men xiàng lǎoshī gàobié.",
               "english": "At graduation, the students said farewell to their teachers.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3656a9e1-12ca-5e39-9ba2-276dff6086ee",
+              "vocabulary_example_id": "4b6b2b74-48b7-5602-b2dd-27543f165ca8"
             }
           ]
         },
@@ -828,7 +965,42 @@
               "hanzi": "道路法规必须被严格遵守。",
               "pinyin": "Dàolù fǎguī bìxū bèi yángé zūnshǒu.",
               "english": "The rule of the road must be strictly observed.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2d7f3009-a558-5577-bae7-30ed5b30c3bf",
+              "vocabulary_example_id": "2e75d075-9d1d-5d73-960c-c3fbd11f19c3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3961"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2777914,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2777914"
+                },
+                "english": {
+                  "id": 280502,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/280502"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e4c1b08d56ba7752577148f6cb9280141f6b6c85e5d9e701fdfb8412b4988fb7",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3961-2",
@@ -837,7 +1009,9 @@
               "hanzi": "企业应当遵守相关环保法规。",
               "pinyin": "Qǐyè yīngdāng zūnshǒu xiāngguān huánbǎo fǎguī.",
               "english": "Companies should comply with relevant environmental regulations.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2d7f3009-a558-5577-bae7-30ed5b30c3bf",
+              "vocabulary_example_id": "cac229d0-4faf-5050-b5f7-37c3d2587246"
             }
           ]
         },
@@ -874,7 +1048,42 @@
               "hanzi": "我在写一篇有关法国大革命的论文。",
               "pinyin": "Wǒ zài xiě yī piān yǒuguān fǎguó dà gémìng de lùnwén.",
               "english": "I'm writing a paper on the French Revolution.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ce45b965-58ff-5161-b8de-52b9c0ef4f0e",
+              "vocabulary_example_id": "1f6c485a-d26d-5c9b-887a-2a024142a0e4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4043"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 891438,
+                  "author": "Tximist",
+                  "url": "https://tatoeba.org/en/sentences/show/891438"
+                },
+                "english": {
+                  "id": 7790479,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/7790479"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "eccedb0b1eb940bbd00156e085ac0cbb5be0de645fff2a7d52d2ffdbe605cec3",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4043-2",
@@ -883,7 +1092,42 @@
               "hanzi": "这场革命已经带来了很多改变。",
               "pinyin": "Zhè chǎng gémìng yǐjīng dàilái le hěn duō gǎibiàn.",
               "english": "The revolution has brought about many changes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ce45b965-58ff-5161-b8de-52b9c0ef4f0e",
+              "vocabulary_example_id": "37488548-7bde-5f74-87b4-9b4a2abd9bf3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4043"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 478782,
+                  "author": "biglion",
+                  "url": "https://tatoeba.org/en/sentences/show/478782"
+                },
+                "english": {
+                  "id": 21659,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/21659"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "429b427d6f501df76a9357ca43566371e2ea0c12d2181e29c978b6f964881199",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -919,7 +1163,42 @@
               "hanzi": "公安人员把小偷抓住了。",
               "pinyin": "Gōng’ān rényuán bǎ xiǎotōu zhuāzhù le.",
               "english": "The policeman arrested the thief.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "12143a0c-9ed8-589c-b9c0-6f3f30ddd7c1",
+              "vocabulary_example_id": "b63f3c9a-f079-505f-af42-3e43206a7153",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4053"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 955381,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/955381"
+                },
+                "english": {
+                  "id": 238139,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/238139"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8b3ae24e43456c1631c206dcf370c9beda1793d10a15bc14b907e32d7571bce2",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4053-2",
@@ -928,7 +1207,9 @@
               "hanzi": "公安机关正在调查此案。",
               "pinyin": "Gōng’ān jīguān zhèngzài diàochá cǐ àn.",
               "english": "Public security authorities are investigating the case.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "12143a0c-9ed8-589c-b9c0-6f3f30ddd7c1",
+              "vocabulary_example_id": "07304694-c141-5beb-9a26-109095b7a697"
             }
           ]
         },
@@ -1010,7 +1291,42 @@
               "hanzi": "我是美国的公民。",
               "pinyin": "Wǒ shì měiguó de gōngmín.",
               "english": "I'm an American citizen.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "40cab605-56cc-5dd3-a7b3-b7f311d9e50e",
+              "vocabulary_example_id": "0f77a07c-6dff-5cd1-85f2-14526d142aba",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4056"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10188035,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/10188035"
+                },
+                "english": {
+                  "id": 1017064,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/1017064"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "cd3a0220619aef5199468020d47e84271bd6a4a7a49dcff05d14088575ed0cd1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4056-2",
@@ -1019,7 +1335,9 @@
               "hanzi": "法律保护公民的基本权利。",
               "pinyin": "Fǎlǜ bǎohù gōngmín de jīběn quánlì.",
               "english": "The law protects citizens' basic rights.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "40cab605-56cc-5dd3-a7b3-b7f311d9e50e",
+              "vocabulary_example_id": "f5ef5f96-e9b3-5219-8b53-158da3abc03e"
             }
           ]
         },
@@ -1139,22 +1457,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4061-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "展览大大地吸引了公众的注意。",
-              "pinyin": "Zhǎnlǎn dàdà de xīyǐn le gōngzhòng de zhùyì.",
-              "english": "The exhibition has drawn much attention from the public.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4061-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "公众安全意识近年来有所提高。",
               "pinyin": "Gōngzhòng ānquán yìshí jìnnián lái yǒusuǒ tígāo.",
               "english": "Public awareness of safety has increased in recent years.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "25fc7302-5a34-5c0e-9121-0dfb2837bf65",
+              "vocabulary_example_id": "10e82dda-2427-5de1-abf0-fd586ff150f6"
             }
           ]
         }

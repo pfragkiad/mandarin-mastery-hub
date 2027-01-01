@@ -2,8 +2,12 @@
 
 21 topic lessons from the supplied v3.6.1 package, schema
 `mandarin-topic-lesson/3.4.0`, with 42 recorded three-line teaching patterns.
-Each lesson directory keeps the four exact supplied JSON, HTML, Markdown and
-`report.md` files. `PACKAGE_README.md` keeps the supplied outer-package notes.
+Each directory retains its supplied companions and editorial report;
+`PACKAGE_README.md` retains the outer-package notes. Twenty JSON word banks now
+use the separately [source-bound runtime 3.4.1 handoff](../../../../../../importer/data/lessons/example-reconciliation/README.md),
+with selected Pass/held lists and exact attribution. Teaching content and source
+ZIP bytes stay unchanged. Reapply `scripts/reconcile-lesson-examples.py --write`
+after base imports, then generate lesson metadata and sync public data.
 
 `src/lib/lessons.ts` reads summaries and lazy lesson content. Companions and reports
 are not loaded by the app. Course membership lives in the combined

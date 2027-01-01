@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-health-wellbeing-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -551,7 +551,42 @@
               "hanzi": "这些天我的视力正在变差。",
               "pinyin": "Zhèxiē tiān wǒ de shìlì zhèngzài biàn chà.",
               "english": "My vision is getting worse these days.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e7bb5a66-4fec-540b-955f-069561e6ec9f",
+              "vocabulary_example_id": "5be7db27-6cc3-54c1-831c-3a783dad7c66",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4804"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333217,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333217"
+                },
+                "english": {
+                  "id": 243855,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/243855"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8e2cda4fd53c5b0b8c072a3138da3558cbc752c54fb42f1e689481f08062ae9d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4804-2",
@@ -560,7 +595,9 @@
               "hanzi": "医生为学生检查了视力。",
               "pinyin": "Yīshēng wèi xuéshēng jiǎnchá le shìlì.",
               "english": "The doctor tested the students' eyesight.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e7bb5a66-4fec-540b-955f-069561e6ec9f",
+              "vocabulary_example_id": "2978207b-a4dd-54e2-b7b9-55c04af0666c"
             }
           ]
         },
@@ -594,16 +631,96 @@
               "hanzi": "在他倒下前我抓住了他的手臂。",
               "pinyin": "Zài tā dǎoxià qián wǒ zhuāzhù le tā de shǒubì.",
               "english": "I caught him by the arm before he could fall.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5e6d4f27-66b9-5307-92a6-3777ea64c359",
+              "vocabulary_example_id": "f622e646-ac5e-5c9c-8c60-a057c16d8733",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4812"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 779042,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/779042"
+                },
+                "english": {
+                  "id": 284050,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/284050"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3058ac27d47f4522abb5cda643f86e6a463e1fb88d34a323b612c535e8b91fc8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
-              "id": "ex-4812-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他伸长了手臂为了能拿到书。",
-              "pinyin": "Tā shēncháng le shǒubì wèile néng nádào shū.",
-              "english": "He stretched out his arm to take the book.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "id": "ex-tatoeba-07ed9b6a-5875-5462-935f-f93654928caf",
+              "hanzi": "他的手臂很有力。",
+              "pinyin": "Tā de shǒubì hěn yǒulì.",
+              "english": "He has powerful arms.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "5e6d4f27-66b9-5307-92a6-3777ea64c359",
+              "vocabulary_example_id": "07ed9b6a-5875-5462-935f-f93654928caf",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4488591"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4488591,
+                  "author": "egg0073",
+                  "url": "https://tatoeba.org/en/sentences/show/4488591"
+                },
+                "english": {
+                  "id": 304864,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/304864"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 de5 shou3bi4 hen3 you3li4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "daadc5b5a852be236598799db06fb86468aa330596b46e226af5d1196e0f3bb3",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -637,16 +754,42 @@
               "hanzi": "合理地喂狗可以延长宠物寿命。",
               "pinyin": "Hélǐ de wèi gǒu kěyǐ yáncháng chǒngwù shòumìng.",
               "english": "If you feed your dog properly, you can increase his lifespan.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4816-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "女人通常比男人寿命长。",
-              "pinyin": "Nǚrén tōngcháng bǐ nánrén shòumìng zhǎng.",
-              "english": "Women usually live longer than men.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bfcf7b9b-d966-5d2e-97ac-2a1babb52020",
+              "vocabulary_example_id": "f8f7402a-6042-509c-9c45-a2567a031528",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4816"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8969818,
+                  "author": "WilsonWong",
+                  "url": "https://tatoeba.org/en/sentences/show/8969818"
+                },
+                "english": {
+                  "id": 898553,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/898553"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9cd61115bf5a480b44b0964b3874c941c6dd2ec17a29937ae82e467055f392de",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -680,7 +823,42 @@
               "hanzi": "我们常把黑色跟死亡联系起来。",
               "pinyin": "Wǒmen cháng bǎ hēisè gēn sǐwáng liánxì qǐlái.",
               "english": "We often associate black with death.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7e08cf75-1e89-5ab1-8a8d-408d88d370a8",
+              "vocabulary_example_id": "b7af2e7e-fd05-51a5-a0f8-53b9ed32db38",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4841"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335314,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335314"
+                },
+                "english": {
+                  "id": 23228,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/23228"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9d63371f813df72e992f4cb23c00cd1b7675a33135cd779c58c5bf15dddb8077",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4841-2",
@@ -689,7 +867,9 @@
               "hanzi": "事故造成了两人死亡。",
               "pinyin": "Shìgù zàochéng le liǎngrén sǐwáng.",
               "english": "The accident caused two deaths.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7e08cf75-1e89-5ab1-8a8d-408d88d370a8",
+              "vocabulary_example_id": "49c0d823-c7f1-5d2b-8d21-b9c680dcb349"
             }
           ]
         },
@@ -766,7 +946,42 @@
               "hanzi": "脑损伤是先天的。",
               "pinyin": "Nǎo sǔnshāng shì xiāntiān de.",
               "english": "The brain damage was congenital.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "90510d0a-ee4e-5f84-83b2-8aa687f0e28c",
+              "vocabulary_example_id": "f38349f1-13e9-530b-8021-222574d90264",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4853"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10021372,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10021372"
+                },
+                "english": {
+                  "id": 3668800,
+                  "author": "vvv123",
+                  "url": "https://tatoeba.org/en/sentences/show/3668800"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8074218c5f15e79134a522353bc916d30a6016ee401063a51cc88217f2c181cb",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4853-2",
@@ -775,7 +990,9 @@
               "hanzi": "运输过程中，部分货物受到损伤。",
               "pinyin": "Yùnshū guòchéng zhōng, bùfen huòwù shòudào sǔnshāng.",
               "english": "Some goods were damaged during transport.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "90510d0a-ee4e-5f84-83b2-8aa687f0e28c",
+              "vocabulary_example_id": "21ed07f1-5878-50e4-9c38-95aa1b118fff"
             }
           ]
         },
@@ -938,7 +1155,42 @@
               "hanzi": "我父亲是一名外科专家。",
               "pinyin": "Wǒ fùqīn shì yī míng wàikē zhuānjiā.",
               "english": "My father is an expert surgeon.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8b9d421f-59db-5c72-bcee-ddd55ce50bdc",
+              "vocabulary_example_id": "9b51d58f-1cbb-5ef8-abc9-a021e140f4b2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4954"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334239,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334239"
+                },
+                "english": {
+                  "id": 319271,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/319271"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f43684095f768d3d07bf38623b9d86fbe58c850a15b935ec27216ea2ea92b144",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4954-2",
@@ -947,7 +1199,9 @@
               "hanzi": "她在外科接受了进一步检查。",
               "pinyin": "Tā zài wàikē jiēshòu le jìnyíbù jiǎnchá.",
               "english": "She underwent further examination in the surgical department.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8b9d421f-59db-5c72-bcee-ddd55ce50bdc",
+              "vocabulary_example_id": "5a3dad0c-833b-573f-944b-56000c2a5a60"
             }
           ]
         },
@@ -981,7 +1235,42 @@
               "hanzi": "吸血鬼有味觉吗？",
               "pinyin": "Xīxuèguǐ yǒu wèijué ma?",
               "english": "Do vampires have a sense of taste?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ee9fb08d-3ef5-5491-95e1-2f95d1dc9541",
+              "vocabulary_example_id": "def0bd60-86c9-50da-b49a-58ed2b814244",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4982"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10073021,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/10073021"
+                },
+                "english": {
+                  "id": 10253660,
+                  "author": "bekindtoall",
+                  "url": "https://tatoeba.org/en/sentences/show/10253660"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f5558dbebe3db69b6d086c355b2c382fa9c40ae544408ac57c30f05e1946fb3c",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4982-2",
@@ -990,7 +1279,42 @@
               "hanzi": "舌头和上颚都是味觉器官。",
               "pinyin": "Shétou hé shàng è dōu shì wèijué qìguān.",
               "english": "The tongue and the palate are the taste organs.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ee9fb08d-3ef5-5491-95e1-2f95d1dc9541",
+              "vocabulary_example_id": "b0a15449-8213-55c0-ace1-9b85c1ab91ac",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4982"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8795349,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8795349"
+                },
+                "english": {
+                  "id": 5493747,
+                  "author": "carlosalberto",
+                  "url": "https://tatoeba.org/en/sentences/show/5493747"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "978abf7549c944c5735116d41b60d2fd507fee2acd9783d134029bcca5a884ac",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1067,7 +1391,9 @@
               "hanzi": "这种细菌能在水里生存吗？",
               "pinyin": "Zhè zhǒng xìjūn néng zài shuǐ lǐ shēngcún ma?",
               "english": "Can this kind of bacterium survive in water?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0e5b5314-806f-5cf4-8bda-154954f79606",
+              "vocabulary_example_id": "a702f4be-21d4-52ca-a1d6-e2673a114859"
             },
             {
               "id": "ex-5011-2",
@@ -1076,7 +1402,42 @@
               "hanzi": "手机如同马桶一样被细菌污染。",
               "pinyin": "Shǒujī rútóng mǎtǒng yíyàng bèi xìjūn wūrǎn.",
               "english": "A cell phone is as contaminated with bacteria as a toilet is.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0e5b5314-806f-5cf4-8bda-154954f79606",
+              "vocabulary_example_id": "b9ab2fb4-d7e7-5b6f-aedb-ce0fb604300f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5011"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2393046,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2393046"
+                },
+                "english": {
+                  "id": 10250986,
+                  "author": "bekindtoall",
+                  "url": "https://tatoeba.org/en/sentences/show/10250986"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "07f5ce336996da757e27ba34b38ab093e16abbe1454bb63d22913cc3b8caf6ed",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1153,7 +1514,42 @@
               "hanzi": "你有心脏病。",
               "pinyin": "Nǐ yǒu xīnzàng bìng.",
               "english": "You have heart disease.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5026b561-0788-5728-880e-b356218d3fbb",
+              "vocabulary_example_id": "0b6f8290-c3ed-548e-a2c2-728d94c609ff",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5066"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1315942,
+                  "author": "shanghainese",
+                  "url": "https://tatoeba.org/en/sentences/show/1315942"
+                },
+                "english": {
+                  "id": 7836722,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7836722"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "92e60a4e76ccb396d650536a481b34d93cdd2f4b6af301e4ac1d0ff9260c87cf",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5066-2",
@@ -1162,7 +1558,42 @@
               "hanzi": "长颈鹿的心脏几乎比人的心脏重三十倍。",
               "pinyin": "Chángjǐnglù de xīnzàng jīhū bǐ rén de xīnzàng zhòng sānshí bèi.",
               "english": "A giraffe's heart is nearly thirty times heavier than a human's.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5026b561-0788-5728-880e-b356218d3fbb",
+              "vocabulary_example_id": "c25b270a-fbc0-5536-8a0f-a4b01747d4f8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5066"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8550396,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8550396"
+                },
+                "english": {
+                  "id": 8546731,
+                  "author": "Amastan",
+                  "url": "https://tatoeba.org/en/sentences/show/8546731"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f67b6c7190a8c16ce6db24de40fe9643721a8ea79b076aa0d18d4d5877fb8600",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-shopping-money-shopping-commerce-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -664,22 +664,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3705-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "如果我中了彩票，我会买辆新车。",
-              "pinyin": "Rúguǒ wǒ zhōng le cǎipiào, wǒ huì mǎi liàng xīn chē.",
-              "english": "If I won the lottery, I'd buy a new car.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3705-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他把买来的彩票收进了抽屉。",
               "pinyin": "Tā bǎ mǎi lái de cǎipiào shōu jìn le chōuti.",
               "english": "He put the lottery ticket he had bought into a drawer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "84eeda8d-c47a-546e-a389-412baba533bb",
+              "vocabulary_example_id": "130240d8-da11-5c1b-9213-707cffdd94ae"
             }
           ]
         },
@@ -709,22 +702,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3723-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "澳大利亚是世界第五大煤炭产地。",
-              "pinyin": "Àodàlìyà shì shìjiè dìwǔ dà méitàn chǎndì.",
-              "english": "Australia is the world's fifth-largest coal producer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3723-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "包装上注明了茶叶的产地。",
               "pinyin": "Bāozhuāng shàng zhùmíng le cháyè de chǎndì.",
               "english": "The packaging identifies where the tea was grown.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e5ea4cfc-7294-52bf-82fa-e800380e1c59",
+              "vocabulary_example_id": "d7492c38-42a7-5913-be93-42b0f36f817a"
             }
           ]
         },
@@ -977,26 +963,7 @@
               "entry_id": 3857
             }
           ],
-          "examples": [
-            {
-              "id": "ex-3857-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "万一有紧急情况，联系我的代理人。",
-              "pinyin": "Wànyī yǒu jǐnjí qíngkuàng, liánxì wǒ de dàilǐ rén.",
-              "english": "In case of an emergency, get in touch with my agent.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3857-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "如遇情况紧急，请立即联系我的代理。",
-              "pinyin": "Rú yù qíngkuàng jǐnjí, qǐng lìjí liánxì wǒ de dàilǐ.",
-              "english": "In case of an emergency, get in touch with my agent right away.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-3903",

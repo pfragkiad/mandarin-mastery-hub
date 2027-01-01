@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-animals-weather-animals-wildlife",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -488,7 +488,9 @@
               "hanzi": "这是野生蘑菇吗？",
               "pinyin": "Zhè shì yěshēng mógū ma?",
               "english": "Is this a wild mushroom?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "de68db01-1813-5ee5-a95f-fa7784a58c22",
+              "vocabulary_example_id": "0b3cdb7a-a03d-5c58-b297-d0b4f0132f4d"
             },
             {
               "id": "ex-5132-2",
@@ -497,7 +499,42 @@
               "hanzi": "为了看野生动物，他去了非洲。",
               "pinyin": "Wèile kàn yěshēng dòngwù, tā qù le Fēizhōu.",
               "english": "He went to Africa to see wild animals.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "de68db01-1813-5ee5-a95f-fa7784a58c22",
+              "vocabulary_example_id": "f1bae0d1-6b63-5bd8-abe8-151e395e883e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5132"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 437940,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/437940"
+                },
+                "english": {
+                  "id": 304283,
+                  "author": "adjusting",
+                  "url": "https://tatoeba.org/en/sentences/show/304283"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "bace2c53ec48a9a5d8d690aee31b6ef85b6a2f005479f58a0d2558130e2f5575",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

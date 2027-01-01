@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-animals-weather-nature-ecology-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -398,7 +398,9 @@
     "魁": "Characters:魁",
     "黑": "Characters:黑",
     "齐": "Characters:齐",
-    "龟": "Characters:龟"
+    "龟": "Characters:龟",
+    "将": "Characters:将",
+    "登": "Characters:登"
   },
   "sections": {
     "overview": {
@@ -439,7 +441,42 @@
               "hanzi": "狮子为了得到食物相互争斗。",
               "pinyin": "Shīzi wèile dédào shíwù xiānghù zhēngdòu.",
               "english": "The lions fought with each other to get food.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "48ca2df0-fd89-58d1-b721-395bec1627a2",
+              "vocabulary_example_id": "26cb98d2-6568-57cc-a816-de987ad4a87f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4779"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335493,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335493"
+                },
+                "english": {
+                  "id": 29844,
+                  "author": "User19745",
+                  "url": "https://tatoeba.org/en/sentences/show/29844"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1deb46081e1616c8de186617a772156cf50fd5e6514b86aa5c8309d6cebc27a5",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4779-2",
@@ -448,7 +485,9 @@
               "hanzi": "狮子静静地卧在树荫下。",
               "pinyin": "Shīzi jìng jìng de wò zài shù yīn xià.",
               "english": "The lion lay quietly in the shade.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "48ca2df0-fd89-58d1-b721-395bec1627a2",
+              "vocabulary_example_id": "932af68f-73b6-5f8a-a485-63adfd394cd3"
             }
           ]
         },
@@ -478,22 +517,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4833-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我爸种水稻。",
-              "pinyin": "Wǒ bà zhǒng shuǐdào.",
-              "english": "My father grows rice.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4833-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "当地农民主要种植水稻。",
               "pinyin": "Dāngdì nóngmín zhǔyào zhòngzhí shuǐdào.",
               "english": "Local farmers mainly grow rice.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fa745dd3-766d-5443-894d-2aef1ac98092",
+              "vocabulary_example_id": "737da163-52bb-5466-a148-295fc9b79a13"
             }
           ]
         },
@@ -566,26 +598,7 @@
               "entry_id": 4857
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4857-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我做梦也没想到那儿会有台风。",
-              "pinyin": "Wǒ zuòmèng yě méixiǎngdào nàr huì yǒu táifēng.",
-              "english": "I never dreamed that there would be a typhoon.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4857-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "由于台风原因，很多航班被取消了。",
-              "pinyin": "Yóuyú táifēng yuányīn, hěn duō hángbān bèi qǔxiāo le.",
-              "english": "Many flights were canceled, owing to the typhoon.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4888",
@@ -619,7 +632,42 @@
               "hanzi": "这块肥皂里添加了天然香料。",
               "pinyin": "Zhè kuài féizào lǐ tiānjiā le tiānrán xiāngliào.",
               "english": "This soap is infused with natural fragrances.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4aad2839-e428-59b9-9a7b-386da2bd2c7c",
+              "vocabulary_example_id": "1b48e45a-d3fe-5a36-bc26-4820c62214e8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4888"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8902624,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8902624"
+                },
+                "english": {
+                  "id": 326989,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/326989"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6a283e8571e97e71e42765733b6646875725cb6646074a8a5b22e2d25432c7e8",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4888-2",
@@ -628,7 +676,9 @@
               "hanzi": "这座湖泊是天然形成的。",
               "pinyin": "Zhè zuò húpō shì tiānrán xíngchéng de.",
               "english": "This lake formed naturally.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4aad2839-e428-59b9-9a7b-386da2bd2c7c",
+              "vocabulary_example_id": "a4da3e66-9bde-5b6e-a06b-fa4c4137cf1b"
             }
           ]
         },
@@ -664,7 +714,42 @@
               "hanzi": "土壤被雨水冲走了。",
               "pinyin": "Tǔrǎng bèi yǔshuǐ chōngzǒu le.",
               "english": "The rain washed away the soil.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "13e97a9d-cd72-5f4f-b2cf-71357a183d3d",
+              "vocabulary_example_id": "81be64fc-707d-5479-bd48-a7d70ed9f8c4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4933"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1313982,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1313982"
+                },
+                "english": {
+                  "id": 660392,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/660392"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5a9ec97472707e0e67869c7f5dfbf8bafc71a45149ba3883b7a08a4be438de38",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4933-2",
@@ -673,7 +758,9 @@
               "hanzi": "植物的根可以从土壤中吸收水分。",
               "pinyin": "Zhíwù de gēn kěyǐ cóng tǔrǎng zhōng xīshōu shuǐfèn.",
               "english": "Plant roots absorb water from the soil.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "13e97a9d-cd72-5f4f-b2cf-71357a183d3d",
+              "vocabulary_example_id": "317392e8-2e7b-592e-a60f-08687d91e096"
             }
           ]
         },
@@ -709,7 +796,42 @@
               "hanzi": "万事万物都在上帝掌握之中。",
               "pinyin": "Wànshì wànwù dōu zài shàngdì zhǎngwò zhīzhōng.",
               "english": "All things are in the hands of God.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "408bc8d8-ea3c-56cb-b058-aeb6fb941e95",
+              "vocabulary_example_id": "9f6c373f-75a9-53da-b48a-5d48b81c861a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4959"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 7772324,
+                  "author": "jiangche",
+                  "url": "https://tatoeba.org/en/sentences/show/7772324"
+                },
+                "english": {
+                  "id": 7022733,
+                  "author": "shekitten",
+                  "url": "https://tatoeba.org/en/sentences/show/7022733"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "96898be9cbe1989872a353546184246d179a4b1d2ab9305d63a6d93ee412c4fa",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4959-2",
@@ -718,7 +840,9 @@
               "hanzi": "春回大地，万物重新焕发生机。",
               "pinyin": "Chūn huí dàdì, wànwù chóngxīn huànfā shēngjī.",
               "english": "With spring's return, all living things came to life again.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "408bc8d8-ea3c-56cb-b058-aeb6fb941e95",
+              "vocabulary_example_id": "3327cfba-67fa-51f9-8274-fb9a36c8f15c"
             }
           ]
         },
@@ -889,7 +1013,42 @@
               "hanzi": "那是个漆黑的没有月光的夜晚。",
               "pinyin": "Nàshi gè qīhēi de méiyǒu yuèguāng de yèwǎn.",
               "english": "It was a dark night, with no moon.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3ff95baf-9959-52e4-abaf-445a955d0b92",
+              "vocabulary_example_id": "2940489c-5270-5e9a-ae51-82eaa2c71ac6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5229"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1328172,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1328172"
+                },
+                "english": {
+                  "id": 329134,
+                  "author": "fcbond",
+                  "url": "https://tatoeba.org/en/sentences/show/329134"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "99666359dd11069e73c3611aa99f2990d1b967f42e6445061f52a55741b4b7ce",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5229-2",
@@ -898,7 +1057,42 @@
               "hanzi": "小木屋沐浴在月光之中。",
               "pinyin": "Xiǎo mù wū mùyù zài yuèguāng zhīzhōng.",
               "english": "The little cabin was bathed in moonlight.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3ff95baf-9959-52e4-abaf-445a955d0b92",
+              "vocabulary_example_id": "d0e608cc-53c9-55d9-acfb-4d296a164f2b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5229"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2680869,
+                  "author": "tsayng",
+                  "url": "https://tatoeba.org/en/sentences/show/2680869"
+                },
+                "english": {
+                  "id": 267546,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/267546"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ca456e449868fa172d4ee68c0e1f55d0eb888350c9a31c83dffbd676b5ce38e7",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -928,22 +1122,102 @@
           ],
           "examples": [
             {
-              "id": "ex-5230-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你可以想象在月球上行走吗？",
-              "pinyin": "Nǐ kěyǐ xiǎngxiàng zài yuèqiú shàngxíng zǒu ma?",
-              "english": "Can you imagine walking on the moon?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5230-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "月球不是一颗行星，而是地球的一颗卫星。",
               "pinyin": "Yuèqiú bùshi yī kē xíngxīng, érshì dìqiú de yī kē wèixīng.",
               "english": "The Moon isn't a planet, but a satellite of the Earth.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ecbcaa85-72a8-50b3-a1ed-acb58217f06c",
+              "vocabulary_example_id": "7ddb7284-8d35-5e76-a6e0-f79728a14372",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5230"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1350118,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1350118"
+                },
+                "english": {
+                  "id": 6894728,
+                  "author": "kaiperkins271",
+                  "url": "https://tatoeba.org/en/sentences/show/6894728"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8a3a49fde83698d88c9cb3f88a91f8ffbbd3f05b1eef5e06234d5cfd970139f8",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
+            },
+            {
+              "id": "ex-tatoeba-e99e3069-27de-506e-802a-cf4875512af4",
+              "hanzi": "明天，他将登上月球。",
+              "pinyin": "Míngtiān, tā jiāng dēngshàng yuèqiú.",
+              "english": "Tomorrow, he will land on the moon.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ecbcaa85-72a8-50b3-a1ed-acb58217f06c",
+              "vocabulary_example_id": "e99e3069-27de-506e-802a-cf4875512af4",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "334910"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334910,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334910"
+                },
+                "english": {
+                  "id": 1481,
+                  "author": "brauliobezerra",
+                  "url": "https://tatoeba.org/en/sentences/show/1481"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Ming2tian1, ta1 jiang1 deng1shang4 yue4qiu2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "5066d64eecb1d7ce444b00d8055d9ff107604663ebb4b5d5cecac8e52e8dc1c0",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1024,7 +1298,42 @@
               "hanzi": "我们必须始终为灾害做好准备。",
               "pinyin": "Wǒmen bìxū shǐzhōng wèi zāihài zuò hǎo zhǔnbèi.",
               "english": "We must always be prepared for disasters.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e66f6d6f-8c1d-5c8c-94fd-56492dde58f5",
+              "vocabulary_example_id": "16cde461-1bdd-5c31-919a-12e09109d405",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5240"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 336856,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/336856"
+                },
+                "english": {
+                  "id": 22899,
+                  "author": "barryo",
+                  "url": "https://tatoeba.org/en/sentences/show/22899"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "90cc3d2259a4133ed05757f03714ad4928585e3721aac1df822f02c09541becc",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5240-2",
@@ -1033,7 +1342,9 @@
               "hanzi": "当地建立了应对灾害的机制。",
               "pinyin": "Dāngdì jiànlì le yìngduì zāihài de jīzhì.",
               "english": "The region established a system for responding to disasters.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e66f6d6f-8c1d-5c8c-94fd-56492dde58f5",
+              "vocabulary_example_id": "b3be8776-2785-5691-9525-5a82b1a41f14"
             }
           ]
         },
@@ -1069,7 +1380,42 @@
               "hanzi": "萨米的表演简直是灾难。",
               "pinyin": "Sà mǐ de biǎoyǎn jiǎnzhí shì zāinàn.",
               "english": "Sami's show was a disaster.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "217b7c3b-bafa-5a83-bff0-f05cbcd8ee50",
+              "vocabulary_example_id": "2391def3-3a99-56f0-8f9c-2bf2cabf61e5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5241"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 7976839,
+                  "author": "olia1204",
+                  "url": "https://tatoeba.org/en/sentences/show/7976839"
+                },
+                "english": {
+                  "id": 6456648,
+                  "author": "OsoHombre",
+                  "url": "https://tatoeba.org/en/sentences/show/6456648"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "12f04a07719632ddaa4731b763050afca2b6fd46bddf80001d6ae79f4611c719",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5241-2",
@@ -1078,7 +1424,42 @@
               "hanzi": "听起来好像他是这场灾难的罪魁祸首。",
               "pinyin": "Tīngqilai hǎoxiàng tā shì zhè chǎng zāinàn de zuìkuíhuòshǒu.",
               "english": "It sounds as if he were to blame for the disaster.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "217b7c3b-bafa-5a83-bff0-f05cbcd8ee50",
+              "vocabulary_example_id": "f32ef94c-cd18-50c0-8ceb-f2417d81f6f5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5241"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 866231,
+                  "author": "kooler",
+                  "url": "https://tatoeba.org/en/sentences/show/866231"
+                },
+                "english": {
+                  "id": 42619,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/42619"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6cd6165af5e068800e9c5bb02628b5273a026bb8e39b6c887e957623124e7abd",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1160,7 +1541,42 @@
               "hanzi": "它也会杀死庄稼。",
               "pinyin": "Tā yě huì shāsǐ zhuāngjia.",
               "english": "It can also kill crops.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "799b7f80-9a20-5098-9e05-24f3b06a5cb7",
+              "vocabulary_example_id": "aa84e8f0-7de1-5ff7-9661-8ddf60da5f1f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5371"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 727518,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/727518"
+                },
+                "english": {
+                  "id": 727517,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/727517"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0dddf468aae1cc14c4bc940d7a3c9d6437d3b23694fe90318771122a89546e5d",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5371-2",
@@ -1169,7 +1585,9 @@
               "hanzi": "连续降雨使庄稼得到充足的水分。",
               "pinyin": "Liánxù jiàngyǔ shǐ zhuāngjia dédào chōngzú de shuǐfèn.",
               "english": "Continuous rain supplied the crops with ample water.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "799b7f80-9a20-5098-9e05-24f3b06a5cb7",
+              "vocabulary_example_id": "ad9805e9-8987-59d5-a9e7-00050c6e7e82"
             }
           ]
         }
@@ -1186,13 +1604,11 @@
       {
         "id": "gp-2",
         "title": "Using 水稻 (shuǐdào)",
-        "explanation": "水稻 (shuǐdào) means “rice; paddy” (noun).",
-        "example_id": "ex-4833-1"
+        "explanation": "水稻 (shuǐdào) means “rice; paddy” (noun)."
       }
     ],
     "featured_example_ids": [
       "ex-4779-1",
-      "ex-4833-1",
       "ex-4834-1"
     ],
     "practice": {

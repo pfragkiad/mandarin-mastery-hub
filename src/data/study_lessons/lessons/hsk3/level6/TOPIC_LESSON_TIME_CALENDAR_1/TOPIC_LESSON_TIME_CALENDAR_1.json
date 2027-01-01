@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-time-calendar-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -634,22 +634,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3819-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "此刻，你正在阅读并翻译这句。",
-              "pinyin": "Cǐkè, nǐ zhèngzài yuèdú bìng fānyì zhè jù.",
-              "english": "At this very moment, you're reading and translating this.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3819-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "此刻，广场上已聚集了许多人。",
               "pinyin": "Cǐkè, guǎngchǎng shàng yǐ jùjí le xǔduō rén.",
               "english": "By this time, many people had gathered in the square.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5da09ee7-d1a3-5b8c-bdc6-080597980c3a",
+              "vocabulary_example_id": "635897dc-59db-5b79-9eba-9cdd17343c4f"
             }
           ]
         },
@@ -683,7 +676,42 @@
               "hanzi": "我以前从未见过这样的事情。",
               "pinyin": "Wǒ yǐqián cóngwèi jiàn guò zhèyàng de shìqing.",
               "english": "I've never seen anything like this before.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "aabc8ea0-d258-5d0f-8de7-92ae623df3f5",
+              "vocabulary_example_id": "eb3bcb05-aa45-597c-9f88-71eade0d3821",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3824"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10783863,
+                  "author": "megamanenm",
+                  "url": "https://tatoeba.org/en/sentences/show/10783863"
+                },
+                "english": {
+                  "id": 54721,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/54721"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4d45873444c4a708f2f58e08267a52bbc86b08aa8216c555e681d3615cca9b5d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3824-2",
@@ -692,7 +720,42 @@
               "hanzi": "为了防止盗版，他有些电影从未在影院上映。",
               "pinyin": "Wèile fángzhǐ dàobǎn, tā yǒuxiē diànyǐng cóngwèi zài yǐngyuàn shàngyìng.",
               "english": "To prevent them from being pirated, some of his films were never shown at the cinema.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "aabc8ea0-d258-5d0f-8de7-92ae623df3f5",
+              "vocabulary_example_id": "954be612-b3db-5378-8fb6-72ddcd2edcce",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3824"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1324903,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1324903"
+                },
+                "english": {
+                  "id": 10540264,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/10540264"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ec04552d07585d4a3ee26f04b798a72ed511deb2807bd8190703e3087af40dad",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -726,7 +789,42 @@
               "hanzi": "事故耽误了我们半小时。",
               "pinyin": "Shìgù dānwu le wǒmen bànxiǎoshí.",
               "english": "An accident delayed us for half an hour.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9ebce6e3-7770-5c81-a7d8-3f9f3823a987",
+              "vocabulary_example_id": "d753be67-f4d9-5db9-9429-dff3e79980ae",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3864"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332595,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332595"
+                },
+                "english": {
+                  "id": 263703,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/263703"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d5d6113338fa50e85a5c4a1919bf46be550eca6a807257498fa50a64e6ee690e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3864-2",
@@ -735,7 +833,9 @@
               "hanzi": "设备故障耽误了施工进度。",
               "pinyin": "Shèbèi gùzhàng dānwu le shī gōng jìndù.",
               "english": "Equipment failure delayed construction progress.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9ebce6e3-7770-5c81-a7d8-3f9f3823a987",
+              "vocabulary_example_id": "4532b2aa-27ef-5b04-948d-84cdbbb01dc3"
             }
           ]
         },
@@ -769,7 +869,42 @@
               "hanzi": "我当初要是买音乐会的票就好了。",
               "pinyin": "Wǒ dāngchū yàoshi mǎi yīnyuèhuì de piào jiù hǎo le.",
               "english": "I wish I had bought a ticket for the concert.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8f6797d2-2d5f-56bf-acdb-1d5f61b2355a",
+              "vocabulary_example_id": "c96c4230-dbc9-5bfe-91b7-1cb2475d6710",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3868"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4267327,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4267327"
+                },
+                "english": {
+                  "id": 50372,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/50372"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a177a95057ea738893252e5e8b63bc3fffece91fb76d5c16090adedcffe6e5a5",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3868-2",
@@ -778,7 +913,9 @@
               "hanzi": "他仍记得当初作出的承诺。",
               "pinyin": "Tā réng jìde dāngchū zuòchū de chéngnuò.",
               "english": "He still remembered the promise he had made at the beginning.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8f6797d2-2d5f-56bf-acdb-1d5f61b2355a",
+              "vocabulary_example_id": "a4d04f68-d75f-5b86-a10f-5504527122c8"
             }
           ]
         },
@@ -856,16 +993,9 @@
               "hanzi": "你当下最想做什么？",
               "pinyin": "Nǐ dāngxià zuì xiǎng zuò shénme?",
               "english": "What do you most want to do right now?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3872-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "她对当下的流行很敏感。",
-              "pinyin": "Tā duì dāngxià de liúxíng hěn mǐngǎn.",
-              "english": "She follows the latest craze.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "73006efc-2e6c-5f0c-9d97-b30810449db9",
+              "vocabulary_example_id": "e098b0d9-851b-57ea-b35d-f9d93656c776"
             }
           ]
         },
@@ -942,7 +1072,42 @@
               "hanzi": "我父亲和我时不时地去钓鱼。",
               "pinyin": "Wǒ fùqīn hé wǒ shíbùshí de qù diàoyú.",
               "english": "My father and I go fishing from time to time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "318f3332-8116-570a-9980-74dfc7a81bf9",
+              "vocabulary_example_id": "97683eec-deb0-5196-8490-5bba60668e83",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3905"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 464943,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/464943"
+                },
+                "english": {
+                  "id": 7832952,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7832952"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "61317b092698387011dcbdf768919effc3f0b808efbbfc983b14e4eaeba0cd0e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3905-2",
@@ -951,7 +1116,9 @@
               "hanzi": "老人坐在湖边安静地钓鱼。",
               "pinyin": "Lǎorén zuò zài húbiān ānjìng de diàoyú.",
               "english": "The elderly man sat quietly fishing beside the lake.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "318f3332-8116-570a-9980-74dfc7a81bf9",
+              "vocabulary_example_id": "09080380-fcca-5cb1-8c12-87f2fde5ede8"
             }
           ]
         },
@@ -1109,22 +1276,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4036-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他离网球高手还差得远呢。",
-              "pinyin": "Tā lí wǎngqiú gāoshǒu hái chà de yuǎn ne.",
-              "english": "He is far from a good tennis player.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4036-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "我爸爸是个钓鱼高手。",
               "pinyin": "Wǒ bàba shì gè diàoyú gāoshǒu.",
               "english": "My father is a skilled fisherman.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "41adf7e5-de20-533c-a313-fe827c2862fd",
+              "vocabulary_example_id": "94d9ec81-1f0a-5458-94b1-8e64de27458b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4036"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 336219,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/336219"
+                },
+                "english": {
+                  "id": 998995,
+                  "author": "ellasevia",
+                  "url": "https://tatoeba.org/en/sentences/show/998995"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7f456712e442da5115866d46a81044d1861432987770d2b5b0a7913a27cfdb27",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1201,7 +1394,42 @@
               "hanzi": "茶点过后我们接着开会。",
               "pinyin": "Chádiǎn guòhòu wǒmen jiēzhe kāihuì.",
               "english": "We will continue the meeting after some light refreshments.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c6f63be1-515d-5ac7-9857-742f114a5949",
+              "vocabulary_example_id": "e9dd6409-1f44-543c-bb8a-629b678b770a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4114"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4760079,
+                  "author": "ryanwoo",
+                  "url": "https://tatoeba.org/en/sentences/show/4760079"
+                },
+                "english": {
+                  "id": 4763339,
+                  "author": "garborg",
+                  "url": "https://tatoeba.org/en/sentences/show/4763339"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ca1bac2a0970f798475d48a87a80beec6384eb464a34479c6b9296dceab2af7b",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4114-2",
@@ -1210,7 +1438,9 @@
               "hanzi": "大雨过后，道路恢复了通行。",
               "pinyin": "Dàyǔ guòhòu, dàolù huīfù le tōngxíng.",
               "english": "The road reopened after the heavy rain.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c6f63be1-515d-5ac7-9857-742f114a5949",
+              "vocabulary_example_id": "cbf6dfe1-74a0-5127-a85d-51b611e2b5c5"
             }
           ]
         }

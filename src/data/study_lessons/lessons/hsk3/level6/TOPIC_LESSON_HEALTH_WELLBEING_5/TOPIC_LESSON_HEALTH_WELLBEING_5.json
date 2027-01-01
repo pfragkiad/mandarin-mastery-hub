@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-health-wellbeing-5",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -468,7 +468,42 @@
               "hanzi": "你的血型是什么？",
               "pinyin": "Nǐ de xuèxíng shì shénme?",
               "english": "What's your blood type?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9134a290-4e5c-5e90-86b4-a6b6b136de8a",
+              "vocabulary_example_id": "1b273364-1900-5c04-bad3-553737a28d96",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5094"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 374905,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/374905"
+                },
+                "english": {
+                  "id": 528304,
+                  "author": "fanty",
+                  "url": "https://tatoeba.org/en/sentences/show/528304"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e127cee96c960060114b320d3540344dc64f3ec86358148bb8f8c438a1d48667",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5094-2",
@@ -477,7 +512,9 @@
               "hanzi": "护士核对了病人的血型信息。",
               "pinyin": "Hùshi hé duì le bìngrén de xuèxíng xìnxī.",
               "english": "The nurse checked the patient's blood-type information.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9134a290-4e5c-5e90-86b4-a6b6b136de8a",
+              "vocabulary_example_id": "7f2ec28d-bbae-5fe6-9576-0d5b93a01c23"
             }
           ]
         },
@@ -511,7 +548,42 @@
               "hanzi": "我的血压很低。",
               "pinyin": "Wǒ de xuèyā hěn dī.",
               "english": "My blood pressure is low.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f99d6451-bbcb-5ed2-92d8-a435c911db34",
+              "vocabulary_example_id": "572aa4b3-f04a-5111-a646-d424eaafa13e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5095"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 399949,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/399949"
+                },
+                "english": {
+                  "id": 7051162,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/7051162"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "23050a63e5bc3dd4eefe70048d9407853d49fa8996fd1c661b575365dfb1a427",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5095-2",
@@ -520,7 +592,9 @@
               "hanzi": "护士记录了患者当天的血压。",
               "pinyin": "Hùshi jìlù le huànzhě dàngtiān de xuèyā.",
               "english": "The nurse recorded the patient's blood pressure that day.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f99d6451-bbcb-5ed2-92d8-a435c911db34",
+              "vocabulary_example_id": "7107ee95-2a16-5620-b2fc-fb5aff0f95db"
             }
           ]
         },
@@ -554,7 +628,42 @@
               "hanzi": "小脑需要连续不断的血液供给。",
               "pinyin": "Xiǎonǎo xūyào liánxùbùduàn de xuèyè gōngjǐ.",
               "english": "The cerebellum requires continuous blood supply.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7ee05887-8b43-51f3-95e3-0e851f8d238e",
+              "vocabulary_example_id": "2ffec549-a01c-5590-bfca-32eb6bdfe551",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5096"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8143516,
+                  "author": "murr",
+                  "url": "https://tatoeba.org/en/sentences/show/8143516"
+                },
+                "english": {
+                  "id": 8253591,
+                  "author": "francaisr0wlet",
+                  "url": "https://tatoeba.org/en/sentences/show/8253591"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8a6b17ee8de2e966feb16550709929de2964372c1d5ef41a09c33b9204659dc3",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5096-2",
@@ -563,7 +672,9 @@
               "hanzi": "样本被送往实验室进行血液检测。",
               "pinyin": "Yàngběn bèi sòng wǎng shíyànshì jìnxíng xuèyè jiǎncè.",
               "english": "The sample was sent to the laboratory for blood testing.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7ee05887-8b43-51f3-95e3-0e851f8d238e",
+              "vocabulary_example_id": "3666cd28-99a9-5873-95c8-3d3516f2860d"
             }
           ]
         },
@@ -677,22 +788,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5122-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们今天得去养老院唱歌。",
-              "pinyin": "Wǒmen jīntiān de qù yǎnglǎoyuàn chànggē.",
-              "english": "We have to sing at an old folks home today.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5122-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "志愿者定期到养老院陪伴老人。",
               "pinyin": "Zhìyuànzhě dìngqī dào yǎnglǎoyuàn péibàn lǎorén.",
               "english": "Volunteers regularly visit the nursing home to spend time with elderly residents.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "520d5b14-dbdd-5cc6-9579-861a36222f41",
+              "vocabulary_example_id": "240cd9de-394f-5822-9ab4-6f38d5e77f98"
             }
           ]
         },
@@ -720,22 +824,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5154-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "所有的医药费我大概要付多少？",
-              "pinyin": "Suǒyǒu de yīyào fèi wǒ dàgài yào fù duōshao?",
-              "english": "About how much will I have to pay for all the treatments?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5154-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "当地大力发展医药研究与生产。",
               "pinyin": "Dāngdì dàlì fāzhǎn yīyào yánjiū yǔ shēngchǎn.",
               "english": "The region is actively developing pharmaceutical research and production.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f38f4d47-fdf5-50f1-a9d7-e87bbfdc3893",
+              "vocabulary_example_id": "b26af6ca-4c19-572c-a395-4594b49affae"
             }
           ]
         },
@@ -851,22 +948,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5237-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我的儿子每次乘坐公交车都会晕车。",
-              "pinyin": "Wǒ de érzi měicì chéngzuò gōngjiāochē dūhuì yùnchē.",
-              "english": "My son always gets sick when he rides a bus.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5237-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她因晕车而选择坐在前排。",
               "pinyin": "Tā yīn yùnchē ér xuǎnzé zuò zàiqián pái.",
               "english": "She chose a front seat because she gets motion sickness.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ac26c114-0e48-57e3-92ce-65fa72591a7f",
+              "vocabulary_example_id": "05542388-343d-5f0f-9ede-6e15e28d5196"
             }
           ]
         },
@@ -943,7 +1033,42 @@
               "hanzi": "你有新冠病毒的症状吗？",
               "pinyin": "Nǐ yǒu xīnguānbìngdú de zhèngzhuàng ma?",
               "english": "Do you have coronavirus symptoms?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9ae5086e-fbf7-5df1-9d0b-0240221d2406",
+              "vocabulary_example_id": "f136ddc6-9dac-5b53-9eaa-104f3a985ce2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5293"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8904342,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/8904342"
+                },
+                "english": {
+                  "id": 8610374,
+                  "author": "Amastan",
+                  "url": "https://tatoeba.org/en/sentences/show/8610374"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "08a5cb2471483b0a54a6c8f0a5f6d0c2e61d2f0c02ced9a624fa2e32956a1bf7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5293-2",
@@ -952,7 +1077,9 @@
               "hanzi": "医生询问了患者出现的症状。",
               "pinyin": "Yīshēng xúnwèn le huànzhě chūxiàn de zhèngzhuàng.",
               "english": "The doctor asked about the symptoms the patient had experienced.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9ae5086e-fbf7-5df1-9d0b-0240221d2406",
+              "vocabulary_example_id": "b4b8edfc-6336-53a6-a31a-049b10851374"
             }
           ]
         },
@@ -1073,7 +1200,42 @@
               "hanzi": "听说适时地补充水分可以预防中暑。",
               "pinyin": "Tīngshuō shìshí de bǔchōng shuǐfèn kěyǐ yùfáng zhòngshǔ.",
               "english": "I hear that keeping yourself hydrated at appropriate times can help prevent heatstroke.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "236165bf-969e-527f-ae63-de315f07c97e",
+              "vocabulary_example_id": "68899285-820d-5d08-adb9-743a4f3a0ad9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5331"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2609505,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2609505"
+                },
+                "english": {
+                  "id": 2610616,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2610616"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f51edc156378e49fbbc6635a49160d5e304f427ac2fe34c2e4fe9ef113a27243",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5331-2",
@@ -1082,7 +1244,9 @@
               "hanzi": "工作人员发现有人中暑，立即提供帮助。",
               "pinyin": "Gōngzuòrényuán fāxiàn yǒurén zhòngshǔ, lìjí tígōng bāngzhù.",
               "english": "Staff noticed that someone had heatstroke and promptly offered assistance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "236165bf-969e-527f-ae63-de315f07c97e",
+              "vocabulary_example_id": "5cfc7414-dbee-5d63-8922-21924f4d1a70"
             }
           ]
         },
@@ -1153,22 +1317,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5368-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "非洲是转移的大洲。",
-              "pinyin": "Fēizhōu shì zhuǎnyí de dàzhōu.",
-              "english": "Africa is a continent of migration.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5368-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "居民被及时转移到安全地区。",
               "pinyin": "Jūmín bèi jíshí zhuǎnyí dào ānquán dìqū.",
               "english": "The residents were moved promptly to a safe area.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1698c552-3dce-50b3-bc69-021c982bbf59",
+              "vocabulary_example_id": "3394bbff-6236-5930-a509-03fb7125c43c"
             }
           ]
         },

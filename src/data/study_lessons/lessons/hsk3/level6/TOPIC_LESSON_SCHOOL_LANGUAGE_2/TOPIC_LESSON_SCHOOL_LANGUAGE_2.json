@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-school-language-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -438,22 +438,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4338-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我做完我的功课后，就读这本书。",
-              "pinyin": "Wǒ zuòwán wǒ de gōngkè hòu, jiùdú zhè běn shū.",
-              "english": "I read the book after I had finished my homework.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4338-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她目前就读于一所师范大学。",
               "pinyin": "Tā mùqián jiùdú yú yī suǒ shīfàndàxué.",
               "english": "She currently studies at a teacher-training university.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "125182ae-02b0-53d8-ae5d-bfa547ee5cdf",
+              "vocabulary_example_id": "927ea9e6-26da-56b6-8127-d479db660f01"
             }
           ]
         },
@@ -704,7 +697,9 @@
               "hanzi": "你最喜欢哪个科目？",
               "pinyin": "Nǐ zuì xǐhuan nǎge kēmù?",
               "english": "Which subject do you like best?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c58571b3-670c-5ad1-ae6e-25148e826477",
+              "vocabulary_example_id": "c64a742f-0cd2-5664-82f5-8250f72aac7b"
             },
             {
               "id": "ex-4381-2",
@@ -713,7 +708,42 @@
               "hanzi": "数学是他最强的科目。",
               "pinyin": "Shùxué shì tā zuì qiáng de kēmù.",
               "english": "Mathematics is his best subject.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c58571b3-670c-5ad1-ae6e-25148e826477",
+              "vocabulary_example_id": "774c28b0-c2af-5ebe-9336-ae1f2f7aace6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4381"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 659817,
+                  "author": "xiuqin",
+                  "url": "https://tatoeba.org/en/sentences/show/659817"
+                },
+                "english": {
+                  "id": 395736,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/395736"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "42d0b33d3c27fe24ee1189686588fd382736d71c541b8d603efb9d6772f98630",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1136,7 +1166,42 @@
               "hanzi": "她声调突然变了。",
               "pinyin": "Tā shēngdiào tūrán biàn le.",
               "english": "There was a sudden change in her tone.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5500a345-9987-5d27-86c7-cb47cbf19d06",
+              "vocabulary_example_id": "9da139d0-d257-576b-b6c0-788755da33aa",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4774"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2029452,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2029452"
+                },
+                "english": {
+                  "id": 19618,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/19618"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d958afadd2857e746ee57f9e481c43a5ca9828d40ae564b262e5abff7479b0bb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4774-2",
@@ -1145,7 +1210,9 @@
               "hanzi": "普通话共有四个基本声调。",
               "pinyin": "Pǔtōnghuà gòngyǒu sì gè jīběn shēngdiào.",
               "english": "Mandarin Chinese has four basic tones.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5500a345-9987-5d27-86c7-cb47cbf19d06",
+              "vocabulary_example_id": "254c5b5a-f275-5e34-a5d7-5d60a342dd51"
             }
           ]
         }
@@ -1162,13 +1229,11 @@
       {
         "id": "gp-2",
         "title": "Using 就读 (jiùdú)",
-        "explanation": "就读 (jiùdú) means “to go to school” (verb).",
-        "example_id": "ex-4338-1"
+        "explanation": "就读 (jiùdú) means “to go to school” (verb)."
       }
     ],
     "featured_example_ids": [
       "ex-4298-1",
-      "ex-4338-1",
       "ex-4354-1"
     ],
     "practice": {

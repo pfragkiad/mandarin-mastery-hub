@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-physical-actions-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -412,7 +412,42 @@
               "hanzi": "我们分散开来并在树林中展开搜索。",
               "pinyin": "Wǒmen fēnsàn kāi lái bìng zài shùlín zhōng zhǎnkāi sōusuǒ.",
               "english": "We spread out and began to search through the woods.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "98a62160-004d-527c-b35a-73cdd570fd6c",
+              "vocabulary_example_id": "2a249090-0745-510f-a2bf-6a7c94118a04",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3987"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1409364,
+                  "author": "wangzi0921",
+                  "url": "https://tatoeba.org/en/sentences/show/1409364"
+                },
+                "english": {
+                  "id": 248762,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/248762"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "cc1511214ccf693f34361b8ce183f4ccbc5d0d68098d721a6062de7212c8a12d",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3987-2",
@@ -421,7 +456,9 @@
               "hanzi": "小组成员分散在不同的村庄。",
               "pinyin": "Xiǎozǔ chéngyuán fēnsàn zài bùtóng de cūnzhuāng.",
               "english": "The group members were spread across different villages.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "98a62160-004d-527c-b35a-73cdd570fd6c",
+              "vocabulary_example_id": "ba9c7201-2122-5255-be5f-5c35720b2a44"
             }
           ]
         },
@@ -729,7 +766,9 @@
               "hanzi": "你周末还做兼职吗？",
               "pinyin": "Nǐ zhōumò hái zuò jiānzhí ma?",
               "english": "Do you still work part-time at weekends?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b8c7ccde-f0c8-5f07-ae3d-0b08f801d682",
+              "vocabulary_example_id": "46367f99-a491-52cd-85e8-018731c3d3bb"
             },
             {
               "id": "ex-4250-2",
@@ -738,7 +777,42 @@
               "hanzi": "她以前是兼职厨师，后来做了全职。",
               "pinyin": "Tā yǐqián shì jiānzhí chúshī, hòulái zuò le quánzhí.",
               "english": "She used to be a part time chef, then she became full time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b8c7ccde-f0c8-5f07-ae3d-0b08f801d682",
+              "vocabulary_example_id": "6cace040-1628-51d0-a6f2-edc23726310b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4250"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8645598,
+                  "author": "hamsolo474",
+                  "url": "https://tatoeba.org/en/sentences/show/8645598"
+                },
+                "english": {
+                  "id": 8645599,
+                  "author": "hamsolo474",
+                  "url": "https://tatoeba.org/en/sentences/show/8645599"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "908de6c282af2e1a2b6dc3dc769a6c370e8483301c7be7ed846c62049c1a0dc1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -819,7 +893,9 @@
               "hanzi": "大家先到门口聚集吧。",
               "pinyin": "Dàjiā xiāndào ménkǒu jùjí ba.",
               "english": "Let's gather at the entrance first.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "eb841194-9449-503c-99a5-c655416f929f",
+              "vocabulary_example_id": "605e7b7a-96c1-5881-a75c-cf8d24b365af"
             },
             {
               "id": "ex-4350-2",
@@ -828,7 +904,42 @@
               "hanzi": "人群聚集在这条街上。",
               "pinyin": "Rénqún jùjí zài zhè tiáo jiēshang.",
               "english": "A crowd gathered on this street.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "eb841194-9449-503c-99a5-c655416f929f",
+              "vocabulary_example_id": "3247c0ea-2b3f-5ef4-928c-09b231f00392",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4350"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 444769,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/444769"
+                },
+                "english": {
+                  "id": 451758,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/451758"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "bc6185e321555bf75a1f650168d038637d88d55c3e07c2f43ffce893f7fd8e64",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -956,7 +1067,42 @@
               "hanzi": "我们的友谊受到了考验。",
               "pinyin": "Wǒmen de yǒuyì shòudào le kǎoyàn.",
               "english": "Our friendship was put to the test.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "93958dd0-8e25-56c0-ac9b-e3b9c5b03f70",
+              "vocabulary_example_id": "a2ac0ee6-83ee-57be-b2d6-78891bc01e80",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4378"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8558455,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8558455"
+                },
+                "english": {
+                  "id": 8557706,
+                  "author": "Rawrren",
+                  "url": "https://tatoeba.org/en/sentences/show/8557706"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b6896606634d4b1a224d26808643a8e28afa93e937d6c8df9f9df2ecbdba519b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4378-2",
@@ -965,7 +1111,9 @@
               "hanzi": "严寒考验着队员们的意志。",
               "pinyin": "Yánhán kǎoyàn zhe duìyuánmen de yìzhì.",
               "english": "The bitter cold tested the team members' resolve.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "93958dd0-8e25-56c0-ac9b-e3b9c5b03f70",
+              "vocabulary_example_id": "f945054d-d3e2-5ddf-860b-802087e64594"
             }
           ]
         },

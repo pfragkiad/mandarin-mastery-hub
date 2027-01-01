@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-physical-actions-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -820,7 +820,42 @@
               "hanzi": "为什么美国政府让人们持有枪械？",
               "pinyin": "Wèi shénme měiguó zhèngfǔ ràng rénmen chíyǒu qiāngxiè?",
               "english": "Why does the US government let people have guns?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4f9fd182-9521-5d94-b814-7587266ba6a9",
+              "vocabulary_example_id": "0925c251-2086-5b6e-90d4-0e6054021122",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3770"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335524,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335524"
+                },
+                "english": {
+                  "id": 36471,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/36471"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b59cb8c54670b01217c6a4904579d0991482ea18f3664fef0143ae00c6fe4232",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3770-2",
@@ -829,7 +864,42 @@
               "hanzi": "她持有与我不同的观点。",
               "pinyin": "Tā chíyǒu yǔ wǒ bù tóng de guāndiǎn.",
               "english": "She has a view that is different from mine.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4f9fd182-9521-5d94-b814-7587266ba6a9",
+              "vocabulary_example_id": "7a27b257-21d4-5107-89ba-ec9bf2922abc",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3770"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1735524,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1735524"
+                },
+                "english": {
+                  "id": 314109,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/314109"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ba10c242303d3d44591cc26f12087c7b9395e3a4e8ae31192877862f03ac2982",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -910,16 +980,42 @@
               "hanzi": "这会打击我们的生意。",
               "pinyin": "Zhè huì dǎjī wǒmen de shēngyi.",
               "english": "This could hurt our business.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3837-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他的去世让他的太太大受打击。",
-              "pinyin": "Tā de qùshì ràng tā de tàitai dà shòu dǎjī.",
-              "english": "His death was great shock to his wife.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c362692c-17e8-5fd9-a7ea-cf1c76813aeb",
+              "vocabulary_example_id": "601e0223-f0c3-5211-972b-b864d7e7734e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3837"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5613631,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5613631"
+                },
+                "english": {
+                  "id": 4665494,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/4665494"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "39e7a8d340d01c69e0c7bcf5e413465a9d6d961b9a62160595c27500251eca9f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -955,7 +1051,9 @@
               "hanzi": "点击这个按钮试试。",
               "pinyin": "Diǎnjī zhège àn niǔ shìshì.",
               "english": "Try clicking this button.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "129b2e9f-78b8-51b8-bdb3-0f1fa3f17dee",
+              "vocabulary_example_id": "c161c550-8344-545e-ad12-4e6869798fc6"
             },
             {
               "id": "ex-3898-2",
@@ -964,7 +1062,42 @@
               "hanzi": "开始下载时，请点击“保存”按钮。",
               "pinyin": "Kāishǐ xiàzài shí, qǐng diǎnjī “bǎocún” ànniǔ.",
               "english": "When you begin downloading, please press the \"Save\" button.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "129b2e9f-78b8-51b8-bdb3-0f1fa3f17dee",
+              "vocabulary_example_id": "6bdf1842-8947-5e80-b758-70404d0cd1b0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3898"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3805027,
+                  "author": "rickjiang",
+                  "url": "https://tatoeba.org/en/sentences/show/3805027"
+                },
+                "english": {
+                  "id": 4008790,
+                  "author": "JSakuragi",
+                  "url": "https://tatoeba.org/en/sentences/show/4008790"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "30e166d56bd26c10fe19c4d16ad8d741d06fd228cb704754192c94e62363a479",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

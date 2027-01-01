@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-dates-calendar",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -120,7 +120,18 @@
     "动": "Characters:动",
     "时": "Characters:时",
     "词": "Characters:词",
-    "间": "Characters:间"
+    "间": "Characters:间",
+    "会": "Characters:会",
+    "出": "Characters:出",
+    "售": "Characters:售",
+    "回": "Characters:回",
+    "大": "Characters:大",
+    "她": "Characters:她",
+    "澳": "Characters:澳",
+    "番": "Characters:番",
+    "翻": "Characters:翻",
+    "销": "Characters:销",
+    "门": "Characters:门"
   },
   "sections": {
     "overview": {
@@ -194,7 +205,9 @@
               "hanzi": "我今年在学汉语。",
               "pinyin": "wǒ jīnnián zài xué Hànyǔ.",
               "english": "I'm studying Chinese this year.",
-              "teaching_note": "今年 sets the time frame; 在学 marks learning in progress, rather than a finished action."
+              "teaching_note": "今年 sets the time frame; 在学 marks learning in progress, rather than a finished action.",
+              "vocabulary_entry_id": "f2850964-e337-4355-876a-f3c4f3c4aa2e",
+              "vocabulary_example_id": "e6bf7a8d-7515-5a30-9b94-822e82f8762a"
             },
             {
               "id": "ex-093-2",
@@ -203,7 +216,66 @@
               "hanzi": "今年学校有很多新学生。",
               "pinyin": "jīnnián xuéxiào yǒu hěn duō xīn xuéshēng.",
               "english": "There are many new students at the school this year.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "f2850964-e337-4355-876a-f3c4f3c4aa2e",
+              "vocabulary_example_id": "5fbcb8b9-abde-5587-ac1d-ea33e8258339"
+            },
+            {
+              "id": "ex-tatoeba-938756c2-4981-5b48-a4fc-9496ca5b1138",
+              "hanzi": "今年销售会翻番。",
+              "pinyin": "Jīnnián xiāoshòu huì fānfān.",
+              "english": "Sales should double this year.",
+              "style": "written",
+              "register": "plain_written",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f2850964-e337-4355-876a-f3c4f3c4aa2e",
+              "vocabulary_example_id": "938756c2-4981-5b48-a4fc-9496ca5b1138",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2007052"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2007052,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/2007052"
+                },
+                "english": {
+                  "id": 243116,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/243116"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Jin1nian2 xiao1shou4 hui4 fan1fan1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "804c01ca0efa7ffd5d4158a8a0eabd0b38844c96b7eb0b4c88acf87eb5d6f32a",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -237,7 +309,9 @@
               "hanzi": "今天我有汉语课。",
               "pinyin": "jīntiān wǒ yǒu Hànyǔ kè.",
               "english": "I have Chinese class today.",
-              "teaching_note": "今天 marks the current day; 汉语课 means Chinese-language class."
+              "teaching_note": "今天 marks the current day; 汉语课 means Chinese-language class.",
+              "vocabulary_entry_id": "8a5f1991-088a-41a1-a9cb-d853d5a10a2f",
+              "vocabulary_example_id": "1d1fdf9f-1566-5368-9740-27dd875da834"
             },
             {
               "id": "ex-094-2",
@@ -246,7 +320,66 @@
               "hanzi": "今天下午我们不上课。",
               "pinyin": "jīntiān xiàwǔ wǒmen bú shàngkè.",
               "english": "We don't have class this afternoon.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "8a5f1991-088a-41a1-a9cb-d853d5a10a2f",
+              "vocabulary_example_id": "8d5d726b-3ada-50ce-b533-6efd6752be61"
+            },
+            {
+              "id": "ex-tatoeba-61e635a3-b667-5708-958c-58ea861a1f53",
+              "hanzi": "今天是我的生日。",
+              "pinyin": "Jīntiān shì wǒ de shēngrì.",
+              "english": "Today is my birthday.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "8a5f1991-088a-41a1-a9cb-d853d5a10a2f",
+              "vocabulary_example_id": "61e635a3-b667-5708-958c-58ea861a1f53",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1480125"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1480125,
+                  "author": "egg0073",
+                  "url": "https://tatoeba.org/en/sentences/show/1480125"
+                },
+                "english": {
+                  "id": 985108,
+                  "author": "riccioberto",
+                  "url": "https://tatoeba.org/en/sentences/show/985108"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Jin1tian1 shi4 wo3 de5 sheng1ri4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "c63cd2fa6eaba6fd7cbb0d8d3f8af97ec15e0688e1887a50fce0b193d18ff5f0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -280,7 +413,9 @@
               "hanzi": "明年我去中国。",
               "pinyin": "míngnián wǒ qù Zhōngguó.",
               "english": "Next year I will go to China.",
-              "teaching_note": "明年 places the trip next year; Chinese verbs do not change for future tense."
+              "teaching_note": "明年 places the trip next year; Chinese verbs do not change for future tense.",
+              "vocabulary_entry_id": "f83303a5-3556-43c2-8b75-6870aaa1f31e",
+              "vocabulary_example_id": "ab004eb7-47d0-4d91-9c69-32a291e51ee2"
             },
             {
               "id": "ex-128-2",
@@ -289,7 +424,66 @@
               "hanzi": "明年学校有新的汉语课。",
               "pinyin": "míngnián xuéxiào yǒu xīn de Hànyǔ kè.",
               "english": "The school will have new Chinese-language classes next year.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "f83303a5-3556-43c2-8b75-6870aaa1f31e",
+              "vocabulary_example_id": "28f2ad66-41d2-5518-bd84-7c758541781d"
+            },
+            {
+              "id": "ex-tatoeba-8b2520dd-cc63-5344-924f-8c6bc1a5223a",
+              "hanzi": "明年我回澳门。",
+              "pinyin": "Míngnián wǒ huí Àomén.",
+              "english": "Next year I will return to Macao.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f83303a5-3556-43c2-8b75-6870aaa1f31e",
+              "vocabulary_example_id": "8b2520dd-cc63-5344-924f-8c6bc1a5223a",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "383290"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 383290,
+                  "author": "ver",
+                  "url": "https://tatoeba.org/en/sentences/show/383290"
+                },
+                "english": {
+                  "id": 7236794,
+                  "author": "remline",
+                  "url": "https://tatoeba.org/en/sentences/show/7236794"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ming2nian2 wo3 hui2 Ao4men2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "4e4b68e875c99dac03013ee73606a0d4379ff9486722b982a6f5428501f227d3",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -411,7 +605,9 @@
               "hanzi": "去年我在中国。",
               "pinyin": "qùnián wǒ zài Zhōngguó.",
               "english": "Last year I was in China.",
-              "teaching_note": "去年 is last year; the sentence reports a past location without verb inflection."
+              "teaching_note": "去年 is last year; the sentence reports a past location without verb inflection.",
+              "vocabulary_entry_id": "df4cb9f2-ff53-41a2-9b0a-8a91912010da",
+              "vocabulary_example_id": "68088947-1232-4132-9e4a-1700c81c7a5e"
             },
             {
               "id": "ex-168-2",
@@ -420,7 +616,66 @@
               "hanzi": "去年我在这个学校学习。",
               "pinyin": "qùnián wǒ zài zhège xuéxiào xuéxí.",
               "english": "I studied at this school last year.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "df4cb9f2-ff53-41a2-9b0a-8a91912010da",
+              "vocabulary_example_id": "ba8f3bc8-6071-569c-8ad1-f307f82f540d"
+            },
+            {
+              "id": "ex-tatoeba-902d1d09-befe-5b4c-bc9c-a9aeea69c351",
+              "hanzi": "她去年出生。",
+              "pinyin": "Tā qùnián chūshēng.",
+              "english": "She was born last year.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "df4cb9f2-ff53-41a2-9b0a-8a91912010da",
+              "vocabulary_example_id": "902d1d09-befe-5b4c-bc9c-a9aeea69c351",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "5907629"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5907629,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5907629"
+                },
+                "english": {
+                  "id": 313842,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/313842"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Ta1 qu4nian2 chu1sheng1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "efb387493ea5655a9705de3f31361f9028bc01682b475c3fcf1d533474a75669",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -677,7 +932,9 @@
               "hanzi": "星期天我们去超市。",
               "pinyin": "xīngqītiān wǒmen qù chāoshì.",
               "english": "We're going to the supermarket on Sunday.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "e765e374-7407-48a1-8bdd-2128f7bcc70e",
+              "vocabulary_example_id": "74df4c7c-96d3-5842-8837-44e1bdfef946"
             },
             {
               "id": "ex-245-2",
@@ -686,7 +943,66 @@
               "hanzi": "这个星期天我们去看电影。",
               "pinyin": "zhège xīngqītiān wǒmen qù kàn diànyǐng.",
               "english": "We are going to watch a movie this Sunday.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "e765e374-7407-48a1-8bdd-2128f7bcc70e",
+              "vocabulary_example_id": "19320d77-42f5-5dd1-8a26-772b7ca24fdf"
+            },
+            {
+              "id": "ex-tatoeba-8c339b1c-afa6-5fea-8ffe-dc554b4f36f7",
+              "hanzi": "星期天几号?",
+              "pinyin": "Xīngqītiān jǐ hào?",
+              "english": "What is the date on Sunday?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "e765e374-7407-48a1-8bdd-2128f7bcc70e",
+              "vocabulary_example_id": "8c339b1c-afa6-5fea-8ffe-dc554b4f36f7",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "9272998"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9272998,
+                  "author": "Cintra",
+                  "url": "https://tatoeba.org/en/sentences/show/9272998"
+                },
+                "english": {
+                  "id": 9285216,
+                  "author": "Emperor",
+                  "url": "https://tatoeba.org/en/sentences/show/9285216"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Cintra",
+                    "markedReviewed": true,
+                    "text": "Xīngqítiān jǐ hào"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "a8267b5ec8293ce6331e48ce6474db3595910c5ae953c47a5c6bfd5d4a947ea9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -763,7 +1079,9 @@
               "hanzi": "昨天下雨了。",
               "pinyin": "zuótiān xià yǔ le.",
               "english": "It rained yesterday.",
-              "teaching_note": "昨天 places a completed rain event on the previous day."
+              "teaching_note": "昨天 places a completed rain event on the previous day.",
+              "vocabulary_entry_id": "f0441047-941b-4881-8103-bc0c4597cc1d",
+              "vocabulary_example_id": "2abb561b-2e22-4a80-9b0b-b3d1cdefa542"
             },
             {
               "id": "ex-297-2",
@@ -772,7 +1090,66 @@
               "hanzi": "昨天上午我在学校上课。",
               "pinyin": "zuótiān shàngwǔ wǒ zài xuéxiào shàngkè.",
               "english": "I had class at school yesterday morning.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "f0441047-941b-4881-8103-bc0c4597cc1d",
+              "vocabulary_example_id": "49d7e4e7-d872-5f9a-bb43-cb8099492bd8"
+            },
+            {
+              "id": "ex-tatoeba-6d4ca3d5-129e-5e65-8d81-9cd72ba7e5ca",
+              "hanzi": "昨天下大雨。",
+              "pinyin": "Zuótiān xià dàyǔ.",
+              "english": "We had a heavy rain yesterday.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f0441047-941b-4881-8103-bc0c4597cc1d",
+              "vocabulary_example_id": "6d4ca3d5-129e-5e65-8d81-9cd72ba7e5ca",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "870126"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 870126,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/870126"
+                },
+                "english": {
+                  "id": 244525,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/244525"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zuo2tian1 xia4 da4yu3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "74de66f272a35ffb7ca872d929d54af8fa136e04d04b3877eae1cde9f1f8762b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

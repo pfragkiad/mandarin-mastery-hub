@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-ordering-snacks-and-drinks",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -217,7 +217,13 @@
     "馆": "Characters:馆",
     "香": "Characters:香",
     "鲜": "Characters:鲜",
-    "鸡": "Characters:鸡"
+    "鸡": "Characters:鸡",
+    "书": "Characters:书",
+    "周": "Characters:周",
+    "漫": "Characters:漫",
+    "画": "Characters:画",
+    "钱": "Characters:钱",
+    "零": "Characters:零"
   },
   "sections": {
     "overview": {
@@ -336,7 +342,9 @@
               "hanzi": "你想吃冰激凌吗？",
               "pinyin": "nǐ xiǎng chī bīngjīlíng ma?",
               "english": "Do you want ice cream?",
-              "teaching_note": "Short everyday spoken use of 冰激凌."
+              "teaching_note": "Short everyday spoken use of 冰激凌.",
+              "vocabulary_entry_id": "2fb3706c-4bd7-576c-95a6-2992305cfc5d",
+              "vocabulary_example_id": "1134613e-719c-5d85-b6f2-97fddd94ae2f"
             },
             {
               "id": "ex-0535-2",
@@ -345,7 +353,66 @@
               "hanzi": "孩子们在公园吃冰激凌。",
               "pinyin": "háizimen zài gōngyuán chī bīngjīlíng.",
               "english": "The children are eating ice cream in the park.",
-              "teaching_note": "Simple descriptive or narrative use of 冰激凌."
+              "teaching_note": "Simple descriptive or narrative use of 冰激凌.",
+              "vocabulary_entry_id": "2fb3706c-4bd7-576c-95a6-2992305cfc5d",
+              "vocabulary_example_id": "687014a4-d8f6-5757-bf58-0194529ef692"
+            },
+            {
+              "id": "ex-tatoeba-63f66792-796e-5bb4-98da-14677cbe86ae",
+              "hanzi": "我爸爸每周给我零用钱，我会用来买漫画书和冰激凌。",
+              "pinyin": "Wǒ bàba měizhōu gěi wǒ língyòngqián, wǒ huì yònglái mǎi mànhuà shū hé bīngjīlíng.",
+              "english": "My dad gives me a weekly allowance that I use to buy comics and ice cream.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "2fb3706c-4bd7-576c-95a6-2992305cfc5d",
+              "vocabulary_example_id": "63f66792-796e-5bb4-98da-14677cbe86ae",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "817253"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 817253,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/817253"
+                },
+                "english": {
+                  "id": 610682,
+                  "author": "darinmex",
+                  "url": "https://tatoeba.org/en/sentences/show/610682"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 ba4ba5 mei3zhou1 gei3 wo3 ling2yong4qian2, wo3 hui4 yong4lai2 mai3 man4hua4 shu1 he2 bing1ji1ling2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ece60a0cff0cfeb39580c40609bbe5932427158f711a1bdaa86ad95f27185d9f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -465,7 +532,9 @@
               "hanzi": "蛋糕好吃吗？",
               "pinyin": "dàngāo hǎochī ma?",
               "english": "Is the cake tasty?",
-              "teaching_note": "Short everyday spoken use of 蛋糕."
+              "teaching_note": "Short everyday spoken use of 蛋糕.",
+              "vocabulary_entry_id": "f8df94d7-4a67-5f1a-a4c7-fc3eda7aa273",
+              "vocabulary_example_id": "c6c18a69-a07a-5d41-94bb-257877fa09c9"
             },
             {
               "id": "ex-0580-2",
@@ -474,7 +543,66 @@
               "hanzi": "我们买了一个生日蛋糕。",
               "pinyin": "wǒmen mǎi le yí ge shēngrì dàngāo.",
               "english": "We bought a birthday cake.",
-              "teaching_note": "Simple descriptive or narrative use of 蛋糕."
+              "teaching_note": "Simple descriptive or narrative use of 蛋糕.",
+              "vocabulary_entry_id": "f8df94d7-4a67-5f1a-a4c7-fc3eda7aa273",
+              "vocabulary_example_id": "79f7b40e-3388-5123-babd-40088d6f1787"
+            },
+            {
+              "id": "ex-tatoeba-69d76e1a-2ffa-50dd-ad5d-e00677266753",
+              "hanzi": "这块蛋糕很甜。",
+              "pinyin": "Zhè kuài dàngāo hěn tián.",
+              "english": "This cake is very sweet.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f8df94d7-4a67-5f1a-a4c7-fc3eda7aa273",
+              "vocabulary_example_id": "69d76e1a-2ffa-50dd-ad5d-e00677266753",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "378874"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 378874,
+                  "author": "dreiundzwanzig",
+                  "url": "https://tatoeba.org/en/sentences/show/378874"
+                },
+                "english": {
+                  "id": 61169,
+                  "author": "jakov",
+                  "url": "https://tatoeba.org/en/sentences/show/61169"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4 kuai4 dan4gao1 hen3 tian2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "a723662700b4653dcb03f7816042b8e742c8fc041c3856d2cbcc7f528a09a9f8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -1283,7 +1411,9 @@
               "hanzi": "这个苹果很好吃。",
               "pinyin": "zhège píngguǒ hěn hǎochī.",
               "english": "This apple tastes good.",
-              "teaching_note": "好吃 evaluates the taste of food, not its appearance."
+              "teaching_note": "好吃 evaluates the taste of food, not its appearance.",
+              "vocabulary_entry_id": "ab8eae33-90dc-4b9c-90d9-fcda766994ad",
+              "vocabulary_example_id": "f01a382d-9033-429c-b7ef-0a5e9fcf5267"
             },
             {
               "id": "ex-0072-2",
@@ -1292,7 +1422,66 @@
               "hanzi": "这家饭店的面条很好吃。",
               "pinyin": "zhè jiā fàndiàn de miàntiáo hěn hǎochī.",
               "english": "The noodles at this restaurant are delicious.",
-              "teaching_note": "The adjective describes how the noodles taste."
+              "teaching_note": "The adjective describes how the noodles taste.",
+              "vocabulary_entry_id": "ab8eae33-90dc-4b9c-90d9-fcda766994ad",
+              "vocabulary_example_id": "a638c67d-3ef1-5394-a239-bd636d0c3e50"
+            },
+            {
+              "id": "ex-tatoeba-5ccdd14e-ef38-57fe-8549-983269a54b26",
+              "hanzi": "香蕉很好吃。",
+              "pinyin": "Xiāngjiāo hěn hǎochī.",
+              "english": "Bananas are delicious.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ab8eae33-90dc-4b9c-90d9-fcda766994ad",
+              "vocabulary_example_id": "5ccdd14e-ef38-57fe-8549-983269a54b26",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2062924"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2062924,
+                  "author": "mrtaistoi",
+                  "url": "https://tatoeba.org/en/sentences/show/2062924"
+                },
+                "english": {
+                  "id": 1098563,
+                  "author": "cntrational",
+                  "url": "https://tatoeba.org/en/sentences/show/1098563"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Xiang1jiao1 hen3 hao3chi1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "e5ec8374b109fabdf5fac9949237d8f0baeecc3611f80b8f360295840893ce0c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

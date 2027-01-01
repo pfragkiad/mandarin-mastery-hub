@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-animals-weather-nature-ecology-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -883,7 +883,42 @@
               "hanzi": "他的村屋在海岸上。",
               "pinyin": "Tā de cūn wū zài hǎi’àn shàng.",
               "english": "His cottage is on the coast.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a81b3899-b928-539e-baf1-c6e02e215830",
+              "vocabulary_example_id": "cd9c0188-93db-5d82-9bb9-0766ad25ebee",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4116"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 847772,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/847772"
+                },
+                "english": {
+                  "id": 320320,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/320320"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9ff59c1d4f852b95d4c74558c399aa2fa14985baf6384c04f9129268baae7439",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4116-2",
@@ -892,7 +927,9 @@
               "hanzi": "小船沿着海岸缓缓向南行驶。",
               "pinyin": "Xiǎochuán yán zhe hǎi'àn huǎnhuǎn xiàng nán xíngshǐ.",
               "english": "The boat traveled slowly south along the coast.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a81b3899-b928-539e-baf1-c6e02e215830",
+              "vocabulary_example_id": "98ebc771-5003-5c0a-8b42-6d2b7db24595"
             }
           ]
         },
@@ -928,7 +965,42 @@
               "hanzi": "珠穆朗玛峰的海拔有多高？",
               "pinyin": "Zhūmùlǎngmǎfēng de hǎibá yǒu duō gāo?",
               "english": "What is the height of Mt. Everest?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1ab3f7e4-0ee8-52e4-a175-3d695bd8e73f",
+              "vocabulary_example_id": "383ab5f3-66a2-54b4-8f24-eaf643187da9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4117"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8593085,
+                  "author": "easononizuka",
+                  "url": "https://tatoeba.org/en/sentences/show/8593085"
+                },
+                "english": {
+                  "id": 65303,
+                  "author": "Lumi",
+                  "url": "https://tatoeba.org/en/sentences/show/65303"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5a4c2c13e982117d446f982be9d9befa66cb6df7dd0f45161ef71dd596040e16",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4117-2",
@@ -937,7 +1009,9 @@
               "hanzi": "该观测站位于海拔三千米处。",
               "pinyin": "Gāi guāncè zhàn wèiyú hǎibá sān qiānmǐ chù.",
               "english": "The observation station is situated at an altitude of three thousand meters.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1ab3f7e4-0ee8-52e4-a175-3d695bd8e73f",
+              "vocabulary_example_id": "d730233b-00b9-53a9-abdc-c70784311c26"
             }
           ]
         },
@@ -1063,7 +1137,42 @@
               "hanzi": "小镇被暴风雨后的洪水摧毁了。",
               "pinyin": "Xiǎozhèn bèi bàofēngyǔ hòu de hóngshuǐ cuīhuǐ le.",
               "english": "The town was destroyed by the flood after the storm.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6db3d805-a357-5e65-aa32-6794ef3b210c",
+              "vocabulary_example_id": "c4d1e1b9-e791-56f2-ac25-8d51c5c901b6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4150"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 336645,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/336645"
+                },
+                "english": {
+                  "id": 277888,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/277888"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "85d442fabf1b0b17c1cfbec7532c4795bea93596a61739d2329199aa629f208a",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4150-2",
@@ -1072,7 +1181,9 @@
               "hanzi": "连日暴雨引发了严重的洪水。",
               "pinyin": "Liánrì bàoyǔ yǐnfā le yánzhòng de hóngshuǐ.",
               "english": "Days of torrential rain caused severe flooding.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6db3d805-a357-5e65-aa32-6794ef3b210c",
+              "vocabulary_example_id": "663aeedb-4a40-51ba-b02e-5224d55e0f71"
             }
           ]
         },
@@ -1108,7 +1219,42 @@
               "hanzi": "你是我生命中最美丽的花朵。",
               "pinyin": "Nǐ shì wǒ shēngmìng zhōng zuì měilì de huāduǒ.",
               "english": "You are the prettiest flower in my life.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4c6ad60e-0be9-5835-b771-47f3facd441d",
+              "vocabulary_example_id": "468cbe4c-f1f7-5441-8e81-12a0b8c3ba1b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4161"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1316989,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1316989"
+                },
+                "english": {
+                  "id": 8983570,
+                  "author": "mccarras",
+                  "url": "https://tatoeba.org/en/sentences/show/8983570"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6f7e21763a72a5446e97732cd1d44fe2aae8cff33bb77e8e06d7de3d0d134877",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4161-2",
@@ -1117,7 +1263,9 @@
               "hanzi": "晨光照亮了枝头的花朵。",
               "pinyin": "Chénguāng zhàoliàng le zhī tóu de huāduǒ.",
               "english": "The morning light illuminated the flowers on the branches.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4c6ad60e-0be9-5835-b771-47f3facd441d",
+              "vocabulary_example_id": "44ca9dcb-16bb-595a-877d-168424a5d5bf"
             }
           ]
         },
@@ -1153,7 +1301,42 @@
               "hanzi": "你可能对花粉或灰尘过敏。",
               "pinyin": "Nǐ kěnéng duì huāfěn huò huīchén guòmǐn.",
               "english": "Probably you are allergic to pollen or dust.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "96cceec9-6e40-5293-a104-03ec04ae8fa6",
+              "vocabulary_example_id": "92fa0b58-b6b8-560e-be1b-72ba02f0b382",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4182"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5967315,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5967315"
+                },
+                "english": {
+                  "id": 456645,
+                  "author": "lukaszpp",
+                  "url": "https://tatoeba.org/en/sentences/show/456645"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "823ce4967a2aa2fbfa6d391b4b9203d923cfe1d24efb04659e9bc1362d422293",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4182-2",
@@ -1162,7 +1345,42 @@
               "hanzi": "把架子上的灰尘擦一下。",
               "pinyin": "Bǎ jiàzi shàng de huīchén cā yíxià.",
               "english": "Clean the dust off the shelf.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "96cceec9-6e40-5293-a104-03ec04ae8fa6",
+              "vocabulary_example_id": "f7dbaa93-ed70-5e70-9c74-bd5747e0bfb9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4182"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 400338,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/400338"
+                },
+                "english": {
+                  "id": 540284,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/540284"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "de345d141a5985577db949d42eda2c31179e8b76ebff6fecf8b562d6d9d41c05",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1198,7 +1416,42 @@
               "hanzi": "这场火灾的起因是一个微波炉。",
               "pinyin": "Zhè chǎng huǒzāi de qǐyīn shì yīge wēibōlú.",
               "english": "The cause of this fire was a microwave oven.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f9f320a3-28fb-5aba-99c5-03cb6ba4a970",
+              "vocabulary_example_id": "d591f4be-2380-5dfc-bed8-95d02a4df6dc",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4199"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 13906391,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/13906391"
+                },
+                "english": {
+                  "id": 13906394,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/13906394"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "47224f250b67e616471207e3d3c415c328e3d24d757d52a8063bbecd81c10e4b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4199-2",
@@ -1207,7 +1460,42 @@
               "hanzi": "万一发生火灾，打碎玻璃并按下红色按钮。",
               "pinyin": "Wànyī fāshēng huǒzāi, dǎsuì bōli bìng ànxià hóngsè ànniǔ.",
               "english": "In case of fire, break the glass and push the red button.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f9f320a3-28fb-5aba-99c5-03cb6ba4a970",
+              "vocabulary_example_id": "f7f33371-c727-57f0-95b2-06964c9a6bc7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4199"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335525,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335525"
+                },
+                "english": {
+                  "id": 23822,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/23822"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a7b83df5296f14b5000d41fe8fbcd0d92b9a2b91eadd66446a58c839518331b9",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

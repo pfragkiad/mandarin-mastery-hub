@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-home-objects-everyday-objects-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -596,7 +596,42 @@
               "hanzi": "睡眠时间的长短可因人而异。",
               "pinyin": "Shuìmián shíjiān de chángduǎn kě yīnrén'éryì.",
               "english": "The amount of time spent asleep can vary from person to person.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "10b668bb-ae50-51ef-959b-37ad35eff5ac",
+              "vocabulary_example_id": "a5e14b2a-a66c-58ac-a975-e8c1909faf2a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3724"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1164921,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/1164921"
+                },
+                "english": {
+                  "id": 1539931,
+                  "author": "SHamp",
+                  "url": "https://tatoeba.org/en/sentences/show/1539931"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c496133b73011d4d9f212559e01258b12fc7b3a0a8f89efcf50a2f54c2dca5ea",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3724-2",
@@ -605,7 +640,9 @@
               "hanzi": "裁缝仔细比较了两条袖子的长短。",
               "pinyin": "Cáifeng zǐxì bǐjiào le liǎng tiáo xiùzi de chángduǎn.",
               "english": "The tailor carefully compared the lengths of the two sleeves.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "10b668bb-ae50-51ef-959b-37ad35eff5ac",
+              "vocabulary_example_id": "fa1d2e86-6aa9-5228-beca-c4e6c11005dc"
             }
           ]
         },
@@ -686,7 +723,42 @@
               "hanzi": "我从窗口爬进来的。",
               "pinyin": "Wǒ cóng chuāngkǒu pá jìnlái de.",
               "english": "I climbed in through the window.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f77109a-6a05-5171-9905-cc1fb138e7d9",
+              "vocabulary_example_id": "42fc9b0b-883d-5a2a-ae27-11dfe01e5cfa",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3810"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8511433,
+                  "author": "gumblex",
+                  "url": "https://tatoeba.org/en/sentences/show/8511433"
+                },
+                "english": {
+                  "id": 2923169,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/2923169"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1dff2b3856d9324627a139e90e85e72cecee38bdfd46def7ab31e687399ae0f8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3810-2",
@@ -695,7 +767,9 @@
               "hanzi": "她站在窗口，望着楼下的花园。",
               "pinyin": "Tā zhàn zài chuāngkǒu, wàng zhe lóuxià de huāyuán.",
               "english": "She stood at the window, looking at the garden below.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f77109a-6a05-5171-9905-cc1fb138e7d9",
+              "vocabulary_example_id": "59f4db26-c823-5d44-93bd-839c6ac88df1"
             }
           ]
         },
@@ -770,22 +844,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3885-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "灯笼在树枝上吊着。",
-              "pinyin": "Dēnglong zài shùzhī shàngdiào zhe.",
-              "english": "The lamp was suspended from the branch of a tree.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3885-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "街道两旁挂满了红灯笼。",
               "pinyin": "Jiēdào liǎngpáng guà mǎn le hóng dēnglong.",
               "english": "Red lanterns lined both sides of the street.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "47421fc4-bcd4-5482-8755-494f90306d61",
+              "vocabulary_example_id": "25c36c0a-a01a-5957-b446-96d1463b2b28"
             }
           ]
         },
@@ -904,26 +971,7 @@
               "entry_id": 4027
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4027-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我的钢笔不像你那支那么好。",
-              "pinyin": "Wǒ de gāngbǐ bù xiàng nǐ nà zhīnà me hǎo.",
-              "english": "My pen isn't as good as yours.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4027-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "我买了一支钢笔，但我把它丢了。",
-              "pinyin": "Wǒ mǎi le yī zhī gāngbǐ, dàn wǒ bǎ tā diū le.",
-              "english": "I bought a pen, but I lost it.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4096",

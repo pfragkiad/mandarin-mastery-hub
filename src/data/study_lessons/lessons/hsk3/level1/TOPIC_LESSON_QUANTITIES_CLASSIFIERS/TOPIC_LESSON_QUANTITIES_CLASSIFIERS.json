@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-quantities-classifiers",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -149,7 +149,16 @@
     "名": "Characters:名",
     "数": "Characters:数",
     "词": "Characters:词",
-    "量": "Characters:量"
+    "量": "Characters:量",
+    "安": "Characters:安",
+    "慢": "Characters:慢",
+    "排": "Characters:排",
+    "日": "Characters:日",
+    "晚": "Characters:晚",
+    "程": "Characters:程",
+    "让": "Characters:让",
+    "该": "Characters:该",
+    "走": "Characters:走"
   },
   "sections": {
     "overview": {
@@ -577,7 +586,9 @@
               "hanzi": "请等一下。",
               "pinyin": "qǐng děng yíxià.",
               "english": "Please wait a moment.",
-              "teaching_note": "等一下 is a polite request to wait a moment; 一下 softens the command."
+              "teaching_note": "等一下 is a polite request to wait a moment; 一下 softens the command.",
+              "vocabulary_entry_id": "8c34175c-de86-452f-86cb-f4b40670f013",
+              "vocabulary_example_id": "69d92dad-bc5b-401c-a55b-813323942525"
             },
             {
               "id": "ex-259-2",
@@ -586,7 +597,66 @@
               "hanzi": "“请看一下这个字。”老师说。",
               "pinyin": "“qǐng kàn yíxià zhège zì.” lǎoshī shuō.",
               "english": "\"Please take a look at this character,\" the teacher said.",
-              "teaching_note": "Written dialogue: 一下 is used naturally in a spoken exchange, rather than forced into formal prose."
+              "teaching_note": "Written dialogue: 一下 is used naturally in a spoken exchange, rather than forced into formal prose.",
+              "vocabulary_entry_id": "8c34175c-de86-452f-86cb-f4b40670f013",
+              "vocabulary_example_id": "51d74204-6667-51e7-8307-edfd750d953a"
+            },
+            {
+              "id": "ex-tatoeba-599bd8c3-c81a-5f68-8b28-eb552e5e5420",
+              "hanzi": "请让我看一下日程安排！",
+              "pinyin": "Qǐng ràng wǒ kàn yīxià rìchéng ānpái!",
+              "english": "Please show me the schedule.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "8c34175c-de86-452f-86cb-f4b40670f013",
+              "vocabulary_example_id": "599bd8c3-c81a-5f68-8b28-eb552e5e5420",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2145223"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2145223,
+                  "author": "toughbird",
+                  "url": "https://tatoeba.org/en/sentences/show/2145223"
+                },
+                "english": {
+                  "id": 669956,
+                  "author": "Zifre",
+                  "url": "https://tatoeba.org/en/sentences/show/669956"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Qing3 rang4 wo3 kan4 yi1xia4 ri4cheng2 an1pai2!"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "2702ac7c963802d0ab219844fb4150a3d54bca8823acbb5882236284dcc7544f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -665,7 +735,9 @@
               "hanzi": "我买了一些苹果。",
               "pinyin": "wǒ mǎi le yìxiē píngguǒ.",
               "english": "I bought some apples.",
-              "teaching_note": "一些 means some or several; it precedes the noun 苹果."
+              "teaching_note": "一些 means some or several; it precedes the noun 苹果.",
+              "vocabulary_entry_id": "8a844a8d-8dc6-4e05-bda6-e82f4aa219ac",
+              "vocabulary_example_id": "993a1d58-422b-4976-a26c-6156725c2177"
             },
             {
               "id": "ex-262-2",
@@ -674,7 +746,66 @@
               "hanzi": "这里有一些中文书。",
               "pinyin": "zhèlǐ yǒu yìxiē Zhōngwén shū.",
               "english": "There are some books in Chinese here.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "8a844a8d-8dc6-4e05-bda6-e82f4aa219ac",
+              "vocabulary_example_id": "cb4139c1-14f7-5673-addd-439bb7130701"
+            },
+            {
+              "id": "ex-tatoeba-5738c9ba-0355-5b0c-b3cb-4db52b691cd6",
+              "hanzi": "请说慢一些。",
+              "pinyin": "Qǐng shuō màn yīxiē.",
+              "english": "Please speak slowly.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "8a844a8d-8dc6-4e05-bda6-e82f4aa219ac",
+              "vocabulary_example_id": "5738c9ba-0355-5b0c-b3cb-4db52b691cd6",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2076255"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2076255,
+                  "author": "User5120",
+                  "url": "https://tatoeba.org/en/sentences/show/2076255"
+                },
+                "english": {
+                  "id": 403059,
+                  "author": "Ramses",
+                  "url": "https://tatoeba.org/en/sentences/show/403059"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Qing3 shuo1 man4 yi1xie1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "0ec48e585fe07d37c2e597a9ddf04ff85d7826053c36430b50e47020330cec41",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -755,7 +886,9 @@
               "hanzi": "今天有点儿冷。",
               "pinyin": "jīntiān yǒudiǎnr lěng.",
               "english": "It is a little cold today.",
-              "teaching_note": "有点儿 often introduces a slight, sometimes undesirable, condition such as cold."
+              "teaching_note": "有点儿 often introduces a slight, sometimes undesirable, condition such as cold.",
+              "vocabulary_entry_id": "6dfb0355-8be0-467e-bc15-6b5c801ccd44",
+              "vocabulary_example_id": "3086f024-7e11-4b67-b5cc-7543b37387b6"
             },
             {
               "id": "ex-265-2",
@@ -764,7 +897,66 @@
               "hanzi": "“这家饭店的菜有点儿贵。”她说。",
               "pinyin": "“zhè jiā fàndiàn de cài yǒudiǎnr guì.” tā shuō.",
               "english": "“The food at this restaurant is a little expensive,” she said.",
-              "teaching_note": "The degree adverb softens a mildly negative evaluation."
+              "teaching_note": "The degree adverb softens a mildly negative evaluation.",
+              "vocabulary_entry_id": "6dfb0355-8be0-467e-bc15-6b5c801ccd44",
+              "vocabulary_example_id": "7e9e0427-05de-53a6-9523-d6a3b532fced"
+            },
+            {
+              "id": "ex-tatoeba-6cce038f-a8a8-538f-a985-fc05e8c6e451",
+              "hanzi": "有点儿晚了，我们该走了。",
+              "pinyin": "Yǒudiǎnr wǎn le, wǒmen gāi zǒu le.",
+              "english": "It's getting late, so we'd better get going.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "6dfb0355-8be0-467e-bc15-6b5c801ccd44",
+              "vocabulary_example_id": "6cce038f-a8a8-538f-a985-fc05e8c6e451",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "778877"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 778877,
+                  "author": "wfyanmnm",
+                  "url": "https://tatoeba.org/en/sentences/show/778877"
+                },
+                "english": {
+                  "id": 31196,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/31196"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "You3dian3r5 wan3 le5, wo3men5 gai1 zou3 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ba249353926c0bd20e725c398f323a7d31a16d82a94b0f8baf2a9cc1be7b4a0a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

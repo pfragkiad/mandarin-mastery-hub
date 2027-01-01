@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-travel-transport-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -368,7 +368,12 @@
     "飞": "Characters:飞",
     "驶": "Characters:驶",
     "骑": "Characters:骑",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "利": "Characters:利",
+    "普": "Characters:普",
+    "汽": "Characters:汽",
+    "菲": "Characters:菲",
+    "辆": "Characters:辆"
   },
   "sections": {
     "overview": {
@@ -407,16 +412,42 @@
               "hanzi": "祝你旅途愉快。",
               "pinyin": "Zhù nǐ lǚtú yúkuài.",
               "english": "I wish you a good trip.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4471-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "这次旅途下了三场雨。",
-              "pinyin": "Zhè cì lǚtú xià le sān chǎng yǔ.",
-              "english": "It rained three times during the trip.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "32ec0fde-e5f6-5b2c-acdc-69e05dac6430",
+              "vocabulary_example_id": "6f6c1433-b3c3-59d8-a38c-1bd74c115819",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4471"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332911,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332911"
+                },
+                "english": {
+                  "id": 4461737,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/4461737"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8717b98e582bc1226b93c0ee41b6b43aa7bf242df268d67fe542086c40409c18",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -487,22 +518,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4479-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "坏的轮子会嘎嘎响很久。",
-              "pinyin": "Huài de lúnzi huì gāgā xiǎng hěn jiǔ.",
-              "english": "Bad wheels will squeal a lot.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4479-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "自行车的轮子在泥地上留下了痕迹。",
               "pinyin": "Zìxíngchē de lúnzi zài ní dìshang liúxia le hénjì.",
               "english": "The bicycle's wheels left marks in the mud.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2103ede5-8d0d-5937-bf61-7f522b145aa2",
+              "vocabulary_example_id": "6ddf70fa-ccfe-5246-beb8-56da0254465d"
             }
           ]
         },
@@ -616,22 +640,58 @@
           ],
           "examples": [
             {
-              "id": "ex-4535-1",
+              "id": "ex-tatoeba-dc776220-dce0-58aa-91d6-6e3ba55dd554",
+              "hanzi": "菲利普有两辆汽车和一台摩托车。",
+              "pinyin": "Fēilìpǔ yǒu liǎng liàng qìchē hé yì tái mótuōchē.",
+              "english": "Felipe has two cars and one motorcycle.",
               "style": "conversational",
               "register": "neutral_spoken",
-              "hanzi": "他可以借我的摩托车几天。",
-              "pinyin": "Tā kěyǐ jiè wǒ de mótuōchē jǐtiān.",
-              "english": "He can borrow my moped for a few days.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4535-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "你可以骑上我的摩托车去遛一圈。",
-              "pinyin": "Nǐ kěyǐ qí shàng wǒ de mótuōchē qù liú yī quān.",
-              "english": "You can have a ride on my motorcycle.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ad92c1c2-1c62-5159-9b4c-c510016b62de",
+              "vocabulary_example_id": "dc776220-dce0-58aa-91d6-6e3ba55dd554",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1924804"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1924804,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1924804"
+                },
+                "english": {
+                  "id": 1305696,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/1305696"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Fei1 li4 pu3 you3 liang3 liang4 qi4che1 he2 yi1 tai2 mo2tuo1che1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "4427c9ebd023c38933fe9015c224977ee5d1c1b9a36f4297d5e14081ce38c761",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -795,7 +855,9 @@
               "hanzi": "出发前检查一下刹车。",
               "pinyin": "Chūfā qián jiǎnchá yíxià shāchē.",
               "english": "Check the brakes before setting off.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8c3043e3-361f-58ab-be4a-e50020cd874f",
+              "vocabulary_example_id": "f9a99836-83a0-5c0e-9edb-9bd9875b9424"
             },
             {
               "id": "ex-4734-2",
@@ -804,7 +866,42 @@
               "hanzi": "他撞车是因为有人在刹车上做了手脚。",
               "pinyin": "Tā zhuàngchē shì yīnwèi yǒurén zài shāchē shàng zuò le shǒujiǎo.",
               "english": "He crashed his car because someone tampered with the brakes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8c3043e3-361f-58ab-be4a-e50020cd874f",
+              "vocabulary_example_id": "6c8140e3-856a-54e5-a5be-c682967c5af1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4734"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 812258,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/812258"
+                },
+                "english": {
+                  "id": 640831,
+                  "author": "darinmex",
+                  "url": "https://tatoeba.org/en/sentences/show/640831"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9b7738ae4f1a1520628e0dafb5b6b9a97f307e13a0353a9541303bf8aa91883f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1053,7 +1150,42 @@
               "hanzi": "如今很多的货物都由飞机运送。",
               "pinyin": "Rújīn hěn duō de huòwù dōu yóu fēijī yùnsòng.",
               "english": "Many goods are now transported by air.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a65ea7bd-d7a6-59e5-8a13-057771b82830",
+              "vocabulary_example_id": "d54f0101-c5b8-55a9-84c8-9ae85cacbda2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5234"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 408272,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/408272"
+                },
+                "english": {
+                  "id": 241691,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/241691"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "782b7e36f89b2291384d61254e592bc9f956b6d7a8a88b42e60aeef203614f0f",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5234-2",
@@ -1062,7 +1194,9 @@
               "hanzi": "卡车将救援物资运送到山村。",
               "pinyin": "Kǎchē jiāng jiùyuán wùzī yùnsòng dào shāncūn.",
               "english": "Trucks transported relief supplies to the mountain village.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a65ea7bd-d7a6-59e5-8a13-057771b82830",
+              "vocabulary_example_id": "d9eb1355-777a-535b-a958-d4a266a10db2"
             }
           ]
         },
@@ -1096,7 +1230,42 @@
               "hanzi": "你的新电脑运行得好吗？",
               "pinyin": "Nǐ de xīn diànnǎo yùnxíng de hǎo ma?",
               "english": "Does your new computer run well?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d97d5761-d915-5c12-9d94-6bc91ddce34e",
+              "vocabulary_example_id": "162bf376-3571-5749-bd6b-d9119cb3f0bc",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5235"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334304,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/334304"
+                },
+                "english": {
+                  "id": 395069,
+                  "author": "Mouseneb",
+                  "url": "https://tatoeba.org/en/sentences/show/395069"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a7f1a6d0bc0f57b5aff38eaa606507a74a33fb450da186775f2021c9becbe3a4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5235-2",
@@ -1105,7 +1274,9 @@
               "hanzi": "设备运行状态可以通过屏幕查看。",
               "pinyin": "Shèbèi yùnxíng zhuàngtài kěyǐ tōngguò píngmù chákàn.",
               "english": "The device's operating status can be viewed on screen.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d97d5761-d915-5c12-9d94-6bc91ddce34e",
+              "vocabulary_example_id": "12e39677-40f7-59f1-94fc-10d2d43cb112"
             }
           ]
         }
@@ -1128,8 +1299,7 @@
     ],
     "featured_example_ids": [
       "ex-4471-1",
-      "ex-4476-1",
-      "ex-4479-1"
+      "ex-4476-1"
     ],
     "practice": {
       "enabled": true,

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-work-jobs-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -472,7 +472,42 @@
               "hanzi": "勤劳的人将在生活中获得成功。",
               "pinyin": "Qínláo de rén jiāng zài shēnghuó zhōng huòdé chénggōng.",
               "english": "An industrious person will succeed in life.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "57184841-b5c0-5393-863a-66682e66a666",
+              "vocabulary_example_id": "dd6f7a0d-95bd-5b69-932f-94d7205cc792",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4651"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1738276,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1738276"
+                },
+                "english": {
+                  "id": 3686642,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/3686642"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7ba8ba53276e25958e0173cf24dc411324f35dcb5fb58d11d545506e3610f1d9",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4651-2",
@@ -481,7 +516,42 @@
               "hanzi": "他既诚实又勤劳，而他的弟弟正好相反。",
               "pinyin": "Tā jì chéngshí yòu qínláo, ér tā de dìdi zhènghǎo xiāngfǎn.",
               "english": "He is honest and hard-working, but his brother is the exact opposite.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "57184841-b5c0-5393-863a-66682e66a666",
+              "vocabulary_example_id": "01086d82-4032-5486-ad26-c9656e9f6727",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4651"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 464917,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/464917"
+                },
+                "english": {
+                  "id": 300402,
+                  "author": "Tom9358",
+                  "url": "https://tatoeba.org/en/sentences/show/300402"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6b8037a302a553ee7ebbe83f57af710d1bc7fa1b319830bcb883dbc41e459a5f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -601,7 +671,42 @@
               "hanzi": "被告会向上级法院上诉。",
               "pinyin": "Bèigào huì xiàng shàngjí fǎyuàn shàngsù.",
               "english": "The defendant will appeal to a higher court.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4f012cd1-79e7-5962-a137-d2d192a9ca60",
+              "vocabulary_example_id": "7f179fe8-035e-562b-846b-4ecfefa7e3a2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4748"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2029437,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2029437"
+                },
+                "english": {
+                  "id": 317889,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/317889"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "87c76dbb74a4f75ca8b24dfb9916069ef8c34fcb945c6d244d5191cc280c2690",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4748-2",
@@ -610,7 +715,9 @@
               "hanzi": "他及时向上级报告了情况。",
               "pinyin": "Tā jíshí xiàng shàngjí bàogào le qíngkuàng.",
               "english": "He promptly reported the situation to his superiors.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4f012cd1-79e7-5962-a137-d2d192a9ca60",
+              "vocabulary_example_id": "9af4e21b-3351-51d2-b0c4-7b9a467677a0"
             }
           ]
         },
@@ -859,7 +966,42 @@
               "hanzi": "你认为他适合这个职位吗？",
               "pinyin": "Nǐ rènwéi tā shìhé zhège zhíwèi ma?",
               "english": "Do you think he is good for the position?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e7067d12-8a3f-509c-97f0-cf65d13ff25a",
+              "vocabulary_example_id": "dcb0e330-c83f-5b12-8832-ae7a4b81abd7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5302"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334067,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334067"
+                },
+                "english": {
+                  "id": 291159,
+                  "author": "Zifre",
+                  "url": "https://tatoeba.org/en/sentences/show/291159"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "44ed687317f00375375f977b6cf06437f8fbdada52a5aac024b78d16093da454",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5302-2",
@@ -868,7 +1010,9 @@
               "hanzi": "他申请了一个技术管理职位。",
               "pinyin": "Tā shēnqǐng le yī ge jìshù guǎnlǐ zhíwèi.",
               "english": "He applied for a technical-management position.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e7067d12-8a3f-509c-97f0-cf65d13ff25a",
+              "vocabulary_example_id": "9749e5d1-3288-5f70-8a45-5ab43526f3b1"
             }
           ]
         },
@@ -945,7 +1089,42 @@
               "hanzi": "我是个职员。",
               "pinyin": "Wǒ shì gè zhíyuán.",
               "english": "I'm an office worker.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ff1f2c7d-6286-5c6b-bd9a-1ec68fd64bed",
+              "vocabulary_example_id": "99a473c0-c3bc-57ae-90f5-b4be08087e78",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5304"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2827155,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/2827155"
+                },
+                "english": {
+                  "id": 6873236,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/6873236"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a700cbacc70b1d4b8101d5a99217255d6b2bbb6b8d07a68a65e6a60c00951477",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5304-2",
@@ -954,7 +1133,9 @@
               "hanzi": "新职员参加了上岗前的培训。",
               "pinyin": "Xīn zhíyuán cānjiā le shàng gǎng qián de péixùn.",
               "english": "The new employee attended training before starting work.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ff1f2c7d-6286-5c6b-bd9a-1ec68fd64bed",
+              "vocabulary_example_id": "e83bb2c9-fe7f-5885-ae64-96e6baabfd69"
             }
           ]
         },

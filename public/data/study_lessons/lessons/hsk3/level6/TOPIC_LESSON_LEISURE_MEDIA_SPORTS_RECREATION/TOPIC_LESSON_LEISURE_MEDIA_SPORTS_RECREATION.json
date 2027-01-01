@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-leisure-media-sports-recreation",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -662,7 +662,42 @@
               "hanzi": "我得了金牌。",
               "pinyin": "Wǒ déle jīnpái.",
               "english": "I won the gold medal.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "816f0b3b-f810-5cbe-9610-695ee329772d",
+              "vocabulary_example_id": "2c952f08-5377-5804-adde-f1829f5e99d7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4301"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1516453,
+                  "author": "gonnastop",
+                  "url": "https://tatoeba.org/en/sentences/show/1516453"
+                },
+                "english": {
+                  "id": 1182398,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1182398"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "87f41a433df7169d5c95ab33ae6534cbc7e6a339d597ac0971ea773338e288b6",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4301-2",
@@ -671,7 +706,9 @@
               "hanzi": "运动员将金牌献给了恩师。",
               "pinyin": "Yùndòngyuán jiāng jīnpái xiàngěi le ēnshī.",
               "english": "The athlete dedicated the gold medal to the teacher who had guided her.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "816f0b3b-f810-5cbe-9610-695ee329772d",
+              "vocabulary_example_id": "186950e1-673d-5612-b094-412652ca27bb"
             }
           ]
         },
@@ -791,22 +828,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4858-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "地球比台球更光滑。",
-              "pinyin": "Dìqiú bǐ táiqiú gèng guānghuá.",
-              "english": "The Earth is smoother than a billiard ball.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4858-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "两名选手正在进行台球比赛。",
               "pinyin": "Liǎng míng xuǎnshǒu zhèngzài jìnxíng táiqiú bǐsài.",
               "english": "Two players are competing in a billiards match.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3e22983c-9a9c-5936-afac-ccd2f04eb763",
+              "vocabulary_example_id": "5c31c66c-1a1a-5b32-bb3c-0eca0fef73fb"
             }
           ]
         },
@@ -842,7 +872,42 @@
               "hanzi": "该做体操了！",
               "pinyin": "Gāi zuò tǐcāo le!",
               "english": "We're supposed to do gymnastics now!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1ffec2fc-7a40-5ff5-99c1-abeff58a7a00",
+              "vocabulary_example_id": "a4d78a5b-5a3a-577c-be90-4e8161f68a98",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4884"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8737047,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8737047"
+                },
+                "english": {
+                  "id": 13246891,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/13246891"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "efd0e906b00b8962425af850bb0be5b45dcde2568aeb28f55d148231a6723b42",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4884-2",
@@ -851,7 +916,9 @@
               "hanzi": "她每天练习体操的基本动作。",
               "pinyin": "Tā měitiān liànxí tǐcāo de jīběn dòngzuò.",
               "english": "She practices basic gymnastics movements every day.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1ffec2fc-7a40-5ff5-99c1-abeff58a7a00",
+              "vocabulary_example_id": "5f1f2dd3-5f01-5373-85c1-88baaafc1bd1"
             }
           ]
         },
@@ -932,7 +999,42 @@
               "hanzi": "我想学围棋。",
               "pinyin": "Wǒ xiǎng xué wéiqí.",
               "english": "I want to learn how to play \"Go\".",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7b6e955a-287e-5ed4-811b-0ca9413307f3",
+              "vocabulary_example_id": "da5f1611-5858-5455-961c-a35c5754bbb5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4972"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1691662,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1691662"
+                },
+                "english": {
+                  "id": 7844496,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7844496"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e14d2f3c09aabcb588d2b23451ce1541c80c8762dec208993968bcc03f450d45",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4972-2",
@@ -941,7 +1043,9 @@
               "hanzi": "两位老人坐在树下研究围棋。",
               "pinyin": "Liǎng wèi lǎorén zuò zài shù xià yánjiū wéiqí.",
               "english": "The two elderly people sat beneath the tree studying Go.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7b6e955a-287e-5ed4-811b-0ca9413307f3",
+              "vocabulary_example_id": "92b140d7-0769-5746-9983-d8a893b840a2"
             }
           ]
         },

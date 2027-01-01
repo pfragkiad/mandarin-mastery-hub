@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-buying-tickets-and-shopping",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -252,7 +252,9 @@
               "hanzi": "商场在哪儿？",
               "pinyin": "shāngchǎng zài nǎr?",
               "english": "Where is the shopping mall?",
-              "teaching_note": "A short spoken example using 商场."
+              "teaching_note": "A short spoken example using 商场.",
+              "vocabulary_entry_id": "c9dd6701-a71f-431d-8a4d-203e1623cf9d",
+              "vocabulary_example_id": "1c382e7b-d86d-5f90-9ca3-5e3fe2f80bd8"
             },
             {
               "id": "ex-424-2",
@@ -261,7 +263,66 @@
               "hanzi": "这个商场里有很多商店。",
               "pinyin": "zhège shāngchǎng lǐ yǒu hěn duō shāngdiàn.",
               "english": "There are many shops in this shopping mall.",
-              "teaching_note": "A simple written example using 商场."
+              "teaching_note": "A simple written example using 商场.",
+              "vocabulary_entry_id": "c9dd6701-a71f-431d-8a4d-203e1623cf9d",
+              "vocabulary_example_id": "7f8fe0db-5773-591a-92b7-a2cb56a27936"
+            },
+            {
+              "id": "ex-tatoeba-77af9e17-c4d8-54a5-a12b-4630d1ede468",
+              "hanzi": "我想去商场。",
+              "pinyin": "Wǒ xiǎng qù shāngchǎng.",
+              "english": "I'd like to go to the mall.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c9dd6701-a71f-431d-8a4d-203e1623cf9d",
+              "vocabulary_example_id": "77af9e17-c4d8-54a5-a12b-4630d1ede468",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "5556118"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5556118,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5556118"
+                },
+                "english": {
+                  "id": 1936463,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1936463"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "verdastelo9604",
+                    "markedReviewed": true,
+                    "text": "Wo3 xiang3 qu4 shang1chang3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "3901ce4690b394508c2c520969d56c68480eaf9ee6961f417c57161b42345725",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

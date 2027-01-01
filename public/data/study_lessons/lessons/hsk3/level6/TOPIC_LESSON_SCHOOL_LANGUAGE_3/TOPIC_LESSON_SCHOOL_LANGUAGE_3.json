@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-school-language-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -625,7 +625,42 @@
               "hanzi": "哪些文具不值得买？",
               "pinyin": "Nǎxiē wénjù bùzhíde mǎi?",
               "english": "What stationery isn't worth buying?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fbd6c0d6-ccac-5e35-b971-b89fcc5f8e60",
+              "vocabulary_example_id": "277457d0-118b-580f-810b-7bc64f46e587",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4987"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9952512,
+                  "author": "Ivanovb",
+                  "url": "https://tatoeba.org/en/sentences/show/9952512"
+                },
+                "english": {
+                  "id": 10508998,
+                  "author": "DaoSeng",
+                  "url": "https://tatoeba.org/en/sentences/show/10508998"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "77bc6f1376a7375820ee06cd51489bc1823e06014339a0029f93836221ec0023",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4987-2",
@@ -634,7 +669,9 @@
               "hanzi": "孩子把文具整齐地放进书包。",
               "pinyin": "Háizi bǎ wénjù zhěngqí de fàngjìn shūbāo.",
               "english": "The child neatly put the stationery into the schoolbag.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fbd6c0d6-ccac-5e35-b971-b89fcc5f8e60",
+              "vocabulary_example_id": "db1d562a-de4a-533b-a327-e5171425f8b5"
             }
           ]
         },
@@ -711,7 +748,42 @@
               "hanzi": "你必须从失败中吸取教训。",
               "pinyin": "Nǐ bìxū cóng shībài zhōng xīqǔ jiàoxùn.",
               "english": "You must learn from mistakes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2d6d9f6c-e938-5479-a046-61457904968c",
+              "vocabulary_example_id": "56e57861-6374-5f44-a7de-0e983f1a99f0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5002"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333507,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333507"
+                },
+                "english": {
+                  "id": 237733,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/237733"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "35d8472beba009dcc6b9f641da8658d92bb7aedc9e2c696efc5ddb66380c04a8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5002-2",
@@ -720,7 +792,9 @@
               "hanzi": "团队从失败中吸取了经验。",
               "pinyin": "Tuánduì cóng shībài zhōng xīqǔ le jīngyàn.",
               "english": "The team learned from its failure.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2d6d9f6c-e938-5479-a046-61457904968c",
+              "vocabulary_example_id": "c1ec6d4f-413c-501a-9997-98c9cc158c27"
             }
           ]
         },
@@ -797,7 +871,42 @@
               "hanzi": "他有一个数学硕士学位。",
               "pinyin": "Tā yǒu yīge shùxué shuòshì xuéwèi.",
               "english": "He has a master's degree in mathematics.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3a9b7084-0734-59d8-845c-407b18932782",
+              "vocabulary_example_id": "2e1ed2ba-07cc-56f5-89b0-b3ba046e26b5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5090"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4262361,
+                  "author": "mng",
+                  "url": "https://tatoeba.org/en/sentences/show/4262361"
+                },
+                "english": {
+                  "id": 4261683,
+                  "author": "orcrist",
+                  "url": "https://tatoeba.org/en/sentences/show/4261683"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a34669b01a69738d9c8a519a7da8750f18ecd3a8ff3e937cab285b5afe76fd22",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5090-2",
@@ -806,7 +915,9 @@
               "hanzi": "她完成论文后获得了硕士学位。",
               "pinyin": "Tā wánchéng lùnwén hòu huòdé le shuòshì xuéwèi.",
               "english": "She received a master's degree after completing her thesis.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3a9b7084-0734-59d8-845c-407b18932782",
+              "vocabulary_example_id": "867b51d5-ee6d-55bb-8ed8-e538e6b04312"
             }
           ]
         },
@@ -926,7 +1037,42 @@
               "hanzi": "我难以用言语表达我的感情。",
               "pinyin": "Wǒ nányǐ yòng yányǔ biǎodá wǒ de gǎnqíng.",
               "english": "I find it hard to express my feelings in words.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c8ec3927-33b8-53a4-bdd2-add778195fef",
+              "vocabulary_example_id": "1d5cd4d7-6c3a-546e-bc9d-7cf9db6d58b4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5110"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332491,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332491"
+                },
+                "english": {
+                  "id": 4350791,
+                  "author": "CanadianBoson",
+                  "url": "https://tatoeba.org/en/sentences/show/4350791"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8520e2ce1487ac119691a17953befd9b92832a8a517498a7a173f63d9608bbda",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5110-2",
@@ -935,7 +1081,42 @@
               "hanzi": "我父母在的时候，请你言语注意分寸。",
               "pinyin": "Wǒ fùmǔ zài de shíhou, qǐng nǐ yányǔ zhùyì fēncun.",
               "english": "Please keep your language decent while my parents are here.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c8ec3927-33b8-53a4-bdd2-add778195fef",
+              "vocabulary_example_id": "6edaf7e6-9944-5d12-858d-2d2fc691c633",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5110"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 848559,
+                  "author": "kooler",
+                  "url": "https://tatoeba.org/en/sentences/show/848559"
+                },
+                "english": {
+                  "id": 252072,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/252072"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3dc9693734fe40ae97ff533348c7385c33e8f668060703524ac16dafeb35f62a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -969,7 +1150,42 @@
               "hanzi": "这个词有多少个音节？",
               "pinyin": "Zhège cí yǒu duōshao gè yīnjié?",
               "english": "How many syllables are in this word?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "24d3fded-53f5-5462-98fe-1a212cd1f4d0",
+              "vocabulary_example_id": "9e05751a-1ae1-597c-9431-a874935a4bc0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5175"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 12216821,
+                  "author": "megamanenm",
+                  "url": "https://tatoeba.org/en/sentences/show/12216821"
+                },
+                "english": {
+                  "id": 12216815,
+                  "author": "megamanenm",
+                  "url": "https://tatoeba.org/en/sentences/show/12216815"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ec855f7f64bae8137b284a1b97d767e8b77c4111fa10a023b016ca2c663e9c08",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5175-2",
@@ -978,7 +1194,9 @@
               "hanzi": "这个词由两个音节组成。",
               "pinyin": "Zhège cí yóu liǎng gè yīnjié zǔchéng.",
               "english": "This word consists of two syllables.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "24d3fded-53f5-5462-98fe-1a212cd1f4d0",
+              "vocabulary_example_id": "4f463b00-93ba-5342-ac21-995bb56e3781"
             }
           ]
         },
@@ -1093,22 +1311,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5272-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "大学被招收了三个中国学生。",
-              "pinyin": "Dàxué bèi zhāoshōu le sān gèzhōng guóxué shēng.",
-              "english": "Three Chinese students were admitted to the college.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5272-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这所学校每年招收两百名新生。",
               "pinyin": "Zhè suǒ xuéxiào měinián zhāoshōu liǎng bǎi míng xīnshēng.",
               "english": "This school admits two hundred new students every year.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1cf1be62-f603-53a4-89aa-42c9d74425d4",
+              "vocabulary_example_id": "7c52d45d-247d-529a-9bca-2c937f3c1b76"
             }
           ]
         },
@@ -1135,26 +1346,7 @@
               "entry_id": 5310
             }
           ],
-          "examples": [
-            {
-              "id": "ex-5310-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他给我的工作作出了明确指示。",
-              "pinyin": "Tā gěi wǒ de gōngzuò zuòchū le míngquè zhǐshì.",
-              "english": "He gave me precise instructions to do the job.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5310-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他们给我们指示这个方向。",
-              "pinyin": "Tāmen gěi wǒmen zhǐshì zhège fāngxiàng.",
-              "english": "They showed us the way.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         }
       ],
       "related_entries": []

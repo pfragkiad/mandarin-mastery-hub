@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-people-roles-and-backgrounds",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -264,7 +264,11 @@
     "顾": "Characters:顾",
     "题": "Characters:题",
     "首": "Characters:首",
-    "默": "Characters:默"
+    "默": "Characters:默",
+    "总": "Characters:总",
+    "挑": "Characters:挑",
+    "毛": "Characters:毛",
+    "病": "Characters:病"
   },
   "sections": {
     "overview": {
@@ -991,7 +995,9 @@
               "hanzi": "别人的书别拿。",
               "pinyin": "biérén de shū bié ná.",
               "english": "Don't take other people's books.",
-              "teaching_note": "Short everyday spoken use of 别人."
+              "teaching_note": "Short everyday spoken use of 别人.",
+              "vocabulary_entry_id": "e42d9c89-b317-5b2d-b032-540e4577b1ff",
+              "vocabulary_example_id": "ed7b3b0b-836d-540c-af6c-624cef8f27cd"
             },
             {
               "id": "ex-0532-2",
@@ -1000,7 +1006,66 @@
               "hanzi": "我们应该帮助别人。",
               "pinyin": "wǒmen yīnggāi bāngzhù biérén.",
               "english": "We should help others.",
-              "teaching_note": "Simple descriptive or narrative use of 别人."
+              "teaching_note": "Simple descriptive or narrative use of 别人.",
+              "vocabulary_entry_id": "e42d9c89-b317-5b2d-b032-540e4577b1ff",
+              "vocabulary_example_id": "150ecb0b-0db4-5c60-90b8-9b4e62a194c0"
+            },
+            {
+              "id": "ex-tatoeba-cdf51c0b-feb3-5e39-b7df-08a43b7bb6ee",
+              "hanzi": "他总是挑别人的毛病。",
+              "pinyin": "Tā zǒngshì tiāo biérén de máobìng.",
+              "english": "He is constantly finding fault with other people.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "e42d9c89-b317-5b2d-b032-540e4577b1ff",
+              "vocabulary_example_id": "cdf51c0b-feb3-5e39-b7df-08a43b7bb6ee",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "6822541"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 6822541,
+                  "author": "basilhan",
+                  "url": "https://tatoeba.org/en/sentences/show/6822541"
+                },
+                "english": {
+                  "id": 291601,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/291601"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "basilhan",
+                    "markedReviewed": true,
+                    "text": "Ta1 zong3shi4 tiao1 bie2ren2 de5 mao2bing4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "405c97061b2519bdcd4d20db9e9eda056b7b5cd027fb04975139a8a82a177d68",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

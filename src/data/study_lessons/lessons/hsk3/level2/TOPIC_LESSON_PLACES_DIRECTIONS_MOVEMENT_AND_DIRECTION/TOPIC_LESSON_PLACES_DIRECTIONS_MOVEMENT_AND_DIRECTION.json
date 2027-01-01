@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-entering-leaving-and-returning",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -150,7 +150,14 @@
     "位": "Characters:位",
     "动": "Characters:动",
     "移": "Characters:移",
-    "词": "Characters:词"
+    "词": "Characters:词",
+    "克": "Characters:克",
+    "掉": "Characters:掉",
+    "杰": "Characters:杰",
+    "背": "Characters:背",
+    "让": "Characters:让",
+    "逊": "Characters:逊",
+    "马": "Characters:马"
   },
   "sections": {
     "overview": {
@@ -265,7 +272,9 @@
               "hanzi": "我们出去玩吧！",
               "pinyin": "wǒmen chūqù wán ba!",
               "english": "Let's go out and have fun!",
-              "teaching_note": "A short spoken example using 出去."
+              "teaching_note": "A short spoken example using 出去.",
+              "vocabulary_entry_id": "a70c2fa3-a5c3-494b-84cd-f6364542ca24",
+              "vocabulary_example_id": "22a73dc4-9b61-5e93-b120-e0f98c80c5fd"
             },
             {
               "id": "ex-320-2",
@@ -274,7 +283,66 @@
               "hanzi": "下雨的时候，学生不出去。",
               "pinyin": "xià yǔ de shíhou, xuéshēng bù chūqù.",
               "english": "When it rains, the students do not go outside.",
-              "teaching_note": "A simple written example using 出去."
+              "teaching_note": "A simple written example using 出去.",
+              "vocabulary_entry_id": "a70c2fa3-a5c3-494b-84cd-f6364542ca24",
+              "vocabulary_example_id": "ed597f93-8cdb-55c9-8101-3b947bdb6e08"
+            },
+            {
+              "id": "ex-tatoeba-a54e8cdd-4047-544f-b951-2359d4e625f0",
+              "hanzi": "她正要出去。",
+              "pinyin": "Tā zhèngyào chūqù.",
+              "english": "She was about to leave.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a70c2fa3-a5c3-494b-84cd-f6364542ca24",
+              "vocabulary_example_id": "a54e8cdd-4047-544f-b951-2359d4e625f0",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "392259"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 392259,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/392259"
+                },
+                "english": {
+                  "id": 3077582,
+                  "author": "shake0615",
+                  "url": "https://tatoeba.org/en/sentences/show/3077582"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 zheng4yao4 chu1qu4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "30ca8b803706c4fe49dfb837938971c2c334a7208828d5d273b6015cd2b17dc0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -574,7 +642,9 @@
               "hanzi": "快进来！",
               "pinyin": "kuài jìnlái!",
               "english": "Come in quickly!",
-              "teaching_note": "A short spoken example using 进来."
+              "teaching_note": "A short spoken example using 进来.",
+              "vocabulary_entry_id": "318c0a29-6cc7-4821-9211-1f58a40ae3d8",
+              "vocabulary_example_id": "7599f324-14cc-551d-bb4a-b33131189268"
             },
             {
               "id": "ex-372-2",
@@ -583,7 +653,66 @@
               "hanzi": "老师请学生进来坐。",
               "pinyin": "lǎoshī qǐng xuéshēng jìnlái zuò.",
               "english": "The teacher asked the student to come in and sit down.",
-              "teaching_note": "A simple written example using 进来."
+              "teaching_note": "A simple written example using 进来.",
+              "vocabulary_entry_id": "318c0a29-6cc7-4821-9211-1f58a40ae3d8",
+              "vocabulary_example_id": "50bfef95-ff75-5ef4-ad57-6ccd67ec05d7"
+            },
+            {
+              "id": "ex-tatoeba-4bf2e116-10f2-55a2-9a74-38a524f11a2a",
+              "hanzi": "让他进来。",
+              "pinyin": "Ràng tā jìnlái.",
+              "english": "Let him in.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "318c0a29-6cc7-4821-9211-1f58a40ae3d8",
+              "vocabulary_example_id": "4bf2e116-10f2-55a2-9a74-38a524f11a2a",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3032023"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3032023,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/3032023"
+                },
+                "english": {
+                  "id": 464814,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/464814"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Rang4 ta1 jin4lai2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "421fcfc54f3cbd8b4ff7db0844e39d07de5db4b4a41e9251db38387cba908ef3",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -746,7 +875,9 @@
               "hanzi": "你快下来！",
               "pinyin": "nǐ kuài xiàlái!",
               "english": "Come down quickly!",
-              "teaching_note": "A short spoken example using 下来."
+              "teaching_note": "A short spoken example using 下来.",
+              "vocabulary_entry_id": "77ccd6b9-1425-412b-a815-c8fc5655aee3",
+              "vocabulary_example_id": "f52f2aee-0193-5792-894d-081abbd41a1a"
             },
             {
               "id": "ex-458-2",
@@ -755,7 +886,66 @@
               "hanzi": "小猫从桌子上下来了。",
               "pinyin": "xiǎo māo cóng zhuōzi shàng xiàlái le.",
               "english": "The kitten came down from the table.",
-              "teaching_note": "A simple written example using 下来."
+              "teaching_note": "A simple written example using 下来.",
+              "vocabulary_entry_id": "77ccd6b9-1425-412b-a815-c8fc5655aee3",
+              "vocabulary_example_id": "8a0b09bc-e1c6-5d9e-8bdb-35f457c04508"
+            },
+            {
+              "id": "ex-tatoeba-b26dd1be-82db-5509-83a7-5c0c76ec8a8b",
+              "hanzi": "杰克逊从马背上掉了下来。",
+              "pinyin": "Jiékèxùn cóng mǎbèi shàng diào le xiàlai.",
+              "english": "Jackson fell from his horse.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "77ccd6b9-1425-412b-a815-c8fc5655aee3",
+              "vocabulary_example_id": "b26dd1be-82db-5509-83a7-5c0c76ec8a8b",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2004681"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2004681,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/2004681"
+                },
+                "english": {
+                  "id": 805415,
+                  "author": "Source_VOA",
+                  "url": "https://tatoeba.org/en/sentences/show/805415"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Jie2ke4xun4 cong2 ma3bei4 shang4 diao4 le5 xia4lai5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "40bae2ce3ca8074f2b03fd7cd80051b6bfb7755a919f02d93755ac8e42ced263",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-home-objects-home-household",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -392,7 +392,9 @@
               "hanzi": "那对夫妇住在隔壁。",
               "pinyin": "Nà duì fūfù zhù zài gébì.",
               "english": "That couple lives next door.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "025528e0-0197-5068-a6d2-8749eb4fbb31",
+              "vocabulary_example_id": "7b32d4c0-dc49-51c5-8134-aaf8e045e3aa"
             },
             {
               "id": "ex-4044-2",
@@ -401,7 +403,42 @@
               "hanzi": "住在隔壁的男孩常常很晚回来。",
               "pinyin": "Zhù zài gébì de nánhái chángcháng hěn wǎn huílái.",
               "english": "The boy who lives next door often comes home late.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "025528e0-0197-5068-a6d2-8749eb4fbb31",
+              "vocabulary_example_id": "dc55a7af-e09e-518a-a67c-c7b5017aad62",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4044"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3516408,
+                  "author": "egg0073",
+                  "url": "https://tatoeba.org/en/sentences/show/3516408"
+                },
+                "english": {
+                  "id": 325937,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/325937"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "afb318c8522d3968b6096d1702e15fd0f34504e37c2cd9072dfc4e84f8fef448",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -437,7 +474,42 @@
               "hanzi": "地震过后，许多人都失去了家园。",
               "pinyin": "Dìzhèn guòhòu, xǔduō rén dōu shīqù le jiāyuán.",
               "english": "Many lost their homes after the earthquake.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0c21eb62-feee-540e-a2f2-731bee29128e",
+              "vocabulary_example_id": "9bb4b734-0415-5ea4-8f5a-c944dac86950",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4237"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 346793,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/346793"
+                },
+                "english": {
+                  "id": 453056,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/453056"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6bac7a5ea543cfef510167c123ab22d100988ddc3693263d4db8fcb19ef40dbb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4237-2",
@@ -446,7 +518,9 @@
               "hanzi": "大家共同努力，重建受灾后的家园。",
               "pinyin": "Dàjiā gòngtóng nǔlì, chóngjiàn shòuzāi hòu de jiāyuán.",
               "english": "Everyone worked together to rebuild their homes after the disaster.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0c21eb62-feee-540e-a2f2-731bee29128e",
+              "vocabulary_example_id": "ce6ced49-b2cf-519b-8524-1675d8c46a96"
             }
           ]
         },
@@ -519,26 +593,7 @@
               "entry_id": 4277
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4277-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "艾德蒙多躲在浴室的角落。",
-              "pinyin": "Ài dé méng duō duǒ zài yùshì de jiǎoluò.",
-              "english": "Edmundo hid in the back corner of the bathroom.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4277-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "女孩在教室的角落啜泣。",
-              "pinyin": "Nǚhái zàijiào shì de jiǎoluò chuòqì.",
-              "english": "The girl was sobbing in the corner of the schoolroom.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4392",
@@ -573,7 +628,42 @@
               "hanzi": "您空闲时间喜欢做什么？",
               "pinyin": "Nín kòngxián shíjiān xǐhuan zuò shénme?",
               "english": "What do you like to do in your free time?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c611aedc-f672-5e5a-a172-0d33d1cdaaf5",
+              "vocabulary_example_id": "091f381b-e4a1-5192-903c-ddabeabb5f2d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4392"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 469466,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/469466"
+                },
+                "english": {
+                  "id": 464542,
+                  "author": "lukaszpp",
+                  "url": "https://tatoeba.org/en/sentences/show/464542"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fc21694cbe950349decde77871f2061ddfa26d1723e6a3e26e41b73c2823e91d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4392-2",
@@ -582,7 +672,42 @@
               "hanzi": "父亲常常在空闲时间读侦探小说。",
               "pinyin": "Fùqīn chángcháng zài kòngxián shíjiān dú zhēntàn xiǎoshuō.",
               "english": "Father would often read detective stories in his spare time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c611aedc-f672-5e5a-a172-0d33d1cdaaf5",
+              "vocabulary_example_id": "65f7e1c5-48d1-53bd-9d01-04be56ffbd0e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4392"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332836,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332836"
+                },
+                "english": {
+                  "id": 319087,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/319087"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "93f44301d106811654233e70841f5bc8b39a56c49c52c54651c1a65327baf2d9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -612,22 +737,48 @@
           ],
           "examples": [
             {
-              "id": "ex-5210-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我用浴室的体重计量了体重。",
-              "pinyin": "Wǒ yòng yùshì de tǐzhòngjì liàng le tǐzhòng.",
-              "english": "I weighed myself on the bathroom scales.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5210-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "我要一个带浴室的单人房。",
               "pinyin": "Wǒ yào yīge dài yùshì de dānrén fáng.",
               "english": "A single room with bath, please.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "db469c70-7798-5cd4-a4f2-24e96d88adee",
+              "vocabulary_example_id": "3e87aa07-7dd6-5f7a-804f-63ddcaa3f7a0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5210"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 345875,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/345875"
+                },
+                "english": {
+                  "id": 35226,
+                  "author": "Objectivesea",
+                  "url": "https://tatoeba.org/en/sentences/show/35226"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c110da8af2d57544451868dcc47d45b647e6c61320999237ad2e66a614da5cca",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

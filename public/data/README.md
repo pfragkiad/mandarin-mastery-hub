@@ -2,6 +2,14 @@
 
 Files here are served directly below `/data/`. They are publicly downloadable from the deployed app. JSON is fetched at runtime rather than imported into page JavaScript bundles.
 
+`study_lessons/lessons/` mirrors the active source lesson JSON through
+`scripts/sync-public-data.py`, retaining the existing lazy URLs. Apply the
+[source-bound example reconciliation](../../importer/data/lessons/example-reconciliation/README.md)
+before `generate-lesson-summaries.py` and public sync: 194 topic documents use
+local runtime 3.4.1 with selected Pass/held word-bank lists and individual source
+attribution. Source ZIPs/Core schemas remain exact; source-side and public lesson
+JSON must match after LF/CRLF-only text canonicalization (or as parsed JSON).
+
 The [meaning-reference word character batch](../../importer/data/vocabulary-references/characters/README.md)
 adds 147 exact Characters cards, including 㺝, with preserved original tuples and
 word records. The catalogue now has 12,647 raw rows / 12,608 selectable Characters.

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-animals-weather-nature-ecology-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -477,7 +477,42 @@
               "hanzi": "菊花很香。",
               "pinyin": "Júhuā hěn xiāng.",
               "english": "Chrysanthemums smell sweet.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c74107aa-4398-5606-8e49-c3ed3375c23a",
+              "vocabulary_example_id": "ab3f9954-b85b-5cee-9b0a-23e34455ff1a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4345"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 461501,
+                  "author": "nickyeow",
+                  "url": "https://tatoeba.org/en/sentences/show/461501"
+                },
+                "english": {
+                  "id": 19979,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/19979"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "36a5a35b85db6ca10234a3bbbb41494e02694c98d9bc3823cb18a9927ddfa053",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4345-2",
@@ -486,7 +521,9 @@
               "hanzi": "秋日的菊花在庭院中盛开。",
               "pinyin": "Qiūrì de júhuā zài tíngyuàn zhōng shèngkāi.",
               "english": "Autumn chrysanthemums bloomed in the courtyard.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c74107aa-4398-5606-8e49-c3ed3375c23a",
+              "vocabulary_example_id": "6927b33c-a8ae-5b8e-a06f-2680e14c59a9"
             }
           ]
         },
@@ -567,7 +604,42 @@
               "hanzi": "我们处理掉了他们家的老鼠。",
               "pinyin": "Wǒmen chǔlǐ diào le tāmen jiāde lǎoshǔ.",
               "english": "We got rid of the mice in their house.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "83fe4843-7e01-5179-9ee4-92f167b7618e",
+              "vocabulary_example_id": "9c9d4432-da06-5770-9b8b-c3b4b9c67126",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4425"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2442222,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2442222"
+                },
+                "english": {
+                  "id": 2445249,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2445249"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c95d69d665c499327b2f4dc0d9bd6ebcb985c84acbc1e47fa2b135356b7fedd0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4425-2",
@@ -576,7 +648,42 @@
               "hanzi": "那个人那么小气，连谷壳都不让老鼠吃。",
               "pinyin": "Nàgèrén nàme xiǎoqi, lián gǔké dōu bù ràng lǎoshǔ chī.",
               "english": "That person's so stingy that he won't even let the mouse have the chaff.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "83fe4843-7e01-5179-9ee4-92f167b7618e",
+              "vocabulary_example_id": "6e90dc9e-2a07-50e0-9722-0e826e56a61c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4425"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2353506,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/2353506"
+                },
+                "english": {
+                  "id": 2353505,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2353505"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6aa445c2467054865058c77d3d826ea17baa374451a2d380681159c08df5ae1c",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -649,26 +756,7 @@
               "entry_id": 4485
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4485-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "有一排蚂蚁在厨房里进进出出。",
-              "pinyin": "Yǒu yīpái mǎyǐ zài chúfáng lǐ jìn jìnchū chū.",
-              "english": "There's a row of ants coming in and out of the kitchen.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4485-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "那个孤僻的人以观察蚂蚁取乐。",
-              "pinyin": "Nàge gūpì de rén yǐ guānchá mǎyǐ qǔlè.",
-              "english": "The lonely man derives pleasure from observing ants.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4497",
@@ -747,7 +835,42 @@
               "hanzi": "蜜蜂蜇人后为什么会死去呢？",
               "pinyin": "Mìfēng zhē rén hòu wèi shénme huì sǐqù ne?",
               "english": "Why do bees die after stinging?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6eb7ad24-aa96-57c2-b31c-3d626acfb86f",
+              "vocabulary_example_id": "dca3e96b-3f36-5137-ad17-cf1410c85378",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4505"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 750628,
+                  "author": "vgigregg",
+                  "url": "https://tatoeba.org/en/sentences/show/750628"
+                },
+                "english": {
+                  "id": 750629,
+                  "author": "vgigregg",
+                  "url": "https://tatoeba.org/en/sentences/show/750629"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a8f468a3bff7a14ab61e1283a465782998aaa6f8ed1bed7d3f11affb208853cc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4505-2",
@@ -756,7 +879,9 @@
               "hanzi": "蜜蜂在盛开的花朵间飞舞。",
               "pinyin": "Mìfēng zài shèngkāi de huāduǒ jiān fēiwǔ.",
               "english": "Bees flew among the blooming flowers.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6eb7ad24-aa96-57c2-b31c-3d626acfb86f",
+              "vocabulary_example_id": "f27f7c05-3eb1-582b-8452-03ff74bc68b5"
             }
           ]
         },
@@ -927,7 +1052,42 @@
               "hanzi": "有条小路穿过农田。",
               "pinyin": "Yǒu tiáo xiǎolù chuānguò nóngtián.",
               "english": "There is a path through the fields.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "247f3477-20ad-5c08-aacf-abbe3a4e7fcd",
+              "vocabulary_example_id": "9932ba27-9d1a-5759-aba4-7d1b7e674277",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4561"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334578,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334578"
+                },
+                "english": {
+                  "id": 324108,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/324108"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "66b5c71be2ecffa24dfc86354e8940d95370ac3c675b4b27ab3a48969f1dddba",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4561-2",
@@ -936,7 +1096,9 @@
               "hanzi": "河水被引入农田用于灌溉。",
               "pinyin": "Héshuǐ bèi yǐnrù nóngtián yòngyú guàngài.",
               "english": "River water was directed into the fields for irrigation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "247f3477-20ad-5c08-aacf-abbe3a4e7fcd",
+              "vocabulary_example_id": "2938de58-6d3c-5391-91fb-89b72a729856"
             }
           ]
         },
@@ -966,22 +1128,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4737-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们终于登上了富士山山顶。",
-              "pinyin": "Wǒmen zhōngyú dēngshàng le fùshìshān shāndǐng.",
-              "english": "We gained the top of Mt. Fuji at last.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4737-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "登山队终于抵达白雪覆盖的山顶。",
               "pinyin": "Dēng shān duì zhōngyú dǐdá báixuě fùgài de shāndǐng.",
               "english": "The climbing team finally reached the snow-covered summit.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d54e0cd0-7ad8-5348-8d36-41d13c33436d",
+              "vocabulary_example_id": "58f104b5-d882-5838-81a3-3631e0383e81"
             }
           ]
         },
@@ -1056,22 +1211,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4739-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "山坡让滔滔的洪水往西流。",
-              "pinyin": "Shānpō ràng tāotāo de hóngshuǐ wǎng xī liú.",
-              "english": "The hillside had torrential flooding from the west.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4739-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "山坡上种满了整齐的茶树。",
               "pinyin": "Shānpō shàng zhǒng mǎn le zhěngqí de cháshù.",
               "english": "Neat rows of tea plants covered the hillside.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6bee81fc-6a0a-5214-969a-0f013b0487f2",
+              "vocabulary_example_id": "c3f4e069-18ff-5c9e-9ed4-9c8e5c132b31"
             }
           ]
         },

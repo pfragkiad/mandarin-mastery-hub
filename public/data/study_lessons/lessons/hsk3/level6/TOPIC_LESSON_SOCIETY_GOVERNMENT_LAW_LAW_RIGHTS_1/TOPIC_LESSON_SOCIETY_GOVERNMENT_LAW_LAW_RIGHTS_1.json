@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-society-government-law-law-rights-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -655,7 +655,42 @@
               "hanzi": "您为什么惩罚他们？",
               "pinyin": "Nín wèi shénme chéngfá tāmen?",
               "english": "What are you punishing them for?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "08874e03-0d91-553f-b7dd-a16ef8e55d6a",
+              "vocabulary_example_id": "6bd6c73e-b367-5977-9b5f-70d3558a95c9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3768"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 337876,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/337876"
+                },
+                "english": {
+                  "id": 36489,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/36489"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "35b6eb9a892c1064989131a0d0c38c99e0ecb70182780117be2f8cb9b9983f56",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3768-2",
@@ -664,7 +699,42 @@
               "hanzi": "要是我们做了同样的事，我们将会受到惩罚。",
               "pinyin": "Yàoshi wǒmen zuò le tóngyàng de shì, wǒmen jiānghuì shòudào chéngfá.",
               "english": "Were we to do such a thing, we should be punished.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "08874e03-0d91-553f-b7dd-a16ef8e55d6a",
+              "vocabulary_example_id": "83646e49-f2ad-5e0e-bf85-4aa4e98642d2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3768"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335013,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335013"
+                },
+                "english": {
+                  "id": 41630,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/41630"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7b0694f5d8cb0101a52de13240e2e61d5cf6bd99700c71bc41971c04143ef2d8",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -694,22 +764,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3796-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们按例处罚了他。",
-              "pinyin": "Wǒmen àn lì chǔfá le tā.",
-              "english": "We punished him according to the rules.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3796-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "违规车辆受到相应处罚。",
               "pinyin": "Wéiguī chēliàng shòudào xiāngyìng chǔfá.",
               "english": "Vehicles that broke the rules received the appropriate penalties.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c97ed2fa-c4dc-538f-a6ee-cd3e61e86d87",
+              "vocabulary_example_id": "81a62404-7849-5e4a-9047-a5235b93c996"
             }
           ]
         },
@@ -790,7 +853,42 @@
               "hanzi": "法官在哪里？",
               "pinyin": "Fǎguān zài nǎlǐ?",
               "english": "Where's the judge?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6cbb07fe-8ac7-5282-85c5-61fc1be08eae",
+              "vocabulary_example_id": "ab92f445-52b4-5cad-b0e4-2ceb3e42f323",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3960"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9981295,
+                  "author": "Arania",
+                  "url": "https://tatoeba.org/en/sentences/show/9981295"
+                },
+                "english": {
+                  "id": 7961624,
+                  "author": "shekitten",
+                  "url": "https://tatoeba.org/en/sentences/show/7961624"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3f34377fe6fc7df599fe5128a52ca02f94e55425d8c4c2e03b8383b51d73af15",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3960-2",
@@ -799,7 +897,42 @@
               "hanzi": "法官判了他一年有期徒刑。",
               "pinyin": "Fǎguān pàn le tā yī nián yǒuqītúxíng.",
               "english": "The judge sentenced him to one year's imprisonment.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6cbb07fe-8ac7-5282-85c5-61fc1be08eae",
+              "vocabulary_example_id": "2cb3a65d-35fa-5432-a846-afaedfbfa364",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3960"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 385511,
+                  "author": "nickyeow",
+                  "url": "https://tatoeba.org/en/sentences/show/385511"
+                },
+                "english": {
+                  "id": 282740,
+                  "author": "kebukebu",
+                  "url": "https://tatoeba.org/en/sentences/show/282740"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c6fe147a641288d0c8edd9ed98eff732ed157b5d6eb7ddefe27c41262f37f654",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

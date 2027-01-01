@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-abstract-concepts-7",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -407,7 +407,11 @@
     "驯": "Characters:驯",
     "验": "Characters:验",
     "高": "Characters:高",
-    "默": "Characters:默"
+    "默": "Characters:默",
+    "己": "Characters:己",
+    "忙": "Characters:忙",
+    "碰": "Characters:碰",
+    "钉": "Characters:钉"
   },
   "sections": {
     "overview": {
@@ -440,22 +444,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5228-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我在这里总感到约束。",
-              "pinyin": "Wǒ zài zhèlǐ zǒng gǎndào yuēshù.",
-              "english": "I feel always restricted here.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5228-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "明确的规则对各方行为形成约束。",
               "pinyin": "Míngquè de guīzé duì gèfāng xíngwéi xíngchéng yuēshù.",
               "english": "Clear rules constrain the behavior of all parties.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cbdfc7c7-972a-5216-99d2-8625db40175a",
+              "vocabulary_example_id": "9fcb07c2-0eca-58ab-b537-45fd79b72ef8"
             }
           ]
         },
@@ -483,22 +480,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5248-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我的问题遭到了冷寂的沉默。",
-              "pinyin": "Wǒ de wèntí zāodào le lěngjì de chénmò.",
-              "english": "My questions were met with a frosty silence.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5248-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这项提议遭到了部分居民的反对。",
               "pinyin": "Zhè xiàng tíyì zāodào le bùfen jūmín de fǎnduì.",
               "english": "The proposal met with opposition from some residents.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "759c256e-ad3c-5e04-9f0d-a08736d0b340",
+              "vocabulary_example_id": "246d0433-02f6-575d-9050-4fba58fb37e6"
             }
           ]
         },
@@ -619,7 +609,9 @@
               "hanzi": "你终于战胜这个对手了！",
               "pinyin": "Nǐ zhōngyú zhànshèng zhège duìshǒu le!",
               "english": "You've finally beaten this opponent!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a0771311-f6c9-51c2-9ee3-729d9b6c5bb6",
+              "vocabulary_example_id": "8a3005f0-085a-5c06-bd04-6f7c005696c4"
             },
             {
               "id": "ex-5263-2",
@@ -628,7 +620,42 @@
               "hanzi": "刘备和诸葛亮是一支无法战胜的队伍。",
               "pinyin": "Liúbèi hé zhūgěliàng shì yī zhī wúfǎ zhànshèng de duìwu.",
               "english": "Liu Bei and Zhuge Liang are an unbeatable team.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a0771311-f6c9-51c2-9ee3-729d9b6c5bb6",
+              "vocabulary_example_id": "dc18e5b1-3362-57a8-a8c6-014147baefd5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5263"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 421511,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/421511"
+                },
+                "english": {
+                  "id": 421510,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/421510"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "125df2cc2fbd0e851cf581c7e9b082a1b775e90edb6a36382215c47b3fe43f1f",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -657,22 +684,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5268-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "没有愿望是最大的障碍。",
-              "pinyin": "Méiyǒu yuànwàng shì zuì dà de zhàng’ài.",
-              "english": "Having no will is the worst handicap.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5268-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "汽车绕过了前方的障碍物。",
               "pinyin": "Qìchē ràoguò le qiánfāng de zhàng’ài wù.",
               "english": "The car drove around the obstacle ahead.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fc383ea2-aeec-593e-87f4-97eeadfa4266",
+              "vocabulary_example_id": "a31c0945-b207-5676-bb1f-fc769671f213"
             }
           ]
         },
@@ -792,7 +812,42 @@
               "hanzi": "这一消息证实了我的怀疑。",
               "pinyin": "Zhè yī xiāoxi zhèngshí le wǒ de huáiyí.",
               "english": "The news confirmed my suspicions.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9caf491d-8096-59bd-b72b-feb9db3b4efb",
+              "vocabulary_example_id": "01dff090-c433-54a1-b32c-8325527a3502",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5291"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332710,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332710"
+                },
+                "english": {
+                  "id": 45241,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/45241"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fd2fffff0e574e62157900137a4f2f5a2b6924f5aacfb3dab55bedb6151320c5",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5291-2",
@@ -801,7 +856,42 @@
               "hanzi": "这一结果证实了我的猜想。",
               "pinyin": "Zhè yī jiéguǒ zhèngshí le wǒ de cāixiǎng.",
               "english": "The result confirmed my hypothesis.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9caf491d-8096-59bd-b72b-feb9db3b4efb",
+              "vocabulary_example_id": "129daf93-3a8e-536c-bb51-cbad92ed2e26",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5291"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 528035,
+                  "author": "biglion",
+                  "url": "https://tatoeba.org/en/sentences/show/528035"
+                },
+                "english": {
+                  "id": 48379,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/48379"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9c79d80b9a759843371d7e14ff17990618a0e0f5c6c71e1e6864864d43058110",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -829,22 +919,69 @@
           ],
           "examples": [
             {
-              "id": "ex-5307-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "别只顾着哭，做些什么啊！",
-              "pinyin": "Bié zhǐgù zhe kū, zuò xiē shénme a!",
-              "english": "Don't just whine, do something!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5307-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他只顾看书，忘记了吃饭。",
               "pinyin": "Tā zhǐgù kànshū, wàngjì le chīfàn.",
               "english": "He was so absorbed in reading that he forgot to eat.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cde9b75a-3e97-5f8c-aace-d8f113fdbfaa",
+              "vocabulary_example_id": "bf607683-f707-501e-9a42-ecd4a664b43c"
+            },
+            {
+              "id": "ex-tatoeba-f65c0dcc-8ff2-5e6a-b44d-9c58af82cdf9",
+              "hanzi": "这个人只顾自己，不顾别人，你要他帮忙，准得碰钉子。",
+              "pinyin": "Zhège rén zhǐgù zìjǐ, bú gù biéren, nǐ yào tā bāngmáng, zhǔn děi pèngdīngzi.",
+              "english": "This person only thinks about themselves and doesn’t consider others. If you ask for their help, you’re bound to run into trouble.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "cde9b75a-3e97-5f8c-aace-d8f113fdbfaa",
+              "vocabulary_example_id": "f65c0dcc-8ff2-5e6a-b44d-9c58af82cdf9",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3709299"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3709299,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3709299"
+                },
+                "english": {
+                  "id": 11554609,
+                  "author": "weihaiping",
+                  "url": "https://tatoeba.org/en/sentences/show/11554609"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4ge5 ren2 zhi3gu4 zi4ji3, bu4 gu4 bie2ren5, ni3 yao4 ta1 bang1mang2, zhun3 de5 peng4ding1zi5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "576c96daa337761387cf7d8d20d0bb92168620cc7a56e15388a9e5b0aa844fd8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -922,7 +1059,42 @@
               "hanzi": "狮子听从驯兽师的指挥。",
               "pinyin": "Shīzi tīngcóng xùnshòushī de zhǐhuī.",
               "english": "The lion followed the trainer's commands.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "db8c634b-5bc6-5b12-a07e-2c5b9e6af605",
+              "vocabulary_example_id": "ee20221c-79f6-5420-876d-cecf0529b0b7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5309"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2626332,
+                  "author": "cranewang",
+                  "url": "https://tatoeba.org/en/sentences/show/2626332"
+                },
+                "english": {
+                  "id": 2628798,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2628798"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e8bf0ff83e3908a33776efc55197095e4a2d1af01f3444f4b974906e71db9ca7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5309-2",
@@ -931,7 +1103,9 @@
               "hanzi": "现场负责人指挥人员有序撤离。",
               "pinyin": "Xiànchǎng fùzérén zhǐhuī rényuán yǒuxù chèlí.",
               "english": "The person in charge directed an orderly evacuation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "db8c634b-5bc6-5b12-a07e-2c5b9e6af605",
+              "vocabulary_example_id": "c84c56ed-44e8-5328-aa14-aa21dd0a4436"
             }
           ]
         },
@@ -1008,7 +1182,42 @@
               "hanzi": "他在众人面前被嘲笑。",
               "pinyin": "Tā zài zhòngrén miànqián bèi cháoxiào.",
               "english": "He was laughed at in public.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a7c307b6-5e2e-5cf3-abbd-2b7237184c09",
+              "vocabulary_example_id": "cb9ce74d-ccc8-500a-9b0b-d4e82c8380e1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5332"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 609959,
+                  "author": "sarah",
+                  "url": "https://tatoeba.org/en/sentences/show/609959"
+                },
+                "english": {
+                  "id": 300164,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/300164"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d49a02e4305d69f6e6529319fb5d2e74a38c892c31cfc1e39a159a76293ea3ab",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5332-2",
@@ -1017,7 +1226,9 @@
               "hanzi": "他的决定得到了众人的支持。",
               "pinyin": "Tā de juédìng dédào le zhòngrén de zhīchí.",
               "english": "His decision received everyone's support.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a7c307b6-5e2e-5cf3-abbd-2b7237184c09",
+              "vocabulary_example_id": "c7675a21-797d-5c4a-88ac-527a0a24decb"
             }
           ]
         },
@@ -1138,16 +1349,9 @@
               "hanzi": "我需要安静才能专注。",
               "pinyin": "Wǒ xūyào ānjìng cáinéng zhuānzhù.",
               "english": "I need quiet to concentrate.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5362-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "通常人们失败并非能力不足，而是不够专注。",
-              "pinyin": "Tōngcháng rénmen shībài bìngfēi nénglì bùzú, érshì búgòu zhuānzhù.",
-              "english": "The average man fails not because he lacks ability, but because he lacks ability to concentrate.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f33e2464-37f0-57fe-85c6-77c308f6c5dc",
+              "vocabulary_example_id": "19f74d51-1351-50bf-b0e0-ae47b3db1293"
             }
           ]
         },
@@ -1224,7 +1428,9 @@
               "hanzi": "这堵墙会阻挡光线。",
               "pinyin": "Zhè dǔqiáng huì zǔdǎng guāngxiàn.",
               "english": "This wall will block the light.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9643d91b-641a-5129-9baf-b4b60f32e5aa",
+              "vocabulary_example_id": "b0330984-648e-59d8-8a6d-38976255844b"
             },
             {
               "id": "ex-5396-2",
@@ -1233,7 +1439,42 @@
               "hanzi": "日本军队看来强大得不可阻挡。",
               "pinyin": "Rìběn jūnduì kànlái qiángdà de bùkě zǔdǎng.",
               "english": "The Japanese military forces seemed too strong to stop.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9643d91b-641a-5129-9baf-b4b60f32e5aa",
+              "vocabulary_example_id": "421f4322-56f2-5bbd-a70a-290a2f61c4f1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5396"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5611477,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5611477"
+                },
+                "english": {
+                  "id": 804255,
+                  "author": "Source_VOA",
+                  "url": "https://tatoeba.org/en/sentences/show/804255"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "cfec8fe5d3f5d32bbcf476ddae9ab84c82577372c22db2127afab70ade8a43e5",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }
@@ -1244,19 +1485,15 @@
       {
         "id": "gp-1",
         "title": "Using 约束 (yuēshù)",
-        "explanation": "约束 (yuēshù) means “to restrict; to limit to; to constrain” (verb).",
-        "example_id": "ex-5228-1"
+        "explanation": "约束 (yuēshù) means “to restrict; to limit to; to constrain” (verb)."
       },
       {
         "id": "gp-2",
         "title": "Using 遭到 (zāodào)",
-        "explanation": "遭到 (zāodào) means “to suffer; to meet with (sth unfortunate)” (verb).",
-        "example_id": "ex-5248-1"
+        "explanation": "遭到 (zāodào) means “to suffer; to meet with (sth unfortunate)” (verb)."
       }
     ],
     "featured_example_ids": [
-      "ex-5228-1",
-      "ex-5248-1",
       "ex-5249-1"
     ],
     "practice": {

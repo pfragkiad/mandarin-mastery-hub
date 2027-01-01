@@ -1,5 +1,12 @@
 # Study lessons
 
+The [source-bound example pass](../../../importer/data/lessons/example-reconciliation/README.md)
+updates 194 topic word banks to local runtime 3.4.1 while retaining the original
+3.4.0 teaching template and pinned source schema/ZIPs. Selected example lists may
+be empty or include additional Pass rows, with exact Vocabulary IDs and Tatoeba
+attribution. Run `scripts/reconcile-lesson-examples.py --write` after base lesson
+imports/Vocabulary overlays, then regenerate metadata and public mirrors.
+
 Lesson content for the Lessons pages (`/lessons`, `/lessons/<lesson_id>`), read by
 [`src/lib/lessons.ts`](../../lib/lessons.ts).
 

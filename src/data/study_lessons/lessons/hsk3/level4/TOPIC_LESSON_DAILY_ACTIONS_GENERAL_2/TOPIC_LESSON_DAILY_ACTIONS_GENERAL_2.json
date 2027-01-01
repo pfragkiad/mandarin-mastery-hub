@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-effort-habits-and-choice",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -330,7 +330,10 @@
     "首": "Characters:首",
     "验": "Characters:验",
     "高": "Characters:高",
-    "鱼": "Characters:鱼"
+    "鱼": "Characters:鱼",
+    "亲": "Characters:亲",
+    "母": "Characters:母",
+    "谁": "Characters:谁"
   },
   "sections": {
     "overview": {
@@ -1315,7 +1318,9 @@
               "hanzi": "谢谢你的帮助！",
               "pinyin": "xièxie nǐ de bāngzhù!",
               "english": "Thank you for your help!",
-              "teaching_note": "Short everyday spoken use of 帮助."
+              "teaching_note": "Short everyday spoken use of 帮助.",
+              "vocabulary_entry_id": "9f9a625e-992d-5ae4-8b5f-6dc56ae990ec",
+              "vocabulary_example_id": "f420013b-31cd-5b6d-a0ff-377e02580cb6"
             },
             {
               "id": "ex-0514-2",
@@ -1324,7 +1329,66 @@
               "hanzi": "朋友的帮助很重要。",
               "pinyin": "péngyou de bāngzhù hěn zhòngyào.",
               "english": "Help from friends is important.",
-              "teaching_note": "Simple descriptive or narrative use of 帮助."
+              "teaching_note": "Simple descriptive or narrative use of 帮助.",
+              "vocabulary_entry_id": "9f9a625e-992d-5ae4-8b5f-6dc56ae990ec",
+              "vocabulary_example_id": "ca22b438-b375-5f0f-88b9-8e659a2d86dd"
+            },
+            {
+              "id": "ex-tatoeba-2160d99f-d154-5fd4-b2cb-35229bdcb85f",
+              "hanzi": "谁帮助你母亲？",
+              "pinyin": "Shéi bāngzhù nǐ mǔqīn?",
+              "english": "Who helps your mother?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "9f9a625e-992d-5ae4-8b5f-6dc56ae990ec",
+              "vocabulary_example_id": "2160d99f-d154-5fd4-b2cb-35229bdcb85f",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3078805"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3078805,
+                  "author": "hsuan07",
+                  "url": "https://tatoeba.org/en/sentences/show/3078805"
+                },
+                "english": {
+                  "id": 276109,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/276109"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Shei2 bang1zhu4 ni3 mu3qin1?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "eb59e45e6efe87646b41bfa56a497e893ce9cec86aea1598d2ca4c723a295fca",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -1360,7 +1424,9 @@
               "hanzi": "讲个故事吧！",
               "pinyin": "jiǎng gè gùshi ba!",
               "english": "Tell me a story!",
-              "teaching_note": "Short everyday spoken use of 故事."
+              "teaching_note": "Short everyday spoken use of 故事.",
+              "vocabulary_entry_id": "271d5312-f731-574e-ae9f-8a4f0131363e",
+              "vocabulary_example_id": "93d344c4-0521-556c-959f-af1be7b492e1"
             },
             {
               "id": "ex-0650-2",
@@ -1369,7 +1435,66 @@
               "hanzi": "爷爷常给孩子讲故事。",
               "pinyin": "yéye cháng gěi háizi jiǎng gùshi.",
               "english": "Grandpa often tells stories to the children.",
-              "teaching_note": "Simple descriptive or narrative use of 故事."
+              "teaching_note": "Simple descriptive or narrative use of 故事.",
+              "vocabulary_entry_id": "271d5312-f731-574e-ae9f-8a4f0131363e",
+              "vocabulary_example_id": "a39cf990-a95e-5678-a06f-918eb1c16925"
+            },
+            {
+              "id": "ex-tatoeba-042b75be-785f-5b86-acd7-d58320278c1e",
+              "hanzi": "这个故事是我朋友写的。",
+              "pinyin": "Zhège gùshi shì wǒ péngyou xiě de.",
+              "english": "This story was written by my friend.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "271d5312-f731-574e-ae9f-8a4f0131363e",
+              "vocabulary_example_id": "042b75be-785f-5b86-acd7-d58320278c1e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2051558"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2051558,
+                  "author": "cranewang",
+                  "url": "https://tatoeba.org/en/sentences/show/2051558"
+                },
+                "english": {
+                  "id": 2051556,
+                  "author": "Dejo",
+                  "url": "https://tatoeba.org/en/sentences/show/2051556"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4ge5 gu4shi5 shi4 wo3 peng2you5 xie3 de5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "c3c0df71072b6991616adc7c4969e6ce2441d338157898ac21f7de6ff70ceab7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

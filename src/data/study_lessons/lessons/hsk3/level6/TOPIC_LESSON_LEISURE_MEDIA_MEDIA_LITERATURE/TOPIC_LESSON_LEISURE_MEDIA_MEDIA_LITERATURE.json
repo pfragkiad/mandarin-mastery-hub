@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-leisure-media-media-literature",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -389,7 +389,13 @@
     "题": "Characters:题",
     "首": "Characters:首",
     "高": "Characters:高",
-    "齐": "Characters:齐"
+    "齐": "Characters:齐",
+    "服": "Characters:服",
+    "物": "Characters:物",
+    "花": "Characters:花",
+    "衣": "Characters:衣",
+    "钱": "Characters:钱",
+    "食": "Characters:食"
   },
   "sections": {
     "overview": {
@@ -696,22 +702,48 @@
           ],
           "examples": [
             {
-              "id": "ex-3760-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我把成语全部还给老师了。",
-              "pinyin": "Wǒ bǎ chéngyǔ quánbù huángěilǎoshī le.",
-              "english": "I gave all of the Chinese proverbs back to the teacher.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3760-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "问心无愧是一个成语。",
               "pinyin": "Wènxīnwúkuì shì yīge chéngyǔ.",
               "english": "\"Having a clear conscience\" is an idiom.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6ea0ec1b-2888-5560-b5d6-2f7f071f1d03",
+              "vocabulary_example_id": "6d992249-b338-538a-af28-c5f003d51d99",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3760"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9817742,
+                  "author": "Ivanovb",
+                  "url": "https://tatoeba.org/en/sentences/show/9817742"
+                },
+                "english": {
+                  "id": 11277886,
+                  "author": "Aphima",
+                  "url": "https://tatoeba.org/en/sentences/show/11277886"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "73771f1cefb6948cd8debfde0ce915e41b72de5ff3d30d74ff30c33deace947a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -741,22 +773,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4071-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这是我所见过的最大型的构造了。",
-              "pinyin": "Zhè shì wǒ suǒjiàn guò de zuì dàxíng de gòuzào le.",
-              "english": "This is the most massive structure I've ever seen.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4071-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "研究人员分析了桥梁的内部构造。",
               "pinyin": "Yánjiū rényuán fēnxī le qiáoliáng de nèibù gòuzào.",
               "english": "The researchers analyzed the bridge's internal structure.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "55b74be4-09f6-5f80-be20-6790670c81ad",
+              "vocabulary_example_id": "ebb847c6-b4dc-548c-b725-f2e7fe718716"
             }
           ]
         },
@@ -882,7 +907,42 @@
               "hanzi": "他不是诗人；他写的是散文。",
               "pinyin": "Tā bùshi shīrén; tā xiě de shì sǎnwén.",
               "english": "He isn't a poet; he's a prose writer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cc7c4591-d00b-54f5-b856-4f048361a560",
+              "vocabulary_example_id": "5e58a511-b876-5135-a898-0a4504e168c1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4727"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 799239,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/799239"
+                },
+                "english": {
+                  "id": 298219,
+                  "author": "shekitten",
+                  "url": "https://tatoeba.org/en/sentences/show/298219"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "91e4db55fb75ab76a03b7fa83cd2af681b536d7c77539e3c843d8f568fcc92be",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4727-2",
@@ -891,7 +951,9 @@
               "hanzi": "这篇散文以细腻的笔触描写故乡。",
               "pinyin": "Zhè piān sǎnwén yǐ xìnì de bǐchù miáoxiě gùxiāng.",
               "english": "This essay depicts the author's hometown with delicate detail.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cc7c4591-d00b-54f5-b856-4f048361a560",
+              "vocabulary_example_id": "98cf3375-b494-548f-b767-36f5f6561367"
             }
           ]
         },
@@ -921,22 +983,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4778-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "中国诗歌以李白的诗最为有名。",
-              "pinyin": "Zhōngguó shīgē yǐ lǐbái de shī zuìwéi yǒumíng.",
-              "english": "Li Bai's work is the most famous of Chinese poetry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4778-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "比起小说，他更喜欢诗歌。",
               "pinyin": "Bǐqǐ xiǎoshuō, tā gèng xǐhuan shīgē.",
               "english": "He prefers poetry to fiction.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1557c8e1-0c80-52c8-8bbc-6f397ca38ee1",
+              "vocabulary_example_id": "119c8b86-8eb8-5a3f-94a8-04574b2a0895",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4778"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 787311,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/787311"
+                },
+                "english": {
+                  "id": 299554,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/299554"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8bf2409f35c3b3863920968020a518b0fffe2fb652ad353aded6dc00bf8ca5ac",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -966,22 +1054,69 @@
           ],
           "examples": [
             {
-              "id": "ex-4819-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我不觉得电视会代替书籍。",
-              "pinyin": "Wǒ bùjué de diànshì huì dàitì shūjí.",
-              "english": "I don't think television will take the place of books.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4819-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "书籍按主题整齐地排在架上。",
               "pinyin": "Shūjí àn zhǔtí zhěngqí de pái zài jià shàng.",
               "english": "The books were neatly arranged by topic on the shelves.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7adaa3ad-e3d4-5405-97c1-5b54a6b99314",
+              "vocabulary_example_id": "2ae66a86-2f15-527f-9de1-58f350f4d1f7"
+            },
+            {
+              "id": "ex-tatoeba-655c267f-baf8-5a30-8c88-1e4ee88a283c",
+              "hanzi": "我把钱都花在衣服、食物和书籍上了。",
+              "pinyin": "Wǒ bǎ qián dōu huā zài yīfu, shíwù hé shūjí shàng le.",
+              "english": "I spent my money on clothes, food and books.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "7adaa3ad-e3d4-5405-97c1-5b54a6b99314",
+              "vocabulary_example_id": "655c267f-baf8-5a30-8c88-1e4ee88a283c",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "12686159"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 12686159,
+                  "author": "soueihin",
+                  "url": "https://tatoeba.org/en/sentences/show/12686159"
+                },
+                "english": {
+                  "id": 10193663,
+                  "author": "ddnktr",
+                  "url": "https://tatoeba.org/en/sentences/show/10193663"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 ba3 qian2 dou1 hua1 zai4 yi1fu5, shi2wu4 he2 shu1ji2 shang4 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "cb763876afb154d6620a16c808f15d8fbe63d4c9840604c423c705c3bdb06ded",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1107,7 +1242,42 @@
               "hanzi": "我们没机会赢那些一流选手。",
               "pinyin": "Wǒmen méi jīhuì yíng nàxiē yīliú xuǎnshǒu.",
               "english": "We have no chance against those top players.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "882951fc-848a-5556-b0ea-237d64fd083c",
+              "vocabulary_example_id": "aecfb9bd-f111-51f4-946b-75b3e5c6dc18",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5142"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332444,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332444"
+                },
+                "english": {
+                  "id": 54694,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/54694"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "947b5a02834c5f182bcc3a8325da2035370c45f94b6cf681c36c6e046c54bd76",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5142-2",
@@ -1116,7 +1286,9 @@
               "hanzi": "一流的设施为研究提供了良好条件。",
               "pinyin": "Yīliú de shèshī wèi yánjiū tígōng le liánghǎo tiáojiàn.",
               "english": "First-rate facilities provided favorable conditions for research.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "882951fc-848a-5556-b0ea-237d64fd083c",
+              "vocabulary_example_id": "b1bca983-e7e9-530f-8ee4-af1a1c57293e"
             }
           ]
         },
@@ -1146,22 +1318,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5357-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "那位是一个著作等身的教授。",
-              "pinyin": "Nà wèi shì yīge zhùzuò děngshēn de jiàoshòu.",
-              "english": "She's a professor whose works you could stack up to head height.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5357-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这部著作系统介绍了地方历史。",
               "pinyin": "Zhè bù zhùzuò xìtǒng jièshào le dìfāng lìshǐ.",
               "english": "This work gives a systematic account of local history.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0d4185a5-ac10-5283-884d-6834ddda1d7d",
+              "vocabulary_example_id": "d66ad564-8629-548b-a3c4-54b3e1989175"
             }
           ]
         },

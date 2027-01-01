@@ -459,6 +459,16 @@ See the [migration report](../reports/hsk-level1-5-official-numbering-migration.
 
 ## Current app-reference audit
 
+- `reconcile-lesson-examples.py --write` / `--check` applies the separately frozen
+  [lesson example review](../importer/data/lessons/example-reconciliation/README.md)
+  after base lesson imports and Vocabulary overlays. Checks all 6,011 topic items,
+  copies only exact selected Pass additions, removes only exact held rows, retains
+  local IDs/notes and individual attribution, and declares local runtime 3.4.1.
+  Original ZIPs/Core schemas remain exact; unexpected source/target drift fails
+  without refreshing fingerprints. Then run `generate-lesson-summaries.py` and
+  `sync-public-data.py`. Tests: `python scripts/reconcile-lesson-examples.test.py`,
+  including both LF/CRLF checkout styles.
+
 - `reconcile-hsk-app-references.mjs --write` / `--check` audits all current word/lesson/course/manifest/neutral-audio references; `--write` freezes removed metadata offline and strips historical HSK IDs from browser data.
 - `reconcile-lesson-hsk-labels.py --write` / `--check` updates only numeric labels in exported HTML/Markdown, preserving all lesson wording/layout.
 - `import-lessons-hsk3.py` validates the supplied Level 3 source package, normalizes exact source ID/headword/reading tuples offline, validates every combined course placement against current lesson refs, and normalizes companion labels before writing. It never adds an app compatibility map.

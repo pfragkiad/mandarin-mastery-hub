@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-society-government-law-law-rights-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -520,7 +520,42 @@
               "hanzi": "衣服沾上油渍怎么清洗？",
               "pinyin": "Yīfu zhān shàng yóuzì zěnme qīngxǐ?",
               "english": "How do you clean oil stains off clothes?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "904afc47-c144-53c2-b949-11e0d6ef695e",
+              "vocabulary_example_id": "33ab8b86-6b6d-5641-8f05-5b83c5d685b3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4663"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9805390,
+                  "author": "Ivanovb",
+                  "url": "https://tatoeba.org/en/sentences/show/9805390"
+                },
+                "english": {
+                  "id": 13586061,
+                  "author": "LeviHighway",
+                  "url": "https://tatoeba.org/en/sentences/show/13586061"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ce8c7a91c73bed455b0e2b1e9ecb7d51ccca3d77e437df3d1947227958c00265",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4663-2",
@@ -529,7 +564,9 @@
               "hanzi": "她在盆里放了些水，用来清洗蔬菜。",
               "pinyin": "Tā zài pén lǐ fàng le xiē shuǐ, yònglái qīngxǐ shūcài.",
               "english": "She put water in a basin to wash vegetables.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "904afc47-c144-53c2-b949-11e0d6ef695e",
+              "vocabulary_example_id": "6cdf0a98-d578-5759-aef1-468aef4287e5"
             }
           ]
         },
@@ -610,7 +647,42 @@
               "hanzi": "你用什么方式释放压力？",
               "pinyin": "Nǐ yòng shénme fāngshì shìfàng yālì?",
               "english": "How do you relieve stress?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "237f388a-027d-5b24-abcf-45c4e3fe3876",
+              "vocabulary_example_id": "1ea26fb0-74d6-52ad-a6b8-6610ef91b88c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4807"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9955802,
+                  "author": "Akh2403",
+                  "url": "https://tatoeba.org/en/sentences/show/9955802"
+                },
+                "english": {
+                  "id": 9955799,
+                  "author": "Akh2403",
+                  "url": "https://tatoeba.org/en/sentences/show/9955799"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7f1c726bb7b08d2cc8fb16f28cf5dda8088546fc30c29f8affa484966c019d45",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4807-2",
@@ -619,7 +691,9 @@
               "hanzi": "工作人员将获救的鸟释放。",
               "pinyin": "Gōngzuò rényuán jiāng huòjiù de niǎo shìfàng.",
               "english": "Staff released the rescued bird.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "237f388a-027d-5b24-abcf-45c4e3fe3876",
+              "vocabulary_example_id": "2483e0fc-ca18-5273-b5e2-2d2387ff03b0"
             }
           ]
         },
@@ -791,7 +865,42 @@
               "hanzi": "这个坏掉的花瓶无法修复了。",
               "pinyin": "Zhège huàidiào de huāpíng wúfǎ xiūfù le.",
               "english": "This broken vase can't be repaired.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d950e534-ef6b-5f90-9436-4763ed4a281d",
+              "vocabulary_example_id": "bbc5ceb1-cf04-5ec4-b98c-0809fbbf8803",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5082"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 11762465,
+                  "author": "mayun",
+                  "url": "https://tatoeba.org/en/sentences/show/11762465"
+                },
+                "english": {
+                  "id": 59987,
+                  "author": "Eldad",
+                  "url": "https://tatoeba.org/en/sentences/show/59987"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f9bcc9873add5c57c6e609461881a178a6dd8f38871f45fd28c7f2789efd96df",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5082-2",
@@ -800,7 +909,42 @@
               "hanzi": "系统故障的修复工作持续了一整个晚上。",
               "pinyin": "Xìtǒng gùzhàng de xiūfù gōngzuò chíxù le yī zhěnggè wǎnshang.",
               "english": "The repair for the system malfunction lasted for an entire night.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d950e534-ef6b-5f90-9436-4763ed4a281d",
+              "vocabulary_example_id": "8ac6732b-7389-5b70-ada0-44d050b8cd29",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5082"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8789365,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8789365"
+                },
+                "english": {
+                  "id": 8932617,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/8932617"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "63832c6e74564587212981beb0c2d57bdcea0c32a7199a2a86b7d8f348daf0bf",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -837,7 +981,42 @@
               "hanzi": "我为正义而战。",
               "pinyin": "Wǒ wèi zhèngyì ér zhàn.",
               "english": "I fight in the cause of justice.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c85ea701-6579-5996-8ba2-d4b92ead6d1d",
+              "vocabulary_example_id": "63aeb00c-91b0-5d1d-973e-c2f35ccc2ada",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5290"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9583407,
+                  "author": "jin1",
+                  "url": "https://tatoeba.org/en/sentences/show/9583407"
+                },
+                "english": {
+                  "id": 271610,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/271610"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "99968b34b0e74426c481c88de0497d72eac02d60af43184b08d48c64e3759c94",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5290-2",
@@ -846,7 +1025,42 @@
               "hanzi": "教育是通往幸福、和平、正义与成功的道路。",
               "pinyin": "Jiàoyù shì tōngwǎng xìngfú, hépíng, zhèngyì yǔ chénggōng de dàolù.",
               "english": "Education is the path to happiness, peace, righteousness, and success.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c85ea701-6579-5996-8ba2-d4b92ead6d1d",
+              "vocabulary_example_id": "0539fb01-dc2a-59c4-8be2-2044a222cac1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5290"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1394909,
+                  "author": "mtdot",
+                  "url": "https://tatoeba.org/en/sentences/show/1394909"
+                },
+                "english": {
+                  "id": 1008024,
+                  "author": "AOCinJAPAN",
+                  "url": "https://tatoeba.org/en/sentences/show/1008024"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5c0f63a3ee7e8bae28563acdba11afa1d8cdc214bcfbef43e7f032254bf49293",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

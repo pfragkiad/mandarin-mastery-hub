@@ -40,7 +40,7 @@ def updated_validator(raw):
     new = old[:-1] + ",'mandarin-topic-lesson/3.4.0')"
     text = text.replace(old, new)
     text = text.replace("('/3.0.0','/3.1.0','/3.2.0','/3.3.0')", "('/3.0.0','/3.1.0','/3.2.0','/3.3.0','/3.4.0')")
-    h.require(new in text, 'Topic 3.4 semantic validation is not enabled')
+    h.require(new[:-1] in text, 'Topic 3.4 semantic validation is not enabled')
     return text.encode('utf-8')
 
 

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-food-drink-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -562,22 +562,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4269-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "把米饭和鸡蛋及酱油混一下。",
-              "pinyin": "Bǎ mǐfàn hé jīdàn jí jiàngyóu hùnyī xià.",
-              "english": "Mix the rice, egg and soy sauce.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4269-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她在汤中加入少量酱油调味。",
               "pinyin": "Tā zài tāng zhōng jiārù shǎoliàng jiàngyóu tiáowèi.",
               "english": "She added a little soy sauce to season the soup.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6903d406-d4d4-53c4-a697-f4595ec4fa3d",
+              "vocabulary_example_id": "38f03ab4-9282-5693-9837-4d8b006f79cb"
             }
           ]
         },
@@ -820,22 +813,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4411-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "您吃不吃辣椒？",
-              "pinyin": "Nín chī bù chī làjiāo?",
-              "english": "Do you want pepper on it?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4411-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "厨师切碎辣椒后加入锅中。",
               "pinyin": "Chúshī qiēsuì làjiāo hòu jiārù guō zhōng.",
               "english": "The chef chopped the chili peppers and added them to the pot.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "39e18fac-88ee-5099-838e-eb9b866b821a",
+              "vocabulary_example_id": "4ebda845-e254-53ff-a00f-728c7c8c12fb"
             }
           ]
         },

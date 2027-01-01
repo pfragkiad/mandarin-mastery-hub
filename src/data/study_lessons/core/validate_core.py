@@ -4,7 +4,7 @@ Usage: python validate_core.py --self-test
        python validate_core.py --lesson file.json --schema character_lesson.schema.json --catalog-ids /path/catalog_ids.json
        python validate_core.py --curriculum file.json --library-dir /path/to/lessons
 """
-import json, argparse, pathlib, sys, re
+import json, argparse, pathlib, sys, re, copy
 from collections import Counter
 from jsonschema import Draft202012Validator, FormatChecker
 HERE=pathlib.Path(__file__).resolve().parent
@@ -12,10 +12,74 @@ HERE=pathlib.Path(__file__).resolve().parent
 def load(p):return json.loads(pathlib.Path(p).read_text(encoding='utf-8'))
 def check_schema(schema_name,document):
     schema=load(HERE/schema_name)
+    if schema_name=='topic_lesson.schema.json' and document.get('schema_version')=='mandarin-topic-lesson/3.4.1':
+        schema=runtime_topic_schema(schema)
     Draft202012Validator.check_schema(schema)
     problems=list(Draft202012Validator(schema,format_checker=FormatChecker()).iter_errors(document))
     if problems:
         raise ValueError('\n'.join(f"{'.'.join(map(str,e.path))}: {e.message}" for e in problems[:15]))
+
+
+def runtime_topic_schema(source):
+    """Local 3.4.1 word-bank handoff; the pinned 3.4.0 authoring schema stays exact.
+
+    Pass-only selection permits empty/more-than-two example lists. Every other
+    authoring constraint, including three-line patterns, remains in force.
+    Full source/target fidelity is checked by reconcile-lesson-examples.py.
+    """
+    schema=copy.deepcopy(source)
+    schema['properties']['schema_version']['enum'].append('mandarin-topic-lesson/3.4.1')
+    for branch in schema['allOf']:
+        version=branch.get('if',{}).get('properties',{}).get('schema_version',{})
+        if version.get('const')=='mandarin-topic-lesson/3.4.0':
+            version.clear()
+            version['enum']=['mandarin-topic-lesson/3.4.0','mandarin-topic-lesson/3.4.1']
+    examples=schema['$defs']['vocab']['properties']['examples']
+    examples['minItems']=0
+    del examples['maxItems']
+    # A held example has no replacement. Keep its grammar point's ID/prose but
+    # allow the now-unavailable example binding to be absent in runtime only.
+    schema['$defs']['grammar']['required'].remove('example_id')
+    example=schema['$defs']['example']
+    for key in ('vocabulary_entry_id','vocabulary_example_id','linguisticSource','provenance','reviewStatus'):
+        example['properties'][key]={'type':'string','minLength':1}
+    for key in ('source','sourceReference'):
+        example['properties'][key]={'type':'object'}
+    example['dependentRequired']={'vocabulary_entry_id':['vocabulary_example_id'],
+                                  'vocabulary_example_id':['vocabulary_entry_id']}
+    review_schema = {
+        'type': 'object', 'required': ['status', 'kind', 'bindingSha256'],
+        'properties': {'status': {'const': 'Pass'}, 'kind': {'const': 'ai'}}}
+    source_schema = {
+        'required': ['chinese', 'english', 'license', 'license_url', 'review'],
+        'properties': {'review': review_schema}}
+    example['allOf'] = [{
+        'if': {'properties': {'linguisticSource': {'const': 'tatoeba'}}, 'required': ['linguisticSource']},
+        'then': {
+            'required': ['vocabulary_entry_id', 'vocabulary_example_id', 'source', 'sourceReference', 'reviewStatus'],
+            'properties': {'reviewStatus': {'const': 'ai_review_pass'}, 'sourceReference': source_schema}}}]
+    return schema
+
+
+def runtime_example_overlaps(lesson):
+    """Two unchanged teaching lines predate newly selected corpus examples.
+
+    These exact source-bound additions do not author new teaching duplicates.
+    Do not exempt other sentences, records or lessons from the overlap guard.
+    """
+    reviewed={
+        ('topic-health-and-rest','w-183','0d47d49e-7048-57c4-8b76-e3aaff213f0f'):
+            ('我生病了。','4ea575cc0733c57defea077ecb1c6721551d9e6e1e5045e28332a121b16f2caf'),
+        ('topic-school-people-places','w-028','55b2acdc-9dbb-5ca8-8d4b-f4efdeb38d6a'):
+            ('我是大学生。','0edce4e20581a649c16d5ce3ee978d1cc9fe48e4fd3beb7d5e0250d9724df441')}
+    allowed=set()
+    for item in lesson['sections']['vocabulary']['items']:
+        for ex in item['examples']:
+            pair=reviewed.get((lesson['lesson_id'],item['id'],ex.get('vocabulary_example_id')))
+            review=ex.get('sourceReference',{}).get('review',{})
+            if pair and ex['hanzi']==pair[0] and review.get('bindingSha256')==pair[1] and review.get('status')=='Pass':
+                allowed.add(ex['hanzi'])
+    return allowed
 
 def each_dict(obj):
     if isinstance(obj,dict):
@@ -33,6 +97,12 @@ def checks_lesson(lesson,catalog=None,allow_overlap=()):
               'grammar':'general_lesson.schema.json','dialogue':'general_lesson.schema.json',
               'review':'general_lesson.schema.json','generic':'general_lesson.schema.json'}[kind]
     check_schema(expected,lesson)
+    if lesson.get('schema_version')=='mandarin-topic-lesson/3.4.1':
+        example_ids=[ex['id'] for item in lesson['sections']['vocabulary']['items'] for ex in item['examples']]
+        if len(example_ids)!=len(set(example_ids)):raise ValueError('duplicate runtime example ID')
+        linked=list(lesson['sections'].get('featured_example_ids',[]))
+        linked += [point['example_id'] for point in lesson['sections'].get('grammar_points',[]) if 'example_id' in point]
+        if set(linked)-set(example_ids):raise ValueError('unresolved runtime example reference')
     cl=lesson['classification'];primary=cl['primary_topic_id'];topics=cl['topic_ids']
     if primary is not None and primary not in topics:raise ValueError('primary_topic_id must occur in topic_ids')
     taxonomy=load(HERE/'lesson_categories.json')
@@ -89,7 +159,7 @@ def checks_lesson(lesson,catalog=None,allow_overlap=()):
             if len(hanzi)==1 and catalog.get(hanzi) and lesson['metadata']['catalog_character_id']!=catalog[hanzi]:
                 raise ValueError('headword catalog character ID mismatch')
     # Pedagogical v3.1 integrity rules beyond JSON Schema.
-    if lesson['schema_version'] in ('mandarin-topic-lesson/3.1.0','mandarin-topic-lesson/3.2.0','mandarin-topic-lesson/3.3.0','mandarin-topic-lesson/3.4.0'):
+    if lesson['schema_version'] in ('mandarin-topic-lesson/3.1.0','mandarin-topic-lesson/3.2.0','mandarin-topic-lesson/3.3.0','mandarin-topic-lesson/3.4.0','mandarin-topic-lesson/3.4.1'):
         t=lesson['sections']['teaching_plan']
         intro={ref['entry_id'] for v in lesson['sections']['vocabulary']['items']
                for ref in v.get('syllabus_refs',[]) if v.get('learning_role')=='introduced'}
@@ -114,8 +184,8 @@ def checks_lesson(lesson,catalog=None,allow_overlap=()):
             raise ValueError('topic lessons need enough applied (required) practice questions')
         if len(t['dialogue']['turns'])<4 or len(t['reading']['questions'])<2:
             raise ValueError('v3.1 teaching content incomplete')
-        # The two upstream word-detail sentences remain in canonical JSON, but
-        # must not be copied verbatim as new teaching examples.
+        # Recorded word-detail sentences must not be copied as new teaching
+        # examples. Runtime 3.4.1 retains two narrowly bound older teaching lines.
         source_sentences={e['hanzi'] for v in lesson['sections']['vocabulary']['items'] for e in v['examples']}
         fresh=[x for x in t['dialogue']['turns']]
         fresh += [e for pattern in t['patterns'] for e in pattern['examples']]
@@ -123,14 +193,15 @@ def checks_lesson(lesson,catalog=None,allow_overlap=()):
         fresh += [t['guided_building']['model']]
         fresh += [p['model_answer'] for p in t['guided_building']['substitutions']]
         fresh += [p['model_answer'] for p in t['speaking_tasks']]
-        overlap=({e['hanzi'] for e in fresh}&source_sentences)-set(allow_overlap)
+        runtime_overlap=runtime_example_overlaps(lesson) if lesson['schema_version']=='mandarin-topic-lesson/3.4.1' else set()
+        overlap=({e['hanzi'] for e in fresh}&source_sentences)-set(allow_overlap)-runtime_overlap
         if overlap:raise ValueError('v3.1 new examples duplicate existing detail-card examples: '+repr(sorted(overlap)))
         # All written learner-facing utterances are supplied with pinyin and translation.
         for example in fresh:
             if not example.get('pinyin') or not example.get('english'):
                 raise ValueError('missing pinyin/English in new teaching example')
     # Authoring: do not allow source/provenance in learner-facing source blocks.
-    if lesson['schema_version'].endswith(('/3.0.0','/3.1.0','/3.2.0','/3.3.0','/3.4.0')):
+    if lesson['schema_version'].endswith(('/3.0.0','/3.1.0','/3.2.0','/3.3.0','/3.4.0','/3.4.1')):
         forbidden={'report_intake','source_files','original_video','extraction_stats'}
         bad=[key for node in each_dict(lesson) for key in node if key in forbidden]
         if bad:raise ValueError('report-only field(s) in learner lesson: '+str(bad))

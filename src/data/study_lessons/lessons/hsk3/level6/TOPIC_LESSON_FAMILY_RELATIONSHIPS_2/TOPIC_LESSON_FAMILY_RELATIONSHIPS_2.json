@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-family-relationships-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -418,22 +418,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4695-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "对不起，这位子是否被人家占了？",
-              "pinyin": "Duìbuqǐ, zhèwèi zi shìfǒu bèi rénjia zhàn le?",
-              "english": "Excuse me, is this seat taken?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4695-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "山脚下住着几户人家。",
               "pinyin": "Shān jiǎo xià zhù zhe jǐ hù rénjia.",
               "english": "Several households live at the foot of the mountain.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a3a1c26d-3dee-5d76-b1c3-fc287f99781a",
+              "vocabulary_example_id": "06cb6b3b-6b27-573a-b2fb-252aaa9cf7b2"
             }
           ]
         },
@@ -510,7 +503,42 @@
               "hanzi": "敌人的敌人就是同伴。",
               "pinyin": "Dírén de dírén jiùshì tóngbàn.",
               "english": "An enemy of an enemy is a friend.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bfed3b22-6ca7-5890-a08d-a04597cbd6f4",
+              "vocabulary_example_id": "57ffb0ac-9cc0-575a-80f0-b41ca32420cd",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4909"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 426421,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/426421"
+                },
+                "english": {
+                  "id": 426420,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/426420"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d131214f67dd56ccbe22fc79c1e3eae167bb7fb98c600def6d763b22003805f1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4909-2",
@@ -519,7 +547,9 @@
               "hanzi": "她停下脚步，等待后面的同伴。",
               "pinyin": "Tā tíng xià jiǎobù, děngdài hòumiàn de tóngbàn.",
               "english": "She stopped to wait for her companion behind her.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bfed3b22-6ca7-5890-a08d-a04597cbd6f4",
+              "vocabulary_example_id": "2686ea16-6c64-5b45-815f-8575be18490d"
             }
           ]
         },
@@ -805,22 +835,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5266-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我尊敬长辈。",
-              "pinyin": "Wǒ zūnjìng zhǎngbèi.",
-              "english": "I respect the elderly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5266-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "春节时，长辈常给孩子们压岁钱。",
               "pinyin": "Chūnjié shí, zhǎngbèi cháng gěi háizimen yāsuìqián.",
               "english": "At Spring Festival, elders often give children lucky money.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3adc4c26-3401-5866-91be-e08cbc461d1f",
+              "vocabulary_example_id": "1bb2aae3-5622-534b-9fd5-5149fd365859"
             }
           ]
         },
@@ -1009,13 +1032,11 @@
       {
         "id": "gp-2",
         "title": "Using 人家 (rénjia)",
-        "explanation": "人家 (rénjia) means “other people; sb else; he, she or they” (pronoun).",
-        "example_id": "ex-4695-1"
+        "explanation": "人家 (rénjia) means “other people; sb else; he, she or they” (pronoun)."
       }
     ],
     "featured_example_ids": [
       "ex-4677-1",
-      "ex-4695-1",
       "ex-4840-1"
     ],
     "practice": {

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-basic-negation-particles",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -129,7 +129,8 @@
     "话": "Characters:话",
     "述": "Characters:述",
     "陈": "Characters:陈",
-    "题": "Characters:题"
+    "题": "Characters:题",
+    "骗": "Characters:骗"
   },
   "sections": {
     "overview": {
@@ -246,7 +247,9 @@
               "hanzi": "我不要这个。",
               "pinyin": "wǒ bú yào zhège.",
               "english": "I don't want this one.",
-              "teaching_note": "不要 directly rejects an offered object; in some contexts it can sound firm."
+              "teaching_note": "不要 directly rejects an offered object; in some contexts it can sound firm.",
+              "vocabulary_entry_id": "e1c41fde-ff57-4cfd-af6a-632a17896fb4",
+              "vocabulary_example_id": "df618411-f808-4f73-9ac6-6f6fcf229963"
             },
             {
               "id": "ex-015-2",
@@ -255,7 +258,66 @@
               "hanzi": "请不要在这里吃东西。",
               "pinyin": "qǐng búyào zài zhèlǐ chī dōngxi.",
               "english": "Please don't eat here.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "e1c41fde-ff57-4cfd-af6a-632a17896fb4",
+              "vocabulary_example_id": "336018a2-3e45-5200-90b1-dd959de340d0"
+            },
+            {
+              "id": "ex-tatoeba-100bfad9-e909-5d3c-8f95-5387349618f0",
+              "hanzi": "不要骗我。",
+              "pinyin": "Bù yào piàn wǒ.",
+              "english": "Don't deceive me.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "e1c41fde-ff57-4cfd-af6a-632a17896fb4",
+              "vocabulary_example_id": "100bfad9-e909-5d3c-8f95-5387349618f0",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "818424"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 818424,
+                  "author": "tarim222",
+                  "url": "https://tatoeba.org/en/sentences/show/818424"
+                },
+                "english": {
+                  "id": 262454,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/262454"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Bu4 yao4 pian4 wo3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "8b4900815c195845c5c0bae41e11e697c69eefada0135d1ddcf3f0276b30ef6d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-places-directions-geography-places-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -610,7 +610,42 @@
               "hanzi": "澳洲比南美洲小。",
               "pinyin": "Àozhōu bǐ Nánměizhōu xiǎo.",
               "english": "Australia is smaller than South America.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c1d2f95b-96e9-51b0-a2b2-f7415a2c12c6",
+              "vocabulary_example_id": "ebc4d991-213b-52e7-826e-441cb6e9de09",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4544"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333155,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333155"
+                },
+                "english": {
+                  "id": 65144,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/65144"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "16d37d959dd207f6df644d1869e2e661be800a315926cfcbe25d3d98c4bd51e8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4544-2",
@@ -619,7 +654,9 @@
               "hanzi": "这条山脉纵贯南美洲西部。",
               "pinyin": "Zhè tiáo shānmài zòngguàn Nánměizhōu xībù.",
               "english": "This mountain range runs along western South America.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c1d2f95b-96e9-51b0-a2b2-f7415a2c12c6",
+              "vocabulary_example_id": "838ab0f0-9b47-5801-944f-e5435cf3093d"
             }
           ]
         },
@@ -700,7 +737,42 @@
               "hanzi": "这是很有前景的行业。",
               "pinyin": "Zhè shì hěn yǒu qiánjǐng de hángyè.",
               "english": "This is a very promising industry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ac8fe5d4-87ee-5646-93b7-dddba17e77c1",
+              "vocabulary_example_id": "59377500-30ed-5a4a-9eca-848abdc7b87d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4635"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 805177,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/805177"
+                },
+                "english": {
+                  "id": 7844500,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7844500"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "00b3ec4493d05709073ed5c49ed76567a0ff27e8cc7c5d5fa6e0481981cb51f3",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4635-2",
@@ -709,7 +781,9 @@
               "hanzi": "新技术为当地经济发展带来了光明前景。",
               "pinyin": "Xīn jìshù wèi dāngdì jīngjìfāzhǎn dàilái le guāngmíng qiánjǐng.",
               "english": "New technology brought promising prospects for the local economy.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ac8fe5d4-87ee-5646-93b7-dddba17e77c1",
+              "vocabulary_example_id": "65a7f219-8140-5dd3-8cef-8f8aed48138f"
             }
           ]
         },
@@ -745,7 +819,42 @@
               "hanzi": "木头能浮在水面上。",
               "pinyin": "Mùtou néng fú zài shuǐmiàn shàng.",
               "english": "Wood floats in water.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2813a87b-5fe3-524e-aa64-5e9a8a65411a",
+              "vocabulary_example_id": "bb53f817-35aa-5349-85ed-27c733776148",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4836"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 408740,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/408740"
+                },
+                "english": {
+                  "id": 323630,
+                  "author": "TracyPoff",
+                  "url": "https://tatoeba.org/en/sentences/show/323630"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1f31d42b94994fc070f60d0169d431c22b409e0c8edf9d0055bf601572c4f792",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4836-2",
@@ -754,7 +863,9 @@
               "hanzi": "微风在平静的水面吹起细浪。",
               "pinyin": "Wēifēng zài píngjìng de shuǐmiàn chuī qǐ xìlàng.",
               "english": "A breeze raised small ripples on the calm water.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2813a87b-5fe3-524e-aa64-5e9a8a65411a",
+              "vocabulary_example_id": "b428495e-7a97-5ccb-b2e1-15b547b50dda"
             }
           ]
         },
@@ -835,7 +946,9 @@
               "hanzi": "别只看商品的外表。",
               "pinyin": "Bié zhǐ kàn shāngpǐn de wàibiǎo.",
               "english": "Don't judge a product only by its appearance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0228ac63-b91f-5cb2-84ca-6475d9ff12ab",
+              "vocabulary_example_id": "9f6e5060-75f2-5ecb-8409-9f94e3770688"
             },
             {
               "id": "ex-4951-2",
@@ -844,7 +957,42 @@
               "hanzi": "分辨一个人是好人还是坏人不能仅凭外表。",
               "pinyin": "Fēnbiàn yīgèrén shì hǎorén háishi huàirén bùnéng jǐn píng wàibiǎo.",
               "english": "We cannot tell a good person from a bad one by looks alone.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0228ac63-b91f-5cb2-84ca-6475d9ff12ab",
+              "vocabulary_example_id": "aadb7d99-9a2f-501d-ba47-2d758cb390e6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4951"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 353508,
+                  "author": "ruicong",
+                  "url": "https://tatoeba.org/en/sentences/show/353508"
+                },
+                "english": {
+                  "id": 40018,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/40018"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6574fdac4aa75d1ff7c5207c2b0b0e1f76064146477af3385c303ecb5df7c3dd",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -925,16 +1073,42 @@
               "hanzi": "英语有很多法语外来词。",
               "pinyin": "Yīngyǔ yǒu hěn duō fǎyǔ wàilái cí.",
               "english": "English has many loan words from French.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4955-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "本地人、外来人齐心共创上海新文明。",
-              "pinyin": "Běndìrén, wàilái rén qíxīn gòng chuàng shànghǎi xīn wénmíng.",
-              "english": "Native Chinese people are working alongside foreigners to change the culture of Shanghai.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a9a2554c-679a-5c31-a51a-10de0b953816",
+              "vocabulary_example_id": "38437dde-a7cd-51e5-8ac8-92b257957454",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4955"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9955930,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9955930"
+                },
+                "english": {
+                  "id": 579662,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/579662"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fffe416863644ce04e2170c326b51319c025235c0fbbc0fd3e0acf14b66ac9c1",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1009,22 +1183,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5137-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这一带的方言使用者数量居多。",
-              "pinyin": "Zhè yídài de fāngyán shǐyòngzhě shùliàng jūduō.",
-              "english": "Speakers of the dialect are in the majority in this region.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5137-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这一带曾是重要的贸易中心。",
               "pinyin": "Zhè yídài céng shì zhòngyào de màoyìzhōngxīn.",
               "english": "This area was once an important trading center.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "49fb8713-09d0-51bd-b87d-2edf0d5bf28f",
+              "vocabulary_example_id": "76b0a5f2-4445-5951-9bca-094c919de8f4"
             }
           ]
         },
@@ -1152,16 +1319,42 @@
               "hanzi": "我害羞得不敢正面看她的脸。",
               "pinyin": "Wǒ hàixiū de bù gǎn zhèngmiàn kàn tā de liǎn.",
               "english": "I was too shy to look her in the face.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5289-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "你把书拿反了，这是反面，这才是正面。",
-              "pinyin": "Nǐ bǎ shū ná fǎn le, zhè shì fǎnmiàn, zhè cái shì zhèngmiàn.",
-              "english": "You're holding the book upside-down. This is upside-down and this is right-side up.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3f4ae014-c90a-558a-be8e-e659f0b2e427",
+              "vocabulary_example_id": "23370aa3-b1c6-5b91-a143-2e1e949f8bfc",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5289"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2031392,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2031392"
+                },
+                "english": {
+                  "id": 255390,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/255390"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "71571fc375fcbb1d76e353a1573a7a6ec3b1dd4f3c91dedd9f7f4e47a623ef31",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

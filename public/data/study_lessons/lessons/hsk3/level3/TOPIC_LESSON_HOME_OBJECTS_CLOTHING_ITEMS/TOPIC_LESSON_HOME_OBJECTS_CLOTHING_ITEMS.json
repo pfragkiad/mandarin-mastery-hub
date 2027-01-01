@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-clothes-and-belongings",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -211,7 +211,15 @@
     "面": "Characters:面",
     "鞋": "Characters:鞋",
     "顺": "Characters:顺",
-    "骑": "Characters:骑"
+    "骑": "Characters:骑",
+    "不": "Characters:不",
+    "健": "Characters:健",
+    "害": "Characters:害",
+    "对": "Characters:对",
+    "幸": "Characters:幸",
+    "康": "Characters:康",
+    "福": "Characters:福",
+    "让": "Characters:让"
   },
   "sections": {
     "overview": {
@@ -909,7 +917,9 @@
               "hanzi": "晚上我们看电视。",
               "pinyin": "wǎnshang wǒmen kàn diànshì.",
               "english": "We watch TV in the evening.",
-              "teaching_note": "看电视 is the standard expression for watching television."
+              "teaching_note": "看电视 is the standard expression for watching television.",
+              "vocabulary_entry_id": "c21b2287-7ab3-4d85-9278-46f113103acb",
+              "vocabulary_example_id": "fa7d292d-766d-48fd-b21f-9c939e6c94e5"
             },
             {
               "id": "ex-0036-2",
@@ -918,7 +928,66 @@
               "hanzi": "这个房间里有电视，也有电脑。",
               "pinyin": "zhège fángjiān lǐ yǒu diànshì, yě yǒu diànnǎo.",
               "english": "There is a television and a computer in this room.",
-              "teaching_note": "Location phrase 房间里 makes the description of equipment in a room explicit."
+              "teaching_note": "Location phrase 房间里 makes the description of equipment in a room explicit.",
+              "vocabulary_entry_id": "c21b2287-7ab3-4d85-9278-46f113103acb",
+              "vocabulary_example_id": "c8d24a02-19d8-5ea4-b3a3-df28a7453772"
+            },
+            {
+              "id": "ex-tatoeba-3cf4a807-5cb7-58cc-905c-d34a1f4564a9",
+              "hanzi": "买新的电视不会让你幸福。",
+              "pinyin": "Mǎi xīn de diànshì bù huì ràng nǐ xìngfú.",
+              "english": "Buying a new TV won't make you happy.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c21b2287-7ab3-4d85-9278-46f113103acb",
+              "vocabulary_example_id": "3cf4a807-5cb7-58cc-905c-d34a1f4564a9",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2585781"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2585781,
+                  "author": "svhschinese",
+                  "url": "https://tatoeba.org/en/sentences/show/2585781"
+                },
+                "english": {
+                  "id": 2171098,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/2171098"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Mai3 xin1 de5 dian4shi4 bu4 hui4 rang4 ni3 xing4fu2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "3586328d0d571aebb8e6194313a49c572293416cea170e3cdfc38dd0d01e0588",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -954,7 +1023,9 @@
               "hanzi": "这些东西是谁的？",
               "pinyin": "zhèxiē dōngxi shì shéi de?",
               "english": "Whose things are these?",
-              "teaching_note": "谁 asks about the owner; 谁 can be pronounced shéi or shuí, here read shéi."
+              "teaching_note": "谁 asks about the owner; 谁 can be pronounced shéi or shuí, here read shéi.",
+              "vocabulary_entry_id": "1181eb1a-9a7d-41b6-a3e4-c9e20dcdae24",
+              "vocabulary_example_id": "4bd4cfbf-bc78-4e47-84dd-3933961f1ca0"
             },
             {
               "id": "ex-0040-2",
@@ -963,7 +1034,66 @@
               "hanzi": "请拿好你的东西。",
               "pinyin": "qǐng ná hǎo nǐ de dōngxi.",
               "english": "Please take care of your belongings.",
-              "teaching_note": "Short everyday instruction or request using 东西; the tone is polite or neutral."
+              "teaching_note": "Short everyday instruction or request using 东西; the tone is polite or neutral.",
+              "vocabulary_entry_id": "1181eb1a-9a7d-41b6-a3e4-c9e20dcdae24",
+              "vocabulary_example_id": "b181e460-a4a8-578a-b5b5-71b059f2b038"
+            },
+            {
+              "id": "ex-tatoeba-615decb7-b73e-5cd6-bf0e-2cfed97ec0aa",
+              "hanzi": "这些东西对健康有害吗？",
+              "pinyin": "Zhèxiē dōngxi duì jiànkāng yǒuhài ma?",
+              "english": "Will this stuff jeopardize my health?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "1181eb1a-9a7d-41b6-a3e4-c9e20dcdae24",
+              "vocabulary_example_id": "615decb7-b73e-5cd6-bf0e-2cfed97ec0aa",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1872166"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1872166,
+                  "author": "sixtynine",
+                  "url": "https://tatoeba.org/en/sentences/show/1872166"
+                },
+                "english": {
+                  "id": 1872151,
+                  "author": "sixtynine",
+                  "url": "https://tatoeba.org/en/sentences/show/1872151"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zhe4xie1 dong1xi5 dui4 jian4kang1 you3hai4 ma5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "c5604681f04531da85a047aac1267faa11ca911a6305764b75f1d0a6f169b1c8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

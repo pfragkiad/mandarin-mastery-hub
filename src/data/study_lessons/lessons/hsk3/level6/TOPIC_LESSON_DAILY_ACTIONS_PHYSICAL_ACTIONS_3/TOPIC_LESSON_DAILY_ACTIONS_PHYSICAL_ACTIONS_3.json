@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-physical-actions-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -908,7 +908,42 @@
               "hanzi": "我的猴子逃跑了！",
               "pinyin": "Wǒ de hóuzi táopǎo le!",
               "english": "My monkey ran away!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dea596ab-3091-5846-b068-3b7f5f45be1c",
+              "vocabulary_example_id": "a92dc390-b8c6-54fc-8a0b-b94590188a8d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4871"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 537046,
+                  "author": "tomkun01",
+                  "url": "https://tatoeba.org/en/sentences/show/537046"
+                },
+                "english": {
+                  "id": 537045,
+                  "author": "tomkun01",
+                  "url": "https://tatoeba.org/en/sentences/show/537045"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6fc27cb85aa5c43f1dbb07f0894f8aaa23672d06ac30063f648639ab8f91325d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4871-2",
@@ -917,7 +952,42 @@
               "hanzi": "他每次逃跑都回到这个地区。",
               "pinyin": "Tā měicì táopǎo dōu huídào zhège dìqū.",
               "english": "Each time he escaped, he returned to this region.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dea596ab-3091-5846-b068-3b7f5f45be1c",
+              "vocabulary_example_id": "2e44fc1f-7d0c-5ea3-9f00-92ea2259f427",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4871"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 602883,
+                  "author": "baisong",
+                  "url": "https://tatoeba.org/en/sentences/show/602883"
+                },
+                "english": {
+                  "id": 301373,
+                  "author": "Dejo",
+                  "url": "https://tatoeba.org/en/sentences/show/301373"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "dc7e15fc0f3f9a416af8f455955675f6b80c8c391ef0777e0a66949189b7a953",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -953,7 +1023,42 @@
               "hanzi": "德国被韩国淘汰。",
               "pinyin": "Déguó bèi hánguó táotài.",
               "english": "Germany was eliminated by South Korea.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "343fa379-1313-5bca-9c76-9e9d08d19dbd",
+              "vocabulary_example_id": "18bbef46-b5f1-5082-9c01-b3ef3151d5a3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4873"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 6967108,
+                  "author": "adamtrousers",
+                  "url": "https://tatoeba.org/en/sentences/show/6967108"
+                },
+                "english": {
+                  "id": 7767807,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7767807"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c50fbbab36550c0d6f4f093e9ef4a022221796ccf7d7e484e9232e0ab088c1bd",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4873-2",
@@ -962,7 +1067,9 @@
               "hanzi": "旧设备逐渐被工厂淘汰。",
               "pinyin": "Jiù shèbèi zhújiàn bèi gōngchǎng táotài.",
               "english": "The factory gradually phased out the old equipment.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "343fa379-1313-5bca-9c76-9e9d08d19dbd",
+              "vocabulary_example_id": "2d2a24d1-dde8-50a6-b373-68744e059034"
             }
           ]
         },
@@ -1088,7 +1195,42 @@
               "hanzi": "我不像我以前那么拖延了。",
               "pinyin": "Wǒ bù xiàng wǒ yǐqián nàme tuōyán le.",
               "english": "I don't procrastinate as much as I used to.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c5a50c4f-187b-5ea2-943d-e32fe7e3c8b6",
+              "vocabulary_example_id": "0ca56fca-3fa9-5ace-b3a3-0e546c6026f4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4946"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8792021,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8792021"
+                },
+                "english": {
+                  "id": 4497483,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/4497483"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "df208e019962789ad0a488f76f0f3eee9e6d1707d5a4ccc164a99463476d71be",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4946-2",
@@ -1097,7 +1239,42 @@
               "hanzi": "不要拖延去找工作的事。",
               "pinyin": "Búyào tuōyán qù zhǎo gōngzuò de shì.",
               "english": "Stop putting off finding a job.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c5a50c4f-187b-5ea2-943d-e32fe7e3c8b6",
+              "vocabulary_example_id": "1c3d7951-b15c-5b67-a941-5a6442ad302d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4946"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 798310,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/798310"
+                },
+                "english": {
+                  "id": 327610,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/327610"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6178ed2d6449d3f17c2e339e37a4f855e94d51b3c9d63af7bb5d8febbeabfbfc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

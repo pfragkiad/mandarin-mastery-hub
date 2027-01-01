@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-geography-and-public-places",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -226,7 +226,11 @@
     "顶": "Characters:顶",
     "风": "Characters:风",
     "首": "Characters:首",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "帜": "Characters:帜",
+    "征": "Characters:征",
+    "旗": "Characters:旗",
+    "象": "Characters:象"
   },
   "sections": {
     "overview": {
@@ -1117,7 +1121,9 @@
               "hanzi": "你去过哪个国家？",
               "pinyin": "nǐ qù guo nǎge guójiā?",
               "english": "Which countries have you been to?",
-              "teaching_note": "Short everyday spoken use of 国家."
+              "teaching_note": "Short everyday spoken use of 国家.",
+              "vocabulary_entry_id": "2cfbdfd6-4007-58df-8060-f723eb7e8a6a",
+              "vocabulary_example_id": "77bd585d-ec40-5399-bcba-9048bf1b15ca"
             },
             {
               "id": "ex-0658-2",
@@ -1126,7 +1132,66 @@
               "hanzi": "中国是一个很大的国家。",
               "pinyin": "Zhōngguó shì yí ge hěn dà de guójiā.",
               "english": "China is a very large country.",
-              "teaching_note": "Simple descriptive or narrative use of 国家."
+              "teaching_note": "Simple descriptive or narrative use of 国家.",
+              "vocabulary_entry_id": "2cfbdfd6-4007-58df-8060-f723eb7e8a6a",
+              "vocabulary_example_id": "6a550360-7325-5954-84b9-5310467c9da8"
+            },
+            {
+              "id": "ex-tatoeba-ec2ad95f-9da5-5034-9b28-16e0007b2006",
+              "hanzi": "旗帜是国家象征。",
+              "pinyin": "Qízhì shì guójiā xiàngzhēng.",
+              "english": "A flag is a national symbol.",
+              "style": "written",
+              "register": "plain_written",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "2cfbdfd6-4007-58df-8060-f723eb7e8a6a",
+              "vocabulary_example_id": "ec2ad95f-9da5-5034-9b28-16e0007b2006",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2520860"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2520860,
+                  "author": "europeanlanguages",
+                  "url": "https://tatoeba.org/en/sentences/show/2520860"
+                },
+                "english": {
+                  "id": 7805713,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7805713"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Qi2zhi4 shi4 guo2jia1 xiang4zheng1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "512e5e8618d82823058e923d8edaa6b9420a0a13a26039ed9240a8ebd1717f68",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

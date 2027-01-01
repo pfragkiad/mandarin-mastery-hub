@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-cities-streets-buildings",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -209,7 +209,13 @@
     "面": "Characters:面",
     "饭": "Characters:饭",
     "馆": "Characters:馆",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "丽": "Characters:丽",
+    "帜": "Characters:帜",
+    "征": "Characters:征",
+    "旗": "Characters:旗",
+    "美": "Characters:美",
+    "象": "Characters:象"
   },
   "sections": {
     "overview": {
@@ -331,7 +337,9 @@
               "hanzi": "地点在哪儿？",
               "pinyin": "dìdiǎn zài nǎr?",
               "english": "Where is the location?",
-              "teaching_note": "Short everyday spoken use of 地点."
+              "teaching_note": "Short everyday spoken use of 地点.",
+              "vocabulary_entry_id": "ad4da816-772b-5676-8515-2f4abe98bf6f",
+              "vocabulary_example_id": "491ec88a-19be-56ac-96a9-e9d63b619bdc"
             },
             {
               "id": "ex-0590-2",
@@ -340,7 +348,66 @@
               "hanzi": "比赛的地点是学校体育馆。",
               "pinyin": "bǐsài de dìdiǎn shì xuéxiào tǐyùguǎn.",
               "english": "The match will take place in the school gym.",
-              "teaching_note": "Simple descriptive or narrative use of 地点."
+              "teaching_note": "Simple descriptive or narrative use of 地点.",
+              "vocabulary_entry_id": "ad4da816-772b-5676-8515-2f4abe98bf6f",
+              "vocabulary_example_id": "a8490982-0e3e-5f9f-ad73-1a0ede82a5df"
+            },
+            {
+              "id": "ex-tatoeba-02ffb95d-4ddd-5868-9175-4f3aa9465bbb",
+              "hanzi": "集合地点是哪儿？",
+              "pinyin": "Jíhé dìdiǎn shì nǎr?",
+              "english": "Where is the assembly point?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ad4da816-772b-5676-8515-2f4abe98bf6f",
+              "vocabulary_example_id": "02ffb95d-4ddd-5868-9175-4f3aa9465bbb",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "5153278"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5153278,
+                  "author": "musclegirlxyp",
+                  "url": "https://tatoeba.org/en/sentences/show/5153278"
+                },
+                "english": {
+                  "id": 5241606,
+                  "author": "cinqhiboux",
+                  "url": "https://tatoeba.org/en/sentences/show/5241606"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "musclegirlxyp",
+                    "markedReviewed": true,
+                    "text": "Ji2he2 di4dian3 shi4 na3r5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "f6d8bf303876e17dd90c393f027bc20166e9d5dc49e9c6cdc1c2b652eda874ae",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -376,7 +443,9 @@
               "hanzi": "这是什么地方？",
               "pinyin": "zhè shì shénme dìfang?",
               "english": "What place is this?",
-              "teaching_note": "Short everyday spoken use of 地方."
+              "teaching_note": "Short everyday spoken use of 地方.",
+              "vocabulary_entry_id": "ee47d092-bb3f-56c8-a4ef-04be1e756952",
+              "vocabulary_example_id": "e24a6696-6ddc-54fd-82bd-a852d6cad88c"
             },
             {
               "id": "ex-0591-2",
@@ -385,7 +454,66 @@
               "hanzi": "这个地方很安静。",
               "pinyin": "zhège dìfang hěn ānjìng.",
               "english": "This place is very quiet.",
-              "teaching_note": "Simple descriptive or narrative use of 地方."
+              "teaching_note": "Simple descriptive or narrative use of 地方.",
+              "vocabulary_entry_id": "ee47d092-bb3f-56c8-a4ef-04be1e756952",
+              "vocabulary_example_id": "a3f2d815-b11f-5e65-ae05-e1bdb34b7095"
+            },
+            {
+              "id": "ex-tatoeba-21bbd6b5-7b3e-5078-bef2-3b0e13eb022b",
+              "hanzi": "世界上最美丽的地方在哪里？",
+              "pinyin": "Shìjiè shàng zuì měilì de dìfang zài nǎlǐ?",
+              "english": "Where is the most beautiful place in the world?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ee47d092-bb3f-56c8-a4ef-04be1e756952",
+              "vocabulary_example_id": "21bbd6b5-7b3e-5078-bef2-3b0e13eb022b",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2335959"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2335959,
+                  "author": "anndiana",
+                  "url": "https://tatoeba.org/en/sentences/show/2335959"
+                },
+                "english": {
+                  "id": 533100,
+                  "author": "blay_paul",
+                  "url": "https://tatoeba.org/en/sentences/show/533100"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Shi4jie4 shang4 zui4 mei3li4 de5 di4fang5 zai4 na3li3?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "7cdbc61bc1e2c2b2221f038b4ced875bb3eaa46ca8ccb636e8db5341477ab115",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -465,7 +593,9 @@
               "hanzi": "去公园走走吧！",
               "pinyin": "qù gōngyuán zǒu zǒu ba!",
               "english": "Let's take a walk in the park!",
-              "teaching_note": "Short everyday spoken use of 公园."
+              "teaching_note": "Short everyday spoken use of 公园.",
+              "vocabulary_entry_id": "fe6b0d3e-9a21-508e-81c0-d63c87a15398",
+              "vocabulary_example_id": "0ac79868-7ec8-5969-b713-a44ef0500f45"
             },
             {
               "id": "ex-0649-2",
@@ -474,7 +604,66 @@
               "hanzi": "这个公园里有很多树。",
               "pinyin": "zhège gōngyuán lǐ yǒu hěn duō shù.",
               "english": "There are many trees in this park.",
-              "teaching_note": "Simple descriptive or narrative use of 公园."
+              "teaching_note": "Simple descriptive or narrative use of 公园.",
+              "vocabulary_entry_id": "fe6b0d3e-9a21-508e-81c0-d63c87a15398",
+              "vocabulary_example_id": "a0efc897-3273-520c-9ebf-ac47532d9ae6"
+            },
+            {
+              "id": "ex-tatoeba-7e08be33-3c11-5781-89d0-79477c327e88",
+              "hanzi": "公园里有很多人。",
+              "pinyin": "Gōngyuán lǐ yǒu hěn duō rén.",
+              "english": "There are many people in the park.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "fe6b0d3e-9a21-508e-81c0-d63c87a15398",
+              "vocabulary_example_id": "7e08be33-3c11-5781-89d0-79477c327e88",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "332847"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332847,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332847"
+                },
+                "english": {
+                  "id": 240421,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/240421"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Gong1yuan2 li3 you3 hen3 duo1 ren2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "3585c170a965947fa72dd4aa15a644d58f765cfa7211f14f1a6946d333a354ed",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -511,7 +700,9 @@
               "hanzi": "你去过哪个国家？",
               "pinyin": "nǐ qù guo nǎge guójiā?",
               "english": "Which countries have you been to?",
-              "teaching_note": "Short everyday spoken use of 国家."
+              "teaching_note": "Short everyday spoken use of 国家.",
+              "vocabulary_entry_id": "2cfbdfd6-4007-58df-8060-f723eb7e8a6a",
+              "vocabulary_example_id": "77bd585d-ec40-5399-bcba-9048bf1b15ca"
             },
             {
               "id": "ex-0658-2",
@@ -520,7 +711,66 @@
               "hanzi": "中国是一个很大的国家。",
               "pinyin": "Zhōngguó shì yí ge hěn dà de guójiā.",
               "english": "China is a very large country.",
-              "teaching_note": "Simple descriptive or narrative use of 国家."
+              "teaching_note": "Simple descriptive or narrative use of 国家.",
+              "vocabulary_entry_id": "2cfbdfd6-4007-58df-8060-f723eb7e8a6a",
+              "vocabulary_example_id": "6a550360-7325-5954-84b9-5310467c9da8"
+            },
+            {
+              "id": "ex-tatoeba-ec2ad95f-9da5-5034-9b28-16e0007b2006",
+              "hanzi": "旗帜是国家象征。",
+              "pinyin": "Qízhì shì guójiā xiàngzhēng.",
+              "english": "A flag is a national symbol.",
+              "style": "written",
+              "register": "plain_written",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "2cfbdfd6-4007-58df-8060-f723eb7e8a6a",
+              "vocabulary_example_id": "ec2ad95f-9da5-5034-9b28-16e0007b2006",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2520860"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2520860,
+                  "author": "europeanlanguages",
+                  "url": "https://tatoeba.org/en/sentences/show/2520860"
+                },
+                "english": {
+                  "id": 7805713,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7805713"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Qi2zhi4 shi4 guo2jia1 xiang4zheng1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "512e5e8618d82823058e923d8edaa6b9420a0a13a26039ed9240a8ebd1717f68",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

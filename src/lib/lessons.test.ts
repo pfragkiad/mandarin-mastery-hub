@@ -69,8 +69,10 @@ describe('lesson index', () => {
     expect(ids.filter(id => id.startsWith('char-')).sort()).toEqual(['char-4EE5', 'char-6B21']);
     expect(ids.filter(id => id.startsWith('topic-')).length).toBe(327);
     expect(ids.filter(id => id.startsWith('grammar-')).sort()).toEqual(['grammar-measure-words', 'grammar-time-and-dates']);
-    // Core v3.6 (three-line patterns): topic lessons 3.4.0; character lessons still declare 3.2.0.
-    expect(lessonSummaries.filter(s => s.id.startsWith('topic-')).every(s => s.schemaVersion === 'mandarin-topic-lesson/3.4.0')).toBe(true);
+    // Pinned authoring lessons remain 3.4.0; the source-bound example handoff
+    // declares local runtime 3.4.1. Both keep the same three-line teaching plan.
+    expect(lessonSummaries.filter(s => s.id.startsWith('topic-')).every(s => ['mandarin-topic-lesson/3.4.0', 'mandarin-topic-lesson/3.4.1'].includes(s.schemaVersion))).toBe(true);
+    expect(lessonSummaries.filter(s => s.schemaVersion === 'mandarin-topic-lesson/3.4.1')).toHaveLength(194);
     expect(lessonSummaries.filter(s => s.id.startsWith('char-')).every(s => s.schemaVersion === 'mandarin-character-lesson/3.2.0')).toBe(true);
   });
 });

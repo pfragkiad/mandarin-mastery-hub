@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-school-language-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -762,7 +762,42 @@
               "hanzi": "他是数学系的导师。",
               "pinyin": "Tā shì shùxué xì de dǎoshī.",
               "english": "He is a tutor for the math department.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fc06a0d1-f09b-59e4-bf09-ab175f0caad8",
+              "vocabulary_example_id": "295ab877-2f02-54bd-ab93-2784d73a5190",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3876"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4262367,
+                  "author": "mng",
+                  "url": "https://tatoeba.org/en/sentences/show/4262367"
+                },
+                "english": {
+                  "id": 4261682,
+                  "author": "orcrist",
+                  "url": "https://tatoeba.org/en/sentences/show/4261682"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "667f53b2dd2b3d58c1d45e2e94364ba5be1e2df97be68047acfcae18a5ebdad2",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3876-2",
@@ -771,7 +806,9 @@
               "hanzi": "导师指导学生修改研究计划。",
               "pinyin": "Dǎoshī zhǐdǎo xuéshēng xiūgǎi yánjiū jìhuà.",
               "english": "The supervisor guided the student in revising the research plan.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fc06a0d1-f09b-59e4-bf09-ab175f0caad8",
+              "vocabulary_example_id": "c3065da4-6329-58b6-a614-a97f27ad700b"
             }
           ]
         },
@@ -805,7 +842,42 @@
               "hanzi": "我是倒数第二个得知这个坏消息的。",
               "pinyin": "Wǒ shì dàoshù dì'èr gè dézhī zhège huài xiāoxi de.",
               "english": "I was the second to last person to hear the bad news.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2bb103aa-6078-5df1-9821-cdfd00d271ec",
+              "vocabulary_example_id": "cb593f2b-95b4-5f11-92fd-3572d5c21140",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3884"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1856766,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1856766"
+                },
+                "english": {
+                  "id": 1806435,
+                  "author": "emmettricks",
+                  "url": "https://tatoeba.org/en/sentences/show/1806435"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b7a22a86920d73db07e1a52c0d4834e56b4f01a70a9b70b398fb23194f672644",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3884-2",
@@ -814,7 +886,42 @@
               "hanzi": "她读了信，由此得知他的死讯。",
               "pinyin": "Tā dú le xìn, yóu cǐ dézhī tā de sǐxùn.",
               "english": "She read the letter, and so she came to learn that he was dead.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2bb103aa-6078-5df1-9821-cdfd00d271ec",
+              "vocabulary_example_id": "515885b1-b651-56d2-94fd-d12241f4eebc",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3884"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1324010,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1324010"
+                },
+                "english": {
+                  "id": 1183206,
+                  "author": "Ignoto",
+                  "url": "https://tatoeba.org/en/sentences/show/1183206"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0c61105dd00640e9dc44cfaea703415d2d7ed55e06b2949fdcc7ab87172fd818",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -848,16 +955,42 @@
               "hanzi": "你认为这是语言还是方言？",
               "pinyin": "Nǐ rènwéi zhè shì yǔyán háishi fāngyán?",
               "english": "Do you think this is a language or a dialect?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3971-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "德伦特方言是低地撒克逊地区的一个方言群。",
-              "pinyin": "Délúntè fāngyán shì dīdì sākèxùn dìqū de yīge fāngyán qún.",
-              "english": "Drents is a group of variants of the Low Saxon regional language.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d4afffcf-a7ce-5a6d-a2cc-afa3ece308d9",
+              "vocabulary_example_id": "81b26969-ba8c-5b07-97b4-3f69b9546e2a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3971"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9991965,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9991965"
+                },
+                "english": {
+                  "id": 10372339,
+                  "author": "DaoSeng",
+                  "url": "https://tatoeba.org/en/sentences/show/10372339"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "00f8ee8ec713e9ceb948f871d0b70b27d65fa96bb8538edaf938e0a201d0a66b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1143,22 +1276,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4265-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "给他讲解一下你的困境。",
-              "pinyin": "Gěi tā jiǎngjiě yíxià nǐ de kùnjìng.",
-              "english": "Explain to him the difficult situation you are in.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4265-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "导游为游客讲解古塔的历史。",
               "pinyin": "Dǎoyóu wèi yóukè jiǎngjiě gǔtǎ de lìshǐ.",
               "english": "The guide explained the ancient tower's history to the visitors.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fe66bf4f-7f01-52f4-a700-6c45b2c7b231",
+              "vocabulary_example_id": "6671f2ff-6fe0-5b2d-b5e7-46c06604fca7"
             }
           ]
         },
@@ -1192,7 +1318,42 @@
               "hanzi": "他擅长解答数学难题。",
               "pinyin": "Tā shàncháng jiědá shùxué nántí.",
               "english": "He is good at solving complicated mathematical problems.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1fded06b-d6b2-521c-9054-5e0595d4680c",
+              "vocabulary_example_id": "a83ea21d-d42a-5d3d-87c3-472966c5cf91",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4293"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3076567,
+                  "author": "tommyfang95",
+                  "url": "https://tatoeba.org/en/sentences/show/3076567"
+                },
+                "english": {
+                  "id": 303470,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/303470"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "83e4c48aa0ccd492f6671aa6a2600c0ac2ec42bda0aaaa0e0909bbecb95b4a09",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4293-2",
@@ -1201,7 +1362,9 @@
               "hanzi": "专家逐一解答了居民提出的问题。",
               "pinyin": "Zhuānjiā zhúyī jiědá le jūmín tíchū de wèntí.",
               "english": "Experts answered the residents' questions one by one.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1fded06b-d6b2-521c-9054-5e0595d4680c",
+              "vocabulary_example_id": "ea95c5ba-13f2-5c49-988e-f19e17231787"
             }
           ]
         }

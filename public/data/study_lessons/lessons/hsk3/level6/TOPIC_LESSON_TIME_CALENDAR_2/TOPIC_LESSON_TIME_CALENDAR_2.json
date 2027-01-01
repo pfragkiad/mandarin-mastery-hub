@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-time-calendar-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -434,7 +434,42 @@
               "hanzi": "他们的想法太过时了。",
               "pinyin": "Tāmen de xiǎngfǎ tài guòshí le.",
               "english": "Their way of thinking is behind the times.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d4646697-11ea-511c-ba04-b40bf311aaeb",
+              "vocabulary_example_id": "70c750b5-7849-5eb2-96d5-35c3954f01dc",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4115"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 423191,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/423191"
+                },
+                "english": {
+                  "id": 305206,
+                  "author": "CS",
+                  "url": "https://tatoeba.org/en/sentences/show/305206"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "40d9e56f8d2945db8c7fe8620e27c6e2e78535ac3c6b5195d63bec60d9ad0b4c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4115-2",
@@ -443,7 +478,9 @@
               "hanzi": "风吹过时，树枝不断摇动。",
               "pinyin": "Fēng chuī guòshí, shùzhī búduàn yáodòng.",
               "english": "The branches kept swaying as the wind blew.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d4646697-11ea-511c-ba04-b40bf311aaeb",
+              "vocabulary_example_id": "ccec5109-ace1-54d1-8c8e-1111a2baf0fd"
             }
           ]
         },
@@ -477,7 +514,42 @@
               "hanzi": "那可真罕见啊。",
               "pinyin": "Nà kě zhēn hǎnjiàn a.",
               "english": "It's really rare.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7cd18ca6-fd20-5202-b9be-06bfc8f66cc0",
+              "vocabulary_example_id": "52ea22d9-b7ad-5702-8370-fb550aab54a2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4124"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 13943177,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/13943177"
+                },
+                "english": {
+                  "id": 2249227,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2249227"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5b70ff243fd9c7988757c9e48f2dc160cf91313a668b8dc5350b25723c261638",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4124-2",
@@ -486,7 +558,9 @@
               "hanzi": "这种高山植物在本地极为罕见。",
               "pinyin": "Zhè zhǒng gāoshān zhíwù zài běndì jíwéi hǎnjiàn.",
               "english": "This alpine plant is extremely rare locally.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7cd18ca6-fd20-5202-b9be-06bfc8f66cc0",
+              "vocabulary_example_id": "c3b40e51-4b91-5ac8-b6e8-2d99c9b93974"
             }
           ]
         },
@@ -650,7 +724,42 @@
               "hanzi": "你的朋友近来在忙些什么？",
               "pinyin": "Nǐ de péngyou jìnlái zài máng xiē shénme?",
               "english": "What has your friend been doing recently?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "45dbc263-f5fc-52f2-a4c0-733aa48dfe9b",
+              "vocabulary_example_id": "355f8b34-a82c-5d8a-9b7d-1c8c6ceeca0d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4311"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 420050,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/420050"
+                },
+                "english": {
+                  "id": 784901,
+                  "author": "alvren",
+                  "url": "https://tatoeba.org/en/sentences/show/784901"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "cc005676e5f562a21464dcc1b1c27b140ffa8f6058e90ea4c5efc24bd7a44988",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4311-2",
@@ -659,7 +768,9 @@
               "hanzi": "近来，图书馆增加了开放时间。",
               "pinyin": "Jìnlái, túshūguǎn zēngjiā le kāifàng shíjiān.",
               "english": "Recently, the library extended its opening hours.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "45dbc263-f5fc-52f2-a4c0-733aa48dfe9b",
+              "vocabulary_example_id": "018039fb-5998-5067-beeb-71341ddf7bb4"
             }
           ]
         },
@@ -687,22 +798,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4404-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我在桌面上建了一个快捷方式。",
-              "pinyin": "Wǒ zài zhuōmiàn shàng jiàn le yīge kuàijié fāngshì.",
-              "english": "I created a shortcut on the desktop.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4404-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "新路线让居民出行更加快捷。",
               "pinyin": "Xīn lùxiàn ràng jūmín chūxíng gèngjiā kuàijié.",
               "english": "The new route made travel quicker for residents.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0df59358-bc6c-5c42-9720-ee2577b7a57f",
+              "vocabulary_example_id": "c639143d-9f55-56a4-8500-4a5b86f85a16"
             }
           ]
         },
@@ -822,7 +926,42 @@
               "hanzi": "凶杀案于凌晨三到五点间发生。",
               "pinyin": "Xiōngshā'àn yú língchén sān dào wǔ diǎn jiān fāshēng.",
               "english": "The murder happened between 3 a.m. and 5 a.m.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b49c5297-714c-5edb-a0b3-5dfebdbc68fe",
+              "vocabulary_example_id": "cb8e1a4d-3dbb-569a-ae5d-6acd158bf253",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4453"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3857724,
+                  "author": "Ben26",
+                  "url": "https://tatoeba.org/en/sentences/show/3857724"
+                },
+                "english": {
+                  "id": 244937,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/244937"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "40c3243887927a46c6dc9ea9b5aace8c92dee4a716c0b7320e7d34bf4acd1868",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4453-2",
@@ -831,7 +970,9 @@
               "hanzi": "救援队在凌晨抵达了现场。",
               "pinyin": "Jiùyuánduì zài língchén dǐdá le xiànchǎng.",
               "english": "The rescue team arrived at the scene before dawn.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b49c5297-714c-5edb-a0b3-5dfebdbc68fe",
+              "vocabulary_example_id": "244ee34a-7d5e-5087-b229-b674c2d2c1ce"
             }
           ]
         },
@@ -951,7 +1092,42 @@
               "hanzi": "她在那地方待了片刻。",
               "pinyin": "Tā zài nà dìfāng dài le piànkè.",
               "english": "She stayed in that area for a short while.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ca080f10-457d-5b88-a30f-203a79dc705b",
+              "vocabulary_example_id": "f395e999-a5dc-51d7-985c-0b6a4d70b60e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4587"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5983686,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5983686"
+                },
+                "english": {
+                  "id": 634344,
+                  "author": "blay_paul",
+                  "url": "https://tatoeba.org/en/sentences/show/634344"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6f8c26c134dc29a5ea0c6614221259a68cae5cd42506cf80380ec13226dd16ba",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4587-2",
@@ -960,7 +1136,42 @@
               "hanzi": "犹豫了片刻之后，他把书放在了桌子上。",
               "pinyin": "Yóuyù le piànkè zhīhòu, tā bǎ shū fàng zài le zhuōzi shàng.",
               "english": "After some hesitation, he laid the book on the desk.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ca080f10-457d-5b88-a30f-203a79dc705b",
+              "vocabulary_example_id": "e2b761c3-dcdf-5fd9-93ac-151d05dcc51f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4587"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 453758,
+                  "author": "peipei",
+                  "url": "https://tatoeba.org/en/sentences/show/453758"
+                },
+                "english": {
+                  "id": 53412,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/53412"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c7a4b1bdac3a76f1877c1c2bd2a745d6601a11d153e653f0c79ef6cd99982d7e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1037,7 +1248,42 @@
               "hanzi": "期限近了。",
               "pinyin": "Qīxiàn jìn le.",
               "english": "The deadline is approaching.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "84482949-1fa8-5781-980a-56fdefcd7975",
+              "vocabulary_example_id": "75b05fa5-e9fb-52da-9a2b-0f32231eb85d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4613"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335315,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335315"
+                },
+                "english": {
+                  "id": 1497746,
+                  "author": "weihaiping",
+                  "url": "https://tatoeba.org/en/sentences/show/1497746"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d9065e7e0ed6f018942b868954dc670d8fc1e4615bab0782cbc868190df0a6df",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4613-2",
@@ -1046,7 +1292,9 @@
               "hanzi": "申请者应在规定期限内提交材料。",
               "pinyin": "Shēnqǐng zhě yīng zài guīdìng qīxiàn nèi tíjiāo cáiliào.",
               "english": "Applicants should submit materials within the specified period.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "84482949-1fa8-5781-980a-56fdefcd7975",
+              "vocabulary_example_id": "4da90976-8cb2-5260-b826-f08cfd74fa4a"
             }
           ]
         },
@@ -1115,26 +1363,7 @@
               "entry_id": 4622
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4622-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我起初来自中国。",
-              "pinyin": "Wǒ qǐchū láizì Zhōngguó.",
-              "english": "I'm originally from China.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4622-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "起初的天灾迅速演变为了人祸。",
-              "pinyin": "Qǐchū de tiānzāi xùnsù yǎnbiàn wèile rénhuò.",
-              "english": "What was at first a natural disaster rapidly became a man-made debacle.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4636",

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-describing-location-and-distance",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -140,7 +140,25 @@
     "位": "Characters:位",
     "方": "Characters:方",
     "标": "Characters:标",
-    "甲": "Characters:甲"
+    "甲": "Characters:甲",
+    "况": "Characters:况",
+    "出": "Characters:出",
+    "到": "Characters:到",
+    "名": "Characters:名",
+    "姆": "Characters:姆",
+    "容": "Characters:容",
+    "形": "Characters:形",
+    "情": "Characters:情",
+    "打": "Characters:打",
+    "放": "Characters:放",
+    "汤": "Characters:汤",
+    "种": "Characters:种",
+    "租": "Characters:租",
+    "米": "Characters:米",
+    "萨": "Characters:萨",
+    "要": "Characters:要",
+    "词": "Characters:词",
+    "难": "Characters:难"
   },
   "sections": {
     "overview": {
@@ -169,7 +187,9 @@
               "hanzi": "谁在你后面？",
               "pinyin": "shéi zài nǐ hòumiàn?",
               "english": "Who is behind you?",
-              "teaching_note": "A short spoken example using 后面."
+              "teaching_note": "A short spoken example using 后面.",
+              "vocabulary_entry_id": "9e17c9c8-617f-41b5-895b-5747594ea276",
+              "vocabulary_example_id": "d882673b-85ea-5ad6-bf5b-c646cd410433"
             },
             {
               "id": "ex-356-2",
@@ -178,7 +198,66 @@
               "hanzi": "学校后面有一家书店。",
               "pinyin": "xuéxiào hòumiàn yǒu yì jiā shūdiàn.",
               "english": "There is a bookshop behind the school.",
-              "teaching_note": "A simple written example using 后面."
+              "teaching_note": "A simple written example using 后面.",
+              "vocabulary_entry_id": "9e17c9c8-617f-41b5-895b-5747594ea276",
+              "vocabulary_example_id": "5da54793-9dfd-5e7f-a30f-70c5c1378b85"
+            },
+            {
+              "id": "ex-tatoeba-d4a37e14-1614-5086-b3b0-e028ef462205",
+              "hanzi": "汤姆站在我后面。",
+              "pinyin": "Tāngmǔ zhàn zài wǒ hòumiàn.",
+              "english": "Tom stood behind me.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "9e17c9c8-617f-41b5-895b-5747594ea276",
+              "vocabulary_example_id": "d4a37e14-1614-5086-b3b0-e028ef462205",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "5780568"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5780568,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5780568"
+                },
+                "english": {
+                  "id": 3415313,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/3415313"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Tang1mu3 zhan4 zai4 wo3 hou4mian4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "f0ae4773768de3eedf63c5eaf21738ecf56b663e5a14f22ed78fba17f16a3bb2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -303,7 +382,9 @@
               "hanzi": "书在包里面吗？",
               "pinyin": "shū zài bāo lǐmiàn ma?",
               "english": "Is the book inside the bag?",
-              "teaching_note": "A short spoken example using 里面."
+              "teaching_note": "A short spoken example using 里面.",
+              "vocabulary_entry_id": "5c82541c-4034-4632-8aea-fa6d3b7846af",
+              "vocabulary_example_id": "0006aa16-1f38-5452-9919-d8266f334d32"
             },
             {
               "id": "ex-390-2",
@@ -312,7 +393,66 @@
               "hanzi": "书包在房间里面。",
               "pinyin": "shūbāo zài fángjiān lǐmiàn.",
               "english": "The schoolbag is inside the room.",
-              "teaching_note": "A simple written example using 里面."
+              "teaching_note": "A simple written example using 里面.",
+              "vocabulary_entry_id": "5c82541c-4034-4632-8aea-fa6d3b7846af",
+              "vocabulary_example_id": "970c014f-ee54-54c6-a96d-eb790e93657e"
+            },
+            {
+              "id": "ex-tatoeba-532451de-68ca-518e-af47-bcb022360cd5",
+              "hanzi": "萨米在里面。",
+              "pinyin": "Sàmǐ zài lǐmiàn.",
+              "english": "Sami is in there.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "5c82541c-4034-4632-8aea-fa6d3b7846af",
+              "vocabulary_example_id": "532451de-68ca-518e-af47-bcb022360cd5",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "10002485"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10002485,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/10002485"
+                },
+                "english": {
+                  "id": 6385760,
+                  "author": "OsoHombre",
+                  "url": "https://tatoeba.org/en/sentences/show/6385760"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Sa4 mi3 zai4 li3mian4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "97702a74a4397f9a050070f0fccfdf245221b0e22d675e38336a34988a238a04",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -482,7 +622,9 @@
               "hanzi": "我在你前面。",
               "pinyin": "wǒ zài nǐ qiánmiàn.",
               "english": "I'm in front of you.",
-              "teaching_note": "A short spoken example using 前面."
+              "teaching_note": "A short spoken example using 前面.",
+              "vocabulary_entry_id": "a4384c1b-1a06-459f-ad69-3f613d0c3f9d",
+              "vocabulary_example_id": "862f933a-f06e-56c0-8091-7e6165f59af1"
             },
             {
               "id": "ex-419-2",
@@ -491,7 +633,66 @@
               "hanzi": "饭馆前面有一个车站，旁边还有一家商店。",
               "pinyin": "fànguǎn qiánmiàn yǒu yí ge chēzhàn, pángbiān hái yǒu yì jiā shāngdiàn.",
               "english": "There is a station in front of the restaurant, and a shop nearby as well.",
-              "teaching_note": "Beginner written-style description or narration; natural in writing without requiring a formal-only register."
+              "teaching_note": "Beginner written-style description or narration; natural in writing without requiring a formal-only register.",
+              "vocabulary_entry_id": "a4384c1b-1a06-459f-ad69-3f613d0c3f9d",
+              "vocabulary_example_id": "584dee85-99c4-525c-b23e-15a95a90cab4"
+            },
+            {
+              "id": "ex-tatoeba-11dafdca-95b7-5550-8b63-77fbe637739a",
+              "hanzi": "在这种情况下，形容词放在名词前面。",
+              "pinyin": "Zài zhèzhǒng qíngkuàng xià, xíngróngcí fàng zài míngcí qiánmian.",
+              "english": "In this case, the adjective goes before the noun.",
+              "style": "written",
+              "register": "plain_written",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a4384c1b-1a06-459f-ad69-3f613d0c3f9d",
+              "vocabulary_example_id": "11dafdca-95b7-5550-8b63-77fbe637739a",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "5556077"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5556077,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5556077"
+                },
+                "english": {
+                  "id": 2267280,
+                  "author": "_undertoad",
+                  "url": "https://tatoeba.org/en/sentences/show/2267280"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "verdastelo9604",
+                    "markedReviewed": true,
+                    "text": "Zai4 zhe4zhong3 qing2kuang4 xia4, xing2rong2ci2 fang4 zai4 ming2ci2 qian2mian5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "4de478b4ea7ed0093ceecd0ce733d62c76c70ad3fddebafe63e56907847dc90c",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -527,7 +728,9 @@
               "hanzi": "书在桌子上面吗？",
               "pinyin": "shū zài zhuōzi shàngmiàn ma?",
               "english": "Is the book on the table?",
-              "teaching_note": "A short spoken example using 上面."
+              "teaching_note": "A short spoken example using 上面.",
+              "vocabulary_entry_id": "c3f728dd-7e47-4242-a827-3c3767819130",
+              "vocabulary_example_id": "cb0907c7-2c67-5bd3-ae93-d07c42b5f995"
             },
             {
               "id": "ex-426-2",
@@ -536,7 +739,66 @@
               "hanzi": "桌子上面有一本书。",
               "pinyin": "zhuōzi shàngmiàn yǒu yì běn shū.",
               "english": "There is a book on the table.",
-              "teaching_note": "A simple written example using 上面."
+              "teaching_note": "A simple written example using 上面.",
+              "vocabulary_entry_id": "c3f728dd-7e47-4242-a827-3c3767819130",
+              "vocabulary_example_id": "5024e2bc-7e7e-5706-bee3-c2b12978a670"
+            },
+            {
+              "id": "ex-tatoeba-594b0a55-d630-5caf-b22d-abf47461fd22",
+              "hanzi": "不要坐在上面。",
+              "pinyin": "Bùyào zuò zài shàngmiàn.",
+              "english": "Don't sit on it.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c3f728dd-7e47-4242-a827-3c3767819130",
+              "vocabulary_example_id": "594b0a55-d630-5caf-b22d-abf47461fd22",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "808225"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 808225,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/808225"
+                },
+                "english": {
+                  "id": 46244,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/46244"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Bu4 yao4 zuo4 zai4 shang4mian4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "29b5a1eea8d994651b8df7a37ed2f3a6c1b6cdf159950f5175baaccc67146d75",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -572,7 +834,9 @@
               "hanzi": "你在外面吗？",
               "pinyin": "nǐ zài wàimiàn ma?",
               "english": "Are you outside?",
-              "teaching_note": "A short spoken example using 外面."
+              "teaching_note": "A short spoken example using 外面.",
+              "vocabulary_entry_id": "05faad27-d9f2-4d73-844b-f183c170d1b3",
+              "vocabulary_example_id": "946baddf-a7ee-5447-a273-3e5e01bf952d"
             },
             {
               "id": "ex-447-2",
@@ -581,7 +845,66 @@
               "hanzi": "今天外面很冷。",
               "pinyin": "jīntiān wàimiàn hěn lěng.",
               "english": "It's very cold outside today.",
-              "teaching_note": "A simple written example using 外面."
+              "teaching_note": "A simple written example using 外面.",
+              "vocabulary_entry_id": "05faad27-d9f2-4d73-844b-f183c170d1b3",
+              "vocabulary_example_id": "c7ce70da-a8a7-56a8-83ff-a06d814a2cd9"
+            },
+            {
+              "id": "ex-tatoeba-5abb249b-0fe6-5b39-a312-766318474bfa",
+              "hanzi": "车站外面很难打到出租车。",
+              "pinyin": "Chēzhàn wàimiàn hěn nán dǎ dào chūzūchē.",
+              "english": "It's hard to get a taxi outside the station.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "05faad27-d9f2-4d73-844b-f183c170d1b3",
+              "vocabulary_example_id": "5abb249b-0fe6-5b39-a312-766318474bfa",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3029748"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3029748,
+                  "author": "visualtoday",
+                  "url": "https://tatoeba.org/en/sentences/show/3029748"
+                },
+                "english": {
+                  "id": 456219,
+                  "author": "lukaszpp",
+                  "url": "https://tatoeba.org/en/sentences/show/456219"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Che1zhan4 wai4mian4 hen3 nan2 da3 dao4 chu1zu1che1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ebafe75ec371fbc2b7a2916d0c11402e24f649b14495f82215ac896aabbb9eb6",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

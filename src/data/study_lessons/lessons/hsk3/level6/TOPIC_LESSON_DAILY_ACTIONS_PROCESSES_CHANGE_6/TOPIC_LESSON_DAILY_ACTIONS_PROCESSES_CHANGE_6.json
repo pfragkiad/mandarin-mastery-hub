@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-6",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -445,7 +445,42 @@
               "hanzi": "那看似一文不值。",
               "pinyin": "Nà kànsì yīwénbùzhí.",
               "english": "It seems worthless.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "43f4f5a4-b890-5ceb-9316-e6db4bf41d5b",
+              "vocabulary_example_id": "00682b42-a662-562f-8155-a2a857643e82",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4371"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10362485,
+                  "author": "DaoSeng",
+                  "url": "https://tatoeba.org/en/sentences/show/10362485"
+                },
+                "english": {
+                  "id": 1566534,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1566534"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e16e08dac1eb24274381eea3e1125f1c2fbcc5dda3b91221134b06d317dd289a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4371-2",
@@ -454,7 +489,9 @@
               "hanzi": "看似简单的问题并不容易解决。",
               "pinyin": "Kànsì jiǎndān de wèntí bìng bù róngyì jiějué.",
               "english": "The seemingly simple problem was not easy to solve.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "43f4f5a4-b890-5ceb-9316-e6db4bf41d5b",
+              "vocabulary_example_id": "b3753f6e-75d9-58ec-abe9-b270af0e20a7"
             }
           ]
         },
@@ -535,7 +572,42 @@
               "hanzi": "世界末日来临的时候，我就跟你走。",
               "pinyin": "Shìjièmòrì láilín de shíhou, wǒ jiù gēn nǐ zǒu.",
               "english": "I'll go with you when the end of the world arrives.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b47e937a-1bdd-595e-b867-c9d71d9cf3d3",
+              "vocabulary_example_id": "9b472cf4-fcde-5713-8a0c-dd53ab32a4d9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4413"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2254327,
+                  "author": "KerenDeng",
+                  "url": "https://tatoeba.org/en/sentences/show/2254327"
+                },
+                "english": {
+                  "id": 2278221,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2278221"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8c73aa4e35022cf5a8278ca3e4741d1e92719b00fd4171fb53d7c7a9eb11b7ac",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4413-2",
@@ -544,7 +616,42 @@
               "hanzi": "在瑞士，春天在五月来临。",
               "pinyin": "Zài ruìshì, chūntiān zài wǔyuè láilín.",
               "english": "In Switzerland, spring comes in May.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b47e937a-1bdd-595e-b867-c9d71d9cf3d3",
+              "vocabulary_example_id": "e55d95cb-8faa-59a3-b1a5-efae4d3fa7b9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4413"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8800714,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8800714"
+                },
+                "english": {
+                  "id": 52450,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/52450"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "865ebd233073021abd914a96d2c905031cc17279df6eb2847d16c27c6d100f14",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -671,7 +778,42 @@
               "hanzi": "每个队都无一例外地被打败了。",
               "pinyin": "Měige duì dōu wú yī lìwài de bèi dǎbài le.",
               "english": "Every team, without exception, was defeated.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9a66cd97-ede3-521e-8cf5-152259b0bc82",
+              "vocabulary_example_id": "74549843-08b9-57c1-8994-1e58f9365eae",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4441"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 346772,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/346772"
+                },
+                "english": {
+                  "id": 37585,
+                  "author": "hamsolo474",
+                  "url": "https://tatoeba.org/en/sentences/show/37585"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1f6fcdbd47d8c112e7fea3febc86b4b8e3ee105c97ceecd5452d9a57e6b294c1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4441-2",
@@ -680,7 +822,42 @@
               "hanzi": "这个月一直都很热，但今天是个例外。",
               "pinyin": "Zhège yuè yìzhí dōu hěn rè, dàn jīntiān shì gè lìwài.",
               "english": "It's been hot this month, but today's an exception.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9a66cd97-ede3-521e-8cf5-152259b0bc82",
+              "vocabulary_example_id": "05d7bbd7-f255-5299-bbb1-133bc2abfaf5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4441"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1235610,
+                  "author": "sunnywqing",
+                  "url": "https://tatoeba.org/en/sentences/show/1235610"
+                },
+                "english": {
+                  "id": 242024,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/242024"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6658136732ef276e97d2cdc166acfcdf2ad20ee019e305da4daed54c358f54ab",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -891,22 +1068,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4463-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我的录像机可以拍高清视频。",
-              "pinyin": "Wǒ de lùxiàng jī kěyǐ pāi gāoqīng shìpín.",
-              "english": "My camera can shoot high-definition video.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4463-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "工作人员保存了活动的录像。",
               "pinyin": "Gōngzuò rényuán bǎocún le huódòng de lùxiàng.",
               "english": "Staff kept a video recording of the event.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5cd54ae3-46c0-5bd2-b6ab-dff90e80b0c7",
+              "vocabulary_example_id": "ba98f28f-7425-5271-9428-3c640478d8c4"
             }
           ]
         },
@@ -1032,7 +1202,42 @@
               "hanzi": "看来今天会是漫长的一天啊。",
               "pinyin": "Kànlái jīntiān huì shì màncháng de yī tiān'a.",
               "english": "Looks like today will be a long day.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a09274a8-ce7b-576e-8503-e504acfcf806",
+              "vocabulary_example_id": "cc6e145a-3308-52c9-aef6-cf678f9a96e1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4490"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5097569,
+                  "author": "mirrorvan",
+                  "url": "https://tatoeba.org/en/sentences/show/5097569"
+                },
+                "english": {
+                  "id": 3748433,
+                  "author": "nagoyablue",
+                  "url": "https://tatoeba.org/en/sentences/show/3748433"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d2790d4ca7b23b53facc1afd7fdee94f8fc5da5d0088943884bcbbc7d8bed4a2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4490-2",
@@ -1041,7 +1246,9 @@
               "hanzi": "漫长的等待终于有了结果。",
               "pinyin": "Màncháng de děngdài zhōngyú yǒu le jiéguǒ.",
               "english": "The long wait finally produced a result.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a09274a8-ce7b-576e-8503-e504acfcf806",
+              "vocabulary_example_id": "d3fb060e-6d37-5e7d-9684-e6c92a2d0c35"
             }
           ]
         },
@@ -1252,22 +1459,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4530-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他以他祖父的名字被命名。",
-              "pinyin": "Tā yǐ tā zǔfù de míngzi bèi mìngmíng.",
-              "english": "He was named after his grandfather.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4530-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "不遵守命名规则会导致解析错误。",
               "pinyin": "Bù zūnshǒu mìngmíng guīzé huì dǎozhì jiěxī cuòwù.",
               "english": "Not complying with the naming conventions will result in parse errors.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5ae35bcf-cb22-57e6-9684-af5516b64989",
+              "vocabulary_example_id": "65b3f5d8-5e13-5855-8f3d-c3ed2c2a5aed",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4530"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2915541,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/2915541"
+                },
+                "english": {
+                  "id": 2915542,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/2915542"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a5dd340ca27f13e2d553eaf89351c6e4c9ea36cd1807b9678d0265a681840cb5",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1297,22 +1530,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4537-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你看他傻乎乎的模样，倒也挺可爱。",
-              "pinyin": "Nǐ kàn tā shǎhūhū de múyàng, dào yě tǐng kě’ài.",
-              "english": "Look at him. He looks like an idiot but he's also very cute.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4537-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "照片保留了老街昔日的模样。",
               "pinyin": "Zhàopiàn bǎoliú le lǎojiē xīrì de múyàng.",
               "english": "The photograph preserved the old street's former appearance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5d831d99-bae1-5ac7-856e-d84cbbb7508d",
+              "vocabulary_example_id": "ec6ae304-7445-53c0-87e8-f79fce4a2635"
             }
           ]
         }

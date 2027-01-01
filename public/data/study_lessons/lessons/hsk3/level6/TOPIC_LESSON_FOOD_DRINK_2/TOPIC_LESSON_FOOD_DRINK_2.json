@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-food-drink-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -386,22 +386,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4664-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我当时非常清醒。",
-              "pinyin": "Wǒ dāngshí fēicháng qīngxǐng.",
-              "english": "I was as sober as a judge.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4664-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "清凉的空气使他逐渐清醒。",
               "pinyin": "Qīngliáng de kōngqì shǐ tā zhújiàn qīngxǐng.",
               "english": "The cool air gradually made him more alert.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1846b882-2fb4-5bac-8ab4-53fb984ef667",
+              "vocabulary_example_id": "93e293d5-93e4-5809-84fa-e17987c102fa"
             }
           ]
         },
@@ -435,7 +428,42 @@
               "hanzi": "看见新鲜龙虾，我有了食欲。",
               "pinyin": "Kànjiàn xīnxiān lóngxiā, wǒ yǒule shíyù.",
               "english": "Seeing the fresh lobster made me hungry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d89d3572-b8ba-5270-b017-caa87428ae9a",
+              "vocabulary_example_id": "c312f052-4ff5-5a5f-999d-1720846d1b0f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4794"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332603,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332603"
+                },
+                "english": {
+                  "id": 1153957,
+                  "author": "belgavox",
+                  "url": "https://tatoeba.org/en/sentences/show/1153957"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7fd8568f55be9a930646a648ecffc30abc108285dbd0f8473efe43bbadc47b54",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4794-2",
@@ -444,7 +472,42 @@
               "hanzi": "滑完雪后，我发现我食欲大增。",
               "pinyin": "Huá wán xuě hòu, wǒ fāxiàn wǒ shíyù dà zēng.",
               "english": "After skiing, I find that I have a voracious appetite.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d89d3572-b8ba-5270-b017-caa87428ae9a",
+              "vocabulary_example_id": "be466c38-fc3c-5d6f-ac83-80668a2d45a4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4794"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2690853,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/2690853"
+                },
+                "english": {
+                  "id": 2690681,
+                  "author": "aq_aria",
+                  "url": "https://tatoeba.org/en/sentences/show/2690681"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c0fd45f4661350ffcae17af01da5def50b5b6d26d29e7b221d364de3e9b03e29",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -478,7 +541,42 @@
               "hanzi": "我不该把一整包薯片都吃完的。",
               "pinyin": "Wǒ bùgāi bǎ yī zhěng bāo shǔpiàn dōu chīwán de.",
               "english": "I shouldn't have eaten the whole bag of potato chips.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a29fb2c4-e0f2-5b85-a664-2851f0d469c2",
+              "vocabulary_example_id": "b4a41842-dd1e-569c-a9bf-43605c5d9ba1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4825"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8753049,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8753049"
+                },
+                "english": {
+                  "id": 953599,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/953599"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7845138b5d6aeca3505c320c028ed22dd00a0828e5fd2c54814756d08cdf9ecf",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4825-2",
@@ -487,7 +585,9 @@
               "hanzi": "商店推出了低盐口味的薯片。",
               "pinyin": "Shāngdiàn tuīchū le dī yán kǒuwèi de shǔpiàn.",
               "english": "The shop introduced low-salt potato chips.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a29fb2c4-e0f2-5b85-a664-2851f0d469c2",
+              "vocabulary_example_id": "393b6706-7bd0-5104-a42c-c783c951f099"
             }
           ]
         },
@@ -564,7 +664,42 @@
               "hanzi": "我不喜欢这种糖果。",
               "pinyin": "Wǒ bù xǐhuan zhèzhǒng tángguǒ.",
               "english": "I don't like these sweets.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "66a724ad-2e19-57b7-ae1b-8ab8e65c8005",
+              "vocabulary_example_id": "e17143a9-3cdd-565a-a061-5819f0a62ae7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4867"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1867325,
+                  "author": "sixtynine",
+                  "url": "https://tatoeba.org/en/sentences/show/1867325"
+                },
+                "english": {
+                  "id": 1867354,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/1867354"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4fe2d5740fcd04fd581c454730039ff84af7734f8ec5ce1a7e9d02ba3eea7788",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4867-2",
@@ -573,7 +708,9 @@
               "hanzi": "她将糖果分给参加活动的孩子。",
               "pinyin": "Tā jiāng tángguǒ fēngěi cānjiā huódòng de háizi.",
               "english": "She distributed sweets to the children taking part in the activity.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "66a724ad-2e19-57b7-ae1b-8ab8e65c8005",
+              "vocabulary_example_id": "e1ba0895-4999-5340-9483-0030f8fdab3b"
             }
           ]
         },
@@ -645,22 +782,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4983-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "多亏你我胃口都没了。",
-              "pinyin": "Duōkuī nǐwǒ wèikǒu dōu méile.",
-              "english": "Thanks to you I've lost my appetite.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4983-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "旅行回来后，他的胃口很好。",
               "pinyin": "Lǚxíng huílái hòu, tā de wèikǒu hěn hǎo.",
               "english": "His appetite was good after returning from the trip.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cc7fe6ec-8f03-59e0-8eb9-739050299ece",
+              "vocabulary_example_id": "86a47ad9-cc55-53da-bcde-1af84fed2521"
             }
           ]
         },
@@ -737,7 +867,42 @@
               "hanzi": "你能辨别小麦和大麦吗？",
               "pinyin": "Nǐ néng biànbié xiǎomài hé dàmài ma?",
               "english": "Can you tell wheat from barley?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9adaf58b-e520-579c-af74-732d6fc4d5fe",
+              "vocabulary_example_id": "05b3c9a9-b14a-5879-91c7-0bb517e7e826",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5050"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1785939,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1785939"
+                },
+                "english": {
+                  "id": 15911,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/15911"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "bfaf5da84ed6e1a8f6c5c5f8f83a147cba3ba621552b3529eca4ade36f136607",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5050-2",
@@ -746,7 +911,9 @@
               "hanzi": "小麦成熟后，田野一片金黄。",
               "pinyin": "Xiǎomài chéngshú hòu, tiányě yí piàn jīnhuáng.",
               "english": "The fields turned golden when the wheat ripened.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9adaf58b-e520-579c-af74-732d6fc4d5fe",
+              "vocabulary_example_id": "cf6e9ec0-7905-5e8c-8b79-5dc518a96831"
             }
           ]
         },
@@ -903,22 +1070,48 @@
           ],
           "examples": [
             {
-              "id": "ex-5214-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我没有强烈的欲望去学习。",
-              "pinyin": "Wǒ méiyǒu qiángliè de yùwàng qù xuéxí.",
-              "english": "I don't feel like studying.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5214-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "不要把欲望和爱情混为一谈。",
               "pinyin": "Búyào bǎ yùwàng hé àiqíng hùnwéiyītán.",
               "english": "Don't confuse desire with love.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4b1989f7-3290-584b-b4d3-869fd028dbec",
+              "vocabulary_example_id": "b28df25c-a366-5ffe-b774-19252e896db4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5214"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8798303,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8798303"
+                },
+                "english": {
+                  "id": 324955,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/324955"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "de22ded3f1b9d9c8eec96c3d061c30b35f86296d3b4eaf5bbc7d019128c531b1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1058,8 +1251,7 @@
       {
         "id": "gp-1",
         "title": "Using 清醒 (qīngxǐng)",
-        "explanation": "清醒 (qīngxǐng) means “clear-headed; sober; awake” (adjective).",
-        "example_id": "ex-4664-1"
+        "explanation": "清醒 (qīngxǐng) means “clear-headed; sober; awake” (adjective)."
       },
       {
         "id": "gp-2",
@@ -1069,7 +1261,6 @@
       }
     ],
     "featured_example_ids": [
-      "ex-4664-1",
       "ex-4794-1",
       "ex-4825-1"
     ],

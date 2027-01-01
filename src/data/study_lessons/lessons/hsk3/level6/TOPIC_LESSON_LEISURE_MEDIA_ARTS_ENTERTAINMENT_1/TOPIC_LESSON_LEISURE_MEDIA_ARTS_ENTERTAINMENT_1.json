@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-leisure-media-arts-entertainment-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -648,7 +648,42 @@
               "hanzi": "这首曲子，是动漫主题曲吗？",
               "pinyin": "Zhè shǒu qǔzi, shì dòngmàn zhǔtíqǔ ma?",
               "english": "Is this an anime theme song?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9075c696-b47c-5346-9f77-1d10af01ea9f",
+              "vocabulary_example_id": "cace8124-ea6a-52c6-b880-15547bf1328a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3918"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10538261,
+                  "author": "tato23bak",
+                  "url": "https://tatoeba.org/en/sentences/show/10538261"
+                },
+                "english": {
+                  "id": 9423006,
+                  "author": "DJ_Saidez",
+                  "url": "https://tatoeba.org/en/sentences/show/9423006"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7c8e934296e9e82ff2b40c6eda0ce798ddb6a40c588a43c9f1ef0dcf978d68d6",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3918-2",
@@ -657,7 +692,42 @@
               "hanzi": "日本动漫在全世界都很流行。",
               "pinyin": "Rìběn dòngmàn zài quánshìjiè dōu hěn liúxíng.",
               "english": "Japanese manga and anime are popular around the world.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9075c696-b47c-5346-9f77-1d10af01ea9f",
+              "vocabulary_example_id": "48502074-548a-5ad4-a0bb-9addafa4bc3c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3918"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10245920,
+                  "author": "ryq1212",
+                  "url": "https://tatoeba.org/en/sentences/show/10245920"
+                },
+                "english": {
+                  "id": 5687207,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/5687207"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c116f70d5c2c16be795fedd4659cd641471830ac7c64f8f083e123b9fbfebf13",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -783,7 +853,42 @@
               "hanzi": "我能听见鸟在窗外歌唱。",
               "pinyin": "Wǒ néng tīngjiàn niǎo zài chuāng wài gēchàng.",
               "english": "I could hear birds singing outside my window.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e1261f48-c497-50c3-8116-340e6b628527",
+              "vocabulary_example_id": "95e966c9-77c3-50d0-b40d-c8cd2cc1bf83",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4042"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5794143,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5794143"
+                },
+                "english": {
+                  "id": 4496987,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/4496987"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "77fbc2cfe0db4004679af1579ed510406dbc78896742ab596ae551605f3d644b",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4042-2",
@@ -792,7 +897,9 @@
               "hanzi": "孩子们用歌唱表达节日的喜悦。",
               "pinyin": "Háizimen yòng gēchàng biǎodá jiérì de xǐyuè.",
               "english": "The children expressed their festive joy through singing.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e1261f48-c497-50c3-8116-340e6b628527",
+              "vocabulary_example_id": "c42ee05f-3db9-5ca2-acbe-66b5cbcbf66c"
             }
           ]
         },
@@ -873,7 +980,42 @@
               "hanzi": "奖品归他。",
               "pinyin": "Jiǎngpǐn guī tā.",
               "english": "The prize went to him.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "59f91142-1cfb-5419-8e37-8aa0380cf744",
+              "vocabulary_example_id": "a23e7fda-114e-5076-a0e3-f8bff258dac8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4267"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 14037694,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/14037694"
+                },
+                "english": {
+                  "id": 268263,
+                  "author": "CH",
+                  "url": "https://tatoeba.org/en/sentences/show/268263"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8b2bbb304244956bb73a393628d69eea297fb1b1e015dc88e579f7152ab28a74",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4267-2",
@@ -882,7 +1024,9 @@
               "hanzi": "获奖学生在台上领取了奖品。",
               "pinyin": "Huòjiǎng xuéshēng zàitái shàng lǐngqǔ le jiǎngpǐn.",
               "english": "The winning student received the prize on stage.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "59f91142-1cfb-5419-8e37-8aa0380cf744",
+              "vocabulary_example_id": "3b09ef34-73cd-52bf-9826-57bb856b100d"
             }
           ]
         },
@@ -1099,7 +1243,42 @@
               "hanzi": "我偶尔会在俱乐部碰到他。",
               "pinyin": "Wǒ ǒu’ěr huì zài jùlèbù pèngdào tā.",
               "english": "Sometimes I see him at the club.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4e2e0450-c212-5b7a-ae19-ccf639fb93ed",
+              "vocabulary_example_id": "c8bcb8b6-e1f8-5d6e-acb8-5bc03dcb6d15",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4347"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 462084,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/462084"
+                },
+                "english": {
+                  "id": 852327,
+                  "author": "Mouseneb",
+                  "url": "https://tatoeba.org/en/sentences/show/852327"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ce50f6a194362811b7bcddf3e05e9386b8f72ceb58112bea42cd4f31dd9ece6c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4347-2",
@@ -1108,7 +1287,9 @@
               "hanzi": "这家俱乐部每周举办一次读书活动。",
               "pinyin": "Zhè jiā jùlèbù měizhōu jǔbàn yīcì dúshū huódòng.",
               "english": "This club holds a reading activity every week.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4e2e0450-c212-5b7a-ae19-ccf639fb93ed",
+              "vocabulary_example_id": "63fa4d41-ffce-5a13-891f-cfd4fb2ac3c0"
             }
           ]
         },
@@ -1189,7 +1370,42 @@
               "hanzi": "汤姆为抖音录制视频。",
               "pinyin": "Tāngmǔ wèi dǒuyīn lùzhì shìpín.",
               "english": "Tom makes TikTok videos.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ab406c01-ab3f-5587-80b5-7d29e2244ea5",
+              "vocabulary_example_id": "a576a5af-51eb-524f-bd93-dc6a1dce21a6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4465"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9535845,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/9535845"
+                },
+                "english": {
+                  "id": 9446610,
+                  "author": "DJ_Saidez",
+                  "url": "https://tatoeba.org/en/sentences/show/9446610"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "82a5a01b4a27b0c42ac72d920dcce26e743734c4cc883bc0e0d80caec888b63b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4465-2",
@@ -1198,7 +1414,9 @@
               "hanzi": "工作人员正在录制节目的片头。",
               "pinyin": "Gōngzuòrényuán zhèngzài lùzhì jiémù de piàntóu.",
               "english": "Staff are recording the program's opening sequence.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ab406c01-ab3f-5587-80b5-7d29e2244ea5",
+              "vocabulary_example_id": "52534114-ac28-52a6-a7eb-9aa1ea7e69e6"
             }
           ]
         },
@@ -1234,7 +1452,42 @@
               "hanzi": "我写的漫画下载器本周日就发布。",
               "pinyin": "Wǒ xiě de mànhuà xiàzài qì běn zhōurì jiù fābù.",
               "english": "The comic downloader that I wrote will be released this Sunday.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "315d77b1-03f2-5763-bed6-9ffbc31b508a",
+              "vocabulary_example_id": "5e991357-513f-548b-99f9-3534db891cab",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4491"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1932972,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1932972"
+                },
+                "english": {
+                  "id": 9491313,
+                  "author": "luxdelumine",
+                  "url": "https://tatoeba.org/en/sentences/show/9491313"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c194dfad776a789bead1b452f0893aec8cb87c0c6b2a1a97c068aef33bdc0efc",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4491-2",
@@ -1243,7 +1496,42 @@
               "hanzi": "很多人学日语是为了看漫画。",
               "pinyin": "hěn duō rén xué rìyǔ shì wèile kàn mànhuà.",
               "english": "Many people study Japanese so they can read manga.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "315d77b1-03f2-5763-bed6-9ffbc31b508a",
+              "vocabulary_example_id": "016ff248-e66f-5232-a3ba-af7be034a178",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4491"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 578538,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/578538"
+                },
+                "english": {
+                  "id": 7808546,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7808546"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "67807a8e739b600dfdc584575f69d6f0279cb629dbcd5fce8bcf25160a6db560",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

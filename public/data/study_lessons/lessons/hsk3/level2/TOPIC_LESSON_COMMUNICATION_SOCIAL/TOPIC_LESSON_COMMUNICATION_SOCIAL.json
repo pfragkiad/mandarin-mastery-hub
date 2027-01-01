@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-asking-for-help-and-making-introductions",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -480,7 +480,9 @@
               "hanzi": "我要给妈妈打电话。",
               "pinyin": "wǒ yào gěi māma dǎ diànhuà.",
               "english": "I want to call my mother.",
-              "teaching_note": "给妈妈 identifies the recipient of the phone call; 打电话 is a verb-object expression."
+              "teaching_note": "给妈妈 identifies the recipient of the phone call; 打电话 is a verb-object expression.",
+              "vocabulary_entry_id": "73f39a58-bf9a-40ad-b7f3-0536a32f4b29",
+              "vocabulary_example_id": "dc469295-54ca-429f-8834-63c07a33c5c8"
             },
             {
               "id": "ex-024-2",
@@ -489,7 +491,66 @@
               "hanzi": "请明天上午给老师打电话。",
               "pinyin": "qǐng míngtiān shàngwǔ gěi lǎoshī dǎ diànhuà.",
               "english": "Please call the teacher tomorrow morning.",
-              "teaching_note": "Short everyday instruction or request using 打电话; the tone is polite or neutral."
+              "teaching_note": "Short everyday instruction or request using 打电话; the tone is polite or neutral.",
+              "vocabulary_entry_id": "73f39a58-bf9a-40ad-b7f3-0536a32f4b29",
+              "vocabulary_example_id": "e3bdfbd9-e175-5596-b8d6-b401a55d930d"
+            },
+            {
+              "id": "ex-tatoeba-9fb095fc-dabe-5c52-acb3-ca5a785bd3f3",
+              "hanzi": "明天打电话给我。",
+              "pinyin": "Míngtiān dǎ diànhuà gěi wǒ.",
+              "english": "Call me tomorrow.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "73f39a58-bf9a-40ad-b7f3-0536a32f4b29",
+              "vocabulary_example_id": "9fb095fc-dabe-5c52-acb3-ca5a785bd3f3",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1738150"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1738150,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1738150"
+                },
+                "english": {
+                  "id": 1493515,
+                  "author": "Keder",
+                  "url": "https://tatoeba.org/en/sentences/show/1493515"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Ming2tian1 da3 dian4hua4 gei3 wo3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "28f227f7adf019fd03a03c249545fdcb4cc00e2a92eeaf71dad67cd850a18d70",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -523,7 +584,9 @@
               "hanzi": "对不起，我来晚了。",
               "pinyin": "duìbuqǐ, wǒ lái wǎn le.",
               "english": "Sorry, I came late.",
-              "teaching_note": "对不起 is an apology; 来晚了 means arriving late, with 了 indicating the completed situation."
+              "teaching_note": "对不起 is an apology; 来晚了 means arriving late, with 了 indicating the completed situation.",
+              "vocabulary_entry_id": "63c1deda-9818-4fe8-b2f4-c867f31248d3",
+              "vocabulary_example_id": "4292511b-a31a-41db-8a9b-1319108144e0"
             },
             {
               "id": "ex-045-2",
@@ -532,7 +595,66 @@
               "hanzi": "“对不起，我没有看见你。”她说。",
               "pinyin": "“duìbuqǐ, wǒ méiyǒu kànjiàn nǐ.” tā shuō.",
               "english": "\"I'm sorry, I didn't see you,\" she said.",
-              "teaching_note": "Written dialogue: 对不起 is used naturally in a spoken exchange, rather than forced into formal prose."
+              "teaching_note": "Written dialogue: 对不起 is used naturally in a spoken exchange, rather than forced into formal prose.",
+              "vocabulary_entry_id": "63c1deda-9818-4fe8-b2f4-c867f31248d3",
+              "vocabulary_example_id": "f4fa7e59-0af8-565c-9986-98f930f26f03"
+            },
+            {
+              "id": "ex-tatoeba-3dc70b58-4c1f-5f92-9067-49aeb61cd54e",
+              "hanzi": "对不起！",
+              "pinyin": "Duìbuqǐ!",
+              "english": "Sorry!",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "63c1deda-9818-4fe8-b2f4-c867f31248d3",
+              "vocabulary_example_id": "3dc70b58-4c1f-5f92-9067-49aeb61cd54e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4977439"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4977439,
+                  "author": "musclegirlxyp",
+                  "url": "https://tatoeba.org/en/sentences/show/4977439"
+                },
+                "english": {
+                  "id": 1105399,
+                  "author": "dag0310",
+                  "url": "https://tatoeba.org/en/sentences/show/1105399"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "musclegirlxyp",
+                    "markedReviewed": true,
+                    "text": "Dui4bu5qi3!"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "fb13a3e392e4e8845564d63f1d943e37b314bae17b62f269d56b628c3b14ba84",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

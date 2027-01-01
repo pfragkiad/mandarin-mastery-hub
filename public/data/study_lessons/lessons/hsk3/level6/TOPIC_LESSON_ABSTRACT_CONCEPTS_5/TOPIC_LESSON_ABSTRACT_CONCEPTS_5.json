@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-abstract-concepts-5",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -637,22 +637,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4848-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这件事我算是都不了解。",
-              "pinyin": "Zhè jiàn shì wǒ suànshì dōu bùliǎo jiě.",
-              "english": "I know almost nothing about it.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4848-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "经过协商，问题总算是解决了。",
               "pinyin": "Jīngguò xiéshāng, wèntí zǒng suànshì jiějué le.",
               "english": "After negotiations, the problem was finally resolved.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c8ece300-5b3b-589d-b416-e1cc4c44ebf8",
+              "vocabulary_example_id": "ae614d25-a6bc-586b-adde-62fbdcec43eb"
             }
           ]
         },
@@ -772,16 +765,9 @@
               "hanzi": "我是特意来感谢你的。",
               "pinyin": "Wǒ shì tèyì lái gǎnxiè nǐ de.",
               "english": "I came specifically to thank you.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4880-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "会议将会在特意安排的礼堂里举行。",
-              "pinyin": "Huìyì jiānghuì zài tèyì ānpái de lǐtáng lǐ jǔxíng.",
-              "english": "The conference will be held in a specially selected church.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b140a613-eff6-54e6-a968-568bc9dc7cd5",
+              "vocabulary_example_id": "7af068b5-4f65-5d30-abcf-1716d5337fd2"
             }
           ]
         },
@@ -939,22 +925,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4911-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "同类不相残。",
-              "pinyin": "Tónglèi bù xiāng cán.",
-              "english": "A dog does not eat a dog.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4911-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "研究者比较了几种同类产品的性能。",
               "pinyin": "Yánjiūzhě bǐjiào le jǐ zhǒng tónglèi chǎnpǐn de xìngnéng.",
               "english": "The researchers compared the performance of several products of the same type.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0456b5b7-3e97-583c-a9fe-7224a29c8630",
+              "vocabulary_example_id": "eec732e8-2581-58e1-a9c9-54f0d4b53c88"
             }
           ]
         },
@@ -982,22 +961,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4918-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "没头脑和不高兴做了什么事？",
-              "pinyin": "Méi tóunǎo hé bù gāoxìng zuò le shénmeshì?",
-              "english": "What did Brainless and Unhappy do?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4918-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他保持头脑清醒，仔细分析问题。",
               "pinyin": "Tā bǎochí tóunǎo qīngxǐng, zǐxì fēnxī wèntí.",
               "english": "He kept a clear head and analyzed the problem carefully.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f683ebfd-6d66-5278-8dbc-bd728622ea9f",
+              "vocabulary_example_id": "790bfe64-c0c8-52e9-ad47-f5bc2b56b529"
             }
           ]
         },
@@ -1031,16 +1003,42 @@
               "hanzi": "他寻找一切可能的逃生途径。",
               "pinyin": "Tā xúnzhǎo yíqiè kěnéng de táoshēng tújìng.",
               "english": "He looked for every possible means of escape.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4932-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "去那个村庄的唯一途径是过河。",
-              "pinyin": "Qù nàge cūnzhuāng de wéiyī tújìng shì guòhé.",
-              "english": "The only access to the village is from the river.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "21fbc775-31ff-5c02-800d-44d7648855dc",
+              "vocabulary_example_id": "cd94406e-1b36-56af-963e-6719b8575e33",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4932"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332513,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332513"
+                },
+                "english": {
+                  "id": 301981,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/301981"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d7170acedd6f679ce96309829d586738f1942500d2124b4aafd59cf03658a7a0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1068,22 +1066,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4939-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我在推测他可能赢得比赛。",
-              "pinyin": "Wǒ zài tuīcè tā kěnéng yíngdé bǐsài.",
-              "english": "I am speculating that he may win the game.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4939-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "研究者根据现有证据作出了初步推测。",
               "pinyin": "Yánjiūzhě gēnjù xiànyǒu zhèngjù zuòchū le chūbù tuīcè.",
               "english": "The researchers made a preliminary inference from the available evidence.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fea0fdb5-5667-5c31-9aa2-4633c3773728",
+              "vocabulary_example_id": "ede5d7dc-f304-512f-9426-3be1e793001c"
             }
           ]
         },
@@ -1161,7 +1152,42 @@
               "hanzi": "阿尔及利亚正处于经济危机中。",
               "pinyin": "Ā'ěrjílìyà zhèng chǔyú jīngjì wēijī zhōng.",
               "english": "Algeria is in the midst of an economic crisis.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ac2f2ffb-a3f6-54cc-ac6a-ac3f01bd52d2",
+              "vocabulary_example_id": "c7812466-eb2c-52ed-847f-7a3793a16e52",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4966"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8558446,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8558446"
+                },
+                "english": {
+                  "id": 8558147,
+                  "author": "Amastan",
+                  "url": "https://tatoeba.org/en/sentences/show/8558147"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0ed5dce6b7afb88f134bf49026e5078e4deff63b9fedb05cc0c0e69ad93ac5a5",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4966-2",
@@ -1170,7 +1196,9 @@
               "hanzi": "企业通过调整业务度过了危机。",
               "pinyin": "Qǐyè tōngguò tiáozhěng yèwù dùguò le wēijī.",
               "english": "The company survived the crisis by adjusting its business.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ac2f2ffb-a3f6-54cc-ac6a-ac3f01bd52d2",
+              "vocabulary_example_id": "70fd9c7b-2f6f-5b11-b003-5315bfdac583"
             }
           ]
         },
@@ -1204,7 +1232,42 @@
               "hanzi": "我为此对你生气。",
               "pinyin": "Wǒ wèicǐ duì nǐ shēngqì.",
               "english": "I'm angry with you about this.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "387ab532-db75-518e-8010-9ad59f6e5295",
+              "vocabulary_example_id": "f56bfc8c-8a38-5c8e-9f7a-98a9f64e290c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4977"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 767684,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/767684"
+                },
+                "english": {
+                  "id": 767688,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/767688"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6b0f7dc8e99c354e21e10832363d12297fd3db40ebb201ed81a21c15e3287f7f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4977-2",
@@ -1213,7 +1276,9 @@
               "hanzi": "道路施工，为此公交线路临时调整。",
               "pinyin": "Dàolù shīgōng, wèicǐ gōngjiāo xiànlù línshí tiáozhěng.",
               "english": "The bus routes were temporarily changed because of roadworks.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "387ab532-db75-518e-8010-9ad59f6e5295",
+              "vocabulary_example_id": "38960b0e-1057-5548-878b-c5cdc7a38d19"
             }
           ]
         },

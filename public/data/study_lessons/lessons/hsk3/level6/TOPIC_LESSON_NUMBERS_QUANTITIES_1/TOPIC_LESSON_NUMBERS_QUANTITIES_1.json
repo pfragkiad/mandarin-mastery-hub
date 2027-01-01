@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-numbers-quantities-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -419,7 +419,9 @@
     "题": "Characters:题",
     "馆": "Characters:馆",
     "高": "Characters:高",
-    "龙": "Characters:龙"
+    "龙": "Characters:龙",
+    "女": "Characters:女",
+    "男": "Characters:男"
   },
   "sections": {
     "overview": {
@@ -588,7 +590,42 @@
               "hanzi": "我们测量了这条河的深度。",
               "pinyin": "Wǒmen cèliáng le zhè tiáo hé de shēndù.",
               "english": "We measured the depth of the river.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2df36eea-4dda-5d96-b82b-2c5ceb6fb8c7",
+              "vocabulary_example_id": "6975d54a-545a-5fc9-971d-5ddfe81bcd24",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3712"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10160409,
+                  "author": "yeyue",
+                  "url": "https://tatoeba.org/en/sentences/show/10160409"
+                },
+                "english": {
+                  "id": 28842,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/28842"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fae7f6a2dec22289290a974367a73dc522eaaeba907f53c9e41045865937fb4f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3712-2",
@@ -597,7 +634,9 @@
               "hanzi": "工作人员测量了河流不同位置的深度。",
               "pinyin": "Gōngzuòrényuán cèliáng le héliú bù tóng wèizhì de shēndù.",
               "english": "The staff measured the river's depth at different locations.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2df36eea-4dda-5d96-b82b-2c5ceb6fb8c7",
+              "vocabulary_example_id": "7e7251c2-675e-5814-9c28-b657768fec30"
             }
           ]
         },
@@ -717,7 +756,42 @@
               "hanzi": "成千上万的人想要知道答案。",
               "pinyin": "Chéngqiān shàngwàn de rén xiǎngyào zhīdào dá’àn.",
               "english": "Thousands of people wanted to know the answer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "edc41a35-878d-5c4c-a09d-acca411bfad6",
+              "vocabulary_example_id": "0d24a941-6767-5977-b24d-8025705aa133",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3758"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334787,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334787"
+                },
+                "english": {
+                  "id": 24493,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/24493"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c169356d265b6558927faf5490b3dac6fb9bcef7a1c64c5104a850dbff03f4fc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3758-2",
@@ -726,7 +800,42 @@
               "hanzi": "每年有成千上万的外国人访问日本。",
               "pinyin": "Měinián yǒu chéngqiān shàngwàn de wàiguórén fǎngwèn rìběn.",
               "english": "Thousands of foreigners visit Japan every year.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "edc41a35-878d-5c4c-a09d-acca411bfad6",
+              "vocabulary_example_id": "dfe9d21c-7027-597e-afc7-a2f86afbcd05",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3758"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332823,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332823"
+                },
+                "english": {
+                  "id": 24494,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/24494"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b33239dd81edeccc3afb536e194874216149313fc4326aaaede6807fe08715d4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1016,22 +1125,58 @@
           ],
           "examples": [
             {
-              "id": "ex-3834-1",
+              "id": "ex-tatoeba-c1890e2d-40dd-55d6-9a78-0b76f1fdcffa",
+              "hanzi": "男女搭配，干活不累。",
+              "pinyin": "Nánnǚ dāpèi, gànhuó bú lèi.",
+              "english": "When man and woman unite, work is no longer as tiring.",
               "style": "conversational",
               "register": "neutral_spoken",
-              "hanzi": "我用玉米搭配豇豆。",
-              "pinyin": "Wǒ yòng yùmǐ dāpèi jiāngdòu.",
-              "english": "I combined black-eyed beans with corn.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3834-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "她那双蓝鞋子和这个裙子很搭配。",
-              "pinyin": "Tā nà shuāng lán xiézi hé zhège qúnzi hěn dāpèi.",
-              "english": "Her blue shoes go well with that dress.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f4a134d9-0557-5396-8566-e801c29fd95a",
+              "vocabulary_example_id": "c1890e2d-40dd-55d6-9a78-0b76f1fdcffa",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "380553"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 380553,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/380553"
+                },
+                "english": {
+                  "id": 414892,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/414892"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Nan2nv3 da1pei4, gan4huo2 bu4 lei4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "15793e1310aff8a9db055fbfee581ec4b5823f5246fb839a76ab10a9471fa7d5",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1102,22 +1247,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3886-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "形式是暂时的，等级才是永恒的。",
-              "pinyin": "Xíngshì shì zànshí de, děngjí cái shì yǒnghéng de.",
-              "english": "Form is temporary, class is permanent.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3886-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "产品按质量分为不同等级。",
               "pinyin": "Chǎnpǐn àn zhìliàng fēnwéi bùtóng děngjí.",
               "english": "The products are divided into grades according to quality.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "46972af1-58c0-53a5-8ba1-7d2ea1c10959",
+              "vocabulary_example_id": "ce17c615-ba0a-58f8-86aa-88ce49131342"
             }
           ]
         },
@@ -1282,7 +1420,42 @@
               "hanzi": "事实证明了我们的担心是多余的。",
               "pinyin": "Shìshí zhèngmíng le wǒmen de dānxīn shì duōyú de.",
               "english": "The facts proved that our worries were unnecessary.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cc681bdd-d508-58fd-8e75-8ee26842fb84",
+              "vocabulary_example_id": "885bdf36-f0b2-590f-aa51-d5d5fd62157a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3939"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1530408,
+                  "author": "nevergetup",
+                  "url": "https://tatoeba.org/en/sentences/show/1530408"
+                },
+                "english": {
+                  "id": 1530409,
+                  "author": "nevergetup",
+                  "url": "https://tatoeba.org/en/sentences/show/1530409"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "84df5f1b8a0dd17ee07f50d110f4ac303dbb025304eab968675d998b29c0544d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3939-2",
@@ -1291,7 +1464,9 @@
               "hanzi": "工作人员清理了多余的物品。",
               "pinyin": "Gōngzuò rényuán qīnglǐ le duōyú de wùpǐn.",
               "english": "Staff cleared away the unnecessary items.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cc681bdd-d508-58fd-8e75-8ee26842fb84",
+              "vocabulary_example_id": "5da0062e-a181-594e-92e5-e40c1f28d73f"
             }
           ]
         },

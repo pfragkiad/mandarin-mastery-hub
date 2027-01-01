@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-11",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -455,16 +455,42 @@
               "hanzi": "她上飞机前，给我招了招手。",
               "pinyin": "Tā shàng fēijī qián, gěi wǒ zhāo le zhāoshǒu.",
               "english": "She waved at me before she got on board the plane.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5273-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "她笑眯眯的对我招手。",
-              "pinyin": "Tā xiàomīmī de duì wǒ zhāoshǒu.",
-              "english": "She waved her hand to me, smiling brightly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "34b63543-e993-51bc-a453-190ea59d1211",
+              "vocabulary_example_id": "9dbba36e-1c2d-5a59-956f-3a4d5d09fa92",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5273"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333427,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333427"
+                },
+                "english": {
+                  "id": 316595,
+                  "author": "CS",
+                  "url": "https://tatoeba.org/en/sentences/show/316595"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2d1779913bbd62ecc4fcb8d4acd63111d44fd1d0a5222dc6467c51f9af5581cf",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -681,7 +707,42 @@
               "hanzi": "生活支出急剧上涨。",
               "pinyin": "Shēnghuó zhīchū jíjù shàngzhǎng.",
               "english": "Living costs have increased rapidly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c4a7d191-33ad-5bb0-8031-717413893c0e",
+              "vocabulary_example_id": "4885cf8d-4b27-57c4-8417-90482283189d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5297"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4547222,
+                  "author": "murr",
+                  "url": "https://tatoeba.org/en/sentences/show/4547222"
+                },
+                "english": {
+                  "id": 4757647,
+                  "author": "garborg",
+                  "url": "https://tatoeba.org/en/sentences/show/4757647"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f43a28535693f97e7c65cbf47e65db787e780e69464aae63b2dc393be85e3857",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5297-2",
@@ -690,7 +751,9 @@
               "hanzi": "调查数据显示，今年的支出小于收入。",
               "pinyin": "Diàochá shùjù xiǎnshì, jīnnián de zhīchū xiǎoyú shōurù.",
               "english": "The survey data show expenses this year are lower than income.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c4a7d191-33ad-5bb0-8031-717413893c0e",
+              "vocabulary_example_id": "d19613b4-6b3a-5042-ae6b-f31ba0f2c5db"
             }
           ]
         },
@@ -726,7 +789,42 @@
               "hanzi": "我正在值班。",
               "pinyin": "Wǒ zhèngzài zhíbān.",
               "english": "I am on duty now.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bd677f28-6467-5035-b8d1-739a6159328c",
+              "vocabulary_example_id": "14ac5216-08f9-51b7-b0ac-615a6f75c16c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5301"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 714805,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/714805"
+                },
+                "english": {
+                  "id": 241819,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/241819"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d0a87bc6a4ce2a53f541880f8954af011f572e099399b57d1aa1e0eb6e81272b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5301-2",
@@ -735,7 +833,9 @@
               "hanzi": "今晚由两名工作人员负责值班。",
               "pinyin": "Jīnwǎn yóu liǎng míng gōngzuòrényuán fùzé zhíbān.",
               "english": "Two staff members are on duty tonight.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bd677f28-6467-5035-b8d1-739a6159328c",
+              "vocabulary_example_id": "79c29972-76f5-5c9a-b522-f72c37b5d394"
             }
           ]
         },
@@ -766,22 +866,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5313-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "至于我比较喜欢待在家看小说。",
-              "pinyin": "Zhìyú wǒ bǐjiào xǐhuan dài zàijiā kàn xiǎoshuō.",
-              "english": "For my part I prefer to stay at home and read a novel.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5313-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "至于具体时间，双方仍需协商。",
               "pinyin": "Zhìyú jùtǐ shíjiān, shuāngfāng réng xū xiéshāng.",
               "english": "As for the exact timing, the two sides still need to negotiate.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "06921bc7-7452-5db1-901c-b42b6e1e7e63",
+              "vocabulary_example_id": "e3ebf827-416a-54d8-9bdd-04845f47d41f"
             }
           ]
         },
@@ -862,7 +955,42 @@
               "hanzi": "鲍勃第一个到达终点线。",
               "pinyin": "Bào bó dìyī gè dàodá zhōngdiǎn xiàn.",
               "english": "Bob reached the finish line first.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "64360e91-3d9a-561d-980e-ac33068a2560",
+              "vocabulary_example_id": "e656f291-fc9a-5334-8f9f-46de9a3799e2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5324"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332613,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332613"
+                },
+                "english": {
+                  "id": 33242,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/33242"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4d26f52a0a63614b3c1ed1aec73f2fd0df0deb7eaca2fd2933fa7ba9d6721916",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5324-2",
@@ -871,7 +999,9 @@
               "hanzi": "列车将于下午三点到达终点站。",
               "pinyin": "Lièchē jiāng yú xiàwǔ sān diǎn dàodá zhōngdiǎn zhàn.",
               "english": "The train will reach its final station at three in the afternoon.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "64360e91-3d9a-561d-980e-ac33068a2560",
+              "vocabulary_example_id": "aac6ebf4-4b1c-52a3-b1f3-ee860ffb6e51"
             }
           ]
         },
@@ -946,22 +1076,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5330-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我中奖了。",
-              "pinyin": "Wǒ zhòngjiǎng le.",
-              "english": "I won the lottery.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5330-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "中奖者凭有效证件领取奖品。",
               "pinyin": "Zhòngjiǎng zhě píng yǒuxiào zhèngjiàn lǐngqǔ jiǎngpǐn.",
               "english": "Prize winners collect their prizes with valid identification.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "64aa5de4-4206-5bf6-ab1e-95e3936a8aad",
+              "vocabulary_example_id": "4fdd3856-cd09-54f6-aa20-b69f1be89c2c"
             }
           ]
         },
@@ -1042,7 +1165,42 @@
               "hanzi": "我们所有人都祝福你。",
               "pinyin": "Wǒmen suǒyǒurén dōu zhùfú nǐ.",
               "english": "Best wishes from all of us.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "18aadaa0-363e-524a-9b33-657819f878f7",
+              "vocabulary_example_id": "a467c8bd-b0f1-5554-99bf-7cac15ecf7b5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5355"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2819988,
+                  "author": "CLARET",
+                  "url": "https://tatoeba.org/en/sentences/show/2819988"
+                },
+                "english": {
+                  "id": 2819986,
+                  "author": "patgfisher",
+                  "url": "https://tatoeba.org/en/sentences/show/2819986"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "13d859c5638e916918eff56cea065f9a6c19a686d4bff06c7946289eeb3ad3f4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5355-2",
@@ -1051,7 +1209,9 @@
               "hanzi": "孩子们在卡片上写下祝福。",
               "pinyin": "Háizimen zài kǎpiàn shàng xiě xià zhùfú.",
               "english": "The children wrote good wishes on the cards.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "18aadaa0-363e-524a-9b33-657819f878f7",
+              "vocabulary_example_id": "9a0244f9-c7d3-5ca5-9790-6a0df9611c35"
             }
           ]
         },
@@ -1133,7 +1293,42 @@
               "hanzi": "这艘船没有雷达装备。",
               "pinyin": "Zhè sōu chuán méiyǒu léidá zhuāngbèi.",
               "english": "The ship is not equipped with radar.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "098b6336-75fb-58d1-ba64-4053c37fb4a6",
+              "vocabulary_example_id": "f771ba4d-df59-5de1-a64b-14f218e93ce3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5372"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 471152,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/471152"
+                },
+                "english": {
+                  "id": 45698,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/45698"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d30432a67cd97b3d58b533362140ebc2167faed16888bd88b7ba2e233aad776a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5372-2",
@@ -1142,7 +1337,9 @@
               "hanzi": "队员出发前检查了救援装备。",
               "pinyin": "Duìyuán chūfā qián jiǎnchá le jiùyuán zhuāngbèi.",
               "english": "The team checked its rescue equipment before setting out.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "098b6336-75fb-58d1-ba64-4053c37fb4a6",
+              "vocabulary_example_id": "34d113fd-b041-5e04-9766-829f306bee70"
             }
           ]
         },
@@ -1260,26 +1457,7 @@
               "entry_id": 5384
             }
           ],
-          "examples": [
-            {
-              "id": "ex-5384-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "自助餐厅在哪里？",
-              "pinyin": "Zìzhù cāntīng zài nǎlǐ?",
-              "english": "Where is the buffet restaurant?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5384-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "因为人很多，今天我们会采取自助餐的形式。",
-              "pinyin": "Yīnwèi rén hěn duō, jīntiān wǒmen huì cǎiqǔ zìzhù cān de xíngshì.",
-              "english": "There are a lot of people so today we've gone for buffet style.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-5395",
@@ -1314,7 +1492,42 @@
               "hanzi": "没有什么能阻碍我邪恶的计划。",
               "pinyin": "Méiyǒushénme néng zǔ’ài wǒ xié'è de jìhuà.",
               "english": "Nothing will hinder my malicious plan.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1a99811a-d1e8-5933-9aaa-e66568b305f8",
+              "vocabulary_example_id": "019abf20-3188-509d-809e-b1eb3726ef2b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5395"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4436124,
+                  "author": "pyrat",
+                  "url": "https://tatoeba.org/en/sentences/show/4436124"
+                },
+                "english": {
+                  "id": 2186969,
+                  "author": "marcelostockle",
+                  "url": "https://tatoeba.org/en/sentences/show/2186969"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f1fc1132b7e68b918bf4baa310cda9252e4bc5fecad41acdf4fbac5ba47683fb",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5395-2",
@@ -1323,7 +1536,9 @@
               "hanzi": "缺乏资金成为项目推进的主要阻碍。",
               "pinyin": "Quēfá zījīn chéngwéi xiàngmù tuījìn de zhǔyào zǔ’ài.",
               "english": "Lack of funding became the main obstacle to the project's progress.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1a99811a-d1e8-5933-9aaa-e66568b305f8",
+              "vocabulary_example_id": "bfd84feb-6d84-52fd-9f93-35ab5431e35b"
             }
           ]
         }

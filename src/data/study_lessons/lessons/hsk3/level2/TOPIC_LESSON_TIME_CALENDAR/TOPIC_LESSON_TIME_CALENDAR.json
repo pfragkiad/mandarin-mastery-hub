@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-talking-about-time-and-habits",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -167,7 +167,14 @@
     "副": "Characters:副",
     "率": "Characters:率",
     "词": "Characters:词",
-    "频": "Characters:频"
+    "频": "Characters:频",
+    "做": "Characters:做",
+    "姆": "Characters:姆",
+    "汤": "Characters:汤",
+    "滑": "Characters:滑",
+    "越": "Characters:越",
+    "野": "Characters:野",
+    "雪": "Characters:雪"
   },
   "sections": {
     "overview": {
@@ -284,7 +291,9 @@
               "hanzi": "你经常运动吗？",
               "pinyin": "nǐ jīngcháng yùndòng ma?",
               "english": "Do you exercise often?",
-              "teaching_note": "A short spoken example using 经常."
+              "teaching_note": "A short spoken example using 经常.",
+              "vocabulary_entry_id": "fb8c8bb5-35b1-4122-bb84-c0dcc459fc42",
+              "vocabulary_example_id": "d038730e-3d87-5080-90ae-d067e1327b48"
             },
             {
               "id": "ex-374-2",
@@ -293,7 +302,66 @@
               "hanzi": "他经常坐地铁去上班。",
               "pinyin": "tā jīngcháng zuò dìtiě qù shàngbān.",
               "english": "He often takes the subway to work.",
-              "teaching_note": "A simple written example using 经常."
+              "teaching_note": "A simple written example using 经常.",
+              "vocabulary_entry_id": "fb8c8bb5-35b1-4122-bb84-c0dcc459fc42",
+              "vocabulary_example_id": "c6aee6b4-a111-56bb-aa38-ef5f0426090f"
+            },
+            {
+              "id": "ex-tatoeba-30db1e7e-5bd2-59cf-a561-1885d44a861d",
+              "hanzi": "汤姆经常去越野滑雪。",
+              "pinyin": "Tāngmǔ jīngcháng qù yuèyě huáxuě.",
+              "english": "Tom often goes cross-country skiing.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "fb8c8bb5-35b1-4122-bb84-c0dcc459fc42",
+              "vocabulary_example_id": "30db1e7e-5bd2-59cf-a561-1885d44a861d",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4846805"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4846805,
+                  "author": "pig8322",
+                  "url": "https://tatoeba.org/en/sentences/show/4846805"
+                },
+                "english": {
+                  "id": 4846790,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/4846790"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Tang1mu3 jing1chang2 qu4 yue4ye3 hua2xue3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "83bd8e6f9e33cebf50f661f4ee97f31b1ff21ca16ea8baa5ef81a668616e4903",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -328,7 +396,9 @@
               "hanzi": "我们什么时候开始？",
               "pinyin": "wǒmen shénme shíhou kāishǐ?",
               "english": "When do we start?",
-              "teaching_note": "A short spoken example using 开始."
+              "teaching_note": "A short spoken example using 开始.",
+              "vocabulary_entry_id": "c49b342a-eedf-4085-95dd-7add3f6d5461",
+              "vocabulary_example_id": "a9f69755-88d1-58ec-93d3-578541a7ca46"
             },
             {
               "id": "ex-378-2",
@@ -337,7 +407,66 @@
               "hanzi": "考试上午九点开始。",
               "pinyin": "kǎoshì shàngwǔ jiǔ diǎn kāishǐ.",
               "english": "The exam starts at nine in the morning.",
-              "teaching_note": "A simple written example using 开始."
+              "teaching_note": "A simple written example using 开始.",
+              "vocabulary_entry_id": "c49b342a-eedf-4085-95dd-7add3f6d5461",
+              "vocabulary_example_id": "029f66d5-c624-5aa4-85ed-8cfa96db7114"
+            },
+            {
+              "id": "ex-tatoeba-3f6ff61d-3af9-5611-b597-064d5f75eb88",
+              "hanzi": "什么时候开始？",
+              "pinyin": "Shénme shíhou kāishǐ?",
+              "english": "When does it begin?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c49b342a-eedf-4085-95dd-7add3f6d5461",
+              "vocabulary_example_id": "3f6ff61d-3af9-5611-b597-064d5f75eb88",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "332585"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332585,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332585"
+                },
+                "english": {
+                  "id": 42781,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/42781"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Shen2me5 shi2hou5 kai1shi3?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "84554b3f4250195aad0436af82b5db49cfe3f3dcbef2b981cec5768ba8a34283",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -589,7 +718,9 @@
               "hanzi": "我有时坐公交车。",
               "pinyin": "wǒ yǒushí zuò gōngjiāochē.",
               "english": "I sometimes take the bus.",
-              "teaching_note": "A short spoken example using 有时."
+              "teaching_note": "A short spoken example using 有时.",
+              "vocabulary_entry_id": "ad0e31c2-5d1d-4e9d-a57e-030468d6db0a",
+              "vocabulary_example_id": "8b08f926-a576-5ba8-9a71-43cc01bdf7a1"
             },
             {
               "id": "ex-480-2",
@@ -598,7 +729,66 @@
               "hanzi": "她有时在家工作。",
               "pinyin": "tā yǒushí zài jiā gōngzuò.",
               "english": "She sometimes works from home.",
-              "teaching_note": "A simple written example using 有时."
+              "teaching_note": "A simple written example using 有时.",
+              "vocabulary_entry_id": "ad0e31c2-5d1d-4e9d-a57e-030468d6db0a",
+              "vocabulary_example_id": "112a24a8-e3ac-5d39-997a-79a8f99c10d8"
+            },
+            {
+              "id": "ex-tatoeba-e90130ad-987c-5e71-a831-2ddb01f74e30",
+              "hanzi": "我们有时会做。",
+              "pinyin": "Wǒmen yǒushí huì zuò.",
+              "english": "Every now and then we do that.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ad0e31c2-5d1d-4e9d-a57e-030468d6db0a",
+              "vocabulary_example_id": "e90130ad-987c-5e71-a831-2ddb01f74e30",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "9415214"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9415214,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9415214"
+                },
+                "english": {
+                  "id": 9055719,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/9055719"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Wo3men5 you3shi2 hui4 zuo4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "c70faef0621479e503874a3aad3090c7beeb12eeee913352b1eb5c68dbb592eb",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

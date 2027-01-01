@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-health-wellbeing-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -944,7 +944,42 @@
               "hanzi": "这个问题不能以常规方法解决。",
               "pinyin": "Zhège wèntí bùnéng yǐ chángguī fāngfǎ jiějué.",
               "english": "You cannot solve this problem with the usual method.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9fce03e1-e7e7-5715-bd8c-784cab6a1fd0",
+              "vocabulary_example_id": "dbb12270-64c0-5b53-8b85-b0d33316beac",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3727"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 471007,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/471007"
+                },
+                "english": {
+                  "id": 1103154,
+                  "author": "omfgitsasalmon",
+                  "url": "https://tatoeba.org/en/sentences/show/1103154"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "22d26d155cf6f12b90441fd68e3e0fe04570d6d0363de2c7d65e189d04e2c1b7",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3727-2",
@@ -953,7 +988,9 @@
               "hanzi": "工作人员完成了常规检查。",
               "pinyin": "Gōngzuò rényuán wánchéng le chángguī jiǎnchá.",
               "english": "Staff completed the routine inspection.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9fce03e1-e7e7-5715-bd8c-784cab6a1fd0",
+              "vocabulary_example_id": "651a357f-dea8-5d83-94a3-d12cf2f6be92"
             }
           ]
         },
@@ -987,7 +1024,42 @@
               "hanzi": "他把感冒传染给我了。",
               "pinyin": "Tā bǎ gǎnmào chuánrǎn gěi wǒ le.",
               "english": "He gave his cold to me.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb475a78-4efb-56a5-a920-6ea6796bc018",
+              "vocabulary_example_id": "12ff0171-72de-5317-9b77-a5c138c593d9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3803"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1659792,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1659792"
+                },
+                "english": {
+                  "id": 7770451,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7770451"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "91460fb3437456143ee5a6a2e3c36beedef2358999680625f7462704322c993c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3803-2",
@@ -996,7 +1068,9 @@
               "hanzi": "医生向家属说明了传染风险。",
               "pinyin": "Yīshēng xiàng jiāshǔ shuōmíng le chuánrǎn fēngxiǎn.",
               "english": "The doctor explained the infection risk to the family.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb475a78-4efb-56a5-a920-6ea6796bc018",
+              "vocabulary_example_id": "f08ad820-b182-54f8-b40d-4f0a99153083"
             }
           ]
         },

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-introducing-people-by-name",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -145,7 +145,9 @@
               "hanzi": "你个子真高！",
               "pinyin": "nǐ gèzi zhēn gāo!",
               "english": "You're really tall!",
-              "teaching_note": "A short spoken example using 个子."
+              "teaching_note": "A short spoken example using 个子.",
+              "vocabulary_entry_id": "b0521dee-bc7b-483e-a863-d1c371a43487",
+              "vocabulary_example_id": "674dcc5e-3830-5cc5-a68c-1fc7ae66a192"
             },
             {
               "id": "ex-344-2",
@@ -154,7 +156,66 @@
               "hanzi": "这个男孩儿个子很高。",
               "pinyin": "zhège nánháir gèzi hěn gāo.",
               "english": "This boy is very tall.",
-              "teaching_note": "A simple written example using 个子."
+              "teaching_note": "A simple written example using 个子.",
+              "vocabulary_entry_id": "b0521dee-bc7b-483e-a863-d1c371a43487",
+              "vocabulary_example_id": "74e7b544-d5b0-5579-a94e-648fe40d1a32"
+            },
+            {
+              "id": "ex-tatoeba-0eefda30-4451-5519-97c8-fcea3e4ef82e",
+              "hanzi": "她个子很高。",
+              "pinyin": "Tā gèzi hěn gāo.",
+              "english": "She is tall.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "b0521dee-bc7b-483e-a863-d1c371a43487",
+              "vocabulary_example_id": "0eefda30-4451-5519-97c8-fcea3e4ef82e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "8780264"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8780264,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8780264"
+                },
+                "english": {
+                  "id": 8190292,
+                  "author": "RobinvanderVliet",
+                  "url": "https://tatoeba.org/en/sentences/show/8190292"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Ta1 ge4zi5 hen3 gao1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ecd25b199b05545abdcfc75ca8dd43225bd03205f675aae6dd7dc75c6f6a95eb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -406,7 +467,9 @@
               "hanzi": "你的名字是什么？",
               "pinyin": "nǐ de míngzi shì shénme?",
               "english": "What is your name?",
-              "teaching_note": "你的名字是什么 is a direct question about someone’s name; 叫什么名字 is another common wording."
+              "teaching_note": "你的名字是什么 is a direct question about someone’s name; 叫什么名字 is another common wording.",
+              "vocabulary_entry_id": "f6b30a45-5503-472c-80a2-fb224c883e6c",
+              "vocabulary_example_id": "fcd32d1d-031b-4d62-a659-e8c48998671a"
             },
             {
               "id": "ex-130-2",
@@ -415,7 +478,66 @@
               "hanzi": "请在这里写名字。",
               "pinyin": "qǐng zài zhèlǐ xiě míngzi.",
               "english": "Please write your name here.",
-              "teaching_note": "Short everyday instruction or request using 名字; the tone is polite or neutral."
+              "teaching_note": "Short everyday instruction or request using 名字; the tone is polite or neutral.",
+              "vocabulary_entry_id": "f6b30a45-5503-472c-80a2-fb224c883e6c",
+              "vocabulary_example_id": "5a43af06-1938-5603-afca-efede4f2f836"
+            },
+            {
+              "id": "ex-tatoeba-573589ae-354a-569c-9ff3-c75d4b48a6f1",
+              "hanzi": "他叫什么名字？",
+              "pinyin": "Tā jiào shénme míngzi?",
+              "english": "What is his name?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f6b30a45-5503-472c-80a2-fb224c883e6c",
+              "vocabulary_example_id": "573589ae-354a-569c-9ff3-c75d4b48a6f1",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "674243"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 674243,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/674243"
+                },
+                "english": {
+                  "id": 287637,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/287637"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 jiao4 shen2me5 ming2zi5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "94bd713932a55f2ca6c9ee111085e08d658676c10d9e5bee6ede230d1fd4deaf",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

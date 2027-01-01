@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-family-guests-neighbors",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -223,7 +223,10 @@
     "顾": "Characters:顾",
     "饭": "Characters:饭",
     "饺": "Characters:饺",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "加": "Characters:加",
+    "只": "Characters:只",
+    "拿": "Characters:拿"
   },
   "sections": {
     "overview": {
@@ -988,7 +991,9 @@
               "hanzi": "我爸爸是老师。",
               "pinyin": "wǒ bàba shì lǎoshī.",
               "english": "My father is a teacher.",
-              "teaching_note": "爸爸 is a familiar kinship noun, and the possessive 的 is often omitted before close family terms."
+              "teaching_note": "爸爸 is a familiar kinship noun, and the possessive 的 is often omitted before close family terms.",
+              "vocabulary_entry_id": "383b3f58-e897-4f6b-8086-f309538e1d3d",
+              "vocabulary_example_id": "a70b4811-3a56-4546-bcc6-cd72fc389234"
             },
             {
               "id": "ex-0003-2",
@@ -997,7 +1002,66 @@
               "hanzi": "爸爸在家做饭。",
               "pinyin": "bàba zài jiā zuò fàn.",
               "english": "Dad is cooking at home.",
-              "teaching_note": "Family or daily-life description using 爸爸 without advanced grammar."
+              "teaching_note": "Family or daily-life description using 爸爸 without advanced grammar.",
+              "vocabulary_entry_id": "383b3f58-e897-4f6b-8086-f309538e1d3d",
+              "vocabulary_example_id": "de13c9b4-57d9-5f9c-9f7c-6c9f0f220369"
+            },
+            {
+              "id": "ex-tatoeba-caf398c3-c0c1-5ac0-9755-2b525bd418ee",
+              "hanzi": "你爸爸很高。",
+              "pinyin": "Nǐ bàba hěn gāo.",
+              "english": "Your father is tall.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "383b3f58-e897-4f6b-8086-f309538e1d3d",
+              "vocabulary_example_id": "caf398c3-c0c1-5ac0-9755-2b525bd418ee",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "334118"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334118,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334118"
+                },
+                "english": {
+                  "id": 70957,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/70957"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Ni3 ba4ba5 hen3 gao1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "663b9ea90807798db72d93b30614dba796f9c212ca3f48786c58e60b4b1f1d10",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -1032,7 +1096,9 @@
               "hanzi": "他的女朋友会说中文。",
               "pinyin": "tā de nǚpéngyou huì shuō Zhōngwén.",
               "english": "His girlfriend can speak Chinese.",
-              "teaching_note": "女朋友 normally identifies a romantic partner."
+              "teaching_note": "女朋友 normally identifies a romantic partner.",
+              "vocabulary_entry_id": "84b74d20-471f-4137-87a3-aae850f5c8d0",
+              "vocabulary_example_id": "50e2dc34-af2a-44b5-865d-0741c2103ac0"
             },
             {
               "id": "ex-0154-2",
@@ -1041,7 +1107,66 @@
               "hanzi": "他的女朋友也在这家公司工作。",
               "pinyin": "tā de nǚpéngyou yě zài zhè jiā gōngsī gōngzuò.",
               "english": "His girlfriend also works at this company.",
-              "teaching_note": "Short beginner-level description illustrating 女朋友 in context."
+              "teaching_note": "Short beginner-level description illustrating 女朋友 in context.",
+              "vocabulary_entry_id": "84b74d20-471f-4137-87a3-aae850f5c8d0",
+              "vocabulary_example_id": "36307865-776f-5209-840c-1a7ae5e1fc49"
+            },
+            {
+              "id": "ex-tatoeba-b6cd5361-46e5-5856-aa30-cb2e62a72372",
+              "hanzi": "我女朋友去了加拿大。",
+              "pinyin": "Wǒ nǚpéngyou qù le Jiānádà.",
+              "english": "My girlfriend has gone to Canada.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "84b74d20-471f-4137-87a3-aae850f5c8d0",
+              "vocabulary_example_id": "b6cd5361-46e5-5856-aa30-cb2e62a72372",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "427642"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 427642,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/427642"
+                },
+                "english": {
+                  "id": 321535,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/321535"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 nv3peng2you5 qu4 le5 Jia1na2da4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "de9354696b626c1f991631578204a15d46a3e6b4cf478917781998b21844be44",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -1076,7 +1201,9 @@
               "hanzi": "他是我的好朋友。",
               "pinyin": "tā shì wǒ de hǎo péngyou.",
               "english": "He is my good friend.",
-              "teaching_note": "好朋友 means a good or close friend, not a romantic partner."
+              "teaching_note": "好朋友 means a good or close friend, not a romantic partner.",
+              "vocabulary_entry_id": "48b9494d-5882-4161-ad8c-ad1224347af9",
+              "vocabulary_example_id": "8588590a-f241-44b4-b615-f0c28fa98cb6"
             },
             {
               "id": "ex-0156-2",
@@ -1085,7 +1212,66 @@
               "hanzi": "我的朋友住在学校旁边。",
               "pinyin": "wǒ de péngyou zhù zài xuéxiào pángbiān.",
               "english": "My friend lives next to the school.",
-              "teaching_note": "Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2."
+              "teaching_note": "Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2.",
+              "vocabulary_entry_id": "48b9494d-5882-4161-ad8c-ad1224347af9",
+              "vocabulary_example_id": "ca8f484a-6501-528d-a92e-9344bb827e13"
+            },
+            {
+              "id": "ex-tatoeba-df39018a-1034-5bdc-8b5e-dc28fdd2b8c6",
+              "hanzi": "我们只是朋友。",
+              "pinyin": "Wǒmen zhǐshì péngyou.",
+              "english": "We're just friends.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "48b9494d-5882-4161-ad8c-ad1224347af9",
+              "vocabulary_example_id": "df39018a-1034-5bdc-8b5e-dc28fdd2b8c6",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1869764"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1869764,
+                  "author": "street",
+                  "url": "https://tatoeba.org/en/sentences/show/1869764"
+                },
+                "english": {
+                  "id": 1869756,
+                  "author": "Spamster",
+                  "url": "https://tatoeba.org/en/sentences/show/1869756"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3men5 zhi3shi4 peng2you5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "9b9b5c818b42f47490b36dfe34e09bda77e8c02a20a796e6caa60d07cf4b13c1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

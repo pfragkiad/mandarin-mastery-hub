@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-describing-colors-and-comparing-things",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -155,7 +155,19 @@
     "容": "Characters:容",
     "形": "Characters:形",
     "甲": "Characters:甲",
-    "词": "Characters:词"
+    "词": "Characters:词",
+    "代": "Characters:代",
+    "双": "Characters:双",
+    "姆": "Characters:姆",
+    "它": "Characters:它",
+    "希": "Characters:希",
+    "望": "Characters:望",
+    "橇": "Characters:橇",
+    "汤": "Characters:汤",
+    "皮": "Characters:皮",
+    "表": "Characters:表",
+    "雪": "Characters:雪",
+    "鞋": "Characters:鞋"
   },
   "sections": {
     "overview": {
@@ -185,7 +197,9 @@
               "hanzi": "你喜欢白色吗？",
               "pinyin": "nǐ xǐhuan báisè ma?",
               "english": "Do you like white?",
-              "teaching_note": "A short spoken example using 白色."
+              "teaching_note": "A short spoken example using 白色.",
+              "vocabulary_entry_id": "9bfe99f6-adb3-4bee-bed7-c06a02654c34",
+              "vocabulary_example_id": "7c189a65-c29d-5d44-a1f1-5198c649a67d"
             },
             {
               "id": "ex-303-2",
@@ -194,7 +208,66 @@
               "hanzi": "妈妈昨天买了一件白色的衣服。",
               "pinyin": "māma zuótiān mǎi le yí jiàn báisè de yīfu.",
               "english": "Mom bought a white piece of clothing yesterday.",
-              "teaching_note": "Beginner written-style description or narration; natural in writing without requiring a formal-only register."
+              "teaching_note": "Beginner written-style description or narration; natural in writing without requiring a formal-only register.",
+              "vocabulary_entry_id": "9bfe99f6-adb3-4bee-bed7-c06a02654c34",
+              "vocabulary_example_id": "57196ab5-5e41-5ba7-ac92-f55894a5cf50"
+            },
+            {
+              "id": "ex-tatoeba-4326ad1a-2739-58b2-a29a-0028175de479",
+              "hanzi": "我的雪橇是白色的。",
+              "pinyin": "Wǒ de xuěqiāo shì báisè de.",
+              "english": "My sleigh is white.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "9bfe99f6-adb3-4bee-bed7-c06a02654c34",
+              "vocabulary_example_id": "4326ad1a-2739-58b2-a29a-0028175de479",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2521514"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2521514,
+                  "author": "europeanlanguages",
+                  "url": "https://tatoeba.org/en/sentences/show/2521514"
+                },
+                "english": {
+                  "id": 2730928,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/2730928"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 de5 xue3qiao1 shi4 bai2se4 de5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "84c9bdeae74cd096e1b2c3614a84e45ca571d1fa870a7c10bfc3caf539a74cdc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -367,7 +440,9 @@
               "hanzi": "你喜欢黑色吗？",
               "pinyin": "nǐ xǐhuan hēisè ma?",
               "english": "Do you like black?",
-              "teaching_note": "A short spoken example using 黑色."
+              "teaching_note": "A short spoken example using 黑色.",
+              "vocabulary_entry_id": "18362dc5-6d6e-4d53-82b7-9d3549d99ef1",
+              "vocabulary_example_id": "3b453a4f-f19f-5df5-ad20-df103581c5b7"
             },
             {
               "id": "ex-353-2",
@@ -376,7 +451,66 @@
               "hanzi": "他的手机是黑色的。",
               "pinyin": "tā de shǒujī shì hēisè de.",
               "english": "His phone is black.",
-              "teaching_note": "A simple written example using 黑色."
+              "teaching_note": "A simple written example using 黑色.",
+              "vocabulary_entry_id": "18362dc5-6d6e-4d53-82b7-9d3549d99ef1",
+              "vocabulary_example_id": "b2dd3304-83e1-5898-a318-0744a22e14fe"
+            },
+            {
+              "id": "ex-tatoeba-d2e65f83-c4a4-594d-b456-2351cdd279bb",
+              "hanzi": "汤姆买了一双黑色皮鞋。",
+              "pinyin": "Tāngmǔ mǎi le yī shuāng hēisè píxié.",
+              "english": "Tom bought a pair of black leather shoes.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "18362dc5-6d6e-4d53-82b7-9d3549d99ef1",
+              "vocabulary_example_id": "d2e65f83-c4a4-594d-b456-2351cdd279bb",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4757587"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4757587,
+                  "author": "ryanwoo",
+                  "url": "https://tatoeba.org/en/sentences/show/4757587"
+                },
+                "english": {
+                  "id": 4753635,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/4753635"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Tang1mu3 mai3 le5 yi1 shuang1 hei1se4 pi2xie2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "37ff05ca6e55cc0ee34ab6be641e87d3589883896eb327d2875e311c3b9ec5ab",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -546,7 +680,9 @@
               "hanzi": "你喜欢绿色吗？",
               "pinyin": "nǐ xǐhuan lǜsè ma?",
               "english": "Do you like green?",
-              "teaching_note": "A short spoken example using 绿色."
+              "teaching_note": "A short spoken example using 绿色.",
+              "vocabulary_entry_id": "a1de31e5-473c-4c05-8b81-7b9050c6b0cd",
+              "vocabulary_example_id": "c6b5c07a-1bf4-5087-a5aa-29b620080d85"
             },
             {
               "id": "ex-396-2",
@@ -555,7 +691,66 @@
               "hanzi": "我有一个绿色的书包，妹妹的书包是红色的。",
               "pinyin": "wǒ yǒu yí ge lǜsè de shūbāo, mèimei de shūbāo shì hóngsè de.",
               "english": "I have a green schoolbag; my younger sister’s schoolbag is red.",
-              "teaching_note": "Beginner written-style description or narration; natural in writing without requiring a formal-only register."
+              "teaching_note": "Beginner written-style description or narration; natural in writing without requiring a formal-only register.",
+              "vocabulary_entry_id": "a1de31e5-473c-4c05-8b81-7b9050c6b0cd",
+              "vocabulary_example_id": "1f42ace0-a8c9-5e37-9df2-4b56bdc09b99"
+            },
+            {
+              "id": "ex-tatoeba-6629b4dd-37d4-5abc-8125-db26573fdaa9",
+              "hanzi": "绿色代表希望。",
+              "pinyin": "Lǜsè dàibiǎo xīwàng.",
+              "english": "Green stands for hope.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a1de31e5-473c-4c05-8b81-7b9050c6b0cd",
+              "vocabulary_example_id": "6629b4dd-37d4-5abc-8125-db26573fdaa9",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1430237"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1430237,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1430237"
+                },
+                "english": {
+                  "id": 1334739,
+                  "author": "marcelostockle",
+                  "url": "https://tatoeba.org/en/sentences/show/1334739"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Lv4se4 dai4biao3 xi1wang4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "1ec5fb8ce1d744b721719ec6cc3cceb29a38ba318fe5adba07628aee225de881",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -635,7 +830,9 @@
               "hanzi": "你喜欢什么颜色？",
               "pinyin": "nǐ xǐhuan shénme yánsè?",
               "english": "What color do you like?",
-              "teaching_note": "A short spoken example using 颜色."
+              "teaching_note": "A short spoken example using 颜色.",
+              "vocabulary_entry_id": "13ccd570-76c4-4563-ac7b-f41870e837d0",
+              "vocabulary_example_id": "79540520-5f85-5164-ab2b-c377af7e39a1"
             },
             {
               "id": "ex-466-2",
@@ -644,7 +841,66 @@
               "hanzi": "这些衣服有很多颜色。",
               "pinyin": "zhèxiē yīfu yǒu hěn duō yánsè.",
               "english": "These clothes come in many colors.",
-              "teaching_note": "A simple written example using 颜色."
+              "teaching_note": "A simple written example using 颜色.",
+              "vocabulary_entry_id": "13ccd570-76c4-4563-ac7b-f41870e837d0",
+              "vocabulary_example_id": "f5b097c8-d90e-5688-962b-2bd75165bab0"
+            },
+            {
+              "id": "ex-tatoeba-d73a003d-331b-5033-83ac-31d466e47200",
+              "hanzi": "它的颜色是红的。",
+              "pinyin": "Tā de yánsè shì hóng de.",
+              "english": "Its color is red.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "13ccd570-76c4-4563-ac7b-f41870e837d0",
+              "vocabulary_example_id": "d73a003d-331b-5033-83ac-31d466e47200",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2161120"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2161120,
+                  "author": "sixtynine",
+                  "url": "https://tatoeba.org/en/sentences/show/2161120"
+                },
+                "english": {
+                  "id": 42863,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/42863"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 de5 yan2se4 shi4 hong2 de5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "8efc6837dcc0e014553cdfe5bdefc532dfa4641808676fbb2af26ce89511e440",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

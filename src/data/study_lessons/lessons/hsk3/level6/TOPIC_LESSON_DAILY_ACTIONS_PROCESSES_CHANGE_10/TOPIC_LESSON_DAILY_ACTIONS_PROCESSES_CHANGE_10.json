@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-10",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -450,7 +450,42 @@
               "hanzi": "你也许要寻求他的帮助。",
               "pinyin": "Nǐ yěxǔ yào xúnqiú tā de bāngzhù.",
               "english": "Perhaps you will seek his aid.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "20e7beb1-5e64-54ca-b74a-9b4307ecaf46",
+              "vocabulary_example_id": "cfb3ad92-866d-51c5-88fe-16548860e736",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5097"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2394810,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2394810"
+                },
+                "english": {
+                  "id": 2403393,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2403393"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "55feb4eb01d063b92654cab1bec8bdb3c2233c19c9f4b073f8c82054d3b54424",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5097-2",
@@ -459,7 +494,9 @@
               "hanzi": "遇到紧急情况时应立即寻求帮助。",
               "pinyin": "Yùdào jǐnjí qíngkuàng shí yīng lìjí xúnqiú bāngzhù.",
               "english": "In an emergency, seek help immediately.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "20e7beb1-5e64-54ca-b74a-9b4307ecaf46",
+              "vocabulary_example_id": "f65a7e2e-48e0-5b03-a026-e16361dd8e6a"
             }
           ]
         },
@@ -489,22 +526,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5098-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "回答把我们带入了一个恶性循环。",
-              "pinyin": "Huídá bǎ wǒmen dài rù le yīge èxìng xúnhuán.",
-              "english": "The answer leads us to a vicious circle.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5098-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "循环利用资源有助于减少浪费。",
               "pinyin": "Xúnhuán lìyòng zīyuán yǒuzhùyú jiǎnshǎo làngfèi.",
               "english": "Recycling resources helps reduce waste.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6868c581-75d9-5285-81de-d2b70d028404",
+              "vocabulary_example_id": "a448406e-8aa6-56ff-b484-73af9f224431"
             }
           ]
         },
@@ -630,16 +660,9 @@
               "hanzi": "演出为什么延期了？",
               "pinyin": "Yǎnchū wèishénme yánqī le?",
               "english": "Why was the performance postponed?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5103-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他们的旅行因为火车延期了。",
-              "pinyin": "Tāmen de lǚxíng yīnwèi huǒchē yánqī le.",
-              "english": "Their journey was delayed because of the train.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9619fbe0-1370-5540-b877-1e7d6b0ba3bc",
+              "vocabulary_example_id": "02d85309-237b-5f13-ac63-01bf57287085"
             }
           ]
         },
@@ -669,22 +692,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5105-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这树林延续数里。",
-              "pinyin": "Zhè shùlín yánxù shù lǐ.",
-              "english": "This forest goes on for a while.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5105-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这一传统已经延续了几百年。",
               "pinyin": "Zhè yī chuántǒng yǐjīng yánxù le jǐ bǎinián.",
               "english": "This tradition has lasted for several hundred years.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "aaffb398-0ae2-5507-88a7-43377e1cae26",
+              "vocabulary_example_id": "5d3ca993-91d7-5e9a-9bf9-e01d4d4b4252"
             }
           ]
         },
@@ -857,7 +873,42 @@
               "hanzi": "移民川流不息地进入这个国家。",
               "pinyin": "Yímín chuānliúbùxī de jìnrù zhège guójiā.",
               "english": "The immigrants entered the country in a steady flow.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "53c70425-efb1-53fb-8a4a-e1fa3a6ce122",
+              "vocabulary_example_id": "9097d1c2-243a-542e-a554-a33386c741c9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5160"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9969185,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9969185"
+                },
+                "english": {
+                  "id": 2074822,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/2074822"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f6df9564b21fbe60e346823a635f5e6f176728ecfb2df8c13c612daf9a1a21f7",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5160-2",
@@ -866,7 +917,9 @@
               "hanzi": "她在移民后逐渐适应当地生活。",
               "pinyin": "Tā zài yímín hòu zhújiàn shìyìng dāngdì shēnghuó.",
               "english": "She gradually adapted to local life after immigrating.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "53c70425-efb1-53fb-8a4a-e1fa3a6ce122",
+              "vocabulary_example_id": "8e99f2de-8776-501d-907a-5c18ebb878cd"
             }
           ]
         },
@@ -1083,16 +1136,42 @@
               "hanzi": "为什么你要试图隐藏自己的情感？",
               "pinyin": "Wèi shénme nǐ yào shìtú yǐncáng zìjǐ de qínggǎn?",
               "english": "Why are you trying to hide your feelings?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5183-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "爱和咳嗽是无法隐藏的。",
-              "pinyin": "Ài hé késou shì wúfǎ yǐncáng de.",
-              "english": "Love and cough cannot be hidden.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fbd8ca7f-9458-5b7b-9b4c-abbcf02b94c6",
+              "vocabulary_example_id": "28137130-6f80-5247-999c-a7fadc5a743c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5183"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4757220,
+                  "author": "ryanwoo",
+                  "url": "https://tatoeba.org/en/sentences/show/4757220"
+                },
+                "english": {
+                  "id": 4757219,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/4757219"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3d3b5414e7455889dc28976ca683d26f5344e82a224a577cf2872c4dbd6fa1c8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1129,7 +1208,42 @@
               "hanzi": "你要习惯东京拥挤的火车。",
               "pinyin": "Nǐ yào xíguàn dōngjīng yōngjǐ de huǒchē.",
               "english": "You have to accustom yourself to the crowded trains in Tokyo.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cf8d95ef-8d19-5fd6-ba62-4a0645b6257f",
+              "vocabulary_example_id": "48484d35-0b72-56ad-b065-62fa89fa429a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5189"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 426321,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/426321"
+                },
+                "english": {
+                  "id": 279722,
+                  "author": "mervert1",
+                  "url": "https://tatoeba.org/en/sentences/show/279722"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d366b7a80c5f45cbe1e4544e4b8ef4c39bd91333f8504bbda23414b19b7f031a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5189-2",
@@ -1138,7 +1252,42 @@
               "hanzi": "我本来打算搭这辆公共汽车，但是很拥挤。",
               "pinyin": "Wǒ běnlái dǎsuàn dā zhè liàng gōnggòngqìchē, dànshì hěn yōngjǐ.",
               "english": "I was going to take this bus, but it's very full.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cf8d95ef-8d19-5fd6-ba62-4a0645b6257f",
+              "vocabulary_example_id": "6f1f9cba-9972-5234-973c-e36ad721d5cd",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5189"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 12373640,
+                  "author": "LeeSooHa",
+                  "url": "https://tatoeba.org/en/sentences/show/12373640"
+                },
+                "english": {
+                  "id": 12373598,
+                  "author": "DJ_Saidez",
+                  "url": "https://tatoeba.org/en/sentences/show/12373598"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c540ea5dd05a595e8b2db136c27e09d6da4b34b55f65f9444de4f24070a56ebc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1168,22 +1317,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5211-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我能预定一下打高尔夫球吗？",
-              "pinyin": "Wǒ néng yùdìng yíxià dǎ gāo'ěrfūqiú ma?",
-              "english": "Can I make a reservation for golf?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5211-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "旅客提前预定了往返机票。",
               "pinyin": "Lǚkè tíqián yùdìng le wǎngfǎn jīpiào.",
               "english": "The travelers booked return flights in advance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "efc12347-d15d-5036-9f1e-bbf82e69018a",
+              "vocabulary_example_id": "40a3787f-06ff-5f0f-8087-4a4ae2f94472"
             }
           ]
         },
@@ -1219,7 +1361,42 @@
               "hanzi": "我的建议源于我的经验。",
               "pinyin": "Wǒ de jiànyì yuányú wǒ de jīngyàn.",
               "english": "My advice is predicated on my experience.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "280252b5-bf99-50b5-b952-5bc7c7e0fc74",
+              "vocabulary_example_id": "ab87f251-e91e-5a2a-8b57-955d5278a0c8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5225"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 353597,
+                  "author": "ruicong",
+                  "url": "https://tatoeba.org/en/sentences/show/353597"
+                },
+                "english": {
+                  "id": 251488,
+                  "author": "rul",
+                  "url": "https://tatoeba.org/en/sentences/show/251488"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9b2a3ec129a762edaabb82c3e45fff62d1484a4e09f6e45fe4fcb6efc657f1bf",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5225-2",
@@ -1228,7 +1405,9 @@
               "hanzi": "这种设计源于对自然形态的观察。",
               "pinyin": "Zhèzhǒng shèjì yuányú duì zìrán xíngtài de guānchá.",
               "english": "This design arose from observing natural forms.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "280252b5-bf99-50b5-b952-5bc7c7e0fc74",
+              "vocabulary_example_id": "0d24233d-01dc-5497-b9cf-cc9a8a08a9ce"
             }
           ]
         },
@@ -1264,7 +1443,42 @@
               "hanzi": "不要在意，不是你的问题。",
               "pinyin": "Búyào zàiyì, bùshi nǐ de wèntí.",
               "english": "Don't worry about it. It's not your problem.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bc0567ed-7adf-5044-906c-bbfb27ca6608",
+              "vocabulary_example_id": "9927d8b5-f46b-5bf1-836b-6508cf67234d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5245"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8742174,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8742174"
+                },
+                "english": {
+                  "id": 1051709,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1051709"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f1c1122f9d8da210401a82faec8fec7d1d91869c70c11843d2454ff9cca6a4b9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5245-2",
@@ -1273,7 +1487,9 @@
               "hanzi": "她并不在意外界的评价。",
               "pinyin": "Tā bìngbù zàiyì wàijiè de píngjià.",
               "english": "She did not mind other people's judgments.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bc0567ed-7adf-5044-906c-bbfb27ca6608",
+              "vocabulary_example_id": "24a00c47-3dcc-558b-9c43-7addf8440c2c"
             }
           ]
         },
@@ -1335,13 +1551,11 @@
       {
         "id": "gp-2",
         "title": "Using 循环 (xúnhuán)",
-        "explanation": "循环 (xúnhuán) means “to cycle; to circulate” (verb).",
-        "example_id": "ex-5098-1"
+        "explanation": "循环 (xúnhuán) means “to cycle; to circulate” (verb)."
       }
     ],
     "featured_example_ids": [
       "ex-5097-1",
-      "ex-5098-1",
       "ex-5101-1"
     ],
     "practice": {

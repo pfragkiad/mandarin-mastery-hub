@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-leisure-media-arts-entertainment-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -643,22 +643,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4593-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "那么你频道换掉也行啊。",
-              "pinyin": "Nàme nǐ píndào huàn diào yě xíng a.",
-              "english": "You can just switch channels.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4593-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这个频道每晚播出文化节目。",
               "pinyin": "Zhège píndào měi wǎn bōchū wénhuà jiémù.",
               "english": "This channel broadcasts cultural programs every evening.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5b69df42-48e3-5b7c-b7c2-22058c8c4772",
+              "vocabulary_example_id": "03c0ca56-c5dd-5e98-a7e5-15d97631a186"
             }
           ]
         },
@@ -919,7 +912,42 @@
               "hanzi": "停止射击。",
               "pinyin": "Tíngzhǐ shèjī.",
               "english": "Stop shooting.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "37a8389d-16f1-5366-b6a8-8f0ba7f76308",
+              "vocabulary_example_id": "11d9eb5e-b720-531c-97bf-3735431efb0e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4759"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5092701,
+                  "author": "mirrorvan",
+                  "url": "https://tatoeba.org/en/sentences/show/5092701"
+                },
+                "english": {
+                  "id": 1974716,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1974716"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "60614821e25c3e165385b1b95d75699aab897add6d5991fe13ea3d583ef0f07c",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4759-2",
@@ -928,7 +956,9 @@
               "hanzi": "她在射击比赛中发挥稳定。",
               "pinyin": "Tā zài shèjī bǐsài zhōng fāhuī wěndìng.",
               "english": "She performed consistently in the shooting competition.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "37a8389d-16f1-5366-b6a8-8f0ba7f76308",
+              "vocabulary_example_id": "df1262db-65ca-5fad-bc27-c38974fd3e07"
             }
           ]
         },
@@ -1144,7 +1174,42 @@
               "hanzi": "神仙只在童话里存在。",
               "pinyin": "Shénxiān zhǐ zài tónghuà lǐ cúnzài.",
               "english": "Fairies exist only in fairy tales.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1575abfd-d33b-51c4-864b-df56e7fc34a2",
+              "vocabulary_example_id": "3fadab49-6d06-5b4f-80f7-7c8b8427c0a9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4914"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8905179,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/8905179"
+                },
+                "english": {
+                  "id": 2917300,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/2917300"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "23ce917a48dad7dc030540b7ff3d625a2cb7b78bbd222d14b9f2f040f5f38805",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4914-2",
@@ -1153,7 +1218,9 @@
               "hanzi": "这本童话为孩子打开想象空间。",
               "pinyin": "Zhè běn tónghuà wèi háizi dǎkāi xiǎngxiàng kōngjiān.",
               "english": "This fairy tale opened up a world of imagination for the child.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1575abfd-d33b-51c4-864b-df56e7fc34a2",
+              "vocabulary_example_id": "1639b45c-2c58-5626-a109-094695bd1ffb"
             }
           ]
         },
@@ -1189,7 +1256,42 @@
               "hanzi": "推行普通话，是中国的国策。",
               "pinyin": "Tuīxíng pǔtōnghuà, shì Zhōngguó de guócè.",
               "english": "Promoting Mandarin Chinese is China's national plan.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1bf7251f-1b69-52eb-9ab1-9942ed92b482",
+              "vocabulary_example_id": "ccab35f0-e2e3-51b3-8945-fc95f1cdc0af",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4941"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3537570,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3537570"
+                },
+                "english": {
+                  "id": 3537571,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3537571"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "aa375926b86aa8be34ba06fb47542ee314261d6ebd3e7510defcdfdab8f4d575",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4941-2",
@@ -1198,7 +1300,42 @@
               "hanzi": "公司从下个月开始推行新的管理制度。",
               "pinyin": "Gōngsī cóng xiàgèyuè kāishǐ tuīxíng xīn de guǎnlǐ zhìdù.",
               "english": "The company is starting to implement the new management system from next month.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1bf7251f-1b69-52eb-9ab1-9942ed92b482",
+              "vocabulary_example_id": "ba8c63c4-5c2f-5cc8-90d9-62ac7cf48749",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4941"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3537562,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3537562"
+                },
+                "english": {
+                  "id": 3537563,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3537563"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7f78f1a2df73a37d04e651a65aba632372f55c0858a1b2df923440e0429c0009",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-animals-and-weather",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -107,7 +107,11 @@
     "形": "Characters:形",
     "点": "Characters:点",
     "物": "Characters:物",
-    "词": "Characters:词"
+    "词": "Characters:词",
+    "你": "Characters:你",
+    "寒": "Characters:寒",
+    "常": "Characters:常",
+    "非": "Characters:非"
   },
   "sections": {
     "overview": {
@@ -318,7 +322,9 @@
               "hanzi": "今天天气很好。",
               "pinyin": "jīntiān tiānqì hěn hǎo.",
               "english": "The weather is very good today.",
-              "teaching_note": "今天天气 is a common weather-topic phrase in everyday Chinese."
+              "teaching_note": "今天天气 is a common weather-topic phrase in everyday Chinese.",
+              "vocabulary_entry_id": "f328c7fd-0a0c-4fff-ab0d-73ab38802fda",
+              "vocabulary_example_id": "5b260575-340d-46d4-b124-844121331bdd"
             },
             {
               "id": "ex-208-2",
@@ -327,7 +333,66 @@
               "hanzi": "今天的天气比昨天好。",
               "pinyin": "jīntiān de tiānqì bǐ zuótiān hǎo.",
               "english": "The weather today is better than yesterday's.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "f328c7fd-0a0c-4fff-ab0d-73ab38802fda",
+              "vocabulary_example_id": "bf30d651-0b36-5aa3-9c08-a4795a142a61"
+            },
+            {
+              "id": "ex-tatoeba-9d2f2078-d13e-574d-84fb-70b59b478735",
+              "hanzi": "天气非常寒冷。",
+              "pinyin": "Tiānqì fēicháng hánlěng.",
+              "english": "It's very cold.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f328c7fd-0a0c-4fff-ab0d-73ab38802fda",
+              "vocabulary_example_id": "9d2f2078-d13e-574d-84fb-70b59b478735",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4547211"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4547211,
+                  "author": "murr",
+                  "url": "https://tatoeba.org/en/sentences/show/4547211"
+                },
+                "english": {
+                  "id": 435726,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/435726"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Tian1qi4 fei1chang2 han2leng3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "9eb824a0ce8d6a574f813cfa5187e5de64535c2fa67240895d9656a2da486df2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -363,7 +428,9 @@
               "hanzi": "今天下雨了。",
               "pinyin": "jīntiān xià yǔ le.",
               "english": "It rained today.",
-              "teaching_note": "下雨 is the verb expression for rain; 了 can mark a new or completed event."
+              "teaching_note": "下雨 is the verb expression for rain; 了 can mark a new or completed event.",
+              "vocabulary_entry_id": "80f3c1fa-83e0-4b8e-9e07-df69e67ba4b3",
+              "vocabulary_example_id": "9fab3054-6c50-4851-bb39-79192dd89dc7"
             },
             {
               "id": "ex-227-2",
@@ -372,7 +439,66 @@
               "hanzi": "下雨的时候不要出去。",
               "pinyin": "xià yǔ de shíhou búyào chūqu.",
               "english": "Don't go outside when it rains.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "80f3c1fa-83e0-4b8e-9e07-df69e67ba4b3",
+              "vocabulary_example_id": "f0e464de-bbdd-5ecc-90dd-331a4dd9b08b"
+            },
+            {
+              "id": "ex-tatoeba-a3e24942-f972-5970-b1ab-2c81eeb8e6f5",
+              "hanzi": "你喜欢下雨吗？",
+              "pinyin": "Nǐ xǐhuan xiàyǔ ma?",
+              "english": "Do you like rain?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "80f3c1fa-83e0-4b8e-9e07-df69e67ba4b3",
+              "vocabulary_example_id": "a3e24942-f972-5970-b1ab-2c81eeb8e6f5",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "894324"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 894324,
+                  "author": "Shishir",
+                  "url": "https://tatoeba.org/en/sentences/show/894324"
+                },
+                "english": {
+                  "id": 434604,
+                  "author": "lukaszpp",
+                  "url": "https://tatoeba.org/en/sentences/show/434604"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ni3 xi3huan5 xia4yu3 ma5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "59c88f951c2006df95cffea66ddf37a28d9f5b186b8c2378ef6436ff295eb909",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

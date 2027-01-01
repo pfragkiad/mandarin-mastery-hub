@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-abstract-concepts-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -513,16 +513,42 @@
               "hanzi": "外行谈策略，内行谈后勤。",
               "pinyin": "Wàiháng tán cèlüè, nèiháng tán hòuqín.",
               "english": "Amateurs talk strategy, professionals talk logistics.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3714-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他们到位了实行新概念的广告策略。",
-              "pinyin": "Tāmen dàowèi le shíxíng xīn gàiniàn de guǎnggào cèlüè.",
-              "english": "They implemented a communication policy so as to promote their new concept.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9997ec82-5772-5dee-9152-7ae4e4d8cbc0",
+              "vocabulary_example_id": "c21515f8-ec64-594f-b287-9edb61745829",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3714"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 13204746,
+                  "author": "maina",
+                  "url": "https://tatoeba.org/en/sentences/show/13204746"
+                },
+                "english": {
+                  "id": 11191494,
+                  "author": "sacredceltic",
+                  "url": "https://tatoeba.org/en/sentences/show/11191494"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d7b55a548c831be6587bfd24c18f2b6e41a9b09d72d47320a70741a8fd7c59e8",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -636,22 +662,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3733-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们的场地不久前翻新了。",
-              "pinyin": "Wǒmen de chǎngdì bùjiǔqián fānxīn le.",
-              "english": "Our venue wasn't renovated too long ago.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3733-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "大家动手整理了活动结束后的场地。",
               "pinyin": "Dàjiā dòngshǒu zhěnglǐ le huódòng jiéshù hòu de chǎngdì.",
               "english": "Everyone pitched in to tidy up the venue after the event.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d83cd7fe-2b0c-52dc-87ac-cd5f2e343f37",
+              "vocabulary_example_id": "2b64d589-d9c7-5091-8e49-73f4d81e4591"
             }
           ]
         },
@@ -808,22 +827,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3761-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他的脸上呈现了愤怒。",
-              "pinyin": "Tā de liǎn shàng chéngxiàn le fènnù.",
-              "english": "Anger showed on his face.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3761-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "调查显示，线上购物呈现增长趋势。",
               "pinyin": "Diàochá xiǎnshì, xiànshàng gòuwù chéngxiàn zēngzhǎng qūshì.",
               "english": "The survey shows an upward trend in online shopping.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "edd600a1-bdbb-521a-8748-2e6850a6b76b",
+              "vocabulary_example_id": "e9b540da-1f3a-5c71-a31f-9b412a4947fb"
             }
           ]
         },
@@ -894,22 +906,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3775-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我没跟他们发生冲突。",
-              "pinyin": "Wǒ méi gēn tāmen fāshēng chōngtū.",
-              "english": "I didn't confront them.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3775-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "双方通过协商化解了冲突。",
               "pinyin": "Shuāngfāng tōngguò xiéshāng huàjiě le chōngtū.",
               "english": "The two sides resolved the conflict through negotiation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bf6320c2-d8a2-585e-bdff-65268dd44afd",
+              "vocabulary_example_id": "2f63a138-8549-5861-8e95-14d214c52c8a"
             }
           ]
         },
@@ -943,16 +948,42 @@
               "hanzi": "我抵抗不了甜食的诱惑。",
               "pinyin": "Wǒ dǐkàng bùliǎo tiánshí de yòuhuò.",
               "english": "I can't resist sweet things.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3890-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "难以抵抗给句子押韵的愿望。",
-              "pinyin": "Nányǐ dǐkàng gěi jùzi yāyùn de yuànwàng.",
-              "english": "It's hard to resist the wish to make the sentence rhyme.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0b26c5a0-f681-5442-aa1c-a8e0e3074953",
+              "vocabulary_example_id": "be28cb82-641b-57f5-b650-2cd2c25fb710",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3890"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8692947,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8692947"
+                },
+                "english": {
+                  "id": 21006,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/21006"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e31d1d1da95a768022438acc5901a9db1441937375664b9afd56232b9e6a9c2a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -987,7 +1018,9 @@
               "hanzi": "这就是典型的拖延行为。",
               "pinyin": "Zhè jiùshì diǎnxíng de tuōyán xíngwéi.",
               "english": "This is a typical example of procrastination.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb5cfcb1-cd75-5f56-9e2a-d8db0f279816",
+              "vocabulary_example_id": "1f58e7db-66be-5d7a-8df7-1628499cf8a6"
             },
             {
               "id": "ex-3897-2",
@@ -996,7 +1029,42 @@
               "hanzi": "他们是典型的年轻人。",
               "pinyin": "Tāmen shì diǎnxíng de niánqīngrén.",
               "english": "They're typical youngsters.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb5cfcb1-cd75-5f56-9e2a-d8db0f279816",
+              "vocabulary_example_id": "38fe3d6c-12f0-5e9f-a75e-dcf44343c8f5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3897"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4674461,
+                  "author": "yuiyu",
+                  "url": "https://tatoeba.org/en/sentences/show/4674461"
+                },
+                "english": {
+                  "id": 4728083,
+                  "author": "paper1n0",
+                  "url": "https://tatoeba.org/en/sentences/show/4728083"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "af206456b69d99aae6aac898d32f897cc344e94962647921516ff6450fc78efa",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1076,16 +1144,9 @@
               "hanzi": "这个词的定义是什么？",
               "pinyin": "Zhège cí de dìngyì shì shénme?",
               "english": "What is the definition of this word?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3914-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "我发现有明确定义的词最容易记住。",
-              "pinyin": "Wǒ fāxiàn yǒu míngquè dìngyì de cí zuì róngyì jìzhu.",
-              "english": "I find words with concise definitions to be the easiest to remember.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "95dcc333-22f1-5054-ae15-a2ac7033479b",
+              "vocabulary_example_id": "3089ad2b-a2e2-5083-b180-2f67307e3e4c"
             }
           ]
         },

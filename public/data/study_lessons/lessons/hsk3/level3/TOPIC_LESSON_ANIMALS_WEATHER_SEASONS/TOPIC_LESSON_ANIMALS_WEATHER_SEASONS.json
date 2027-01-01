@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-weather-seasons-animals",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -204,7 +204,12 @@
     "食": "Characters:食",
     "饭": "Characters:饭",
     "马": "Characters:马",
-    "骑": "Characters:骑"
+    "骑": "Characters:骑",
+    "改": "Characters:改",
+    "昼": "Characters:昼",
+    "白": "Characters:白",
+    "聊": "Characters:聊",
+    "长": "Characters:长"
   },
   "sections": {
     "overview": {
@@ -238,7 +243,9 @@
               "hanzi": "春天来了！",
               "pinyin": "chūntiān lái le!",
               "english": "Spring has arrived!",
-              "teaching_note": "Short everyday spoken use of 春天."
+              "teaching_note": "Short everyday spoken use of 春天.",
+              "vocabulary_entry_id": "4579c685-9300-5e13-8a13-68f880d1c34b",
+              "vocabulary_example_id": "a7bb5729-c785-560e-8271-f26fe4b2aaba"
             },
             {
               "id": "ex-0568-2",
@@ -247,7 +254,66 @@
               "hanzi": "春天的天气很舒服。",
               "pinyin": "chūntiān de tiānqì hěn shūfu.",
               "english": "Spring weather is very pleasant.",
-              "teaching_note": "Simple descriptive or narrative use of 春天."
+              "teaching_note": "Simple descriptive or narrative use of 春天.",
+              "vocabulary_entry_id": "4579c685-9300-5e13-8a13-68f880d1c34b",
+              "vocabulary_example_id": "2313731c-a62b-5d2b-bf49-04c688ae9f57"
+            },
+            {
+              "id": "ex-tatoeba-e590fef8-cc77-5546-b554-f6c52862d8a5",
+              "hanzi": "春天白昼变长了。",
+              "pinyin": "Chūntiān báizhòu biàn cháng le.",
+              "english": "In spring, the days become longer.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "4579c685-9300-5e13-8a13-68f880d1c34b",
+              "vocabulary_example_id": "e590fef8-cc77-5546-b554-f6c52862d8a5",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3805075"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3805075,
+                  "author": "rickjiang",
+                  "url": "https://tatoeba.org/en/sentences/show/3805075"
+                },
+                "english": {
+                  "id": 1826666,
+                  "author": "woldemariam",
+                  "url": "https://tatoeba.org/en/sentences/show/1826666"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Chun1tian1 bai2zhou4 bian4 chang2 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "38a10e7deade194d4eb4ab3f28736d2658b12d11997d03ac38a5c095b66840e9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -328,7 +394,9 @@
               "hanzi": "冬天真冷啊！",
               "pinyin": "dōngtiān zhēn lěng a!",
               "english": "Winter is so cold!",
-              "teaching_note": "Short everyday spoken use of 冬天."
+              "teaching_note": "Short everyday spoken use of 冬天.",
+              "vocabulary_entry_id": "f7cd3842-34d9-52af-996b-9e5d7b07961a",
+              "vocabulary_example_id": "74e15ce1-28b1-5427-8600-60bc85930bce"
             },
             {
               "id": "ex-0601-2",
@@ -337,7 +405,66 @@
               "hanzi": "北方的冬天常常下雪。",
               "pinyin": "běifāng de dōngtiān chángcháng xià xuě.",
               "english": "It often snows in northern winters.",
-              "teaching_note": "Simple descriptive or narrative use of 冬天."
+              "teaching_note": "Simple descriptive or narrative use of 冬天.",
+              "vocabulary_entry_id": "f7cd3842-34d9-52af-996b-9e5d7b07961a",
+              "vocabulary_example_id": "2a14bc6e-90bf-5b6f-b25c-53a904ace2e6"
+            },
+            {
+              "id": "ex-tatoeba-d836635a-44a2-552d-be05-42e990cc319e",
+              "hanzi": "去年冬天很暖和。",
+              "pinyin": "Qùnián dōngtiān hěn nuǎnhuo.",
+              "english": "We had a mild winter last year.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f7cd3842-34d9-52af-996b-9e5d7b07961a",
+              "vocabulary_example_id": "d836635a-44a2-552d-be05-42e990cc319e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "900230"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 900230,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/900230"
+                },
+                "english": {
+                  "id": 19427,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/19427"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Qu4nian2 dong1tian1 hen3 nuan3huo5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "be1a7b32c1a7a2c0b60980030bce7cca2c33cf5ff5cf96c3b17149b4bb9df549",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -868,7 +995,9 @@
               "hanzi": "我爸爸六点下班。",
               "pinyin": "wǒ bàba liù diǎn xiàbān.",
               "english": "My father finishes work at six.",
-              "teaching_note": "下班 means finish the workday or leave work, here at six."
+              "teaching_note": "下班 means finish the workday or leave work, here at six.",
+              "vocabulary_entry_id": "a4b1117a-b853-4fea-b022-6068e198189b",
+              "vocabulary_example_id": "bb4b0c70-7ba7-4f8f-8cb2-1e896602e0c8"
             },
             {
               "id": "ex-0227-2",
@@ -877,7 +1006,66 @@
               "hanzi": "下班后，我们去饭店吃饭。",
               "pinyin": "xiàbān hòu, wǒmen qù fàndiàn chī fàn.",
               "english": "After work, we go to a restaurant to eat.",
-              "teaching_note": "Practical shopping, food, or everyday-life context using 下班."
+              "teaching_note": "Practical shopping, food, or everyday-life context using 下班.",
+              "vocabulary_entry_id": "a4b1117a-b853-4fea-b022-6068e198189b",
+              "vocabulary_example_id": "45ea6af2-ad88-5827-b72c-0191b50c3db8"
+            },
+            {
+              "id": "ex-tatoeba-7d23cb06-1104-52bf-9852-3c3dbf6f46bf",
+              "hanzi": "我下班了，改天聊。",
+              "pinyin": "Wǒ xiàbān le, gǎitiān liáo.",
+              "english": "I am leaving work, so let's talk another day.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a4b1117a-b853-4fea-b022-6068e198189b",
+              "vocabulary_example_id": "7d23cb06-1104-52bf-9852-3c3dbf6f46bf",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1515376"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1515376,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/1515376"
+                },
+                "english": {
+                  "id": 5023486,
+                  "author": "konkorde",
+                  "url": "https://tatoeba.org/en/sentences/show/5023486"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 xia4ban1 le5, gai3tian1 liao2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ed4f0e22b557c5eb51be3bd0c0a881649c3990409a778e2e94002aaf80e335d4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

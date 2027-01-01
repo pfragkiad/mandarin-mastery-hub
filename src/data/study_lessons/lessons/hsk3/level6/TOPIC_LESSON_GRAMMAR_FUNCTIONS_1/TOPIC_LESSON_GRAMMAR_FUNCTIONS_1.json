@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-grammar-functions-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -669,7 +669,42 @@
               "hanzi": "除非雨停了，我们才会出去。",
               "pinyin": "Chúfēi yǔ tíng le, wǒmen cái huì chūqù.",
               "english": "We won't go out unless it stops raining.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "09062985-f9d8-56e4-bc7c-4e0a265de49e",
+              "vocabulary_example_id": "0c801486-5f54-5a7d-895c-220abcf4d2ad",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3795"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332695,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332695"
+                },
+                "english": {
+                  "id": 26839,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/26839"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "437059868f9ef5994e80c1e55f7f639d7d6f57168fdddde5f132ec8daa1fbe9d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3795-2",
@@ -678,7 +713,9 @@
               "hanzi": "除非天气恶劣，活动照常举行。",
               "pinyin": "Chúfēi tiānqì èliè, huódòng zhàocháng jǔxíng.",
               "english": "The event will go ahead unless the weather is severe.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "09062985-f9d8-56e4-bc7c-4e0a265de49e",
+              "vocabulary_example_id": "9a32afbc-a96a-5279-be6e-7620e5f34522"
             }
           ]
         },
@@ -927,7 +964,42 @@
               "hanzi": "我们毫不费力地想出了密码。",
               "pinyin": "Wǒmen háo bù fèilì de xiǎngchū le mìmǎ.",
               "english": "We easily figured out the password.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d58b7f82-cc31-58ed-92ec-5a63635e95be",
+              "vocabulary_example_id": "8b111d87-705e-5c29-b9db-a9fb6ebc94f3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4127"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 336670,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/336670"
+                },
+                "english": {
+                  "id": 47935,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/47935"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "67adf726fac5ee8b9a8d18d49193c5649eaf1dc9c4b34f9b5178894643b4ef00",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4127-2",
@@ -936,7 +1008,42 @@
               "hanzi": "他毫不犹豫地把自己的车卖了。",
               "pinyin": "Tā háo bù yóuyù de bǎ zìjǐ de chē mài le.",
               "english": "Without the slightest hesitation, he sold his own car.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d58b7f82-cc31-58ed-92ec-5a63635e95be",
+              "vocabulary_example_id": "90786e26-4d70-50d8-9e90-47b8cd1040a1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4127"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335122,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335122"
+                },
+                "english": {
+                  "id": 995254,
+                  "author": "NickC",
+                  "url": "https://tatoeba.org/en/sentences/show/995254"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "df9fc7ec489746d461062afef1ab41d87f10d9754ea0cada288aabad77cf390a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -970,7 +1077,42 @@
               "hanzi": "看到这些作业，我毫无压力。",
               "pinyin": "Kàndào zhèxiē zuòyè, wǒ háo wú yālì.",
               "english": "Seeing those tasks, I did not feel the burden.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "87afa56d-16ab-5ba2-892d-23b6ad68dfee",
+              "vocabulary_example_id": "80dd779e-0ec3-57a3-aaf9-d5b98daa9dd7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4130"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1695437,
+                  "author": "Venki",
+                  "url": "https://tatoeba.org/en/sentences/show/1695437"
+                },
+                "english": {
+                  "id": 1697718,
+                  "author": "shanghainese",
+                  "url": "https://tatoeba.org/en/sentences/show/1697718"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fbb7f167845458ecae50ad876fdd44b76798d736f4b355ad12ce46522fe08253",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4130-2",
@@ -979,7 +1121,9 @@
               "hanzi": "他对这次突如其来的变故毫无准备。",
               "pinyin": "Tā duì zhè cì tūrúqílái de biàngù háo wú zhǔnbèi.",
               "english": "He was wholly unprepared for this unexpected turn of events.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "87afa56d-16ab-5ba2-892d-23b6ad68dfee",
+              "vocabulary_example_id": "6f3463cc-3cf3-501b-9002-d82a51352ca8"
             }
           ]
         },
@@ -1056,7 +1200,42 @@
               "hanzi": "即便是小孩子也能做到呢。",
               "pinyin": "Jíbiàn shì xiǎoháizi yě néng zuòdào ne.",
               "english": "Even a child can do it.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e8a3385b-749f-533b-ab38-154e1184ab96",
+              "vocabulary_example_id": "0d06ae40-8a11-5784-b543-dbaaa8162beb",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4217"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10271714,
+                  "author": "miaojiandao",
+                  "url": "https://tatoeba.org/en/sentences/show/10271714"
+                },
+                "english": {
+                  "id": 245807,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/245807"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "247f16291cdb3d811e5e9fbe69c97854f296d238466409e760b9c97f7547d997",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4217-2",
@@ -1065,7 +1244,9 @@
               "hanzi": "即便遇到困难，她也没有放弃。",
               "pinyin": "Jíbiàn yùdào kùnnan, tā yě méiyǒu fàngqì.",
               "english": "She did not give up even when she encountered difficulties.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e8a3385b-749f-533b-ab38-154e1184ab96",
+              "vocabulary_example_id": "7621f848-db12-599d-ab2e-3d2ea7baaa6a"
             }
           ]
         },
@@ -1185,16 +1366,42 @@
               "hanzi": "你就算不想做，也一定要做。",
               "pinyin": "Nǐ jiùsuàn bùxiǎng zuò, yě yídìng yào zuò.",
               "english": "You must do it even if you don't want to.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4339-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "就算没有人陪我，我也要去看这部电影。",
-              "pinyin": "Jiùsuàn méiyǒu rén péi wǒ, wǒ yě yào qù kàn zhè bù diànyǐng.",
-              "english": "Even if no one goes with me, I still want to see this movie.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3e82e3b7-a7d7-5046-80f3-ee6aa3b0bbcb",
+              "vocabulary_example_id": "90921795-ed08-572b-b52c-cd469d1408dc",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4339"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 619472,
+                  "author": "nickyeow",
+                  "url": "https://tatoeba.org/en/sentences/show/619472"
+                },
+                "english": {
+                  "id": 40797,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/40797"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "07d30d491d44b23c6b5815b3c2c34208cdd7ab62a81cf5084e0d68f927d1f433",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1308,22 +1515,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4528-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我明明没招惹任何人。",
-              "pinyin": "Wǒ míngmíng méi zhāorě rènhé rén.",
-              "english": "I didn't ask to be abused.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4528-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他明明知道答案，却没有举手。",
               "pinyin": "Tā míngmíng zhīdào dá'àn, què méiyǒu jǔshǒu.",
               "english": "He clearly knew the answer but did not raise his hand.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4c3ba68b-5332-5459-9299-f87393437eea",
+              "vocabulary_example_id": "afcb1a3a-197f-52d4-a902-733779a33b98"
             }
           ]
         }

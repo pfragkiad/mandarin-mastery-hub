@@ -90,7 +90,7 @@ describe('LessonPage', () => {
     const lesson = (await loadLesson(id))!;
     const { container } = render(<LessonPage lesson={lesson} priority={undefined} onPriority={() => {}}/>);
     expect(container.querySelector('h1')?.textContent).toContain(lesson.summary.title);
-    expect(['mandarin-character-lesson/3.2.0', 'mandarin-topic-lesson/3.3.0', 'mandarin-topic-lesson/3.4.0', 'mandarin-general-lesson/3.2.0', 'mandarin-general-lesson/3.3.0', 'mandarin-general-lesson/3.4.0']).toContain(lesson.summary.schemaVersion);
+    expect(['mandarin-character-lesson/3.2.0', 'mandarin-topic-lesson/3.3.0', 'mandarin-topic-lesson/3.4.0', 'mandarin-topic-lesson/3.4.1', 'mandarin-general-lesson/3.2.0', 'mandarin-general-lesson/3.3.0', 'mandarin-general-lesson/3.4.0']).toContain(lesson.summary.schemaVersion);
     if (lesson.topic?.plan) {
       // v3.1: teaching path first, every word once in the word bank, no source examples repeated.
       expect(container.querySelectorAll('.lesson-details .lesson-vocab-grid > .glyph-parent-card')).toHaveLength(lesson.topic.items.length);
@@ -114,7 +114,9 @@ describe('LessonPage', () => {
       expect(line.querySelector('button'), id).toBeNull();
     });
     expect(container.querySelector('#lesson-sources, .lesson-provenance')).toBeNull();
-  });
+    // The full canonical Measure Words lesson has 245 cards; allow its render
+    // under the complete-suite fixture load without treating this as a speed test.
+  }, 15_000);
 
   it('Key expressions show a recorded usage note below the phrase, never speak it, and omit it when absent', async () => {
     const lesson = (await loadLesson('convm-with-someone'))!;
@@ -220,7 +222,7 @@ describe('LessonPage', () => {
       const lesson = (await loadLesson(summary.id))!;
       total += recordedPatternCount(lesson);
     }
-    expect(total).toBe(48 + 42 + 50 + 70 + 11 + 120 + 168 + 204);
+    expect(total).toBe(48 + 42 + 50 + 70 + 11 + 120 + 168 + 204 + 12); // Time and Dates adds 12 recorded patterns.
   }, 60_000);
 
   it('the pseudo-translation keeps <slots> visible and fixed Mandarin bold', async () => {

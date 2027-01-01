@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-animals-weather-weather-climate",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -377,7 +377,42 @@
               "hanzi": "你见到今天早上的彩虹了吗？",
               "pinyin": "Nǐ jiàndào jīntiān zǎoshang de cǎihóng le ma?",
               "english": "Did you see the rainbow this morning?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3bcf6a59-5f3c-5335-a6f1-c40ecb62e10a",
+              "vocabulary_example_id": "558aafd6-6045-5c07-9fc7-1c90947e864d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3704"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8926999,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8926999"
+                },
+                "english": {
+                  "id": 3738029,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/3738029"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0d087d50be958c2a5b33cf2faba855b88c151e264c4a929a835351d65561c72b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3704-2",
@@ -386,7 +421,9 @@
               "hanzi": "雨后，一道彩虹出现在山谷上空。",
               "pinyin": "Yǔ hòu, yídào cǎihóng chūxiàn zài shāngǔ shàng kōng.",
               "english": "A rainbow appeared above the valley after the rain.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3bcf6a59-5f3c-5335-a6f1-c40ecb62e10a",
+              "vocabulary_example_id": "0cd8ddbb-39e7-5b80-863e-bf72e393dc73"
             }
           ]
         },
@@ -422,7 +459,42 @@
               "hanzi": "外面打雷了，我很害怕！",
               "pinyin": "Wàimiàn dǎléi le, wǒ hěn hàipà!",
               "english": "It's thundering outside. I'm really scared!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d32fe147-a0e2-50a3-8d2b-9f9d0c9da472",
+              "vocabulary_example_id": "c77d517a-7e39-5cf7-9bb8-3c570299771f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3841"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2300183,
+                  "author": "xuan",
+                  "url": "https://tatoeba.org/en/sentences/show/2300183"
+                },
+                "english": {
+                  "id": 2301217,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2301217"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "79ed081c8f1448c99013d5f97e2da0737c2d4436b9a91c1be9b227d1681d062e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3841-2",
@@ -431,7 +503,9 @@
               "hanzi": "傍晚开始打雷，随后下起大雨。",
               "pinyin": "Bàngwǎn kāishǐ dǎléi, suíhòu xià qǐ dàyǔ.",
               "english": "Thunder began in the evening, followed by heavy rain.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d32fe147-a0e2-50a3-8d2b-9f9d0c9da472",
+              "vocabulary_example_id": "21426469-da22-5643-a28e-ce19a3e53344"
             }
           ]
         },
@@ -557,7 +631,42 @@
               "hanzi": "这是片干燥地区，几乎是一片荒漠。",
               "pinyin": "Zhè shì piàn gānzào dìqū, jīhū shì yī piàn huāngmò.",
               "english": "It is an arid region, almost a desert.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "79db3b7a-ed8a-51cf-a598-2b006d8ec5c1",
+              "vocabulary_example_id": "81f707f3-1a40-583a-89b1-83645fbf6ebe",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4020"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10011733,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10011733"
+                },
+                "english": {
+                  "id": 4817809,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/4817809"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8d2050019c001a2bfd29f4aa57cd0266613fff66e53c2d8cf9730659fdc64a5f",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4020-2",
@@ -566,7 +675,9 @@
               "hanzi": "样品应放在阴凉干燥的地方。",
               "pinyin": "Yàngpǐn yīng fàng zài yīnliáng gānzào de dìfang.",
               "english": "The samples should be kept in a cool, dry place.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "79db3b7a-ed8a-51cf-a598-2b006d8ec5c1",
+              "vocabulary_example_id": "e2c15345-600f-5192-8f1b-47f055e0c3dd"
             }
           ]
         },
@@ -602,7 +713,42 @@
               "hanzi": "寒冬来临。",
               "pinyin": "Hándōng láilín.",
               "english": "Cold winter came on.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "12fd47ec-2c80-55c5-b832-4a755a064c7f",
+              "vocabulary_example_id": "56758807-8346-570d-adad-a819b678408d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4123"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10207138,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10207138"
+                },
+                "english": {
+                  "id": 21160,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/21160"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fcecd4887ed514b2505439bf02826c1463757644b812198debf1c80098779fd2",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4123-2",
@@ -611,7 +757,9 @@
               "hanzi": "村民储备了足够的粮食度过寒冬。",
               "pinyin": "Cūnmín chǔbèi le zúgòu de liángshi dùguò hándōng.",
               "english": "The villagers stored enough grain to get through the harsh winter.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "12fd47ec-2c80-55c5-b832-4a755a064c7f",
+              "vocabulary_example_id": "d6ac64f9-83fe-55a2-b7d5-47fc9d7bb87c"
             }
           ]
         },
@@ -731,22 +879,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4667-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我希望今天的天气是晴朗的。",
-              "pinyin": "Wǒ xīwàng jīntiān de tiānqì shì qínglǎng de.",
-              "english": "I wish it were fine today.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4667-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "雨停后，天空恢复了晴朗。",
               "pinyin": "Yǔ tíng hòu, tiānkōng huīfù le qínglǎng.",
               "english": "The sky became clear again after the rain stopped.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6c92f348-7729-5fbf-a0e8-6aa5c86d53fa",
+              "vocabulary_example_id": "66386014-3949-5576-9b1b-7bafc09d3d32"
             }
           ]
         },
@@ -866,22 +1007,69 @@
           ],
           "examples": [
             {
-              "id": "ex-5111-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "西西里的夏天炎热。",
-              "pinyin": "Xīxīlǐ de xiàtiān yánrè.",
-              "english": "Sicily is hot in summer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5111-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "天气炎热时，雪糕的销量明显增加。",
               "pinyin": "Tiānqì yánrè shí, xuěgāo de xiāoliàng míngxiǎn zēngjiā.",
               "english": "Ice cream sales increase noticeably in hot weather.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bed23202-39a3-5867-9a7c-50acacb65a15",
+              "vocabulary_example_id": "016a5fde-8e86-5049-8942-8b556bd61b64"
+            },
+            {
+              "id": "ex-tatoeba-acf970bb-892a-576b-8a62-2fc5d0f16afb",
+              "hanzi": "这里夏天非常炎热。",
+              "pinyin": "Zhèlǐ xiàtiān fēicháng yánrè.",
+              "english": "It's very hot here in the summer.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "bed23202-39a3-5867-9a7c-50acacb65a15",
+              "vocabulary_example_id": "acf970bb-892a-576b-8a62-2fc5d0f16afb",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1415759"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1415759,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1415759"
+                },
+                "english": {
+                  "id": 2712933,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2712933"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Zhe4li3 xia4tian1 fei1chang2 yan2re4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "4788f7cac5c480e3085ac1563440693049f9089c16cecdb37a3610394ebb8e4d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -911,22 +1099,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5280-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "明天天气晴转阵雨。",
-              "pinyin": "Míngtiān tiānqì qíng zhuǎn zhènyǔ.",
-              "english": "Tomorrow's weather should be sunny with occasional rain.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5280-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "午后的一场阵雨带来了凉意。",
               "pinyin": "Wǔhòu de yī chǎng zhènyǔ dàilái le liángyì.",
               "english": "An afternoon shower brought cooler air.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a0109dee-6db1-5daf-8325-88a2b8e8abbc",
+              "vocabulary_example_id": "416aaebb-530a-5284-83a9-203e3684008d"
             }
           ]
         }

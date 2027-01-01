@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-science-technology-science-research-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -517,7 +517,42 @@
               "hanzi": "我们国家不缺石油。",
               "pinyin": "Wǒmen guójiā bù quē shíyóu.",
               "english": "We are not short of oil in this country.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "acb24428-7ddf-504e-94e5-625fb67bd861",
+              "vocabulary_example_id": "1f1e5b6b-330e-594e-8e21-69aaa4181a93",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4782"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332861,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332861"
+                },
+                "english": {
+                  "id": 23470,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/23470"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "61e436645d27338280f49620403a85accd0e6683973c7b06db589345cc7e065f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4782-2",
@@ -526,7 +561,9 @@
               "hanzi": "船只把石油运往沿海港口。",
               "pinyin": "Chuánzhī bǎ shíyóu yùn wǎng yánhǎi gǎngkǒu.",
               "english": "Ships transported oil to coastal ports.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "acb24428-7ddf-504e-94e5-625fb67bd861",
+              "vocabulary_example_id": "269ab375-c20c-5856-838a-a729b81fdafc"
             }
           ]
         },
@@ -781,22 +818,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4835-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "水流的强力把桥给冲垮了。",
-              "pinyin": "Shuǐliú de qiánglì bǎ qiáo gěi chōngkuǎ le.",
-              "english": "The flow of the water was strong enough to wash away the bridge.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4835-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "清澈的水流穿过山间峡谷。",
               "pinyin": "Qīngchè de shuǐliú chuānguò shān jiān xiágǔ.",
               "english": "A clear stream flows through the mountain gorge.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6b432c49-edf8-5d4e-a6b1-862be7f23fe0",
+              "vocabulary_example_id": "c60ec344-333d-5ba6-959d-1d85ea7ef962"
             }
           ]
         },
@@ -832,7 +862,42 @@
               "hanzi": "你怎么在太空里找到食物？",
               "pinyin": "Nǐ zěnme zài tàikōng lǐ zhǎodào shíwù?",
               "english": "How do you find food in outer space?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bd9c2233-b607-5c2b-bfab-7026e5018a72",
+              "vocabulary_example_id": "2293af81-4576-51fe-a764-83c51f7f6e0c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4859"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334923,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334923"
+                },
+                "english": {
+                  "id": 1466,
+                  "author": "Zifre",
+                  "url": "https://tatoeba.org/en/sentences/show/1466"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a806d8329bfb54a34bbdb16b389954cfc65a6c2b3a319b69175b523a0033ca84",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4859-2",
@@ -841,7 +906,9 @@
               "hanzi": "科学家持续探索遥远的太空。",
               "pinyin": "Kēxué jiā chíxù tànsuǒ yáoyuǎn de tàikōng.",
               "english": "Scientists continue to explore distant outer space.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bd9c2233-b607-5c2b-bfab-7026e5018a72",
+              "vocabulary_example_id": "33a0f98b-c88d-59dc-ae45-df7f7d17a764"
             }
           ]
         },
@@ -967,7 +1034,42 @@
               "hanzi": "你们做饭用天然气还是用电？",
               "pinyin": "Nǐmen zuò fàn yòng tiānránqì háishi yòng diàn?",
               "english": "Do you cook by gas or electricity?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "26d1557c-a8ac-504c-bcc2-600527537b49",
+              "vocabulary_example_id": "2d271206-eea8-5148-89c9-71dc29eee6c2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4889"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1397363,
+                  "author": "mtdot",
+                  "url": "https://tatoeba.org/en/sentences/show/1397363"
+                },
+                "english": {
+                  "id": 63752,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/63752"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "32c6d4cc787c9209daf54aef7f2ba876f70e260a02d36ea7bfb8c3e224245f5a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4889-2",
@@ -976,7 +1078,42 @@
               "hanzi": "这辆车靠天然气驱动。",
               "pinyin": "Zhè liàng chē kào tiānránqì qūdòng.",
               "english": "This car runs on natural gas.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "26d1557c-a8ac-504c-bcc2-600527537b49",
+              "vocabulary_example_id": "3c315175-4a21-5d9f-a225-a79246ce5c77",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4889"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8882015,
+                  "author": "Rebecca",
+                  "url": "https://tatoeba.org/en/sentences/show/8882015"
+                },
+                "english": {
+                  "id": 58705,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/58705"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b1c931fa0937f571aca571925dea9d6ae136992c52a516da682b515b93ca178f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1012,7 +1149,42 @@
               "hanzi": "他是个天文学专家。",
               "pinyin": "Tā shì gè tiānwén xué zhuānjiā.",
               "english": "He's an expert in astronomy.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "96ba922a-9fb3-5e14-822f-f10401a9f7a3",
+              "vocabulary_example_id": "70c9be70-049d-5594-ba47-15ae0cd763c0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4890"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 469573,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/469573"
+                },
+                "english": {
+                  "id": 10593002,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/10593002"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1ca4debf6b3d41716e7c247a36e5da250b79e4525f26ac97604e944ce6bde05b",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4890-2",
@@ -1021,7 +1193,9 @@
               "hanzi": "学校组织学生参加天文观测活动。",
               "pinyin": "Xuéxiào zǔzhī xuéshēng cānjiā tiānwén guāncè huódòng.",
               "english": "The school organized an astronomical observation activity for students.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "96ba922a-9fb3-5e14-822f-f10401a9f7a3",
+              "vocabulary_example_id": "39951c68-bc36-5064-affb-78e2e9962482"
             }
           ]
         },

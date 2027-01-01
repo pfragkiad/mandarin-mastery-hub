@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-describing-feelings",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -136,7 +136,13 @@
     "容": "Characters:容",
     "形": "Characters:形",
     "词": "Characters:词",
-    "语": "Characters:语"
+    "语": "Characters:语",
+    "于": "Characters:于",
+    "关": "Characters:关",
+    "回": "Characters:回",
+    "归": "Characters:归",
+    "澳": "Characters:澳",
+    "门": "Characters:门"
   },
   "sections": {
     "overview": {
@@ -301,7 +307,9 @@
               "hanzi": "见到你很高兴。",
               "pinyin": "jiàndào nǐ hěn gāoxìng.",
               "english": "Nice to meet you.",
-              "teaching_note": "见到你很高兴 is a conventional greeting on meeting someone."
+              "teaching_note": "见到你很高兴 is a conventional greeting on meeting someone.",
+              "vocabulary_entry_id": "6784b97e-cb67-42ee-a7dd-45ad3f668ce5",
+              "vocabulary_example_id": "0fab5e96-1487-4268-82c5-4b1780f34d13"
             },
             {
               "id": "ex-057-2",
@@ -310,7 +318,66 @@
               "hanzi": "学生们今天非常高兴。",
               "pinyin": "xuéshēngmen jīntiān fēicháng gāoxìng.",
               "english": "The students are very happy today.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "6784b97e-cb67-42ee-a7dd-45ad3f668ce5",
+              "vocabulary_example_id": "885af24c-ee01-5ed5-b8dd-16d8ba3848ec"
+            },
+            {
+              "id": "ex-tatoeba-be9124eb-b7f1-5f95-9b2c-3e234b2e22ff",
+              "hanzi": "很高兴见到你。",
+              "pinyin": "Hěn gāoxìng jiàndào nǐ.",
+              "english": "Nice to see you.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "6784b97e-cb67-42ee-a7dd-45ad3f668ce5",
+              "vocabulary_example_id": "be9124eb-b7f1-5f95-9b2c-3e234b2e22ff",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "349262"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 349262,
+                  "author": "zhouj1955",
+                  "url": "https://tatoeba.org/en/sentences/show/349262"
+                },
+                "english": {
+                  "id": 32688,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/32688"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Hen3 gao1xing4 jian4dao4 ni3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "96821f4bbf584c0191f7cc6a1cbdd443c473b6acdbe3c8b02eae6110d9e9ef2c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -438,7 +505,9 @@
               "hanzi": "我觉得中文歌很好听。",
               "pinyin": "wǒ juéde Zhōngwén gē hěn hǎotīng.",
               "english": "I think Chinese songs sound really nice.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "0f6c2b77-3a42-41db-a949-0471411c9ca8",
+              "vocabulary_example_id": "5042b48c-2191-5d88-89db-3eba9ecfdceb"
             },
             {
               "id": "ex-074-2",
@@ -447,7 +516,66 @@
               "hanzi": "她唱的歌很好听。",
               "pinyin": "tā chàng de gē hěn hǎotīng.",
               "english": "The songs she sings sound very nice.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "0f6c2b77-3a42-41db-a949-0471411c9ca8",
+              "vocabulary_example_id": "13c39150-72d8-58c4-98b2-22fb7841db33"
+            },
+            {
+              "id": "ex-tatoeba-3bb1a851-1197-5f0e-8c5e-7e4d89541a05",
+              "hanzi": "有一首关于澳门回归的歌很好听。",
+              "pinyin": "Yǒu yī shǒu guānyú Àomén huíguī de gē hěn hǎotīng.",
+              "english": "There's a really good song about Macau's return to Chinese rule.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "0f6c2b77-3a42-41db-a949-0471411c9ca8",
+              "vocabulary_example_id": "3bb1a851-1197-5f0e-8c5e-7e4d89541a05",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "10058500"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10058500,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/10058500"
+                },
+                "english": {
+                  "id": 10253676,
+                  "author": "bekindtoall",
+                  "url": "https://tatoeba.org/en/sentences/show/10253676"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "You3 yi1 shou3 guan1yu2 Ao4men2 hui2gui1 de5 ge1 hen3 hao3ting1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "2e42d9a6394b83bdad4442835f2945aaa392dbc2c8f80f859f5111db21283907",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

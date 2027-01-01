@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-fitness-rest-and-recovery",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -300,7 +300,9 @@
     "顺": "Characters:顺",
     "题": "Characters:题",
     "饭": "Characters:饭",
-    "馆": "Characters:馆"
+    "馆": "Characters:馆",
+    "成": "Characters:成",
+    "项": "Characters:项"
   },
   "sections": {
     "overview": {
@@ -981,7 +983,9 @@
               "hanzi": "你打算去哪儿？",
               "pinyin": "nǐ dǎsuàn qù nǎr?",
               "english": "Where do you plan to go?",
-              "teaching_note": "Short everyday spoken use of 打算."
+              "teaching_note": "Short everyday spoken use of 打算.",
+              "vocabulary_entry_id": "34556849-1826-55bb-b635-f6bc07516c34",
+              "vocabulary_example_id": "4a20cce1-6e97-591b-ae98-02769565f747"
             },
             {
               "id": "ex-0572-2",
@@ -990,7 +994,66 @@
               "hanzi": "我打算明年去中国留学。",
               "pinyin": "wǒ dǎsuàn míngnián qù Zhōngguó liúxué.",
               "english": "I plan to study in China next year.",
-              "teaching_note": "Simple descriptive or narrative use of 打算."
+              "teaching_note": "Simple descriptive or narrative use of 打算.",
+              "vocabulary_entry_id": "34556849-1826-55bb-b635-f6bc07516c34",
+              "vocabulary_example_id": "ece7f656-8433-596b-a315-7b0a781db449"
+            },
+            {
+              "id": "ex-tatoeba-163c0ce3-b072-5981-ac39-a3aea688c47a",
+              "hanzi": "我打算完成这个项目。",
+              "pinyin": "Wǒ dǎsuàn wánchéng zhège xiàngmù.",
+              "english": "I intend to see the project through.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "34556849-1826-55bb-b635-f6bc07516c34",
+              "vocabulary_example_id": "163c0ce3-b072-5981-ac39-a3aea688c47a",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3694803"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3694803,
+                  "author": "katshi94",
+                  "url": "https://tatoeba.org/en/sentences/show/3694803"
+                },
+                "english": {
+                  "id": 3022580,
+                  "author": "sharptoothed",
+                  "url": "https://tatoeba.org/en/sentences/show/3022580"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 da3suan4 wan2cheng2 zhe4ge5 xiang4mu4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "31a3e523d95b8142062359ada773215299f1cf7080c8d0fdb25e6fdae8bfc6b2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

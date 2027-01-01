@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-family-and-friends",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -147,7 +147,31 @@
     "物": "Characters:物",
     "词": "Characters:词",
     "语": "Characters:语",
-    "身": "Characters:身"
+    "身": "Characters:身",
+    "不": "Characters:不",
+    "为": "Characters:为",
+    "丽": "Characters:丽",
+    "了": "Characters:了",
+    "亮": "Characters:亮",
+    "傲": "Characters:傲",
+    "到": "Characters:到",
+    "加": "Characters:加",
+    "只": "Characters:只",
+    "向": "Characters:向",
+    "如": "Characters:如",
+    "己": "Characters:己",
+    "感": "Characters:感",
+    "成": "Characters:成",
+    "拿": "Characters:拿",
+    "漂": "Characters:漂",
+    "玛": "Characters:玛",
+    "真": "Characters:真",
+    "等": "Characters:等",
+    "自": "Characters:自",
+    "认": "Characters:认",
+    "过": "Characters:过",
+    "骄": "Characters:骄",
+    "高": "Characters:高"
   },
   "sections": {
     "overview": {
@@ -221,7 +245,9 @@
               "hanzi": "我爸爸是老师。",
               "pinyin": "wǒ bàba shì lǎoshī.",
               "english": "My father is a teacher.",
-              "teaching_note": "爸爸 is a familiar kinship noun, and the possessive 的 is often omitted before close family terms."
+              "teaching_note": "爸爸 is a familiar kinship noun, and the possessive 的 is often omitted before close family terms.",
+              "vocabulary_entry_id": "383b3f58-e897-4f6b-8086-f309538e1d3d",
+              "vocabulary_example_id": "a70b4811-3a56-4546-bcc6-cd72fc389234"
             },
             {
               "id": "ex-003-2",
@@ -230,7 +256,66 @@
               "hanzi": "爸爸在家做饭。",
               "pinyin": "bàba zài jiā zuò fàn.",
               "english": "Dad is cooking at home.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "383b3f58-e897-4f6b-8086-f309538e1d3d",
+              "vocabulary_example_id": "de13c9b4-57d9-5f9c-9f7c-6c9f0f220369"
+            },
+            {
+              "id": "ex-tatoeba-caf398c3-c0c1-5ac0-9755-2b525bd418ee",
+              "hanzi": "你爸爸很高。",
+              "pinyin": "Nǐ bàba hěn gāo.",
+              "english": "Your father is tall.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "383b3f58-e897-4f6b-8086-f309538e1d3d",
+              "vocabulary_example_id": "caf398c3-c0c1-5ac0-9755-2b525bd418ee",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "334118"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334118,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334118"
+                },
+                "english": {
+                  "id": 70957,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/70957"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Ni3 ba4ba5 hen3 gao1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "663b9ea90807798db72d93b30614dba796f9c212ca3f48786c58e60b4b1f1d10",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -265,7 +350,9 @@
               "hanzi": "我弟弟十岁。",
               "pinyin": "wǒ dìdi shí suì.",
               "english": "My younger brother is ten.",
-              "teaching_note": "Age is commonly stated as person + number + 岁, without 是."
+              "teaching_note": "Age is commonly stated as person + number + 岁, without 是.",
+              "vocabulary_entry_id": "83d9be17-14cf-44b7-b6e8-522ace096871",
+              "vocabulary_example_id": "f9e59d17-85d4-4bf7-874d-a31f76a34aa2"
             },
             {
               "id": "ex-032-2",
@@ -274,7 +361,66 @@
               "hanzi": "弟弟和姐姐一起上学。",
               "pinyin": "dìdi hé jiějie yìqǐ shàngxué.",
               "english": "The younger brother and older sister go to school together.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "83d9be17-14cf-44b7-b6e8-522ace096871",
+              "vocabulary_example_id": "62fecfae-c268-50db-98f1-5b18b4436137"
+            },
+            {
+              "id": "ex-tatoeba-8ecd9a2e-7026-5ccb-9472-4ce996432390",
+              "hanzi": "他是我弟弟。",
+              "pinyin": "Tā shì wǒ dìdi.",
+              "english": "He's my younger brother.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "83d9be17-14cf-44b7-b6e8-522ace096871",
+              "vocabulary_example_id": "8ecd9a2e-7026-5ccb-9472-4ce996432390",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "771449"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 771449,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/771449"
+                },
+                "english": {
+                  "id": 511852,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/511852"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 shi4 wo3 di4di5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "0ffe629b5df067763332ffc965fe1e4408a262790b615ba9a495eb1070d66eec",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -309,7 +455,9 @@
               "hanzi": "我儿子喜欢猫。",
               "pinyin": "wǒ érzi xǐhuan māo.",
               "english": "My son likes cats.",
-              "teaching_note": "儿子 specifies one’s son; 喜欢 is followed by the thing liked."
+              "teaching_note": "儿子 specifies one’s son; 喜欢 is followed by the thing liked.",
+              "vocabulary_entry_id": "6f1fdd07-0f3c-498b-9d35-c442ad502355",
+              "vocabulary_example_id": "b005141b-ce79-4ab7-92e8-73535bdaac26"
             },
             {
               "id": "ex-048-2",
@@ -318,7 +466,66 @@
               "hanzi": "他的儿子今年上小学。",
               "pinyin": "tā de érzi jīnnián shàng xiǎoxué.",
               "english": "His son is attending primary school this year.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "6f1fdd07-0f3c-498b-9d35-c442ad502355",
+              "vocabulary_example_id": "9b367412-a83c-5a02-bd6a-44898cbffa19"
+            },
+            {
+              "id": "ex-tatoeba-0de97588-1fe3-5ccc-b3c0-32a7a5c582f5",
+              "hanzi": "你儿子现在成人了。",
+              "pinyin": "Nǐ érzi xiànzài chéngrén le.",
+              "english": "Your son has come of age.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "6f1fdd07-0f3c-498b-9d35-c442ad502355",
+              "vocabulary_example_id": "0de97588-1fe3-5ccc-b3c0-32a7a5c582f5",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "846775"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 846775,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/846775"
+                },
+                "english": {
+                  "id": 17004,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/17004"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ni3 er2zi5 xian4zai4 cheng2ren2 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "3ce1d6d780d51c1409a6791bbce7a6dfa00a6d8545f0927c995599aa7981495a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -353,7 +560,9 @@
               "hanzi": "我哥哥在工作。",
               "pinyin": "wǒ gēge zài gōngzuò.",
               "english": "My older brother is working.",
-              "teaching_note": "在 before a verb marks ongoing activity; the brother is working now."
+              "teaching_note": "在 before a verb marks ongoing activity; the brother is working now.",
+              "vocabulary_entry_id": "b23b1f9f-782f-475e-ac00-cb08e3a33e03",
+              "vocabulary_example_id": "9fbb117c-3901-4915-aa30-03d94b2230ae"
             },
             {
               "id": "ex-059-2",
@@ -362,7 +571,66 @@
               "hanzi": "哥哥每天坐火车上班。",
               "pinyin": "gēge měitiān zuò huǒchē shàngbān.",
               "english": "The older brother takes the train to work every day.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "b23b1f9f-782f-475e-ac00-cb08e3a33e03",
+              "vocabulary_example_id": "02f693cd-afca-5463-b84e-19c697b2f8d8"
+            },
+            {
+              "id": "ex-tatoeba-280f7be7-10e3-5e4d-bbe9-fbb9366fec4c",
+              "hanzi": "她哥哥学习很认真。",
+              "pinyin": "Tā gēge xuéxí hěn rènzhēn.",
+              "english": "Her brother studies hard.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "b23b1f9f-782f-475e-ac00-cb08e3a33e03",
+              "vocabulary_example_id": "280f7be7-10e3-5e4d-bbe9-fbb9366fec4c",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3488736"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3488736,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/3488736"
+                },
+                "english": {
+                  "id": 7770407,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7770407"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 ge1ge5 xue2xi2 hen3 ren4zhen1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "70c53984ce32ec5a11ae1564833ac55c34157283b995b1742b1fdcbd9d894866",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -397,7 +665,9 @@
               "hanzi": "那个孩子五岁。",
               "pinyin": "nàge háizi wǔ suì.",
               "english": "That child is five years old.",
-              "teaching_note": "五岁 gives the child’s age; Chinese does not need a verb equivalent to “be.”"
+              "teaching_note": "五岁 gives the child’s age; Chinese does not need a verb equivalent to “be.”",
+              "vocabulary_entry_id": "462f627f-5663-4990-a525-c57bdd134b4e",
+              "vocabulary_example_id": "028b0ca8-3e4d-4bad-852e-3ef9d2f308fc"
             },
             {
               "id": "ex-068-2",
@@ -406,7 +676,66 @@
               "hanzi": "孩子们在学校学习。",
               "pinyin": "háizimen zài xuéxiào xuéxí.",
               "english": "The children study at school.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "462f627f-5663-4990-a525-c57bdd134b4e",
+              "vocabulary_example_id": "e83d5196-b875-5c7f-9a89-218bfb6fec33"
+            },
+            {
+              "id": "ex-tatoeba-ee6d8bdb-43b4-5c86-9f0f-c338323eb119",
+              "hanzi": "他不过是个孩子。",
+              "pinyin": "Tā bùguò shì gè háizi.",
+              "english": "He is but a child.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "462f627f-5663-4990-a525-c57bdd134b4e",
+              "vocabulary_example_id": "ee6d8bdb-43b4-5c86-9f0f-c338323eb119",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4270097"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4270097,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4270097"
+                },
+                "english": {
+                  "id": 33043,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/33043"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 bu4guo4 shi4 ge4 hai2zi5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "6d237ce679102996d5bb606d2e306a2f4d947391d0f0cb06f2dd4e636159e60f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -487,7 +816,9 @@
               "hanzi": "我的家人都很好。",
               "pinyin": "wǒ de jiārén dōu hěn hǎo.",
               "english": "My family members are all well.",
-              "teaching_note": "家人 refers to family members; 都 confirms that the whole group is doing well."
+              "teaching_note": "家人 refers to family members; 都 confirms that the whole group is doing well.",
+              "vocabulary_entry_id": "1cea09e5-ac83-4759-93db-0273d15b63b3",
+              "vocabulary_example_id": "bac42c66-98ca-400d-bf12-73557fbf23f4"
             },
             {
               "id": "ex-087-2",
@@ -496,7 +827,66 @@
               "hanzi": "星期天，他和家人一起去超市买东西。",
               "pinyin": "xīngqītiān, tā hé jiārén yìqǐ qù chāoshì mǎi dōngxi.",
               "english": "On Sunday, he went shopping at the supermarket with his family.",
-              "teaching_note": "The target word means family members collectively."
+              "teaching_note": "The target word means family members collectively.",
+              "vocabulary_entry_id": "1cea09e5-ac83-4759-93db-0273d15b63b3",
+              "vocabulary_example_id": "bc5bd0c7-ed57-5855-9964-9ee127f39312"
+            },
+            {
+              "id": "ex-tatoeba-bb250052-8be1-5494-a856-9a10cb7ed41f",
+              "hanzi": "你的家人在等你。",
+              "pinyin": "Nǐ de jiārén zài děng nǐ.",
+              "english": "Your family's waiting for you.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "1cea09e5-ac83-4759-93db-0273d15b63b3",
+              "vocabulary_example_id": "bb250052-8be1-5494-a856-9a10cb7ed41f",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "6169159"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 6169159,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/6169159"
+                },
+                "english": {
+                  "id": 3831465,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/3831465"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ni3 de5 jia1ren2 zai4 deng3 ni3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "b095d9210b94362f6e72c203c70a8c629515c566757e707d123bc76a8c545223",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -531,7 +921,9 @@
               "hanzi": "我姐姐会开车。",
               "pinyin": "wǒ jiějie huì kāichē.",
               "english": "My older sister can drive.",
-              "teaching_note": "会开车 indicates the learned ability to drive."
+              "teaching_note": "会开车 indicates the learned ability to drive.",
+              "vocabulary_entry_id": "5dd0d97e-260a-473e-ad80-873b2fd1bf6a",
+              "vocabulary_example_id": "a67a0f97-24ba-4de8-8d28-99fcf41f7906"
             },
             {
               "id": "ex-092-2",
@@ -540,7 +932,66 @@
               "hanzi": "姐姐每天上午八点去公司上班。",
               "pinyin": "jiějie měitiān shàngwǔ bā diǎn qù gōngsī shàngbān.",
               "english": "My older sister goes to work at the office at eight every morning.",
-              "teaching_note": "The family term can stand on its own when the relationship is understood."
+              "teaching_note": "The family term can stand on its own when the relationship is understood.",
+              "vocabulary_entry_id": "5dd0d97e-260a-473e-ad80-873b2fd1bf6a",
+              "vocabulary_example_id": "5f930396-32eb-5a03-868d-9ef34e7225b2"
+            },
+            {
+              "id": "ex-tatoeba-574db8cc-cc5b-5e9b-9f03-f58d59647525",
+              "hanzi": "学学你姐姐。",
+              "pinyin": "Xué xué nǐ jiějie.",
+              "english": "Follow your sister's example.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "5dd0d97e-260a-473e-ad80-873b2fd1bf6a",
+              "vocabulary_example_id": "574db8cc-cc5b-5e9b-9f03-f58d59647525",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "349704"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 349704,
+                  "author": "zhouj1955",
+                  "url": "https://tatoeba.org/en/sentences/show/349704"
+                },
+                "english": {
+                  "id": 620391,
+                  "author": "kebukebu",
+                  "url": "https://tatoeba.org/en/sentences/show/620391"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Xue2 xue2 ni3 jie3jie5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "7eb4b4cf31aa7bd5223ade19bc468737b5f5e41491f7fdd0c0e1c48f3b80e93c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -575,7 +1026,9 @@
               "hanzi": "我妈妈是医生。",
               "pinyin": "wǒ māma shì yīshēng.",
               "english": "My mother is a doctor.",
-              "teaching_note": "妈妈 can be used directly before a description without a possessive 的."
+              "teaching_note": "妈妈 can be used directly before a description without a possessive 的.",
+              "vocabulary_entry_id": "98afb004-d77f-417d-ac03-d0d4e554763f",
+              "vocabulary_example_id": "85f555db-b278-4f05-a907-0a1b7c067816"
             },
             {
               "id": "ex-114-2",
@@ -584,7 +1037,66 @@
               "hanzi": "妈妈每天晚上和我一起读书。",
               "pinyin": "māma měitiān wǎnshang hé wǒ yìqǐ dúshū.",
               "english": "Mom reads with me every evening.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "98afb004-d77f-417d-ac03-d0d4e554763f",
+              "vocabulary_example_id": "51a9f561-4779-58cc-a36a-33b3c4ea4fd2"
+            },
+            {
+              "id": "ex-tatoeba-da5f07d6-4094-5cd0-bddb-c465d3fdc26c",
+              "hanzi": "我向妈妈学习。",
+              "pinyin": "Wǒ xiàng māma xuéxí.",
+              "english": "I follow my mom's example.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "98afb004-d77f-417d-ac03-d0d4e554763f",
+              "vocabulary_example_id": "da5f07d6-4094-5cd0-bddb-c465d3fdc26c",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "651208"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 651208,
+                  "author": "peipei",
+                  "url": "https://tatoeba.org/en/sentences/show/651208"
+                },
+                "english": {
+                  "id": 4769449,
+                  "author": "garborg",
+                  "url": "https://tatoeba.org/en/sentences/show/4769449"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 xiang4 ma1ma5 xue2xi2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "6d3041bba7b0d5c99e6e6d483b63c6fc7343054377500ed7ba1da6f4169b179a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -619,7 +1131,9 @@
               "hanzi": "我妹妹是学生。",
               "pinyin": "wǒ mèimei shì xuéshēng.",
               "english": "My younger sister is a student.",
-              "teaching_note": "妹妹 refers to one’s younger sister and is a familiar family term."
+              "teaching_note": "妹妹 refers to one’s younger sister and is a familiar family term.",
+              "vocabulary_entry_id": "016279a0-6b8b-467d-9bdf-d1776e74839a",
+              "vocabulary_example_id": "130969f2-5267-4dd2-8e3c-f3a65e0b2a53"
             },
             {
               "id": "ex-123-2",
@@ -628,7 +1142,66 @@
               "hanzi": "妹妹每天和姐姐一起上学。",
               "pinyin": "mèimei měitiān hé jiějie yìqǐ shàngxué.",
               "english": "The younger sister goes to school with her older sister every day.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "016279a0-6b8b-467d-9bdf-d1776e74839a",
+              "vocabulary_example_id": "b2e6f765-5b51-5b39-a60a-2f616657a556"
+            },
+            {
+              "id": "ex-tatoeba-a9d60701-2882-5050-b70d-deb79b63b4dd",
+              "hanzi": "玛丽不如妹妹漂亮。",
+              "pinyin": "Mǎlì bù rú mèimei piàoliang.",
+              "english": "Mary isn't as beautiful as her younger sister.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "016279a0-6b8b-467d-9bdf-d1776e74839a",
+              "vocabulary_example_id": "a9d60701-2882-5050-b70d-deb79b63b4dd",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "8918147"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8918147,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/8918147"
+                },
+                "english": {
+                  "id": 3447098,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/3447098"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ma3li4 bu4 ru2 mei4mei5 piao4liang5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "c219cc7b5bbd24db89d52fff121d0e543f740572f52f2359e8c16773bb34f122",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -663,7 +1236,9 @@
               "hanzi": "她的男朋友是医生。",
               "pinyin": "tā de nánpéngyou shì yīshēng.",
               "english": "Her boyfriend is a doctor.",
-              "teaching_note": "男朋友 ordinarily means boyfriend, not merely a male friend."
+              "teaching_note": "男朋友 ordinarily means boyfriend, not merely a male friend.",
+              "vocabulary_entry_id": "1d15164e-2d52-45a9-97d6-5e238b7f8e03",
+              "vocabulary_example_id": "32967c43-5724-4e60-a229-d48757c272a2"
             },
             {
               "id": "ex-143-2",
@@ -672,7 +1247,66 @@
               "hanzi": "她的男朋友在医院上班。",
               "pinyin": "tā de nánpéngyou zài yīyuàn shàngbān.",
               "english": "Her boyfriend works at a hospital.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "1d15164e-2d52-45a9-97d6-5e238b7f8e03",
+              "vocabulary_example_id": "19551670-3422-59d7-ac34-b196e99cf712"
+            },
+            {
+              "id": "ex-tatoeba-221718aa-a12c-5700-9248-73ea9759a20c",
+              "hanzi": "他不是我的男朋友。",
+              "pinyin": "Tā bù shì wǒ de nánpéngyou.",
+              "english": "He's not my boyfriend.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "1d15164e-2d52-45a9-97d6-5e238b7f8e03",
+              "vocabulary_example_id": "221718aa-a12c-5700-9248-73ea9759a20c",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "8934410"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8934410,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/8934410"
+                },
+                "english": {
+                  "id": 1935032,
+                  "author": "Spamster",
+                  "url": "https://tatoeba.org/en/sentences/show/1935032"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 bu4 shi4 wo3 de5 nan2peng2you5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "affb073f1cbe6fdfc5b5f8cda781e1c10165e9647eeca598566e24208bae37cb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -707,7 +1341,9 @@
               "hanzi": "我的女儿很喜欢书。",
               "pinyin": "wǒ de nǚ'ér hěn xǐhuan shū.",
               "english": "My daughter likes books very much.",
-              "teaching_note": "女儿 means daughter; 很喜欢 increases the strength of the preference."
+              "teaching_note": "女儿 means daughter; 很喜欢 increases the strength of the preference.",
+              "vocabulary_entry_id": "c20c9fab-0902-4949-95b7-4fa81f1bb7b0",
+              "vocabulary_example_id": "2ec3c798-45a2-42e7-abab-572a0b3759a0"
             },
             {
               "id": "ex-153-2",
@@ -716,7 +1352,66 @@
               "hanzi": "她的女儿今年五岁。",
               "pinyin": "tā de nǚ'ér jīnnián wǔ suì.",
               "english": "Her daughter is five years old this year.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "c20c9fab-0902-4949-95b7-4fa81f1bb7b0",
+              "vocabulary_example_id": "4358b0a4-648c-5458-86a1-eb0d4c4f173f"
+            },
+            {
+              "id": "ex-tatoeba-8dcefca5-2d47-5608-adef-a89012480b1e",
+              "hanzi": "他为自己的女儿感到骄傲。",
+              "pinyin": "Tā wèi zìjǐ de nǚ'ér gǎndào jiāo'ào.",
+              "english": "He was proud of his daughter.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c20c9fab-0902-4949-95b7-4fa81f1bb7b0",
+              "vocabulary_example_id": "8dcefca5-2d47-5608-adef-a89012480b1e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2004649"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2004649,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/2004649"
+                },
+                "english": {
+                  "id": 298849,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/298849"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 wei4 zi4ji3 de5 nv3'er2 gan3dao4 jiao1'ao4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ec2dcfc5738bf77c806aa6e8bfe2df2048979d460ee6555235f1a670b6274757",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -751,7 +1446,9 @@
               "hanzi": "他的女朋友会说中文。",
               "pinyin": "tā de nǚpéngyou huì shuō Zhōngwén.",
               "english": "His girlfriend can speak Chinese.",
-              "teaching_note": "女朋友 normally identifies a romantic partner."
+              "teaching_note": "女朋友 normally identifies a romantic partner.",
+              "vocabulary_entry_id": "84b74d20-471f-4137-87a3-aae850f5c8d0",
+              "vocabulary_example_id": "50e2dc34-af2a-44b5-865d-0741c2103ac0"
             },
             {
               "id": "ex-154-2",
@@ -760,7 +1457,66 @@
               "hanzi": "他的女朋友也在这家公司工作。",
               "pinyin": "tā de nǚpéngyou yě zài zhè jiā gōngsī gōngzuò.",
               "english": "His girlfriend also works at this company.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "84b74d20-471f-4137-87a3-aae850f5c8d0",
+              "vocabulary_example_id": "36307865-776f-5209-840c-1a7ae5e1fc49"
+            },
+            {
+              "id": "ex-tatoeba-b6cd5361-46e5-5856-aa30-cb2e62a72372",
+              "hanzi": "我女朋友去了加拿大。",
+              "pinyin": "Wǒ nǚpéngyou qù le Jiānádà.",
+              "english": "My girlfriend has gone to Canada.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "84b74d20-471f-4137-87a3-aae850f5c8d0",
+              "vocabulary_example_id": "b6cd5361-46e5-5856-aa30-cb2e62a72372",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "427642"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 427642,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/427642"
+                },
+                "english": {
+                  "id": 321535,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/321535"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 nv3peng2you5 qu4 le5 Jia1na2da4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "de9354696b626c1f991631578204a15d46a3e6b4cf478917781998b21844be44",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -795,7 +1551,9 @@
               "hanzi": "他是我的好朋友。",
               "pinyin": "tā shì wǒ de hǎo péngyou.",
               "english": "He is my good friend.",
-              "teaching_note": "好朋友 means a good or close friend, not a romantic partner."
+              "teaching_note": "好朋友 means a good or close friend, not a romantic partner.",
+              "vocabulary_entry_id": "48b9494d-5882-4161-ad8c-ad1224347af9",
+              "vocabulary_example_id": "8588590a-f241-44b4-b615-f0c28fa98cb6"
             },
             {
               "id": "ex-156-2",
@@ -804,7 +1562,66 @@
               "hanzi": "我的朋友住在学校旁边。",
               "pinyin": "wǒ de péngyou zhù zài xuéxiào pángbiān.",
               "english": "My friend lives next to the school.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "48b9494d-5882-4161-ad8c-ad1224347af9",
+              "vocabulary_example_id": "ca8f484a-6501-528d-a92e-9344bb827e13"
+            },
+            {
+              "id": "ex-tatoeba-df39018a-1034-5bdc-8b5e-dc28fdd2b8c6",
+              "hanzi": "我们只是朋友。",
+              "pinyin": "Wǒmen zhǐshì péngyou.",
+              "english": "We're just friends.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "48b9494d-5882-4161-ad8c-ad1224347af9",
+              "vocabulary_example_id": "df39018a-1034-5bdc-8b5e-dc28fdd2b8c6",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1869764"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1869764,
+                  "author": "street",
+                  "url": "https://tatoeba.org/en/sentences/show/1869764"
+                },
+                "english": {
+                  "id": 1869756,
+                  "author": "Spamster",
+                  "url": "https://tatoeba.org/en/sentences/show/1869756"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3men5 zhi3shi4 peng2you5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "9b9b5c818b42f47490b36dfe34e09bda77e8c02a20a796e6caa60d07cf4b13c1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

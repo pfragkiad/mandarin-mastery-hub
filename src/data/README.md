@@ -17,7 +17,7 @@ JSON here is imported by application modules. Static imports make data available
 | `mnemonics.json` | Static import in `src/lib/mnemonics.ts`. Optional alt captions for memory pictures, keyed by the exact lowercase-hex code point of the pointer file name in [src/assets/mnemonics/](../assets/mnemonics/README.md). Memory aids only, never lexical data. | Owner-written captions. |
 | `babelstone-components.json` | Dynamic import in `src/lib/babelstone-components.ts`. Resolves numbered source tokens on demand without replacing their source identities. | `scripts/import-babelstone-components.py` reads a supplied IDS source. |
 | [pinyin/](pinyin/README.md) | Dynamic imports in `src/lib/pinyin-guide.ts` for the syllable inventory and recording manifest. | `scripts/import-pinyin-audio.py`. |
-| [study_lessons/](study_lessons/README.md) | `src/lib/lessons.ts`: eager named-key imports of each lesson's summary keys, dynamic import of a whole lesson when its page opens; `src/lib/lesson-curricula.ts`: course manifests. Lesson JSON plus the shared category registry. | Supplied lesson files (Markdown copies are generated from the JSON by the owner's `generate_lesson.py`). |
+| [study_lessons/](study_lessons/README.md) | `src/lib/lessons.ts`: eager generated summaries, lazy full JSON fetch from `/data/study_lessons/lessons/` (source JSON under Vitest); `src/lib/lesson-curricula.ts`: course manifests. Exact catalogue references load separately on lesson/game routes. | Supplied lesson files plus the [source-bound example pass](../../importer/data/lessons/example-reconciliation/README.md); regenerate metadata and public mirrors after changes. |
 
 Use existing adapters rather than importing the same dataset into new UI components. Preserve API entry IDs, explicit word/phrase kinds, field-level provenance, exact readings, and CDN audio attachments. Vocabulary changes may require rebuilding font subsets; the font coverage tests check this.
 
@@ -37,4 +37,9 @@ Level 4 follows v1.1.1: 43 revised sentence examples across 38 entries. Lexical 
 
 The later [supplemental audio import](../../importer/data/missing-audio/README.md) adds 8 source-exact and 196 listening-reviewed word recordings. Current per-level totals are 291 / 179 / 460 / 846 / 1,351 / 1,378 (Levels 1–6), plus standalone 哇 wa and 25 reviewed yán replacements in the public catalogue. Twenty-one mismatched words and non-neutral 呀 remain unattached. Historical source-version statements, official IDs, UUIDs, readings and examples stay unchanged.
 
-The HSK Level 1 lessons now use the supplied v3.2.0 package and canonical Core v3.2.0 authoring contract: the same 21 lesson IDs and teaching plans, synchronized to all 600 vocabulary v1.7.1 examples. The source ZIPs and importer commands are documented under [lesson handoffs](../../importer/data/lessons/README.md).
+The current lesson source packages retain the Core v3.6.1 / topic-template 3.4.0
+contract. The [separate example reconciliation](../../importer/data/lessons/example-reconciliation/README.md)
+updates 194 topic documents to local runtime 3.4.1 with the selected Pass/held
+word-bank lists and exact attribution, preserving all teaching/progress identities.
+All 6,011 topic items match Vocabulary's 12,057 example tuples. Source ZIPs and
+importer commands are documented under [lesson handoffs](../../importer/data/lessons/README.md).

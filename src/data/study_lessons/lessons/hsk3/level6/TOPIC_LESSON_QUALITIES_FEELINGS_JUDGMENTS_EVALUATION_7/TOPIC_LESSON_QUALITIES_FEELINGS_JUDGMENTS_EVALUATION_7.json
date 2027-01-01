@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-7",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -430,7 +430,42 @@
               "hanzi": "她看古董的眼光很好。",
               "pinyin": "Tā kàn gǔdǒng de yǎnguāng hěn hǎo.",
               "english": "She has an eye for antiques.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "757fc25f-952e-58fc-b5af-2b89428b63c4",
+              "vocabulary_example_id": "2051a1e2-2dad-5d81-81f2-82c607f50714",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5115"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8739479,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8739479"
+                },
+                "english": {
+                  "id": 310351,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/310351"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "93c9c6fa8630d5a1bc7c8692ab153979d7f6bd0bda1987fc041569c760a447d7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5115-2",
@@ -439,7 +474,9 @@
               "hanzi": "她以独特的眼光发现了作品的价值。",
               "pinyin": "Tā yǐ dútè de yǎnguāng fāxiàn le zuòpǐn de jiàzhí.",
               "english": "She recognized the work's value through her distinctive insight.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "757fc25f-952e-58fc-b5af-2b89428b63c4",
+              "vocabulary_example_id": "e878c2eb-ad79-5089-99b5-bc9b80ecdde3"
             }
           ]
         },
@@ -700,7 +737,42 @@
               "hanzi": "他刚发表一系列有趣的文章。",
               "pinyin": "Tā gāng fābiǎo yíxìliè yǒuqù de wénzhāng.",
               "english": "He has just published an interesting series of articles.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "773a4357-a9fd-50fb-aace-e10d083953f2",
+              "vocabulary_example_id": "e2cf7e6c-a5c1-5d2b-baa2-3c370d90c8b3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5148"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 503295,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/503295"
+                },
+                "english": {
+                  "id": 2173,
+                  "author": "CS",
+                  "url": "https://tatoeba.org/en/sentences/show/2173"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "80b79e80db4a34e29a1ad7ed2a15990089cee9bf53a35a3ab444ae8adf1d4585",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5148-2",
@@ -709,7 +781,9 @@
               "hanzi": "学校推出了一系列阅读活动。",
               "pinyin": "Xuéxiào tuīchū le yíxìliè yuèdú huódòng.",
               "english": "The school launched a series of reading activities.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "773a4357-a9fd-50fb-aace-e10d083953f2",
+              "vocabulary_example_id": "2065432e-6f8d-5773-9986-e946e062bb0f"
             }
           ]
         },
@@ -745,16 +819,9 @@
               "hanzi": "你不能总依赖别人。",
               "pinyin": "Nǐ bùnéng zǒng yīlài biérén.",
               "english": "You can't always depend on others.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5156-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "人们正在依赖着我们。",
-              "pinyin": "Rénmen zhèngzài yīlài zhe wǒmen.",
-              "english": "People are counting on us.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1563e045-aede-5a0f-874f-662af7a269c2",
+              "vocabulary_example_id": "d71aeaeb-d8c5-5d11-bfe2-d82000126ded"
             }
           ]
         },
@@ -791,7 +858,42 @@
               "hanzi": "天气异常寒冷。",
               "pinyin": "Tiānqì yìcháng hánlěng.",
               "english": "The weather is unusually cold.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b2462ff0-2bcf-560b-a401-b6ce09fdb574",
+              "vocabulary_example_id": "4f49803a-d25d-532d-b977-4750dcd048a3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5170"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9089093,
+                  "author": "maxine",
+                  "url": "https://tatoeba.org/en/sentences/show/9089093"
+                },
+                "english": {
+                  "id": 4728118,
+                  "author": "paper1n0",
+                  "url": "https://tatoeba.org/en/sentences/show/4728118"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3531adf12772f959a5b6104794b0d89fa01bc3e7c83c20fc8610e9138c889189",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5170-2",
@@ -800,7 +902,9 @@
               "hanzi": "传感器发现设备温度异常。",
               "pinyin": "Chuán gǎn qì fāxiàn shèbèi wēndù yìcháng.",
               "english": "The sensor detected an abnormal equipment temperature.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b2462ff0-2bcf-560b-a401-b6ce09fdb574",
+              "vocabulary_example_id": "4671940d-a2eb-5ccf-a5b4-61bc301485cb"
             }
           ]
         },
@@ -836,7 +940,42 @@
               "hanzi": "他以优异的成绩毕业于剑桥大学。",
               "pinyin": "Tā yǐ yōuyì de chéngjì bìyè yú jiànqiáodàxué.",
               "english": "He graduated from Cambridge with honors.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c3f67e9e-8dc1-5088-ba14-5ee9c3aa9ba7",
+              "vocabulary_example_id": "1712faa4-e69c-52f4-8d2c-f60f2c01c7cb",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5199"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334577,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334577"
+                },
+                "english": {
+                  "id": 289799,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/289799"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b17192a2d47dfc75a8e0187949a56f4c121af9da01bbc3fa9e80b58edf3b56f9",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5199-2",
@@ -845,7 +984,9 @@
               "hanzi": "她以优异的成绩完成了学业。",
               "pinyin": "Tā yǐ yōuyì de chéngjì wánchéng le xuéyè.",
               "english": "She completed her studies with outstanding results.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c3f67e9e-8dc1-5088-ba14-5ee9c3aa9ba7",
+              "vocabulary_example_id": "74a3170f-57f8-5acf-a5f8-df102ab5d439"
             }
           ]
         },
@@ -1061,7 +1202,42 @@
               "hanzi": "我英文水平中等。",
               "pinyin": "Wǒ yīngwén shuǐpíng zhōngděng.",
               "english": "My level in English is intermediate.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b3fa7432-0c38-55e1-a46b-b2d2e74e42bc",
+              "vocabulary_example_id": "2e29d372-14b3-5c31-9fc5-e1f9dd6dea8e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5320"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 11702375,
+                  "author": "Jokubas",
+                  "url": "https://tatoeba.org/en/sentences/show/11702375"
+                },
+                "english": {
+                  "id": 8666620,
+                  "author": "Ahmed_Waleed",
+                  "url": "https://tatoeba.org/en/sentences/show/8666620"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "28769aace4507fc1ee138909582468bf347ae6982a57d132b8e64345a48ff823",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5320-2",
@@ -1070,7 +1246,9 @@
               "hanzi": "这项任务的难度属于中等水平。",
               "pinyin": "Zhè xiàng rènwu de nándù shǔyú zhōngděng shuǐpíng.",
               "english": "This task is of moderate difficulty.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b3fa7432-0c38-55e1-a46b-b2d2e74e42bc",
+              "vocabulary_example_id": "5a84c9e1-26bd-57c0-9725-d99e04b5fcfc"
             }
           ]
         },
@@ -1106,7 +1284,42 @@
               "hanzi": "你考虑周到，没有打扰我们。",
               "pinyin": "Nǐ kǎolǜ zhōudào, méiyǒu dǎrǎo wǒmen.",
               "english": "You were considerate not to disturb us.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fad143d0-f7b7-5754-9e3f-6925a0d37600",
+              "vocabulary_example_id": "62407875-ac5a-57b8-8e25-ce1f6e6106de",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5338"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332563,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332563"
+                },
+                "english": {
+                  "id": 247391,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/247391"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6de6ec5b497ae09cc7abe82f1449521c48b2f908007e083d60471601ef0e2383",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5338-2",
@@ -1115,7 +1328,42 @@
               "hanzi": "你不能指望我一直考虑周到！",
               "pinyin": "Nǐ bùnéng zhǐwàng wǒ yìzhí kǎolǜ zhōudào!",
               "english": "You can't expect me to always think of everything!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fad143d0-f7b7-5754-9e3f-6925a0d37600",
+              "vocabulary_example_id": "61df6d42-92cb-56f2-b9a7-d2ddadbfca41",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5338"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335712,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335712"
+                },
+                "english": {
+                  "id": 1490,
+                  "author": "wakaran",
+                  "url": "https://tatoeba.org/en/sentences/show/1490"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8f0dc38e60dddaac1a098dc83561ac3ceb35b2f7bf73d2a6b5fff8222a6f4104",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1152,7 +1400,42 @@
               "hanzi": "他让我做他的助理。",
               "pinyin": "Tā ràng wǒ zuò tā de zhùlǐ.",
               "english": "He made me his own assistant.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3aec9829-f6e6-5dbf-90a4-a218efc8a6fb",
+              "vocabulary_example_id": "ae40343f-74df-5058-a250-a503a763ff72",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5352"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4182615,
+                  "author": "ekgermana",
+                  "url": "https://tatoeba.org/en/sentences/show/4182615"
+                },
+                "english": {
+                  "id": 721480,
+                  "author": "Eldad",
+                  "url": "https://tatoeba.org/en/sentences/show/721480"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6b6bbc30e4a0250f28c840cf11a3d130588305d79655a47f81a13b5e9203e1a9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5352-2",
@@ -1161,7 +1444,42 @@
               "hanzi": "助理裁判向主裁判举旗示意比赛继续。",
               "pinyin": "Zhùlǐ cáipàn xiàng zhǔcáipàn jǔ qí shìyì bǐsài jìxù.",
               "english": "The assistant referee held up his flag to show the referee that the ball was still in play.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3aec9829-f6e6-5dbf-90a4-a218efc8a6fb",
+              "vocabulary_example_id": "58461aab-c883-51c2-abb0-4ae469da0867",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5352"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3579499,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3579499"
+                },
+                "english": {
+                  "id": 3579501,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3579501"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "169e58f1737285bbaacf71b1dc5ab5d47a47e65f999638a1f4dff918f1c37c26",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1288,7 +1606,42 @@
               "hanzi": "冰厚得足以让我在上面走路。",
               "pinyin": "Bīng hòu de zúyǐ ràng wǒ zài shàngmiàn zǒulù.",
               "english": "The ice was thick enough for me to walk on.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d1f52edc-a3cd-521e-9b57-f1adc7d2aca4",
+              "vocabulary_example_id": "81b52bc6-ca7e-5873-9520-359dceba4f79",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5394"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 430994,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/430994"
+                },
+                "english": {
+                  "id": 44326,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/44326"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "79fffa86ea0e9c0685f58bf62ac9340fb6df3b01f0a1ce2f36e5d795dd9f2d01",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5394-2",
@@ -1297,7 +1650,9 @@
               "hanzi": "这些证据足以支持初步判断。",
               "pinyin": "Zhèxiē zhèngjù zúyǐ zhīchí chūbù pànduàn.",
               "english": "This evidence is sufficient to support a preliminary judgment.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d1f52edc-a3cd-521e-9b57-f1adc7d2aca4",
+              "vocabulary_example_id": "8db03cfa-d9cd-55e9-82c2-e247417d3ea3"
             }
           ]
         }

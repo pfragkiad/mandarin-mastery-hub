@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-time-calendar-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -552,7 +552,9 @@
               "hanzi": "这里的交通日益方便了。",
               "pinyin": "Zhèlǐ de jiāotōng rìyì fāngbiàn le.",
               "english": "Transport here is becoming more convenient by the day.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "58c5ec02-6a6e-5f1d-b040-f3039fa0b460",
+              "vocabulary_example_id": "0ecd2ef1-e96c-519f-96b4-df68a2f4a735"
             },
             {
               "id": "ex-4712-2",
@@ -561,7 +563,42 @@
               "hanzi": "中国有日益壮大的中产阶层。",
               "pinyin": "Zhōngguó yǒu rìyì zhuàngdà de zhōngchǎn jiēcéng.",
               "english": "China has a growing middle class.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "58c5ec02-6a6e-5f1d-b040-f3039fa0b460",
+              "vocabulary_example_id": "83b5811d-289f-523a-918d-02306e9768dc",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4712"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10194197,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/10194197"
+                },
+                "english": {
+                  "id": 6457897,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/6457897"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4d6d174ed7ddd418ff49f4f1c8af328df92d259ab46d81578863b408ceeb8adb",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -632,22 +669,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4764-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "在深夜，我总是如释重负。",
-              "pinyin": "Zài shēnyè, wǒ zǒngshì rúshìzhòngfù.",
-              "english": "I am always freed of all of my worries and concerns in the depth of the night.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4764-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "过去，我父亲常常喝酒直到深夜。",
               "pinyin": "Guòqù, wǒ fùqīn chángcháng hējiǔ zhídào shēnyè.",
               "english": "My father used to drink till late at night.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c1a9e6b0-75de-5e5c-b651-b03f26555d9d",
+              "vocabulary_example_id": "5e41cb02-ab46-5daa-ada1-8000322e2eda",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4764"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 12686375,
+                  "author": "soueihin",
+                  "url": "https://tatoeba.org/en/sentences/show/12686375"
+                },
+                "english": {
+                  "id": 251619,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/251619"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "46f7ca51a6ef167dff7d358ac9330c4b2043a31f5600db6918fb8acf8c07624b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -681,7 +744,42 @@
               "hanzi": "希望你会享受在中国的时光。",
               "pinyin": "Xīwàng nǐ huì xiǎngshòu zài Zhōngguó de shíguāng.",
               "english": "I hope you will enjoy your time in China.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "08ea5d86-358e-5e70-9481-fdb072eea3cb",
+              "vocabulary_example_id": "aa46be09-5f8c-54cd-8ce9-4a7a396c119e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4783"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1169522,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/1169522"
+                },
+                "english": {
+                  "id": 7795898,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7795898"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4247b96ea6b9810a3f473fef5a90ff94382c515f5be622d97eb339abbe6dcfda",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4783-2",
@@ -690,7 +788,42 @@
               "hanzi": "我快乐的校园时光，很快就要离我而去了。",
               "pinyin": "Wǒ kuàilè de xiàoyuán shíguāng, hěn kuài jiùyào lí wǒ ér qù le.",
               "english": "My happy schooldays will soon be behind me.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "08ea5d86-358e-5e70-9481-fdb072eea3cb",
+              "vocabulary_example_id": "667c9b65-3344-59a0-8386-cfa7fbd5e31d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4783"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 13881494,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/13881494"
+                },
+                "english": {
+                  "id": 21302,
+                  "author": "fishda",
+                  "url": "https://tatoeba.org/en/sentences/show/21302"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3d99219d852f861d963602579924be73b2ee13b37916cf048bf762dbff498be4",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -716,26 +849,7 @@
               "entry_id": 4784
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4784-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "现在是买它的最好时机。",
-              "pinyin": "Xiànzài shì mǎi tā de zuìhǎo shíjī.",
-              "english": "Now is a great time to buy one of those.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4784-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "这个时机很糟糕，但这种事永远没有好时候。",
-              "pinyin": "Zhège shíjī hěn zāogāo, dàn zhèzhǒng shì yǒngyuǎn méiyǒu hǎoshí hòu.",
-              "english": "I feel awful about the timing, but there's never a good time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4799",
@@ -810,7 +924,42 @@
               "hanzi": "我瞬间对你肃然起敬！",
               "pinyin": "Wǒ shùnjiān duì nǐ sùránqǐjìng!",
               "english": "I am immediately in awe of you!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dc7a03dd-2380-540a-8751-86b7d16c6230",
+              "vocabulary_example_id": "421e2a92-751b-5c8f-85d3-be7148ed9858",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4838"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1517392,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/1517392"
+                },
+                "english": {
+                  "id": 1517406,
+                  "author": "weihaiping",
+                  "url": "https://tatoeba.org/en/sentences/show/1517406"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "dac1d3d01b6664cba4b7d65bb66b5f3e660f588c7c63ed98f512a4c93515cdb9",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4838-2",
@@ -819,7 +968,42 @@
               "hanzi": "在他们双目交接的瞬间，世界仿佛静止了。",
               "pinyin": "Zài tāmen shuāng mù jiāojiē de shùnjiān, shìjiè fǎngfú jìngzhǐ le.",
               "english": "When their eyes met, it was as if the world stood still.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dc7a03dd-2380-540a-8751-86b7d16c6230",
+              "vocabulary_example_id": "c7f42a90-db37-5971-8bac-782a45e5217b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4838"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10131713,
+                  "author": "jessie0422",
+                  "url": "https://tatoeba.org/en/sentences/show/10131713"
+                },
+                "english": {
+                  "id": 10551460,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/10551460"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "75987f6d0aec84325e528f2d752354d0129c066ce2e70aed3dbe58a98581fc28",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -853,16 +1037,42 @@
               "hanzi": "他岁数和你差不多。",
               "pinyin": "Tā suìshu hé nǐ chàbuduō.",
               "english": "He is about your age.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4850-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "跟着岁数增长他变得比以前倔。",
-              "pinyin": "Gēnzhe suìshu zēngzhǎng tā biànde bǐ yǐqián jué.",
-              "english": "As he grew older, he became more obstinate.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4f0531e3-b8fe-545b-8948-665613c77bcd",
+              "vocabulary_example_id": "484a7cc4-d991-54b4-ab32-fea6054752cd",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4850"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 416928,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/416928"
+                },
+                "english": {
+                  "id": 301315,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/301315"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1da86d15b55bda824fd8ba324aa12b9e089a3ea21a3501e65357f66c128da3ce",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -896,7 +1106,42 @@
               "hanzi": "十年是一段漫长的岁月。",
               "pinyin": "Shí nián shì yī duàn màncháng de suìyuè.",
               "english": "Ten years is a really long period of time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f2e1615b-4cc0-51c5-86aa-a5059b82789f",
+              "vocabulary_example_id": "b5d1ece4-ac14-530d-8ac0-2ad0806800f8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4851"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1244803,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/1244803"
+                },
+                "english": {
+                  "id": 1246269,
+                  "author": "alec",
+                  "url": "https://tatoeba.org/en/sentences/show/1246269"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4ad4a7006d2deb450cf5ca191a90f3ffa570da6ed226afcedd9d4dcecf4030fb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4851-2",
@@ -905,7 +1150,42 @@
               "hanzi": "人生苦短，岁月如梭。",
               "pinyin": "Rénshēng kǔ duǎn, suìyuè rú suō.",
               "english": "Life is short and time is swift.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f2e1615b-4cc0-51c5-86aa-a5059b82789f",
+              "vocabulary_example_id": "489a8966-024b-585d-9a5e-fb893e60a99e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4851"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 12686376,
+                  "author": "soueihin",
+                  "url": "https://tatoeba.org/en/sentences/show/12686376"
+                },
+                "english": {
+                  "id": 270589,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/270589"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6d43b7dd2b8733d49bbeb46b6abe371cfdc2987bbce44b8f1229fb80413e00b4",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

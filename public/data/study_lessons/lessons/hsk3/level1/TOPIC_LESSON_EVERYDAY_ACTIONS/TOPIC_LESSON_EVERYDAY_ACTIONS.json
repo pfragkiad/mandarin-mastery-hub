@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-everyday-actions",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -143,7 +143,11 @@
     "接": "Characters:接",
     "收": "Characters:收",
     "者": "Characters:者",
-    "西": "Characters:西"
+    "西": "Characters:西",
+    "个": "Characters:个",
+    "人": "Characters:人",
+    "没": "Characters:没",
+    "狼": "Characters:狼"
   },
   "sections": {
     "overview": {
@@ -443,7 +447,9 @@
               "hanzi": "我看见一只猫。",
               "pinyin": "wǒ kànjiàn yì zhī māo.",
               "english": "I see a cat.",
-              "teaching_note": "看见 emphasizes successful visual perception; here the speaker spots a cat."
+              "teaching_note": "看见 emphasizes successful visual perception; here the speaker spots a cat.",
+              "vocabulary_entry_id": "7b3d4d42-3245-43d3-9eba-3ec21cfb10dc",
+              "vocabulary_example_id": "766f6d57-1188-44b8-8af4-508c753e3257"
             },
             {
               "id": "ex-101-2",
@@ -452,7 +458,66 @@
               "hanzi": "从这里可以看见学校。",
               "pinyin": "cóng zhèlǐ kěyǐ kànjiàn xuéxiào.",
               "english": "You can see the school from here.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "7b3d4d42-3245-43d3-9eba-3ec21cfb10dc",
+              "vocabulary_example_id": "10303819-ec2f-5986-afb3-7d713c01482d"
+            },
+            {
+              "id": "ex-tatoeba-667ab592-9ca8-5f63-a1e4-8bdd201387fb",
+              "hanzi": "我看见一个人，没看见狼。",
+              "pinyin": "Wǒ kànjiàn yī gè rén, méi kànjiàn láng.",
+              "english": "I can see a person, but I can't see any wolves.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "7b3d4d42-3245-43d3-9eba-3ec21cfb10dc",
+              "vocabulary_example_id": "667ab592-9ca8-5f63-a1e4-8bdd201387fb",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3365570"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3365570,
+                  "author": "go_oo",
+                  "url": "https://tatoeba.org/en/sentences/show/3365570"
+                },
+                "english": {
+                  "id": 7819942,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7819942"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 kan4jian4 yi1ge4ren2, mei2 kan4jian4 lang2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "e37803afc52434346e1da353b12ef7a423b369e5b0255c8acdda15b68962197a",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

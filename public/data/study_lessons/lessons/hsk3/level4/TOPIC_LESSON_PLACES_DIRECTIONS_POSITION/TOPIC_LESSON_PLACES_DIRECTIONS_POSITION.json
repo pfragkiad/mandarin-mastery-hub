@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-positions-and-distances",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -1060,7 +1060,9 @@
               "hanzi": "附近有超市吗？",
               "pinyin": "fùjìn yǒu chāoshì ma?",
               "english": "Is there a supermarket nearby?",
-              "teaching_note": "Short everyday spoken use of 附近."
+              "teaching_note": "Short everyday spoken use of 附近.",
+              "vocabulary_entry_id": "026ba599-4a80-5e01-b99b-6626a600bed3",
+              "vocabulary_example_id": "25824960-569c-5bd4-be9b-1ec5bf33844f"
             },
             {
               "id": "ex-0633-2",
@@ -1069,7 +1071,66 @@
               "hanzi": "学校附近有一家饭馆。",
               "pinyin": "xuéxiào fùjìn yǒu yì jiā fànguǎn.",
               "english": "There is a restaurant near the school.",
-              "teaching_note": "Simple descriptive or narrative use of 附近."
+              "teaching_note": "Simple descriptive or narrative use of 附近.",
+              "vocabulary_entry_id": "026ba599-4a80-5e01-b99b-6626a600bed3",
+              "vocabulary_example_id": "39cd5835-7d13-501a-b095-1234bcaa6692"
+            },
+            {
+              "id": "ex-tatoeba-1d6a1274-2d34-5961-a4f3-69874c5562cd",
+              "hanzi": "他就住在附近。",
+              "pinyin": "Tā jiù zhù zài fùjìn.",
+              "english": "He lives just around the corner.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "026ba599-4a80-5e01-b99b-6626a600bed3",
+              "vocabulary_example_id": "1d6a1274-2d34-5961-a4f3-69874c5562cd",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "846191"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 846191,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/846191"
+                },
+                "english": {
+                  "id": 290460,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/290460"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 jiu4 zhu4 zai4 fu4jin4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "0d387a61ad951c40a937607eac0d4338afd6e1372d8c988167666459cae64e76",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

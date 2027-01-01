@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-health-wellbeing-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -479,7 +479,42 @@
               "hanzi": "我的父亲很快就会康复。",
               "pinyin": "Wǒ de fùqīn hěn kuài jiù huì kāngfù.",
               "english": "My father will recover soon.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c0c66a27-7dd1-57fa-b801-a7739bd4631e",
+              "vocabulary_example_id": "8c371fec-2d28-5ab7-b193-bbc2fec5d740",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4374"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 602920,
+                  "author": "xiuqin",
+                  "url": "https://tatoeba.org/en/sentences/show/602920"
+                },
+                "english": {
+                  "id": 602935,
+                  "author": "CLARET",
+                  "url": "https://tatoeba.org/en/sentences/show/602935"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2425336b889ec2d044077bf9c2c94063010c4650c0a5c3f99679ae8aaf05f740",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4374-2",
@@ -488,7 +523,9 @@
               "hanzi": "康复期间，她坚持定期复查。",
               "pinyin": "Kāngfù qījiān, tā jiānchí dìngqī fùchá.",
               "english": "During recovery, she continued attending regular follow-up examinations.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c0c66a27-7dd1-57fa-b801-a7739bd4631e",
+              "vocabulary_example_id": "8b5988f1-3608-52b6-a683-682790372732"
             }
           ]
         },
@@ -514,26 +551,7 @@
               "entry_id": 4386
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4386-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我对于上大学有一种渴望。",
-              "pinyin": "Wǒ duìyú shàng dàxué yǒu yīzhǒng kěwàng.",
-              "english": "I feel a yearning for the university.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4386-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "大家都渴望知道前冠军得主发生了什么。",
-              "pinyin": "Dàjiā dōu kěwàng zhīdào qiánguān jūn dézhǔ fāshēng le shénme.",
-              "english": "Everyone is anxious to know what has become of the former champion.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4395",
@@ -645,22 +663,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4492-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我不认识任何一个盲人。",
-              "pinyin": "Wǒ bù rènshi rènhé yīge mángrén.",
-              "english": "I don't know any blind men.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4492-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "志愿者引导盲人安全通过路口。",
               "pinyin": "Zhìyuànzhě yǐndǎo mángrén ānquán tōngguò lùkǒu.",
               "english": "Volunteers guided blind people safely across the intersection.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "13b96ecc-8bfb-5de2-b37a-ff6c0efe4477",
+              "vocabulary_example_id": "08ebe7c8-b345-54bc-b44f-52438f2adb29"
             }
           ]
         },
@@ -694,7 +705,42 @@
               "hanzi": "我讨厌我的眉毛。",
               "pinyin": "Wǒ tǎoyàn wǒ de méimao.",
               "english": "I hate my eyebrows.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5a9dd424-0fbd-52de-ac09-fd0819fca90b",
+              "vocabulary_example_id": "ec9bd712-a484-5ef7-b46e-69a4670e510d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4496"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10484075,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/10484075"
+                },
+                "english": {
+                  "id": 2334102,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2334102"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "af608099e696c67e80f455257cb68e83b63d92089984a5610024a89b974049bf",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4496-2",
@@ -703,7 +749,42 @@
               "hanzi": "小林的眉毛长得浓，眼睛又大，睫毛很长。",
               "pinyin": "Xiǎolín de méimao zhǎngde nóng, yǎnjing yòu dà, jiémáo hěn zhǎng.",
               "english": "Xiaolin's eyebrows are thick, his eyes are big, and his eyelashes are long.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5a9dd424-0fbd-52de-ac09-fd0819fca90b",
+              "vocabulary_example_id": "8f2372fb-a85e-5ae2-bafc-a69de08665f4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4496"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 420898,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/420898"
+                },
+                "english": {
+                  "id": 7772296,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7772296"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "dd9b89fe0c32490af2b67407c82bd23d4317bf60976518c72c0afaf2b3209a7f",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -817,22 +898,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4547-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "为什么你的脑袋那么聪明呢？",
-              "pinyin": "Wèi shénme nǐ de nǎodai nàme cōngmíng ne?",
-              "english": "Why are you so smart?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4547-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这几天我脑袋里的事情太多了。",
               "pinyin": "Zhèjǐtiān wǒ nǎodai lǐ de shìqing tài duō le.",
               "english": "I have too many things on my mind these days.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "73036325-36dd-5999-81a9-6655add2293f",
+              "vocabulary_example_id": "66c2c335-1adb-5468-a2c6-9c4338648439",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4547"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334712,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334712"
+                },
+                "english": {
+                  "id": 1487,
+                  "author": "kebukebu",
+                  "url": "https://tatoeba.org/en/sentences/show/1487"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3ea5140d481d100e86216593a00056a623cb64aaed52405e0570cdf962221e31",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -995,7 +1102,42 @@
               "hanzi": "我的眼睛很容易疲劳。",
               "pinyin": "Wǒ de yǎnjing hěn róngyì píláo.",
               "english": "My eyes get tired very easily.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "abf07dd4-5636-5678-aed3-3e4bfb0571d3",
+              "vocabulary_example_id": "20b0baf3-15eb-5c32-af09-cb6207c6de56",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4586"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 774428,
+                  "author": "chyiz",
+                  "url": "https://tatoeba.org/en/sentences/show/774428"
+                },
+                "english": {
+                  "id": 323731,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/323731"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ef3c8db309e2cfc40718899cfdeb81042d80cfd5f671c634b916e8403742f083",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4586-2",
@@ -1004,7 +1146,9 @@
               "hanzi": "保持正确姿势有助于减少身体疲劳。",
               "pinyin": "Bǎochí zhèngquè zīshì yǒuzhùyú jiǎnshǎo shēntǐ píláo.",
               "english": "Good posture helps reduce physical fatigue.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "abf07dd4-5636-5678-aed3-3e4bfb0571d3",
+              "vocabulary_example_id": "ec32b7eb-c80f-5468-8994-253775d31f12"
             }
           ]
         },
@@ -1167,7 +1311,42 @@
               "hanzi": "我感觉心都跳到嗓子眼里了。",
               "pinyin": "Wǒ gǎnjué xīn dōu tiào dào sǎngzi yǎn lǐ le.",
               "english": "My heart is in my mouth.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c07cd55d-dce3-5e7d-b783-c13dada83a8b",
+              "vocabulary_example_id": "f2b0d209-1e2f-5c8a-af5e-72c57767827b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4730"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 14052967,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/14052967"
+                },
+                "english": {
+                  "id": 14052968,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/14052968"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3f1f66834069d21b1da68e4144a7cfa0a2e9ed81fb443d631798a5107b9120f7",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4730-2",
@@ -1176,7 +1355,9 @@
               "hanzi": "连续演讲让她的嗓子有些疲惫。",
               "pinyin": "Liánxù yǎnjiǎng ràng tā de sǎngzi yǒuxiē píbèi.",
               "english": "Speaking continuously left her voice a little tired.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c07cd55d-dce3-5e7d-b783-c13dada83a8b",
+              "vocabulary_example_id": "7390d0c7-bcfe-5d56-b3c2-2c694c83d455"
             }
           ]
         },
@@ -1242,8 +1423,7 @@
     ],
     "featured_example_ids": [
       "ex-4323-1",
-      "ex-4374-1",
-      "ex-4386-1"
+      "ex-4374-1"
     ],
     "practice": {
       "enabled": true,

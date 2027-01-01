@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -410,7 +410,11 @@
     "领": "Characters:领",
     "题": "Characters:题",
     "馆": "Characters:馆",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "丽": "Characters:丽",
+    "姆": "Characters:姆",
+    "汤": "Characters:汤",
+    "玛": "Characters:玛"
   },
   "sections": {
     "overview": {
@@ -580,22 +584,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3816-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "垂直的金发滑过她的肩膀。",
-              "pinyin": "Chuízhí de jīnfà huá guò tā de jiānbǎng.",
-              "english": "Straight golden hair slides over her shoulder.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3816-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "测量时应使尺子与地面垂直。",
               "pinyin": "Cèliáng shí yīng shǐ chǐzi yǔ dìmiàn chuízhí.",
               "english": "The ruler should be perpendicular to the ground when measuring.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "742fda51-e0b8-527d-992f-dca0cbe5caeb",
+              "vocabulary_example_id": "bc16f0ef-a202-50c1-a0c0-bee5f4071d6a"
             }
           ]
         },
@@ -677,16 +674,9 @@
               "hanzi": "你怎么又匆匆走了？",
               "pinyin": "Nǐ zěnme yòu cōngcōng zǒu le?",
               "english": "Why have you left in a hurry again?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3822-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "为了不错过火车，他匆匆赶往了车站。",
-              "pinyin": "Wèile búcuò guòhuǒ chē, tā cōngcōng gǎnwǎng le chēzhàn.",
-              "english": "He hurried to the station so he wouldn't miss the train.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f2dcab70-4b39-52eb-8ac5-54c13ff63971",
+              "vocabulary_example_id": "6d5053d1-6cad-5384-bbca-2cd494d5f5ca"
             }
           ]
         },
@@ -714,26 +704,7 @@
               "entry_id": 3823
             }
           ],
-          "examples": [
-            {
-              "id": "ex-3823-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们匆忙地去火车站了。",
-              "pinyin": "Wǒmen cōngmáng de qùhuǒ chēzhàn le.",
-              "english": "We hurried to the train station.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3823-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "以前，我散步的时候感觉有点匆忙。",
-              "pinyin": "Yǐqián, wǒ sànbù de shíhou gǎnjué yǒudiǎn cōngmáng.",
-              "english": "While walking, I used to feel somewhat in a hurry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-3836",
@@ -761,22 +732,48 @@
           ],
           "examples": [
             {
-              "id": "ex-3836-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我可不像你一样容易被打动。",
-              "pinyin": "Wǒ kěbu xiàng nǐ yíyàng róngyì bèi dǎdòng.",
-              "english": "I'm not as easily impressed as you are.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3836-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他的演说打动了我们。",
               "pinyin": "Tā de yǎnshuō dǎdòng le wǒmen.",
               "english": "His speech moved us.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a11d6929-1c30-5921-8651-7fda7dc64b76",
+              "vocabulary_example_id": "70f9d2fa-dd38-505d-ab9c-62f1634ba2d1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3836"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1438316,
+                  "author": "asosan",
+                  "url": "https://tatoeba.org/en/sentences/show/1438316"
+                },
+                "english": {
+                  "id": 1075492,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1075492"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a9f9275ce6b3e2671a6ab7310b3b34f670ed5369a41da4b2cfdb47bde13faa88",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -812,7 +809,42 @@
               "hanzi": "你们为什么老打架？",
               "pinyin": "Nǐmen wèi shénme lǎo dǎjià?",
               "english": "Why do you guys always fight?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "17264331-0884-5a99-a02e-063fc868c45c",
+              "vocabulary_example_id": "01fae9e8-3fee-547c-a6fc-eeea33beb27f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3838"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10002079,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10002079"
+                },
+                "english": {
+                  "id": 5842275,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/5842275"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3ff64dcf34b452bbae506ccec16cc569bfe064c8c679a274ebdea649e9718613",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3838-2",
@@ -821,7 +853,42 @@
               "hanzi": "乔纳森吃牌了，因为与对方球员打架。",
               "pinyin": "Qiáonàsēn chī pái le, yīnwèi yǔ duìfāng qiúyuán dǎjià.",
               "english": "Jonathan was booked because he got into a fight with a player on the other team.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "17264331-0884-5a99-a02e-063fc868c45c",
+              "vocabulary_example_id": "27dfaacb-e38e-5d50-86e1-5f6427f5b80e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3838"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3579606,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3579606"
+                },
+                "english": {
+                  "id": 3579607,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3579607"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c29e4ead734afba5a612b2bbecd98c16f6fe56b5654013daa04204494f46ba21",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -857,16 +924,42 @@
               "hanzi": "我不喜欢跟人打交道。",
               "pinyin": "Wǒ bù xǐhuan gēnrén dǎ jiāodao.",
               "english": "I don't like to socialize.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3839-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他们俩工作上联系多，经常打交道。",
-              "pinyin": "Tāmen liǎ gōngzuò shàng liánxì duō, jīngcháng dǎ jiāodao.",
-              "english": "Those two communicate a lot with each other at work, often rubbing shoulders.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0ad4b123-44b3-5f35-a407-9235004b60fa",
+              "vocabulary_example_id": "3ee004dc-e372-523e-84f4-c468dbbe2f35",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3839"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4757234,
+                  "author": "ryanwoo",
+                  "url": "https://tatoeba.org/en/sentences/show/4757234"
+                },
+                "english": {
+                  "id": 4756783,
+                  "author": "cairnhead",
+                  "url": "https://tatoeba.org/en/sentences/show/4756783"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3f02a906a89d731e52d64f435fa26bc369d9ece7fa9d3a032b406b09ea7d4e1a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1037,7 +1130,42 @@
               "hanzi": "我们是为了死亡而诞生的。",
               "pinyin": "Wǒmen shì wèile sǐwáng ér dànshēng de.",
               "english": "We were born to die.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f09ef340-77fd-594d-b208-120047b83d55",
+              "vocabulary_example_id": "7801781c-8cd9-5ee7-adb1-f02b5088d3d3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3865"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8686666,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8686666"
+                },
+                "english": {
+                  "id": 5753725,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/5753725"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "00334cd6a6ab6e405ffbc74d2ea6c2d703f682e30964c112313e8f46b341a455",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3865-2",
@@ -1046,7 +1174,42 @@
               "hanzi": "互联网的广泛应用使新一代的年轻人诞生了。",
               "pinyin": "Hùliánwǎng de guǎngfàn yìngyòng shǐ xīnyīdài de niánqīngrén dànshēng le.",
               "english": "The proliferation of Internet usage has given birth to a new generation of young people.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f09ef340-77fd-594d-b208-120047b83d55",
+              "vocabulary_example_id": "54718da8-b26d-57f3-a558-afa0f90e9483",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3865"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 502969,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/502969"
+                },
+                "english": {
+                  "id": 1963,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/1963"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0c1fe973e4a3fc376a07dbd27588701028ea281cb5da1b789b264a9b03c5bec1",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1082,7 +1245,42 @@
               "hanzi": "谁将当选主席呢？",
               "pinyin": "Shéi jiāng dāngxuǎn zhǔxí ne?",
               "english": "Who'll be elected chairman?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9df098b9-fd85-5f02-8512-bbf0edccd248",
+              "vocabulary_example_id": "0b24760f-75b8-5287-b029-fd1c1da8e3b7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3873"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1468440,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1468440"
+                },
+                "english": {
+                  "id": 7712694,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/7712694"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a86023009ccaa6568549d28488f7c6a96c7e1df545322377c31883713ea188ec",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3873-2",
@@ -1091,7 +1289,9 @@
               "hanzi": "她以多数票当选为协会主席。",
               "pinyin": "Tā yǐ duōshù piào dāngxuǎn wèi xiéhuì zhǔxí.",
               "english": "She was elected association president by a majority vote.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9df098b9-fd85-5f02-8512-bbf0edccd248",
+              "vocabulary_example_id": "03201448-2ca4-514f-9f25-6db738e95b46"
             }
           ]
         },
@@ -1173,16 +1373,42 @@
               "hanzi": "我们走了十分钟就抵达了博物馆。",
               "pinyin": "Wǒmen zǒu le shífēn zhōng jiù dǐdá le bówùguǎn.",
               "english": "After ten minutes' walk we came to the museum.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3889-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "为什么要准时抵达，毕竟大家都迟到。",
-              "pinyin": "Wèi shénme yào zhǔnshí dǐdá, bìjìng dàjiā dōu chídào.",
-              "english": "What's the point of showing up on time if everyone else shows up late?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6af6de13-7adf-5090-8a2f-632b6541b6ef",
+              "vocabulary_example_id": "341a8264-c5be-50f3-9a14-241351cc224b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3889"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9419141,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9419141"
+                },
+                "english": {
+                  "id": 73368,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/73368"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d83fa6938a51932d8accad7b2bac3cc816ad395f58bc0e9118b7f71f3ae0e31d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1257,22 +1483,102 @@
           ],
           "examples": [
             {
-              "id": "ex-3910-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他和我的堂姊妹订婚了。",
-              "pinyin": "Tā hé wǒ de tángzǐmèi dìnghūn le.",
-              "english": "He got engaged to my cousin.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3910-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "罗杰斯先生和史密斯小姐昨天宣布订婚。",
               "pinyin": "Luójiésī xiānsheng hé shǐmìsī xiǎojiě zuótiān xuānbù dìnghūn.",
               "english": "The engagement of Mr Rogers and Miss Smith was announced yesterday.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c68a4842-c3d1-5b5c-9143-f4d7392eb291",
+              "vocabulary_example_id": "47e42d51-23d3-507a-b5f8-d4267486a9e7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3910"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332610,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332610"
+                },
+                "english": {
+                  "id": 244555,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/244555"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a9c4681dfb189c665f6a3c771de546af5151ef447ebfbb922fcd940831cb9530",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
+            },
+            {
+              "id": "ex-tatoeba-8f32d79e-9c90-52f0-890e-94bfc5de076f",
+              "hanzi": "玛丽宣布和汤姆订婚。",
+              "pinyin": "Mǎlì xuānbù hé Tāngmǔ dìnghūn.",
+              "english": "Mary announced her engagement to Tom.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c68a4842-c3d1-5b5c-9143-f4d7392eb291",
+              "vocabulary_example_id": "8f32d79e-9c90-52f0-890e-94bfc5de076f",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1408038"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1408038,
+                  "author": "wangzi0921",
+                  "url": "https://tatoeba.org/en/sentences/show/1408038"
+                },
+                "english": {
+                  "id": 1030087,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1030087"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ma3li4 xuan1bu4 he2 Tang1mu3 ding4hun1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "b9774480b8c504a1e6d94979f2ba5e0b09c0a2210e2d0029a0e4bb885c425b34",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

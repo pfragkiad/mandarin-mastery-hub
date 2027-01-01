@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-helping-with-everyday-tasks",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -154,7 +154,11 @@
     "题": "Characters:题",
     "人": "Characters:人",
     "宾": "Characters:宾",
-    "词": "Characters:词"
+    "词": "Characters:词",
+    "个": "Characters:个",
+    "女": "Characters:女",
+    "孩": "Characters:孩",
+    "那": "Characters:那"
   },
   "sections": {
     "overview": {
@@ -227,7 +231,9 @@
               "hanzi": "请打开门。",
               "pinyin": "qǐng dǎkāi mén.",
               "english": "Please open the door.",
-              "teaching_note": "A short spoken example using 打开."
+              "teaching_note": "A short spoken example using 打开.",
+              "vocabulary_entry_id": "1e743a67-8fee-4437-9c05-b8d1933ee399",
+              "vocabulary_example_id": "e9d2d059-5802-55e1-96e6-77c24843b950"
             },
             {
               "id": "ex-329-2",
@@ -236,7 +242,66 @@
               "hanzi": "上课前，老师打开电脑。",
               "pinyin": "shàngkè qián, lǎoshī dǎkāi diànnǎo.",
               "english": "Before class, the teacher turns on the computer.",
-              "teaching_note": "A simple written example using 打开."
+              "teaching_note": "A simple written example using 打开.",
+              "vocabulary_entry_id": "1e743a67-8fee-4437-9c05-b8d1933ee399",
+              "vocabulary_example_id": "c8069893-a98a-5c2c-b8d1-873bad962dc7"
+            },
+            {
+              "id": "ex-tatoeba-d108cf2f-ede4-5175-8537-747d65e9236d",
+              "hanzi": "那个小女孩打开了窗户。",
+              "pinyin": "Nàge xiǎo nǚhái dǎkāi le chuānghu.",
+              "english": "The little girl opened the window.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "1e743a67-8fee-4437-9c05-b8d1933ee399",
+              "vocabulary_example_id": "d108cf2f-ede4-5175-8537-747d65e9236d",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "5068346"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5068346,
+                  "author": "FeAst",
+                  "url": "https://tatoeba.org/en/sentences/show/5068346"
+                },
+                "english": {
+                  "id": 5068286,
+                  "author": "jhomel",
+                  "url": "https://tatoeba.org/en/sentences/show/5068286"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Na4ge5 xiao2 nv3hai2 da3kai1 le5 chuang1hu5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "7014ec9088b5d77646ed2fe510b02d58389001ac3f831cec32c235f36a530a56",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

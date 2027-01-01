@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-abstract-concepts-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -572,7 +572,9 @@
               "hanzi": "你得服从教练的安排。",
               "pinyin": "Nǐ děi fúcóng jiàoliàn de ānpái.",
               "english": "You need to follow the coach's arrangements.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1e7c7a28-7f59-50af-bb9a-cae74ee4e228",
+              "vocabulary_example_id": "3d51af8d-d181-526d-a4ff-56086769169a"
             },
             {
               "id": "ex-3999-2",
@@ -581,7 +583,42 @@
               "hanzi": "他们并不总是服从父母。",
               "pinyin": "Tāmen bìngbù zǒngshì fúcóng fùmǔ.",
               "english": "They don't always obey their parents.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1e7c7a28-7f59-50af-bb9a-cae74ee4e228",
+              "vocabulary_example_id": "7fa68a74-3c3a-513c-8c1c-4a816c06278f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3999"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1361977,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1361977"
+                },
+                "english": {
+                  "id": 305514,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/305514"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1cc5f0ddfb42887b4a08f8d2ea77dd9a4af5a6021e5c16af47c44a9c7baf62fc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -609,22 +646,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4002-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他们说的话，我连标点符号都不信。",
-              "pinyin": "Tāmen shuō dehuà, wǒ lián biāodiǎn fúhào dōu bù xìn.",
-              "english": "I do not trust a single word that comes out of their mouths.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4002-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "地图上用不同符号表示各类设施。",
               "pinyin": "Dìtú shàng yòng bù tóng fúhào biǎoshì gè lèi shèshī.",
               "english": "Different symbols are used on the map to indicate various facilities.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a3705ed0-09f3-544c-a404-122e8d81fe12",
+              "vocabulary_example_id": "5ca12dc7-98be-5a7b-9c84-e514b2ff20c2"
             }
           ]
         },
@@ -870,22 +900,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4122-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我抓不到句子的确切含义。",
-              "pinyin": "Wǒ zhuā bùdào jùzi díquè qiè hányì.",
-              "english": "I can't get at the exact meaning of the sentence.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4122-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "老师解释了这句诗的含义。",
               "pinyin": "Lǎoshī jiěshì le zhè jù shī de hányì.",
               "english": "The teacher explained the meaning of this line of poetry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f86e8976-4e5a-5f58-9e53-2b1eede3914d",
+              "vocabulary_example_id": "d5dea50a-157f-5a4e-b33b-da7ae27c1273"
             }
           ]
         },
@@ -962,7 +985,42 @@
               "hanzi": "他没有留下痕迹就消失了。",
               "pinyin": "Tā méiyǒu liúxia hénjì jiù xiāoshī le.",
               "english": "He disappeared without a trace.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f3b31ef-8520-5954-b975-bfeaaa0ad52d",
+              "vocabulary_example_id": "1f1bd982-1a48-57bd-8dfd-219190724c1f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4144"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 503190,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/503190"
+                },
+                "english": {
+                  "id": 2096,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2096"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "66096c8dae003f1b6c47584209a183899a5bd9b5589d625d91bc57b563eb7ac2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4144-2",
@@ -971,7 +1029,9 @@
               "hanzi": "岩石上仍保留着流水侵蚀的痕迹。",
               "pinyin": "Yánshí shàng réng bǎoliú zhe liúshuǐ qīnshí de hénjì.",
               "english": "The rock still bears traces of erosion by running water.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f3b31ef-8520-5954-b975-bfeaaa0ad52d",
+              "vocabulary_example_id": "d95269a2-3fde-5ec1-87cc-3cdc5a5057b1"
             }
           ]
         },
@@ -1092,16 +1152,42 @@
               "hanzi": "应该是你的幻想吧。",
               "pinyin": "Yīnggāi shì nǐ de huànxiǎng ba.",
               "english": "It must be your imagination.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4177-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "这是一部科学幻想小说。",
-              "pinyin": "Zhè shì yī bù kēxué huànxiǎng xiǎoshuō.",
-              "english": "This is a science fiction book.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3d09037b-0352-5eb9-b4d4-1cefd2f7183d",
+              "vocabulary_example_id": "6e1c907a-fb68-557c-854f-5688705a4562",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4177"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10484434,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/10484434"
+                },
+                "english": {
+                  "id": 10475767,
+                  "author": "Amastan",
+                  "url": "https://tatoeba.org/en/sentences/show/10475767"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1bee5d06cd33f4e46323521e67fa3ab361dc93629fb0ee1303bf19934cdbc9a2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1135,7 +1221,42 @@
               "hanzi": "吉尔吉斯斯坦的情况十分混乱。",
               "pinyin": "Jí'ěrjísīsītǎn de qíngkuàng shífēn hùnluàn.",
               "english": "The situation in Kyrgyzstan is a real mess.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d27d748a-95c2-54de-b9e1-b9bdfbe7d4e8",
+              "vocabulary_example_id": "4943bc9c-a97b-590f-9584-4430706a0ba0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4195"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 407337,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/407337"
+                },
+                "english": {
+                  "id": 407322,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/407322"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "62b0f2b8773ed9466f0597497ea116bcd39083fd37ec5606ae10fd34c323781d",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4195-2",
@@ -1144,7 +1265,9 @@
               "hanzi": "临时更改路线造成了现场混乱。",
               "pinyin": "Línshí gēnggǎi lùxiàn zàochéng le xiànchǎng hùnluàn.",
               "english": "The last-minute route change caused confusion at the scene.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d27d748a-95c2-54de-b9e1-b9bdfbe7d4e8",
+              "vocabulary_example_id": "5179d558-8b81-592c-9d76-33a1c8fa6660"
             }
           ]
         },

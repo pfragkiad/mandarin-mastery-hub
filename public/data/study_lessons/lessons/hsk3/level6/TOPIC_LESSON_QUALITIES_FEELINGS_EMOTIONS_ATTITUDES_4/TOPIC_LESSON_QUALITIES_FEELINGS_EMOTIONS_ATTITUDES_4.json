@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-qualities-feelings-emotions-attitudes-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -495,7 +495,42 @@
               "hanzi": "颜色无所谓，给我一支笔就行了。",
               "pinyin": "Yánsè wúsuǒwèi, gěi wǒ yī zhī bǐ jiù xíng le.",
               "english": "I don't care what color ink, just bring me a pen.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4c0f4340-71ab-5fb2-82f3-1eb4346aeebe",
+              "vocabulary_example_id": "b4ebf684-7259-5760-9f6f-48bc0aa6467f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4996"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 819737,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/819737"
+                },
+                "english": {
+                  "id": 744538,
+                  "author": "darinmex",
+                  "url": "https://tatoeba.org/en/sentences/show/744538"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4fa24374bae4539b07e9ae7af5a51dc01949a9c9f91abfc38fa84e375152893b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4996-2",
@@ -504,7 +539,9 @@
               "hanzi": "他对比赛的结果并非无所谓。",
               "pinyin": "Tā duì bǐsài de jiéguǒ bìngfēi wúsuǒwèi.",
               "english": "He was not indifferent to the match's outcome.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4c0f4340-71ab-5fb2-82f3-1eb4346aeebe",
+              "vocabulary_example_id": "1748ec59-640f-5500-b4aa-3c50b8030659"
             }
           ]
         },
@@ -720,7 +757,42 @@
               "hanzi": "太好了，死前心愿又完成了一样。",
               "pinyin": "Tàihǎole, sǐ qián xīnyuàn yòu wánchéng le yíyàng.",
               "english": "Well, I can cross that off my bucket list.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "806de49b-de10-5ab4-82c1-13f40d94196a",
+              "vocabulary_example_id": "11cd404d-b15b-5c4c-a7bf-015ab825382d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5065"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2513951,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2513951"
+                },
+                "english": {
+                  "id": 2513950,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2513950"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c66b400e36e6fd0f9ef2c61a0c1c1ca11901a5f0f96afdfc3c6f5c5924094293",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5065-2",
@@ -729,7 +801,9 @@
               "hanzi": "她终于实现了多年的心愿。",
               "pinyin": "Tā zhōngyú shíxiàn le duōnián de xīnyuàn.",
               "english": "She finally fulfilled a wish she had held for years.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "806de49b-de10-5ab4-82c1-13f40d94196a",
+              "vocabulary_example_id": "333dbb4b-d81d-5f22-9a8d-9e4d5e2275f1"
             }
           ]
         },
@@ -757,26 +831,7 @@
               "entry_id": 5073
             }
           ],
-          "examples": [
-            {
-              "id": "ex-5073-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你要不要成为可信赖用户？",
-              "pinyin": "Nǐ yàobù yào chéngwéi kě xìnlài yònghù?",
-              "english": "Would you like to become a trusted user?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5073-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "信赖域的算法越来越常用。",
-              "pinyin": "Xìnlài yù de suànfǎ yuèláiyuè cháng yòng.",
-              "english": "The use of trust-region algorithms is becoming more and more frequent.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-5190",
@@ -855,16 +910,9 @@
               "hanzi": "你做得很用心。",
               "pinyin": "Nǐ zuò dehěn yòngxīn.",
               "english": "You've put real care into this.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5196-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "学生们用心学习了很多首诗。",
-              "pinyin": "Xuéshēng men yòngxīn xuéxí le hěn duō shǒu shī.",
-              "english": "The students learned many poems by heart.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "cdc08ffa-1779-5e74-825d-bb5c7be8e1cc",
+              "vocabulary_example_id": "6421e82a-6208-5a20-8155-cfc3d458736c"
             }
           ]
         },
@@ -991,16 +1039,42 @@
               "hanzi": "不是的，他是我们的业务主管。",
               "pinyin": "Bùshi de, tā shì wǒmen de yèwù zhǔguǎn.",
               "english": "No, he's our business manager.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5347-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "爸爸说他明年就要被升为部门主管了。",
-              "pinyin": "Bàba shuō tā míngnián jiùyào bèi shēng wèi bùmén zhǔguǎn le.",
-              "english": "Dad said he'd be promoted to section manager next year.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "de3c4e17-a956-5645-ac87-32d78bdee8b0",
+              "vocabulary_example_id": "c62a1291-b3d9-5b79-8931-c46f00da415c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5347"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 389054,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/389054"
+                },
+                "english": {
+                  "id": 5325434,
+                  "author": "csmjj",
+                  "url": "https://tatoeba.org/en/sentences/show/5325434"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "55d91d529aaf65579581508cf5b50f0301af65a2f4c3bffd6baaab7c4200adb1",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1081,7 +1155,42 @@
               "hanzi": "给我机会来让你为我感到自豪。",
               "pinyin": "Gěi wǒ jīhuì lái ràng nǐ wèi wǒ gǎndào zìháo.",
               "english": "Give me a chance to make you proud of me.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2ca0bd55-403e-5071-baba-de3f57c61d05",
+              "vocabulary_example_id": "2be9c16a-a2d6-5e04-a21e-f2a1a4523d4d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5377"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 812302,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/812302"
+                },
+                "english": {
+                  "id": 643268,
+                  "author": "darinmex",
+                  "url": "https://tatoeba.org/en/sentences/show/643268"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6f2a0a603a5f20311eaa4cf647f22fca58046c598379f915ab1f9fe2494949f0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5377-2",
@@ -1090,7 +1199,42 @@
               "hanzi": "她为自己的儿子成为医生而自豪。",
               "pinyin": "Tā wèi zìjǐ de érzi chéngwéi yīshēng ér zìháo.",
               "english": "She is proud that her son has become a doctor.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2ca0bd55-403e-5071-baba-de3f57c61d05",
+              "vocabulary_example_id": "1ee47dfa-3727-5453-9b31-b656c309f1e9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5377"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5978348,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5978348"
+                },
+                "english": {
+                  "id": 315561,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/315561"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "90a4e8dbbec55d6f8a5f29e555eaf376cfee8eadedd3a78de9a779d343a77d79",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

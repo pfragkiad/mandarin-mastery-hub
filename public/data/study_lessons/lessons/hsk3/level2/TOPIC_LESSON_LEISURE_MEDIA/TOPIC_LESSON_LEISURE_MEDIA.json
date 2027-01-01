@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-sports-games-and-hobbies",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -143,7 +143,19 @@
     "院": "Characters:院",
     "音": "Characters:音",
     "鸟": "Characters:鸟",
-    "活": "Characters:活"
+    "活": "Characters:活",
+    "买": "Characters:买",
+    "值": "Characters:值",
+    "嗜": "Characters:嗜",
+    "幸": "Characters:幸",
+    "得": "Characters:得",
+    "福": "Characters:福",
+    "葵": "Characters:葵",
+    "让": "Characters:让",
+    "读": "Characters:读",
+    "那": "Characters:那",
+    "部": "Characters:部",
+    "阅": "Characters:阅"
   },
   "sections": {
     "overview": {
@@ -174,7 +186,9 @@
               "hanzi": "你的爱好是什么？",
               "pinyin": "nǐ de àihào shì shénme?",
               "english": "What is your hobby?",
-              "teaching_note": "A short spoken example using 爱好."
+              "teaching_note": "A short spoken example using 爱好.",
+              "vocabulary_entry_id": "bf08ff2e-0db0-44d8-85ae-583e65eead59",
+              "vocabulary_example_id": "2c30d13a-4842-5e6b-b60b-de8b2196a8dc"
             },
             {
               "id": "ex-302-2",
@@ -183,7 +197,66 @@
               "hanzi": "他的爱好是看电影。",
               "pinyin": "tā de àihào shì kàn diànyǐng.",
               "english": "His hobby is watching movies.",
-              "teaching_note": "A simple written example using 爱好."
+              "teaching_note": "A simple written example using 爱好.",
+              "vocabulary_entry_id": "bf08ff2e-0db0-44d8-85ae-583e65eead59",
+              "vocabulary_example_id": "da9be9c3-6bc2-5c61-9067-8b9c1a8a6504"
+            },
+            {
+              "id": "ex-tatoeba-a6e14fb0-ecef-5400-a2af-db825569d50d",
+              "hanzi": "我的爱好是阅读。",
+              "pinyin": "Wǒ de àihào shì yuèdú.",
+              "english": "My hobby is reading.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "bf08ff2e-0db0-44d8-85ae-583e65eead59",
+              "vocabulary_example_id": "a6e14fb0-ecef-5400-a2af-db825569d50d",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "9955772"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9955772,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9955772"
+                },
+                "english": {
+                  "id": 1258651,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1258651"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 de5 ai4hao4 shi4 yue4du2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "a3a72604db77e7867b57c736a4f09e145c9548465c49028256bebe8be79775e5",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -442,7 +515,9 @@
               "hanzi": "你会跳舞吗？",
               "pinyin": "nǐ huì tiàowǔ ma?",
               "english": "Can you dance?",
-              "teaching_note": "A short spoken example using 跳舞."
+              "teaching_note": "A short spoken example using 跳舞.",
+              "vocabulary_entry_id": "5fd40d6f-c00d-4d4b-b4b9-e0e5ba5658cd",
+              "vocabulary_example_id": "f53e2068-ec26-5e3a-97df-9901f235a2b8"
             },
             {
               "id": "ex-444-2",
@@ -451,7 +526,66 @@
               "hanzi": "姐姐很喜欢跳舞。",
               "pinyin": "jiějie hěn xǐhuan tiàowǔ.",
               "english": "My older sister really likes dancing.",
-              "teaching_note": "A simple written example using 跳舞."
+              "teaching_note": "A simple written example using 跳舞.",
+              "vocabulary_entry_id": "5fd40d6f-c00d-4d4b-b4b9-e0e5ba5658cd",
+              "vocabulary_example_id": "7d7b2d2a-390c-549b-af04-30cf3226b68f"
+            },
+            {
+              "id": "ex-tatoeba-335a3ef6-84c1-5f5f-822f-d9e51b7022d1",
+              "hanzi": "葵的嗜好是跳舞。",
+              "pinyin": "Kuí de shìhào shì tiàowǔ.",
+              "english": "Aoi's hobby is dancing.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "5fd40d6f-c00d-4d4b-b4b9-e0e5ba5658cd",
+              "vocabulary_example_id": "335a3ef6-84c1-5f5f-822f-d9e51b7022d1",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "825121"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 825121,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/825121"
+                },
+                "english": {
+                  "id": 28675,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/28675"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Kui2 de5 shi4hao4 shi4 tiao4wu3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ae2120b706c6b4ecc291531c0b5ecd1c09c99beaa05a684bfffd9e05d8ef1cdc",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -487,7 +621,9 @@
               "hanzi": "你喜欢足球吗？",
               "pinyin": "nǐ xǐhuan zúqiú ma?",
               "english": "Do you like football?",
-              "teaching_note": "A short spoken example using 足球."
+              "teaching_note": "A short spoken example using 足球.",
+              "vocabulary_entry_id": "e195714e-0cbd-4949-a3d5-c6f6693404df",
+              "vocabulary_example_id": "4032985c-17be-593e-a5d5-3aecc8ec6f3f"
             },
             {
               "id": "ex-497-2",
@@ -496,7 +632,66 @@
               "hanzi": "学生们下课后踢足球。",
               "pinyin": "xuéshēngmen xiàkè hòu tī zúqiú.",
               "english": "The students play football after class.",
-              "teaching_note": "A simple written example using 足球."
+              "teaching_note": "A simple written example using 足球.",
+              "vocabulary_entry_id": "e195714e-0cbd-4949-a3d5-c6f6693404df",
+              "vocabulary_example_id": "f38f6add-35a4-5c98-b716-2048bc0e65aa"
+            },
+            {
+              "id": "ex-tatoeba-7ab41656-b784-58a8-bb2b-8c8c82b76c81",
+              "hanzi": "我踢足球。",
+              "pinyin": "Wǒ tī zúqiú.",
+              "english": "I play football.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "e195714e-0cbd-4949-a3d5-c6f6693404df",
+              "vocabulary_example_id": "7ab41656-b784-58a8-bb2b-8c8c82b76c81",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "9953360"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9953360,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9953360"
+                },
+                "english": {
+                  "id": 2175511,
+                  "author": "frog1011",
+                  "url": "https://tatoeba.org/en/sentences/show/2175511"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 ti1 zu2qiu2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "70edf4f8453e2e02d64454d2f945bc162869936d3408d19080b03db71d7ce748",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -579,7 +774,9 @@
               "hanzi": "晚上我们看电视。",
               "pinyin": "wǎnshang wǒmen kàn diànshì.",
               "english": "We watch TV in the evening.",
-              "teaching_note": "看电视 is the standard expression for watching television."
+              "teaching_note": "看电视 is the standard expression for watching television.",
+              "vocabulary_entry_id": "c21b2287-7ab3-4d85-9278-46f113103acb",
+              "vocabulary_example_id": "fa7d292d-766d-48fd-b21f-9c939e6c94e5"
             },
             {
               "id": "ex-037-2",
@@ -588,7 +785,66 @@
               "hanzi": "这个房间里有电视，也有电脑。",
               "pinyin": "zhège fángjiān lǐ yǒu diànshì, yě yǒu diànnǎo.",
               "english": "There is a television and a computer in this room.",
-              "teaching_note": "Location phrase 房间里 makes the description of equipment in a room explicit."
+              "teaching_note": "Location phrase 房间里 makes the description of equipment in a room explicit.",
+              "vocabulary_entry_id": "c21b2287-7ab3-4d85-9278-46f113103acb",
+              "vocabulary_example_id": "c8d24a02-19d8-5ea4-b3a3-df28a7453772"
+            },
+            {
+              "id": "ex-tatoeba-3cf4a807-5cb7-58cc-905c-d34a1f4564a9",
+              "hanzi": "买新的电视不会让你幸福。",
+              "pinyin": "Mǎi xīn de diànshì bù huì ràng nǐ xìngfú.",
+              "english": "Buying a new TV won't make you happy.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c21b2287-7ab3-4d85-9278-46f113103acb",
+              "vocabulary_example_id": "3cf4a807-5cb7-58cc-905c-d34a1f4564a9",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2585781"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2585781,
+                  "author": "svhschinese",
+                  "url": "https://tatoeba.org/en/sentences/show/2585781"
+                },
+                "english": {
+                  "id": 2171098,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/2171098"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Mai3 xin1 de5 dian4shi4 bu4 hui4 rang4 ni3 xing4fu2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "3586328d0d571aebb8e6194313a49c572293416cea170e3cdfc38dd0d01e0588",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -624,7 +880,9 @@
               "hanzi": "今天晚上看电影吗？",
               "pinyin": "jīntiān wǎnshang kàn diànyǐng ma?",
               "english": "Shall we watch a movie tonight?",
-              "teaching_note": "Daily time or schedule context illustrating 电影 in a straightforward sentence."
+              "teaching_note": "Daily time or schedule context illustrating 电影 in a straightforward sentence.",
+              "vocabulary_entry_id": "f5d31b4f-ee15-47a5-a93a-96cc71554248",
+              "vocabulary_example_id": "a21bcecc-1905-55d0-8982-2e9cf31f24bb"
             },
             {
               "id": "ex-038-2",
@@ -633,7 +891,66 @@
               "hanzi": "电影院今天有新电影。",
               "pinyin": "diànyǐngyuàn jīntiān yǒu xīn diànyǐng.",
               "english": "There is a new movie at the cinema today.",
-              "teaching_note": "Natural cinema listing; 新电影 means a new movie, with no advanced grammar."
+              "teaching_note": "Natural cinema listing; 新电影 means a new movie, with no advanced grammar.",
+              "vocabulary_entry_id": "f5d31b4f-ee15-47a5-a93a-96cc71554248",
+              "vocabulary_example_id": "db14a28c-1f41-5fe0-a90e-1726ed8c203e"
+            },
+            {
+              "id": "ex-tatoeba-8d048cf0-e683-5840-a4ca-0a9ddc5d80dc",
+              "hanzi": "那部电影值得一看。",
+              "pinyin": "Nà bù diànyǐng zhíde yī kàn.",
+              "english": "That movie is worth seeing.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f5d31b4f-ee15-47a5-a93a-96cc71554248",
+              "vocabulary_example_id": "8d048cf0-e683-5840-a4ca-0a9ddc5d80dc",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2029445"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2029445,
+                  "author": "ydcok",
+                  "url": "https://tatoeba.org/en/sentences/show/2029445"
+                },
+                "english": {
+                  "id": 68571,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/68571"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Na4 bu4 dian4ying3 zhi2de5 yi1 kan4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "812ed1f9f6b10ae093ef36755675e5fdef68cfaa3c7ca5c88f6da60dcfdd46ce",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

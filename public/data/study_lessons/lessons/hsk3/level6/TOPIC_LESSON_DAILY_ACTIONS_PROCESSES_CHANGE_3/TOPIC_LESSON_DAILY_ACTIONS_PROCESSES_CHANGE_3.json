@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -516,22 +516,48 @@
           ],
           "examples": [
             {
-              "id": "ex-3952-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "车发动不了因为电池没电了。",
-              "pinyin": "Chē fādòng bùliǎo yīnwèi diànchí méidiàn le.",
-              "english": "The car won't start because the battery has run down.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3952-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他们没法发动他们的车。",
               "pinyin": "Tāmen méifǎ fādòng tāmen de chē.",
               "english": "They couldn't get their car started.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "008d18a7-bb0d-533c-ae04-23b2fb6a2e7c",
+              "vocabulary_example_id": "b5e9e671-27e8-5483-92de-9e3683ebb09a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3952"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10537173,
+                  "author": "howie",
+                  "url": "https://tatoeba.org/en/sentences/show/10537173"
+                },
+                "english": {
+                  "id": 7407285,
+                  "author": "CH",
+                  "url": "https://tatoeba.org/en/sentences/show/7407285"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5d693db40194c6b171579bb0a36094ad4bd70c88514baba8a47758c05756575f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -612,7 +638,42 @@
               "hanzi": "为什么月亮晚上发光？",
               "pinyin": "Wèi shénme yuèliang wǎnshang fāguāng?",
               "english": "Why does the moon shine at night?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "82e7a80c-f52c-54b5-8f1d-d8f5e8efb727",
+              "vocabulary_example_id": "499d2128-5b06-512d-82d0-b37e09a45a05",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3954"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 426315,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/426315"
+                },
+                "english": {
+                  "id": 3232239,
+                  "author": "_undertoad",
+                  "url": "https://tatoeba.org/en/sentences/show/3232239"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d969991ab3b188224515d91ccc2d42878f364c018d972ed842799f0e8e2d7b14",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3954-2",
@@ -621,7 +682,42 @@
               "hanzi": "她的钻石在亮光下闪闪发光。",
               "pinyin": "Tā de zuànshí zài liàngguāng xià shǎnshǎn fāguāng.",
               "english": "Her diamond is sparkling under the light.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "82e7a80c-f52c-54b5-8f1d-d8f5e8efb727",
+              "vocabulary_example_id": "fa8126f2-f74f-53b0-9a7e-fda9c9cbe4cf",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3954"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2658531,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/2658531"
+                },
+                "english": {
+                  "id": 7768845,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7768845"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4ad80c0753a794d66ee43d915e637e0d74d56715c65a635dfe25e2971524221f",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -657,7 +753,42 @@
               "hanzi": "暴风妨碍了我们准时到达。",
               "pinyin": "Bàofēng fáng’ài le wǒmen zhǔnshí dàodá.",
               "english": "The storm prevented us from arriving on time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "63a846c9-74a3-5b74-9862-c753dcdbddeb",
+              "vocabulary_example_id": "6723fe4c-9c3d-5c4f-8c6a-d7a70e749c78",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3973"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1312402,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1312402"
+                },
+                "english": {
+                  "id": 325268,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/325268"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "18194a189cb57abf5ccad3583cd3f9f8bf3c49c03ba3f65f275b30ad6b15ab14",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3973-2",
@@ -666,7 +797,9 @@
               "hanzi": "施工围栏不得妨碍行人通行。",
               "pinyin": "Shīgōng wéilán bùdé fáng'ài xíngrén tōngxíng.",
               "english": "Construction barriers must not obstruct pedestrians.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "63a846c9-74a3-5b74-9862-c753dcdbddeb",
+              "vocabulary_example_id": "a38d0f8e-a45a-53d1-8646-869b762a8d28"
             }
           ]
         },
@@ -747,7 +880,42 @@
               "hanzi": "放飞鸟儿。",
               "pinyin": "Fàngfēi niǎor.",
               "english": "Let the bird fly away.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9c00b42f-a7ef-5c36-8291-c8b98f5aa519",
+              "vocabulary_example_id": "588737db-7dd9-5297-a4b1-e8ef2ed9d01d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3977"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1737985,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1737985"
+                },
+                "english": {
+                  "id": 278223,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/278223"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "27bbfa4625421cc53d02a6506cfd7d898f7689a80d2d9d04b6f9fc6e088a4124",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3977-2",
@@ -756,7 +924,9 @@
               "hanzi": "孩子们在草地上放飞了风筝。",
               "pinyin": "Háizimen zài cǎodì shàng fàngfēi le fēngzheng.",
               "english": "The children launched their kites on the grass.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9c00b42f-a7ef-5c36-8291-c8b98f5aa519",
+              "vocabulary_example_id": "27867605-fe8a-553e-95a5-fbf40efbe408"
             }
           ]
         },
@@ -838,7 +1008,42 @@
               "hanzi": "什么赋予了人生意义？",
               "pinyin": "Shénme fùyǔ le rénshēng yìyì?",
               "english": "What gives life a meaning?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5926b5e1-59bd-56a1-b4e0-c76474b48acc",
+              "vocabulary_example_id": "2ab36318-d008-5d1d-95af-10b290677b96",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4010"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10367177,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10367177"
+                },
+                "english": {
+                  "id": 11917878,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/11917878"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "11bfc7e41f7695082bede5255068c13c4d2276760775c40ff9934385e702ec7d",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4010-2",
@@ -847,7 +1052,9 @@
               "hanzi": "这段经历赋予了作品独特的情感。",
               "pinyin": "Zhè duàn jīnglì fùyǔ le zuòpǐn dútè de qínggǎn.",
               "english": "This experience gave the work a distinctive emotional quality.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "5926b5e1-59bd-56a1-b4e0-c76474b48acc",
+              "vocabulary_example_id": "02ed7888-12de-5081-aee1-405a0af7ea10"
             }
           ]
         },
@@ -883,7 +1090,42 @@
               "hanzi": "我们看见地面被雪覆盖了。",
               "pinyin": "Wǒmen kànjiàn dìmiàn bèi xuě fùgài le.",
               "english": "We saw the ground covered with snow.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "07569d0b-d1a8-571c-ba4d-7c62f23091e6",
+              "vocabulary_example_id": "942830ac-faec-5d81-8221-5d38c1849427",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4012"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2518664,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2518664"
+                },
+                "english": {
+                  "id": 277260,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/277260"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "bd4af0b97fada074deac75e107bc2ef6813c8c980c3c293bf3f01f9c9871f68d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4012-2",
@@ -892,7 +1134,9 @@
               "hanzi": "政府计划扩大公共交通的覆盖范围。",
               "pinyin": "Zhèngfǔ jìhuà kuòdà gōnggòngjiāotōng de fùgài fànwéi.",
               "english": "The government plans to extend the coverage of public transportation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "07569d0b-d1a8-571c-ba4d-7c62f23091e6",
+              "vocabulary_example_id": "bc851c9f-9665-5566-bf82-83df0d3dbc5c"
             }
           ]
         },
@@ -928,7 +1172,42 @@
               "hanzi": "我把车库改造成工作室使用。",
               "pinyin": "Wǒ bǎ chēkù gǎizào chéng gōngzuòshì shǐyòng.",
               "english": "I adapted the garage for use as a workshop.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4635e25f-d96f-50a3-aee2-83eb45c5ad6d",
+              "vocabulary_example_id": "9f37f3f8-23a3-5a6c-b08d-d1ffac54c6f4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4015"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 389398,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/389398"
+                },
+                "english": {
+                  "id": 265636,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/265636"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2b5bfeb27060e304b2004731d2fdd5abd35409f706c846949586447304858fe7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4015-2",
@@ -937,7 +1216,9 @@
               "hanzi": "旧厂房被改造为文化中心。",
               "pinyin": "Jiù chǎngfáng bèi gǎizào wèi wénhuà zhōngxīn.",
               "english": "The old factory was converted into a cultural center.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4635e25f-d96f-50a3-aee2-83eb45c5ad6d",
+              "vocabulary_example_id": "7204e3e9-0a6d-5bf3-8796-e73386e8ef5a"
             }
           ]
         },
@@ -1109,7 +1390,42 @@
               "hanzi": "他在跟踪你。",
               "pinyin": "Tā zài gēnzōng nǐ.",
               "english": "He's stalking you.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fd492453-0f9a-5521-8516-6a7889bf8515",
+              "vocabulary_example_id": "8f4e83fb-04ae-570c-a377-993ca189f51a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4048"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9779550,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9779550"
+                },
+                "english": {
+                  "id": 9775823,
+                  "author": "DJ_Saidez",
+                  "url": "https://tatoeba.org/en/sentences/show/9775823"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f0d506e0232786cc171c4ea4800c4f905bb0fcdc29effb1a881eb89474e0747a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4048-2",
@@ -1118,7 +1434,42 @@
               "hanzi": "狮子在跟踪它的猎物。",
               "pinyin": "Shīzi zài gēnzōng tā de lièwù.",
               "english": "The lion is stalking its prey.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fd492453-0f9a-5521-8516-6a7889bf8515",
+              "vocabulary_example_id": "145761d0-87e4-501f-9442-7afac94759e7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4048"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8744840,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8744840"
+                },
+                "english": {
+                  "id": 8742992,
+                  "author": "Solana",
+                  "url": "https://tatoeba.org/en/sentences/show/8742992"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0380382b0dc3dbf9255f51282d6e1f55512142ffe5ae34384a2d7088f8dad6f7",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1148,22 +1499,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4057-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "鲸是被公认为最大的哺乳动物。",
-              "pinyin": "Jīng shì bèi gōngrèn wèi zuì dà de bǔrǔdòngwù.",
-              "english": "The whale is well known to be the largest mammal.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4057-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她是公认的优秀教师。",
               "pinyin": "Tā shì gōngrèn de yōuxiù jiàoshī.",
               "english": "She is widely recognized as an outstanding teacher.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e60ec093-e434-54b6-a22c-2a1ae6878d5b",
+              "vocabulary_example_id": "b2cd6f65-496f-5010-94ab-0c88d6abd4c9"
             }
           ]
         },
@@ -1322,8 +1666,7 @@
     ],
     "featured_example_ids": [
       "ex-3932-1",
-      "ex-3943-1",
-      "ex-3952-1"
+      "ex-3943-1"
     ],
     "practice": {
       "enabled": true,

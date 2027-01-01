@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-culture-values-and-outcomes",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -291,7 +291,8 @@
     "饭": "Characters:饭",
     "馆": "Characters:馆",
     "验": "Characters:验",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "她": "Characters:她"
   },
   "sections": {
     "overview": {
@@ -1107,7 +1108,9 @@
               "hanzi": "他大概十点来。",
               "pinyin": "tā dàgài shí diǎn lái.",
               "english": "He'll probably come at ten.",
-              "teaching_note": "Short everyday spoken use of 大概."
+              "teaching_note": "Short everyday spoken use of 大概.",
+              "vocabulary_entry_id": "f5add9c5-53d7-54d7-8504-1c7d71fe8c9a",
+              "vocabulary_example_id": "21aa1210-2020-5d6f-92cd-e45f3e5f86d4"
             },
             {
               "id": "ex-0573-2",
@@ -1116,7 +1119,66 @@
               "hanzi": "这里大概有二十个人。",
               "pinyin": "zhèlǐ dàgài yǒu èr shí gè rén.",
               "english": "There are roughly twenty people here.",
-              "teaching_note": "Simple descriptive or narrative use of 大概."
+              "teaching_note": "Simple descriptive or narrative use of 大概.",
+              "vocabulary_entry_id": "f5add9c5-53d7-54d7-8504-1c7d71fe8c9a",
+              "vocabulary_example_id": "2e130e52-8179-5cdf-910d-735437512c1e"
+            },
+            {
+              "id": "ex-tatoeba-88143995-f1dd-59d3-9148-7ebba5c1ac7b",
+              "hanzi": "她大概不会来了。",
+              "pinyin": "Tā dàgài bù huì lái le.",
+              "english": "It isn't likely that she will come.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f5add9c5-53d7-54d7-8504-1c7d71fe8c9a",
+              "vocabulary_example_id": "88143995-f1dd-59d3-9148-7ebba5c1ac7b",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1865136"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1865136,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1865136"
+                },
+                "english": {
+                  "id": 317350,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/317350"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 da4gai4 bu4 hui4 lai2 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "70379a52912175cd6da73b35ef48f3e1ed15597c49c4d5870d13dd56231c242c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

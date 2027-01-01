@@ -88,7 +88,7 @@ describe('course building', () => {
 
 describe('topic-lesson words and Vocabulary records', () => {
   const entries = words.flatMap(w => w.entry ? [{ ...w.entry, word: w }] : []);
-  it('every HSK topic-lesson word (Level 1, Level 2 and Level 3 lessons) matches exactly one Vocabulary record', async () => {
+  it('every HSK topic-lesson word (Levels 1–6) matches exactly one Vocabulary record', async () => {
     const topics = lessonSummaries.filter(s => s.schemaVersion.startsWith('mandarin-topic-lesson/'));
     let checked = 0;
     for (const s of topics) for (const item of (await loadLesson(s.id))!.topic!.items) {
@@ -98,7 +98,7 @@ describe('topic-lesson words and Vocabulary records', () => {
     }
     expect(checked).toBe(6011); // 300 Level 1 + 274 Level 2 + 605 Level 3 + 1180 Level 4 + 1852 Level 5 + 1800 Level 6 lesson items
   }, 20_000);
-  it('all Level 1–3 word-card examples and recorded topic/subtopic IDs match the vocabulary', async () => {
+  it('all Level 1–6 word-card examples and recorded topic/subtopic IDs match the vocabulary', async () => {
     let checked = 0;
     for (const summary of lessonSummaries.filter(s => s.schemaVersion.startsWith('mandarin-topic-lesson/'))) {
       for (const item of (await loadLesson(summary.id))!.topic!.items) {
@@ -112,7 +112,7 @@ describe('topic-lesson words and Vocabulary records', () => {
         checked += item.examples.length;
       }
     }
-    expect(checked).toBe(12022);
+    expect(checked).toBe(12057); // Source-bound Pass-only handoff: +312 selected occurrences, −277 held.
   }, 20_000);
   it('点 #33 and 点 #336 stay separate records', () => {
     const a = syllabusEntryFor({ hanzi: '点', syllabus_refs: [{ curriculum_id: 'hsk3-2025', entry_id: 33 }] }, entries);

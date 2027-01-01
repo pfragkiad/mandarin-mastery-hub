@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-science-technology-science-research-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -427,7 +427,9 @@
               "hanzi": "屏幕上的图像清楚吗？",
               "pinyin": "Píngmù shàng de túxiàng qīngchu ma?",
               "english": "Is the image on the screen clear?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bee39388-0159-5cd4-93bf-1c1b835dc283",
+              "vocabulary_example_id": "a251cc89-6b3d-58da-8cef-b4138be16268"
             },
             {
               "id": "ex-4930-2",
@@ -436,7 +438,42 @@
               "hanzi": "图像在镜片中呈反向。",
               "pinyin": "Túxiàng zài jìngpiàn zhōng chéng fǎnxiàng.",
               "english": "Through the lens the image was inverted.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bee39388-0159-5cd4-93bf-1c1b835dc283",
+              "vocabulary_example_id": "a6a0012c-cba7-5a2c-9331-6a8bfb9ebfdb",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4930"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1192575,
+                  "author": "dandan4doris",
+                  "url": "https://tatoeba.org/en/sentences/show/1192575"
+                },
+                "english": {
+                  "id": 29482,
+                  "author": "Dejo",
+                  "url": "https://tatoeba.org/en/sentences/show/29482"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5f6f5fd52edb56d91983c0193e665e1a622309349a437524e24833d8b17559e9",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -472,7 +509,42 @@
               "hanzi": "水果富含维生素和矿物质。",
               "pinyin": "Shuǐguǒ fùhán wéishēngsù hé kuàngwùzhì.",
               "english": "Fruits are rich in vitamins and minerals.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "804aafea-f6ab-546e-8243-21e854ec8ace",
+              "vocabulary_example_id": "91f489b3-427d-53fc-8dcf-93f019d9d948",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4974"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9788833,
+                  "author": "Ivanovb",
+                  "url": "https://tatoeba.org/en/sentences/show/9788833"
+                },
+                "english": {
+                  "id": 12649307,
+                  "author": "Enzo",
+                  "url": "https://tatoeba.org/en/sentences/show/12649307"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c6648896d6313dbe1eb20e351c36a514ec869310aa2464c774fd4d0c654c1d3e",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4974-2",
@@ -481,7 +553,9 @@
               "hanzi": "标签列出了食品的维生素含量。",
               "pinyin": "Biāoqiān lièchū le shípǐn de wéishēngsù hánliàng.",
               "english": "The label lists the food's vitamin content.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "804aafea-f6ab-546e-8243-21e854ec8ace",
+              "vocabulary_example_id": "01f33cb1-2c35-5c40-841c-dbb58a8aabc5"
             }
           ]
         },
@@ -646,22 +720,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5077-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我把充电器的型号记下了。",
-              "pinyin": "Wǒ bǎ chōngdiànqì de xínghào jì xià le.",
-              "english": "I've memorized the model number of the charger.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5077-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "维修前须确认设备的型号。",
               "pinyin": "Wéixiū qián xū quèrèn shèbèi de xínghào.",
               "english": "The equipment's model must be confirmed before repairs.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "62ed612d-05e8-5491-8e65-f61e7c258ca8",
+              "vocabulary_example_id": "aaaa0d68-8d13-571a-b72d-dcd5684befe2"
             }
           ]
         },
@@ -967,7 +1034,42 @@
               "hanzi": "氢是最轻的元素。",
               "pinyin": "Qīng shì zuì qīng de yuánsù.",
               "english": "Hydrogen is the lightest element.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b0b490bc-c882-5cc5-b66a-3bae5fc1f19f",
+              "vocabulary_example_id": "8b239429-167c-5261-9d2e-7796c3e450fd",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5215"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5670790,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5670790"
+                },
+                "english": {
+                  "id": 1345299,
+                  "author": "marcelostockle",
+                  "url": "https://tatoeba.org/en/sentences/show/1345299"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c2f2e1c54c9fc5ae3db94fb2232b176a8f4b96ee450550a6e09c21120f629fe1",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5215-2",
@@ -976,7 +1078,9 @@
               "hanzi": "作品融入了多种传统文化元素。",
               "pinyin": "Zuòpǐn róngrù le duōzhǒng chuántǒng wénhuà yuánsù.",
               "english": "The work incorporates various elements of traditional culture.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b0b490bc-c882-5cc5-b66a-3bae5fc1f19f",
+              "vocabulary_example_id": "12a6e15a-fb64-5b85-9087-9ae4afb8b168"
             }
           ]
         },
@@ -1147,7 +1251,42 @@
               "hanzi": "复制/粘贴是很有用的。",
               "pinyin": "Fùzhì / zhāntiē shì hěn yǒuyòng de.",
               "english": "Copy-and-paste is very useful.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1720b32d-3a2f-5389-b3a3-82e16857274a",
+              "vocabulary_example_id": "9685a41d-54ff-55b0-9567-2f84acdf73af",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5257"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 619799,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/619799"
+                },
+                "english": {
+                  "id": 442534,
+                  "author": "sacredceltic",
+                  "url": "https://tatoeba.org/en/sentences/show/442534"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d4d0925e8a1016caba110f3eda96afa63866cb97feced6098547969dff041ead",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5257-2",
@@ -1156,7 +1295,9 @@
               "hanzi": "请将照片粘贴在表格右上角。",
               "pinyin": "Qǐng jiāng zhàopiàn zhāntiē zài biǎogé yòushàng jiǎo.",
               "english": "Please paste the photograph in the form's upper-right corner.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1720b32d-3a2f-5389-b3a3-82e16857274a",
+              "vocabulary_example_id": "5f9b7b6a-9915-5414-900c-7673347ba261"
             }
           ]
         },

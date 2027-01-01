@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk4-careers-and-workplace",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -266,7 +266,9 @@
     "顾": "Characters:顾",
     "饭": "Characters:饭",
     "馆": "Characters:馆",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "您": "Characters:您",
+    "没": "Characters:没"
   },
   "sections": {
     "overview": {
@@ -1333,7 +1335,9 @@
               "hanzi": "办公室在哪儿？",
               "pinyin": "bàngōngshì zài nǎr?",
               "english": "Where is the office?",
-              "teaching_note": "Short everyday spoken use of 办公室."
+              "teaching_note": "Short everyday spoken use of 办公室.",
+              "vocabulary_entry_id": "a2126d67-60ac-5f09-afaf-711a1ea2fd31",
+              "vocabulary_example_id": "f36c943b-a498-59df-81e0-44e3de7d47b1"
             },
             {
               "id": "ex-0512-2",
@@ -1342,7 +1346,66 @@
               "hanzi": "老师正在办公室工作。",
               "pinyin": "lǎoshī zhèngzài bàngōngshì gōngzuò.",
               "english": "The teacher is working in the office.",
-              "teaching_note": "Simple descriptive or narrative use of 办公室."
+              "teaching_note": "Simple descriptive or narrative use of 办公室.",
+              "vocabulary_entry_id": "a2126d67-60ac-5f09-afaf-711a1ea2fd31",
+              "vocabulary_example_id": "316ef696-12e3-527f-a239-129a0d68a082"
+            },
+            {
+              "id": "ex-tatoeba-db2c8e74-037a-54d0-9893-f4774c82e20a",
+              "hanzi": "您为什么没去办公室？",
+              "pinyin": "Nín wèishénme méi qù bàngōngshì?",
+              "english": "Why did you not go to the office?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a2126d67-60ac-5f09-afaf-711a1ea2fd31",
+              "vocabulary_example_id": "db2c8e74-037a-54d0-9893-f4774c82e20a",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2052235"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2052235,
+                  "author": "cranewang",
+                  "url": "https://tatoeba.org/en/sentences/show/2052235"
+                },
+                "english": {
+                  "id": 16452,
+                  "author": "Swift",
+                  "url": "https://tatoeba.org/en/sentences/show/16452"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Nin2 wei4shen2me5 mei2 qu4 ban4gong1shi4?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "45df8a11d2e30569806072fb1ea506a4b3accf2db291abd26d67c76c1fb03bc2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

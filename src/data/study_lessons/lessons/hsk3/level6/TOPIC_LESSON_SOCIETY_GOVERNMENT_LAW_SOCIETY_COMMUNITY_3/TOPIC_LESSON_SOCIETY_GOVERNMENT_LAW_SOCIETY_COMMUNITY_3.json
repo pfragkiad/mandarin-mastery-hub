@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-society-government-law-society-community-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -459,7 +459,42 @@
               "hanzi": "我们相信民主。",
               "pinyin": "Wǒmen xiāngxìn mínzhǔ.",
               "english": "We believe in democracy.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8dcf8442-6bb1-5682-9599-a879ff880637",
+              "vocabulary_example_id": "65c78455-ee6f-57da-b79e-5e36674bd844",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4523"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 614821,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/614821"
+                },
+                "english": {
+                  "id": 22658,
+                  "author": "orcrist",
+                  "url": "https://tatoeba.org/en/sentences/show/22658"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "73d3f7467d3366b2462a6fdab0b08ceb7a047b68ebb45293c55dd8056c6f3d65",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4523-2",
@@ -468,7 +503,9 @@
               "hanzi": "居民通过投票参与基层民主建设。",
               "pinyin": "Jūmín tōngguò tóupiào cānyù jīcéng mínzhǔ jiànshè.",
               "english": "Residents participated in grassroots democracy through voting.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8dcf8442-6bb1-5682-9599-a879ff880637",
+              "vocabulary_example_id": "89c954c6-5c75-58bc-ae82-7f87be4af645"
             }
           ]
         },
@@ -505,7 +542,42 @@
               "hanzi": "他命令我立刻离开这个房间。",
               "pinyin": "Tā mìnglìng wǒ lìkè líkāi zhège fángjiān.",
               "english": "He ordered me to leave the room immediately.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0d1241e4-ca96-542c-acc0-7f1b51855082",
+              "vocabulary_example_id": "74cae296-52d2-5fa8-ac18-c3a6bc3ca1d5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4529"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2042142,
+                  "author": "Gustav249",
+                  "url": "https://tatoeba.org/en/sentences/show/2042142"
+                },
+                "english": {
+                  "id": 13561166,
+                  "author": "LeviHighway",
+                  "url": "https://tatoeba.org/en/sentences/show/13561166"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d24cff00b718f92b4ff0b59b264b8225f681b9f7e806812db3957098a1df72ba",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4529-2",
@@ -514,7 +586,9 @@
               "hanzi": "救援队接到命令后立即出发。",
               "pinyin": "Jiùyuánduì jiēdào mìnglìng hòu lìjí chūfā.",
               "english": "The rescue team set out immediately after receiving the order.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0d1241e4-ca96-542c-acc0-7f1b51855082",
+              "vocabulary_example_id": "d9c08910-70f9-5896-8f37-12b404d2c876"
             }
           ]
         },
@@ -544,22 +618,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4592-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他怎么在这样的贫困中谋生？",
-              "pinyin": "Tā zěnme zài zhèyàng de pínkùn zhōng móushēng?",
-              "english": "How did he make his living in such poverty?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4592-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "我也是从农村出来的，对贫困有着切身感受。",
               "pinyin": "Wǒ yě shì cóng nóngcūn chūlái de, duì pínkùn yǒuzhe qièshēn gǎnshòu.",
               "english": "I also come from the countryside, so I have a first-hand understanding of poverty.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e6acd256-b916-526b-ab7e-3d1b9f608989",
+              "vocabulary_example_id": "df5b6b39-f6e2-5330-99ae-16fac6a15932",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4592"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 14059832,
+                  "author": "rul",
+                  "url": "https://tatoeba.org/en/sentences/show/14059832"
+                },
+                "english": {
+                  "id": 14059857,
+                  "author": "rul",
+                  "url": "https://tatoeba.org/en/sentences/show/14059857"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "bbcd49ef332bd20c84d46b7464a4c0375bccfd8f5ab0fef8d474427cb250f166",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -680,22 +780,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4680-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "权力之争，非我即敌。",
-              "pinyin": "Quánlì zhī zhēng, fēi wǒ jí dí.",
-              "english": "Everyone who isn't us is an enemy.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4680-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "公职人员应当依法行使权力。",
               "pinyin": "Gōng zhí rényuán yīngdāng yīfǎ xíng shǐ quánlì.",
               "english": "Public officials should exercise their authority in accordance with the law.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "34e93945-09a1-5859-ba0d-9c5aa70528c0",
+              "vocabulary_example_id": "407e5388-4deb-50e2-aaeb-fbf3cb32caea"
             }
           ]
         },
@@ -731,7 +824,42 @@
               "hanzi": "群众妨碍了警员执行任务。",
               "pinyin": "Qúnzhòng fáng’ài le jǐngyuán zhíxíng rènwu.",
               "english": "The crowd obstructed the police in the discharge of their duties.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e889dd07-d52a-5b13-a788-e7817fec8ab2",
+              "vocabulary_example_id": "99748db6-0519-5373-b856-34e17909b871",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4685"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 602892,
+                  "author": "xiuqin",
+                  "url": "https://tatoeba.org/en/sentences/show/602892"
+                },
+                "english": {
+                  "id": 237763,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/237763"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "24f49429ad6142a3b13ef525f035d666c7fb6f601c62c498d6facaa41ce28f1e",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4685-2",
@@ -740,7 +868,9 @@
               "hanzi": "有关部门认真听取了群众的意见。",
               "pinyin": "Yǒuguān bùmén rènzhēn tīngqǔ le qúnzhòng de yìjiàn.",
               "english": "The authorities carefully listened to the public's views.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e889dd07-d52a-5b13-a788-e7817fec8ab2",
+              "vocabulary_example_id": "dbf161f4-962f-5540-a4f9-550f0e1f2cf4"
             }
           ]
         },
@@ -770,22 +900,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4715-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "东西方文化在这个国家融合。",
-              "pinyin": "Dōngxīfāngwénhuà zài zhège guójiā rónghé.",
-              "english": "Cultures of the East and the West meet together in this country.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4715-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "设计融合了传统文化与现代技术。",
               "pinyin": "Shèjì rónghé le chuántǒng wénhuà yǔ xiàndài jìshù.",
               "english": "The design combines traditional culture with modern technology.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "df79e4e6-3bc5-5996-b11e-dd4a549c7182",
+              "vocabulary_example_id": "db18cf59-da3c-5a3a-b6a2-d3713d445b45"
             }
           ]
         },
@@ -1041,26 +1164,7 @@
               "entry_id": 4937
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4937-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "那个团体为难民们提供食品供给。",
-              "pinyin": "Nàge tuántǐ wéinán mín men tígōng shípǐn gōngjǐ.",
-              "english": "The organization furnished the refugees with food.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4937-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "带孩子团体去图书馆一点问题都没有。",
-              "pinyin": "Dàiháizi tuántǐ qù túshūguǎn yīdiǎn wèntí dōu méiyǒu.",
-              "english": "Taking the group of children to the library was no problem.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4952",
@@ -1088,22 +1192,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4952-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你应该做一个外交官。",
-              "pinyin": "Nǐ yīnggāi zuò yīge wàijiāo guān.",
-              "english": "You should be a diplomat.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4952-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他将要成为中国驻法国大使馆的外交官。",
               "pinyin": "Tā jiāngyào chéngwéi Zhōngguó zhù fǎguó dàshǐguǎn de wàijiāo guān.",
               "english": "He is about to become a diplomat at the Chinese Embassy in France.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "78acd577-e1e8-50a6-97a4-e1fdc7af1c59",
+              "vocabulary_example_id": "a707ba53-f109-5d10-afea-c83192cd2baa",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4952"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 797297,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/797297"
+                },
+                "english": {
+                  "id": 7781112,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7781112"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ec3083c87466eb52e9a5ea6e8561a0228904f10553975c0316ed8df1ec77ba94",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

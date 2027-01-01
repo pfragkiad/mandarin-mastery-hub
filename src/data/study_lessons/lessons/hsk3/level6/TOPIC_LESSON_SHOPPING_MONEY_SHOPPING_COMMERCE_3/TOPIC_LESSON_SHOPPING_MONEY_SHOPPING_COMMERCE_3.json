@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-shopping-money-shopping-commerce-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -430,22 +430,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4913-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "现在我开始发铜牌。",
-              "pinyin": "Xiànzài wǒ kāishǐ fā tóngpái.",
-              "english": "Now I am starting to issue copper medals.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4913-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她首次参赛便获得了一枚铜牌。",
               "pinyin": "Tā shǒucì cānsài biàn huòdé le yì méi tóngpái.",
               "english": "She won a bronze medal on her first entry in the competition.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "90fc423e-f0ef-55f3-8a46-8a68b2838da7",
+              "vocabulary_example_id": "396030a5-d542-5e08-b580-a7a36f3cc88f"
             }
           ]
         },
@@ -473,26 +466,7 @@
               "entry_id": 4940
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4940-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这位女士是不是推销员？",
-              "pinyin": "Zhèwèi nǚshì shìbushì tuīxiāo yuán?",
-              "english": "Is this lady a saleswoman?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4940-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "推销员经常是语速快的人。",
-              "pinyin": "Tuīxiāo yuán jīngcháng shì yǔsù kuài de rén.",
-              "english": "Salesmen are usually fast talkers.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-5013",
@@ -565,22 +539,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5015-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "服务器下线了。",
-              "pinyin": "Fúwùqì xiàxiàn le.",
-              "english": "The server was down.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5015-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "课程结束后，学员陆续下线。",
               "pinyin": "Kèchéng jiéshù hòu, xuéyuán lùxù xiàxiàn.",
               "english": "The trainees logged off one after another when the course ended.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "13ff6ac4-df04-5ceb-b563-48f848b6e092",
+              "vocabulary_example_id": "beb36f93-2e51-5196-807e-a6e8d9202d75"
             }
           ]
         },
@@ -616,7 +583,42 @@
               "hanzi": "中国是一个新兴市场。",
               "pinyin": "Zhōngguó shì yīge xīnxīng shìchǎng.",
               "english": "China is an emerging market.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "db648522-0a65-5f2f-8ed0-30161e03ab7e",
+              "vocabulary_example_id": "0563d4b4-dbe7-528f-bbe5-14f48c909de3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5070"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 813639,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/813639"
+                },
+                "english": {
+                  "id": 813829,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/813829"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b11d31f30b9f65beb66f5959b2f8a61c8323b4b11c42b370994346575acb06bc",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5070-2",
@@ -625,7 +627,9 @@
               "hanzi": "新兴产业吸引了大量年轻人才。",
               "pinyin": "Xīnxīng chǎnyè xīyǐn le dàliàng niánqīng réncái.",
               "english": "Emerging industries attracted many talented young people.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "db648522-0a65-5f2f-8ed0-30161e03ab7e",
+              "vocabulary_example_id": "44a0f811-71ce-5544-984f-1cb8c340b3f7"
             }
           ]
         },
@@ -751,7 +755,42 @@
               "hanzi": "个人隐私就是一个笑话。",
               "pinyin": "Gèrén yǐnsī jiùshì yīge xiàohua.",
               "english": "Personal privacy is a joke.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "370dd510-96c4-5dd3-98bd-cf9390639942",
+              "vocabulary_example_id": "321cd271-27aa-5486-ad57-25657ec4c11a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5184"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4813406,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/4813406"
+                },
+                "english": {
+                  "id": 4844618,
+                  "author": "pig8322",
+                  "url": "https://tatoeba.org/en/sentences/show/4844618"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "79a013badf5de1fce26010e4dc238f328b02b01dd2d88d85872864cd4749310a",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5184-2",
@@ -760,7 +799,9 @@
               "hanzi": "公布资料前应注意保护隐私。",
               "pinyin": "Gōngbù zīliào qián yīng zhùyì bǎohù yǐnsī.",
               "english": "Privacy should be protected before publishing the materials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "370dd510-96c4-5dd3-98bd-cf9390639942",
+              "vocabulary_example_id": "dc9c4b99-cbe1-58a2-beb7-e16371220c50"
             }
           ]
         },
@@ -796,7 +837,42 @@
               "hanzi": "日本缺乏原材料。",
               "pinyin": "Rìběn quēfá yuáncáiliào.",
               "english": "Japan is lacking in raw materials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b2fd2661-8d52-556f-84d5-3787a024a2e5",
+              "vocabulary_example_id": "5363e670-adb7-5168-bdaa-777268f8066a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5219"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 408483,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/408483"
+                },
+                "english": {
+                  "id": 281484,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/281484"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "079aa26f3df1fd21f15274e35e021d285634c96c5d55f65eba865d973836d192",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5219-2",
@@ -805,7 +881,9 @@
               "hanzi": "工厂严格检查每批原材料。",
               "pinyin": "Gōngchǎng yángé jiǎnchá měi pī yuáncáiliào.",
               "english": "The factory rigorously inspects each batch of raw materials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b2fd2661-8d52-556f-84d5-3787a024a2e5",
+              "vocabulary_example_id": "48727261-5e41-56e4-b186-0c830b9b60c2"
             }
           ]
         },
@@ -841,7 +919,42 @@
               "hanzi": "塑料代替了许多传统的原料。",
               "pinyin": "Sùliào dàitì le xǔduō chuántǒng de yuánliào.",
               "english": "Plastics have taken the place of many conventional materials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6f2b8aa2-9ece-5b66-9313-759e55ea833d",
+              "vocabulary_example_id": "daf91cf6-b62b-5deb-ba1d-d8b9dcf9bee6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5221"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 336863,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/336863"
+                },
+                "english": {
+                  "id": 34218,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/34218"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2ceab3a64b7df905d072fc0881557d9fd73ac7e135f8adc71eb01a94f0d18bc8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5221-2",
@@ -850,7 +963,9 @@
               "hanzi": "工厂对每批原料进行质量检查。",
               "pinyin": "Gōngchǎng duì měi pī yuánliào jìnxíng zhìliàngjiǎnchá.",
               "english": "The factory checks the quality of every batch of raw materials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6f2b8aa2-9ece-5b66-9313-759e55ea833d",
+              "vocabulary_example_id": "def9e175-b43e-59db-98e6-c0e298e8291e"
             }
           ]
         },
@@ -970,22 +1085,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5267-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我认为你要看账单。",
-              "pinyin": "Wǒ rènwéi nǐ yàokàn zhàngdān.",
-              "english": "I guess you want to see the bill.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5267-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她仔细核对了本月的账单。",
               "pinyin": "Tā zǐxì hé duì le běn yuè de zhàngdān.",
               "english": "She carefully checked this month's bill.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c1b97605-2092-5a96-ae3b-66aedc34f49a",
+              "vocabulary_example_id": "41620fd3-6874-56ed-99fa-514fd62344af"
             }
           ]
         },
@@ -1066,7 +1174,42 @@
               "hanzi": "这些珍珠是真的，不是人造的。",
               "pinyin": "Zhèxiē zhēnzhū shì zhēnde, bùshi rénzào de.",
               "english": "These pearls are genuine, not artificial.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c7aac3cc-2a3a-5c2e-854e-e13b1817ee3a",
+              "vocabulary_example_id": "859a6180-b100-520c-8889-54f93181f4f5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5277"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 791686,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/791686"
+                },
+                "english": {
+                  "id": 55161,
+                  "author": "pip",
+                  "url": "https://tatoeba.org/en/sentences/show/55161"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "917215c45f33aaee0516db351c3b682dc110bd2d342d6533c226e24b57de2dac",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5277-2",
@@ -1075,7 +1218,42 @@
               "hanzi": "他的牙齿白得像珍珠一样。",
               "pinyin": "Tā de yáchǐ bái de xiàng zhēnzhū yíyàng.",
               "english": "His teeth are white like a pearl.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c7aac3cc-2a3a-5c2e-854e-e13b1817ee3a",
+              "vocabulary_example_id": "dd91d69e-3888-5c79-b74d-2d720a4ce1fa",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5277"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 7768145,
+                  "author": "jiangche",
+                  "url": "https://tatoeba.org/en/sentences/show/7768145"
+                },
+                "english": {
+                  "id": 873996,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/873996"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f3f3c656a3236f8c8d32845126d4974aa6990387770e17daa795b9ebf6dbbb0e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1156,7 +1334,42 @@
               "hanzi": "她正在一家珠宝店买珠宝。",
               "pinyin": "Tā zhèngzài yījiā zhūbǎo diàn mǎi zhūbǎo.",
               "english": "She's buying jewellery at a jeweller's.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "efd4aa0c-de37-5844-81dd-68dab0e409b3",
+              "vocabulary_example_id": "4a00e80e-a2ac-50f2-a59a-6e5444feb996",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5341"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2081691,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/2081691"
+                },
+                "english": {
+                  "id": 12231654,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/12231654"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4342bf2adf3d6902e85a9591c4d1545c2935c97bd55de98a96007b42cb4cb1ef",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5341-2",
@@ -1165,7 +1378,9 @@
               "hanzi": "工匠仔细检查珠宝的细节。",
               "pinyin": "Gōngjiàng zǐxì jiǎnchá zhūbǎo de xìjié.",
               "english": "The craftsman carefully inspected the jewelry's details.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "efd4aa0c-de37-5844-81dd-68dab0e409b3",
+              "vocabulary_example_id": "2fb6c31f-00e4-5827-a5ee-61747fb5abcc"
             }
           ]
         },
@@ -1246,7 +1461,42 @@
               "hanzi": "他有超过一百万美元的资产。",
               "pinyin": "Tā yǒu chāoguò yī bǎiwàn měiyuán de zīchǎn.",
               "english": "He has over a million dollars in assets.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9a29dee3-3eae-5f48-afb6-b9fcac9cc0ae",
+              "vocabulary_example_id": "f992f836-08de-51fe-aa55-caf192d14f61",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5376"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8739618,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8739618"
+                },
+                "english": {
+                  "id": 2975026,
+                  "author": "fabiobasso",
+                  "url": "https://tatoeba.org/en/sentences/show/2975026"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b3e3db9455145461883672370169c7984191d37d04d66142d7e1b320ee10fa14",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5376-2",
@@ -1255,7 +1505,9 @@
               "hanzi": "清单详细记录了公司的资产。",
               "pinyin": "Qīngdān xiángxì jìlù le gōngsī de zīchǎn.",
               "english": "The list recorded the company's assets in detail.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9a29dee3-3eae-5f48-afb6-b9fcac9cc0ae",
+              "vocabulary_example_id": "815e44fe-cca3-598a-9a30-0d570cff7dfd"
             }
           ]
         }
@@ -1266,19 +1518,15 @@
       {
         "id": "gp-1",
         "title": "Using 铜牌 (tóngpái)",
-        "explanation": "铜牌 (tóngpái) means “bronze medal; bronze plaque bearing a business name or logo etc” (noun).",
-        "example_id": "ex-4913-1"
+        "explanation": "铜牌 (tóngpái) means “bronze medal; bronze plaque bearing a business name or logo etc” (noun)."
       },
       {
         "id": "gp-2",
         "title": "Using 推销 (tuīxiāo)",
-        "explanation": "推销 (tuīxiāo) means “to market; to sell” (verb).",
-        "example_id": "ex-4940-1"
+        "explanation": "推销 (tuīxiāo) means “to market; to sell” (verb)."
       }
     ],
     "featured_example_ids": [
-      "ex-4913-1",
-      "ex-4940-1",
       "ex-5013-1"
     ],
     "practice": {

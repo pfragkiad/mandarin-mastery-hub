@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-connecting-ideas",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -131,7 +131,15 @@
     "动": "Characters:动",
     "群": "Characters:群",
     "词": "Characters:词",
-    "语": "Characters:语"
+    "语": "Characters:语",
+    "世": "Characters:世",
+    "吵": "Characters:吵",
+    "周": "Characters:周",
+    "游": "Characters:游",
+    "界": "Characters:界",
+    "街": "Characters:街",
+    "道": "Characters:道",
+    "那": "Characters:那"
   },
   "sections": {
     "overview": {
@@ -204,7 +212,9 @@
               "hanzi": "我今天非常高兴。",
               "pinyin": "wǒ jīntiān fēicháng gāoxìng.",
               "english": "I am extremely happy today.",
-              "teaching_note": "非常 intensifies 高兴 more strongly than the common degree word 很."
+              "teaching_note": "非常 intensifies 高兴 more strongly than the common degree word 很.",
+              "vocabulary_entry_id": "c1d01f89-6de7-418d-8e9e-15d410ad6e4e",
+              "vocabulary_example_id": "7deb2f86-93b2-4d65-b262-334072ea1104"
             },
             {
               "id": "ex-053-2",
@@ -213,7 +223,66 @@
               "hanzi": "这件衣服非常漂亮。",
               "pinyin": "zhè jiàn yīfu fēicháng piàoliang.",
               "english": "This piece of clothing is very pretty.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "c1d01f89-6de7-418d-8e9e-15d410ad6e4e",
+              "vocabulary_example_id": "4828de9c-2110-5b49-a8fb-d1bcba98308f"
+            },
+            {
+              "id": "ex-tatoeba-fe4995f2-8184-5f79-a5dd-9e857c1d4111",
+              "hanzi": "那街道非常吵。",
+              "pinyin": "Nà jiēdào fēicháng chǎo.",
+              "english": "That street is very noisy.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c1d01f89-6de7-418d-8e9e-15d410ad6e4e",
+              "vocabulary_example_id": "fe4995f2-8184-5f79-a5dd-9e857c1d4111",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1020096"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1020096,
+                  "author": "joro",
+                  "url": "https://tatoeba.org/en/sentences/show/1020096"
+                },
+                "english": {
+                  "id": 44978,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/44978"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "sadhen",
+                    "markedReviewed": true,
+                    "text": "Na4 jie1dao4 fei1chang2 chao3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "c1080731b4798ee5ba02e3bddec5b694d2857ad18cb0fcbeddf6a4943a24fc29",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -601,7 +670,9 @@
               "hanzi": "我正在看书。",
               "pinyin": "wǒ zhèngzài kàn shū.",
               "english": "I am reading a book right now.",
-              "teaching_note": "正在 makes the ongoing action explicit: reading right now."
+              "teaching_note": "正在 makes the ongoing action explicit: reading right now.",
+              "vocabulary_entry_id": "18f064d5-2f8f-4e54-81f5-6910f838cd91",
+              "vocabulary_example_id": "f620ab2d-c0de-4489-8495-5e4578e43565"
             },
             {
               "id": "ex-286-2",
@@ -610,7 +681,66 @@
               "hanzi": "学生们正在上课。",
               "pinyin": "xuéshēngmen zhèngzài shàngkè.",
               "english": "The students are having class right now.",
-              "teaching_note": ""
+              "teaching_note": "",
+              "vocabulary_entry_id": "18f064d5-2f8f-4e54-81f5-6910f838cd91",
+              "vocabulary_example_id": "ff466f84-515c-5824-a509-92537e65c21f"
+            },
+            {
+              "id": "ex-tatoeba-5be4d187-1003-5d42-9370-ec39d8694b16",
+              "hanzi": "她正在周游世界。",
+              "pinyin": "Tā zhèngzài zhōuyóu shìjiè.",
+              "english": "She is traveling around the world.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "18f064d5-2f8f-4e54-81f5-6910f838cd91",
+              "vocabulary_example_id": "5be4d187-1003-5d42-9370-ec39d8694b16",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2333714"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2333714,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/2333714"
+                },
+                "english": {
+                  "id": 315295,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/315295"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 zheng4zai4 zhou1you2shi4jie4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "561e6f0c3aec2357aad4f31ece6a5b7ce80612f41f4bfa4712f9700294f14892",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

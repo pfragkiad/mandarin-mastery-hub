@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-communication-social-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -412,7 +412,42 @@
               "hanzi": "敌人对我们发起了攻击。",
               "pinyin": "Dírén duì wǒmen fāqǐ le gōngjī.",
               "english": "The enemy has attacked us.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "75e8f58a-42e5-548c-b5a3-4c3170c2190c",
+              "vocabulary_example_id": "73ede30f-c171-5dcf-835f-b380bddbf6aa",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4064"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335861,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335861"
+                },
+                "english": {
+                  "id": 9286889,
+                  "author": "shekitten",
+                  "url": "https://tatoeba.org/en/sentences/show/9286889"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f6d14460c721d891d805b97a2743271947d37b030821a2626b2188801b60eba3",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4064-2",
@@ -421,7 +456,9 @@
               "hanzi": "守卫成功抵挡了敌人的攻击。",
               "pinyin": "Shǒuwèi chénggōng dǐdǎng le dírén de gōngjī.",
               "english": "The guards successfully resisted the enemy's attack.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "75e8f58a-42e5-548c-b5a3-4c3170c2190c",
+              "vocabulary_example_id": "9c24cb06-766d-508f-93ed-6edbfa202d37"
             }
           ]
         },
@@ -492,22 +529,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4184-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "作为回报，我给了她一个娃娃。",
-              "pinyin": "Zuòwéi huíbào, wǒ gěi le tā yīge wáwa.",
-              "english": "I gave her a doll in return.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4184-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "我给他一个微笑，他也回报我一个微笑。",
               "pinyin": "Wǒ gěi tā yīge wēixiào, tā yě huíbào wǒ yīge wēixiào.",
               "english": "I smiled at him and he smiled back.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "38c67946-3852-597b-ab15-cac0209b1304",
+              "vocabulary_example_id": "4f129151-27e6-5a14-969f-72e394611d81",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4184"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9958489,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9958489"
+                },
+                "english": {
+                  "id": 3539345,
+                  "author": "Hybrid",
+                  "url": "https://tatoeba.org/en/sentences/show/3539345"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "55f039f28e5b8c68590efdf468d8f9af1d3e1e97147e97019bf60ecc964bc8c2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -584,16 +647,9 @@
               "hanzi": "你明天要会见谁？",
               "pinyin": "Nǐ míngtiān yào huìjiàn shéi?",
               "english": "Who are you meeting tomorrow?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4190-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "英国大使要求直接会见总统。",
-              "pinyin": "Yīngguó dàshǐ yāoqiú zhíjiē huìjiàn zǒngtǒng.",
-              "english": "The English ambassador demanded to meet with the President directly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "501f5e51-c9c7-59bb-baf1-319494531b0a",
+              "vocabulary_example_id": "83864c5d-2f95-5fc0-ae3a-9cb9157a0a78"
             }
           ]
         },
@@ -758,7 +814,42 @@
               "hanzi": "我希望能再一次和你交谈。",
               "pinyin": "Wǒ xīwàng néng zàiyīcì hé nǐ jiāotán.",
               "english": "I would like to talk with you again.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "34ffb3e2-520a-53dd-a466-b51e7f40b023",
+              "vocabulary_example_id": "9075ab2f-5c3b-5c08-bd51-38430126fd66",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4271"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 602893,
+                  "author": "xiuqin",
+                  "url": "https://tatoeba.org/en/sentences/show/602893"
+                },
+                "english": {
+                  "id": 31478,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/31478"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4cf9a1b64ff5df61e282a6549adccbfedc6b9985368ee66df97de39e3436083c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4271-2",
@@ -767,7 +858,9 @@
               "hanzi": "两位老人坐在树下轻声交谈。",
               "pinyin": "Liǎng wèi lǎorén zuò zài shù xià qīngshēng jiāotán.",
               "english": "The two elderly people talked quietly beneath the tree.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "34ffb3e2-520a-53dd-a466-b51e7f40b023",
+              "vocabulary_example_id": "e2b04a79-7977-5f47-bc11-c22d0226e38c"
             }
           ]
         },
@@ -881,22 +974,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4326-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "她不把我们的警告放在心上。",
-              "pinyin": "Tā bù bǎ wǒmen de jǐnggào fàngzàixīnshàng.",
-              "english": "She paid no heed to our warnings.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4326-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "裁判警告了犯规球员。",
               "pinyin": "Cáipàn jǐnggào le fànguī qiúyuán.",
               "english": "The referee warned the player who broke the rules.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ab0831dd-b66b-5e56-8155-8fb459d8516b",
+              "vocabulary_example_id": "23510ffd-c5a4-53c4-9b48-a44c9c1a36ad"
             }
           ]
         },
@@ -967,22 +1053,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4334-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他是我的救命恩人。",
-              "pinyin": "Tā shì wǒ de jiùmìng ēnrén.",
-              "english": "I owe him my life.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4334-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "老人把曾经救过自己的医生视为救命恩人。",
               "pinyin": "Lǎorén bǎ céngjīng jiù guò zìjǐ de yīshēng shìwéi jiùmìng ēnrén.",
               "english": "The elderly man regarded the doctor who had saved him as his lifesaver.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "01c03b7b-73bb-520d-a9ae-e3dd94468518",
+              "vocabulary_example_id": "8203550f-ebc7-5707-a9d8-25e30d0531af"
             }
           ]
         },
@@ -1221,8 +1300,7 @@
     ],
     "featured_example_ids": [
       "ex-4064-1",
-      "ex-4134-1",
-      "ex-4184-1"
+      "ex-4134-1"
     ],
     "practice": {
       "enabled": true,

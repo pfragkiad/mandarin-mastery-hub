@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-abstract-concepts-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -395,7 +395,11 @@
     "题": "Characters:题",
     "验": "Characters:验",
     "骗": "Characters:骗",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "容": "Characters:容",
+    "恶": "Characters:恶",
+    "易": "Characters:易",
+    "车": "Characters:车"
   },
   "sections": {
     "overview": {
@@ -472,22 +476,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4589-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这正可以说明您是个骗子。",
-              "pinyin": "Zhè zhèng kěyǐ shuōmíng nín shì gè piànzi.",
-              "english": "That just goes to prove that you are a liar.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4589-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "骗子的谎言很快被揭穿。",
               "pinyin": "Piànzi de huǎngyán hěn kuài bèi jiēchuān.",
               "english": "The swindler's lies were quickly exposed.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d3a931b0-b9bb-5f24-b8ca-bfa31b65da33",
+              "vocabulary_example_id": "4417a6d2-c467-5f2c-96a2-5f0baf642229"
             }
           ]
         },
@@ -738,7 +735,42 @@
               "hanzi": "我会更倾向于第二句话。",
               "pinyin": "Wǒ huì gèng qīngxiàng yú dì'èr jù huà.",
               "english": "I would prefer the second sentence.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8011a744-34c5-5923-b3b7-8c71a42cb802",
+              "vocabulary_example_id": "af7be132-4a23-56c1-a015-6d5a822c830f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4655"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9007579,
+                  "author": "jacintoo",
+                  "url": "https://tatoeba.org/en/sentences/show/9007579"
+                },
+                "english": {
+                  "id": 10276527,
+                  "author": "DaoSeng",
+                  "url": "https://tatoeba.org/en/sentences/show/10276527"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8781ab7d9e0f0f2abbf57f790d58bb7fe35f1ce8f255a87d42b8b8ee14b4a201",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4655-2",
@@ -747,7 +779,9 @@
               "hanzi": "调查显示，顾客倾向于线上购物。",
               "pinyin": "Diàochá xiǎnshì, gùkè qīngxiàng yú xiàn shàng gòuwù.",
               "english": "The survey showed that customers tended to shop online.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8011a744-34c5-5923-b3b7-8c71a42cb802",
+              "vocabulary_example_id": "77697dd1-4e65-5007-bc6c-6afed12bd486"
             }
           ]
         },
@@ -824,16 +858,63 @@
               "hanzi": "这里的甲和乙怎么区分？",
               "pinyin": "Zhèlǐ de jiǎ hé yǐ zěnme qūfēn?",
               "english": "How do you distinguish A and B here?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9a595c81-a628-56d6-8a1c-81b7e41d0dfe",
+              "vocabulary_example_id": "2ca4270a-3770-53b1-8c3e-9c290e7ae722"
             },
             {
-              "id": "ex-4673-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "只凭长相的话很难区分英国人和美国人。",
-              "pinyin": "Zhǐ píng zhǎngxiàng dehuà hěn nán qūfēn yīngguórén héměi guórén.",
-              "english": "It's hard to tell Englishmen from Americans just by the way they look.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "id": "ex-tatoeba-a7ba7246-1522-583b-8325-3fb0ecde08a8",
+              "hanzi": "区分善恶不容易。",
+              "pinyin": "Qūfēn shàn'è bù róngyì.",
+              "english": "It isn't easy to distinguish good from evil.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "9a595c81-a628-56d6-8a1c-81b7e41d0dfe",
+              "vocabulary_example_id": "a7ba7246-1522-583b-8325-3fb0ecde08a8",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "333665"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333665,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333665"
+                },
+                "english": {
+                  "id": 7197061,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/7197061"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Qu1fen1 shan4'e4 bu4 rong2yi4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "57e00f3900d0362dd422de28097956684be9ba8141f7ab6562a2dc27a9632116",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -904,22 +985,58 @@
           ],
           "examples": [
             {
-              "id": "ex-4676-1",
+              "id": "ex-tatoeba-ddca0790-2b09-5212-bc98-b74469d816ff",
+              "hanzi": "车取代了自行车。",
+              "pinyin": "Chē qǔdài le zìxíngchē.",
+              "english": "Cars took the place of bicycles.",
               "style": "conversational",
               "register": "neutral_spoken",
-              "hanzi": "我无法取代她做英语老师。",
-              "pinyin": "Wǒ wúfǎ qǔdài tā zuò yīngyǔ lǎoshī.",
-              "english": "I can't take the place of her as an English teacher.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4676-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "新事物取代旧事物推动历史发展。",
-              "pinyin": "Xīn shìwù qǔdài jiùshì wù tuīdòng lìshǐ fāzhǎn.",
-              "english": "History develops through the replacement of the old by the new.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "29ec7e81-64d8-5264-91e0-746a532e67ba",
+              "vocabulary_example_id": "ddca0790-2b09-5212-bc98-b74469d816ff",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "949256"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 949256,
+                  "author": "zhaoxin",
+                  "url": "https://tatoeba.org/en/sentences/show/949256"
+                },
+                "english": {
+                  "id": 265440,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/265440"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Che1 qu3dai4 le5 zi4xing2che1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "7feb6385d44d07e0bed222acdad5f11bba1751650afa835b0da071f00e75db54",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1039,7 +1156,42 @@
               "hanzi": "在人行道上走。",
               "pinyin": "Zài rénxíngdào shàng zǒu.",
               "english": "Walk on the pavement.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d31a11f7-f5dd-5e1d-8916-632e405e84b4",
+              "vocabulary_example_id": "5a3092b6-1004-5c4e-8cda-4298b6367236",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4701"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 345830,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/345830"
+                },
+                "english": {
+                  "id": 320525,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/320525"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "060c63cd2dd2cbe683ccaeb5e5f664d42340f3f2e2135cbbfe9e63b0d76e670f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4701-2",
@@ -1048,7 +1200,9 @@
               "hanzi": "工人修复了破损的人行道。",
               "pinyin": "Gōngrén xiūfù le pòsǔn de rénxíngdào.",
               "english": "The workers repaired the damaged sidewalk.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d31a11f7-f5dd-5e1d-8916-632e405e84b4",
+              "vocabulary_example_id": "be5ee67a-7614-5139-a852-5ff441acd008"
             }
           ]
         },
@@ -1205,22 +1359,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4756-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我有一个设想。",
-              "pinyin": "Wǒ yǒu yīge shèxiǎng.",
-              "english": "I had a vision.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4756-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "设计师提出了改造旧楼的初步设想。",
               "pinyin": "Shèjìshī tíchū le gǎizào jiù lóu de chūbù shèxiǎng.",
               "english": "The designer proposed a preliminary plan for renovating the old building.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9f392af3-d717-5eef-8c01-a80c6e0e5665",
+              "vocabulary_example_id": "95f88b9d-ef58-578e-85ca-aefed1433211"
             }
           ]
         },
@@ -1280,13 +1427,11 @@
       {
         "id": "gp-2",
         "title": "Using 骗子 (piànzi)",
-        "explanation": "骗子 (piànzi) means “swindler; a cheat” (noun).",
-        "example_id": "ex-4589-1"
+        "explanation": "骗子 (piànzi) means “swindler; a cheat” (noun)."
       }
     ],
     "featured_example_ids": [
       "ex-4574-1",
-      "ex-4589-1",
       "ex-4604-1"
     ],
     "practice": {

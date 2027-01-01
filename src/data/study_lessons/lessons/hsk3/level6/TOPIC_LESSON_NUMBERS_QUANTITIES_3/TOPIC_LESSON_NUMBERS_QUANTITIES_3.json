@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-numbers-quantities-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -556,7 +556,42 @@
               "hanzi": "我的邻居是个十足的洁癖。",
               "pinyin": "Wǒ de línjū shì gè shízú de jiépǐ.",
               "english": "My neighbor's a real mysophobe.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bafbbfd9-45b8-5583-82d1-53bf1bd637c0",
+              "vocabulary_example_id": "15260a4b-4e32-58d7-a342-add6cd3b8b8f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4781"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2367271,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/2367271"
+                },
+                "english": {
+                  "id": 2368836,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2368836"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7339934c663091cb2787e00b3f5cfd3f325ed2dfd24287a2be70c618fb0787f4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4781-2",
@@ -565,7 +600,42 @@
               "hanzi": "他看上去是一个十足的绅士。",
               "pinyin": "Tā kànshangqu shì yīge shízú de shēnshì.",
               "english": "He looks every inch a gentleman.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bafbbfd9-45b8-5583-82d1-53bf1bd637c0",
+              "vocabulary_example_id": "98f9ea02-02aa-567d-bc4d-b46ddf8d2121",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4781"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332590,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332590"
+                },
+                "english": {
+                  "id": 292010,
+                  "author": "CH",
+                  "url": "https://tatoeba.org/en/sentences/show/292010"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fbc8e11333790baf92ca2c8fa36ee84b84e3b804db5ee6c24dbf51fde897bb3a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -599,7 +669,9 @@
               "hanzi": "再使劲一点，就推开了。",
               "pinyin": "Zài shǐjìn yì diǎn, jiù tuīkāi le.",
               "english": "Push a little harder and it'll open.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "068b90e1-c972-5b4b-89bc-1ed7997ed7a9",
+              "vocabulary_example_id": "c8b75a76-1250-5d9d-b00c-afb6e4c2ad48"
             },
             {
               "id": "ex-4795-2",
@@ -608,7 +680,42 @@
               "hanzi": "啄木鸟正在使劲地啄树干。",
               "pinyin": "Zhuómùniǎo zhèngzài shǐjìn de zhuó shùgàn.",
               "english": "The woodpecker is pecking the tree trunk vigorously.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "068b90e1-c972-5b4b-89bc-1ed7997ed7a9",
+              "vocabulary_example_id": "6d6acab0-1c74-5462-8224-060153f92df4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4795"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8744807,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8744807"
+                },
+                "english": {
+                  "id": 8743001,
+                  "author": "Solana",
+                  "url": "https://tatoeba.org/en/sentences/show/8743001"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2700b3f20ee2e41ac282c40efd2bf3a217a4c811b5fe282f446a3355b0703a01",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -765,22 +872,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5029-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我知道我的限度。",
-              "pinyin": "Wǒ zhīdào wǒ de xiàndù.",
-              "english": "I know my limitations.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5029-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "人的体力终究有一定限度。",
               "pinyin": "Rén de tǐlì zhōngjiū yǒu yídìng xiàndù.",
               "english": "Human physical strength ultimately has its limits.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f336407a-83cf-5e74-a3f6-9c74d0e951e4",
+              "vocabulary_example_id": "1c8e4b50-b228-5859-837d-d13fcfafa20b"
             }
           ]
         },

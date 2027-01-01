@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-abstract-concepts-3",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -448,22 +448,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4229-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "恐伊斯兰是个正在加剧的问题。",
-              "pinyin": "Kǒng yīsīlán shì gè zhèngzài jiājù de wèntí.",
-              "english": "Islamophobia is a problem that's on the rise.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4229-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "强风加剧了森林中的火势。",
               "pinyin": "Qiángfēng jiājù le sēnlín zhōng de huǒshì.",
               "english": "Strong winds intensified the forest fire.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a45e9168-2826-54b5-bc55-8f943ea2f906",
+              "vocabulary_example_id": "530283c1-744f-523c-aec2-8bac0d9db74b"
             }
           ]
         },
@@ -665,22 +658,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4325-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "看见这副景象，我不禁叹了口气。",
-              "pinyin": "Kànjiàn zhè fù jǐngxiàng, wǒ bùjīn tàn le kǒuqì.",
-              "english": "Seeing this scene, I couldn’t help but sigh.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4325-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "山谷中呈现出一派丰收景象。",
               "pinyin": "Shāngǔ zhōng chéngxiàn chū yí pài fēngshōu jǐngxiàng.",
               "english": "The valley presented a scene of abundant harvest.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "267d6aa5-c1ac-535f-a40a-78a2989da223",
+              "vocabulary_example_id": "3f21d2e5-42c8-5db0-9664-d2f4c1a0298f"
             }
           ]
         },
@@ -923,22 +909,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4433-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "理念没有道理。",
-              "pinyin": "Lǐniàn méiyǒu dàolǐ.",
-              "english": "The concept doesn’t make sense.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4433-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "可持续发展的理念贯穿整个设计。",
               "pinyin": "Kěchíxùfāzhǎn de lǐniàn guànchuān zhěnggè shèjì.",
               "english": "The principle of sustainable development runs through the whole design.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "68ce42e0-5303-5bcd-814a-8d058d07b15a",
+              "vocabulary_example_id": "d1532a86-0f02-5e67-8276-40a977355e10"
             }
           ]
         },
@@ -967,22 +946,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4434-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我感情上支持，但是理性上反对。",
-              "pinyin": "Wǒ gǎnqíng shàng zhīchí, dànshì lǐxìng shàng fǎnduì.",
-              "english": "I agree on an emotional level, but on the pragmatic level I disagree.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4434-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "灵魂是由理性、意志和情欲构成的。",
               "pinyin": "Línghún shì yóu lǐxìng, yìzhì hé qíngyù gòuchéng de.",
               "english": "The soul is made up of reason, determination, and passion.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "478c1903-70b9-565f-8b6f-77ec4042c882",
+              "vocabulary_example_id": "8f1179a2-f60d-54af-862a-e22db03eafbb",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4434"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3130779,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/3130779"
+                },
+                "english": {
+                  "id": 7773720,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7773720"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "aee4d079d79be5d13d94a9cbaa5bd5300c53401ad6d8eda4ef21eca8752609ec",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1096,22 +1101,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4455-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我们算计着改革生产流程。",
-              "pinyin": "Wǒmen suànji zhe gǎigé shēngchǎn liúchéng.",
-              "english": "We are planning changes to the manufacturing process.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4455-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "新系统简化了审批流程。",
               "pinyin": "Xīn xìtǒng jiǎnhuà le shěnpī liúchéng.",
               "english": "The new system simplified the approval workflow.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d02b5bd5-3fdc-52c3-9228-73c64d8863ea",
+              "vocabulary_example_id": "82ba1a31-f59c-5fdd-8ff1-0889c6b37f2a"
             }
           ]
         },
@@ -1188,7 +1186,42 @@
               "hanzi": "您必须弥补损失。",
               "pinyin": "Nín bìxū míbǔ sǔnshī.",
               "english": "You must make up for the loss.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "44e9e24d-f075-59f9-bdc7-4d80fa3c6190",
+              "vocabulary_example_id": "4d14b1ec-42fe-54f1-a09d-cb2571379659",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4500"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 469265,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/469265"
+                },
+                "english": {
+                  "id": 16332,
+                  "author": "Swift",
+                  "url": "https://tatoeba.org/en/sentences/show/16332"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d35f193b9fa89785618595ad9dd904e0b85ea9e1f238235ac47bd5a5730a3cc7",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4500-2",
@@ -1197,7 +1230,9 @@
               "hanzi": "新的证据弥补了原有资料的不足。",
               "pinyin": "Xīn de zhèngjù míbǔ le yuán yǒu zīliào de bùzú.",
               "english": "The new evidence filled gaps in the original materials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "44e9e24d-f075-59f9-bdc7-4d80fa3c6190",
+              "vocabulary_example_id": "a487772e-b7c8-5fd7-8564-9d90880387c6"
             }
           ]
         },
@@ -1231,7 +1266,9 @@
               "hanzi": "你会模仿小鸟的叫声吗？",
               "pinyin": "Nǐ huì mófǎng xiǎoniǎo de jiàoshēng ma?",
               "english": "Can you imitate a bird's call?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2bdc924e-231c-57e6-863d-03fe04ba228e",
+              "vocabulary_example_id": "d98c58cb-a534-516f-ae0c-5420d5e77fa8"
             },
             {
               "id": "ex-4531-2",
@@ -1240,7 +1277,42 @@
               "hanzi": "比起父母，儿童更喜欢模仿自己的同龄人。",
               "pinyin": "Bǐqǐ fùmǔ, értóng gèng xǐhuan mófǎng zìjǐ de tónglíngrén.",
               "english": "Children imitate their peers rather than their parents.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2bdc924e-231c-57e6-863d-03fe04ba228e",
+              "vocabulary_example_id": "7b4f1a84-7b91-52f5-b6f1-42712beb5c01",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4531"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1883633,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1883633"
+                },
+                "english": {
+                  "id": 8768748,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/8768748"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0a81e20c564c036fc676c8680401683f376791cd06f88f8325d26133638f2dee",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1294,8 +1366,7 @@
       {
         "id": "gp-1",
         "title": "Using 加剧 (jiājù)",
-        "explanation": "加剧 (jiājù) means “to intensify” (verb).",
-        "example_id": "ex-4229-1"
+        "explanation": "加剧 (jiājù) means “to intensify” (verb)."
       },
       {
         "id": "gp-2",
@@ -1305,7 +1376,6 @@
       }
     ],
     "featured_example_ids": [
-      "ex-4229-1",
       "ex-4238-1",
       "ex-4257-1"
     ],

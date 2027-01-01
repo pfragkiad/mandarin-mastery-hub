@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -397,7 +397,8 @@
     "验": "Characters:验",
     "骤": "Characters:骤",
     "高": "Characters:高",
-    "龄": "Characters:龄"
+    "龄": "Characters:龄",
+    "谢": "Characters:谢"
   },
   "sections": {
     "overview": {
@@ -438,7 +439,42 @@
               "hanzi": "请你在阅读完毕后归还此书。",
               "pinyin": "Qǐng nǐ zài yuèdú wánbì hòu guīhuán cǐ shū.",
               "english": "Please return the book when you have finished reading it.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a7fd07f4-5315-581e-aeb6-9c3c732ff7d2",
+              "vocabulary_example_id": "6a311fe3-ab06-5b3a-87e8-cf22dce4b840",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4099"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9952204,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/9952204"
+                },
+                "english": {
+                  "id": 43871,
+                  "author": "CC",
+                  "url": "https://tatoeba.org/en/sentences/show/43871"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c7ecaa05526373df4760920178c565c00e65df5dc3d404c71c221b26ef3d6a4d",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4099-2",
@@ -447,7 +483,9 @@
               "hanzi": "借用的设备须按时归还。",
               "pinyin": "Jièyòng de shèbèi xū ànshí guīhuán.",
               "english": "Borrowed equipment must be returned on time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a7fd07f4-5315-581e-aeb6-9c3c732ff7d2",
+              "vocabulary_example_id": "5e543840-b356-559f-b06e-8ee57df89c5f"
             }
           ]
         },
@@ -477,22 +515,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4126-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "您寄航空还是海运？",
-              "pinyin": "Nín jì hángkōng háishi hǎiyùn?",
-              "english": "Do you like to send it by air mail or by surface mail?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4126-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "他的梦想是成为航天航空工程师。",
               "pinyin": "Tā de mèngxiǎng shì chéngwéi hángtiān hángkōng gōngchéngshī.",
               "english": "His dream is to become an aerospace engineer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "864d3afd-fd27-5a12-ace8-76c6607cee40",
+              "vocabulary_example_id": "db5ac573-46e0-5926-bdf7-77f0b48774c7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4126"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5145184,
+                  "author": "LeeSooHa",
+                  "url": "https://tatoeba.org/en/sentences/show/5145184"
+                },
+                "english": {
+                  "id": 5145534,
+                  "author": "JimmyUK",
+                  "url": "https://tatoeba.org/en/sentences/show/5145534"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8c36eeb11dd608a67edb1cee321b621a6fc00ed4ef6749e081ac66b29d61522a",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -612,22 +676,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4163-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "如果你要我们可以一起去滑冰。",
-              "pinyin": "Rúguǒ nǐ yào wǒmen kěyǐ yìqǐ qù huábīng.",
-              "english": "We could go skating if you like.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4163-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "滑冰是我的嗜好之一。",
               "pinyin": "Huábīng shì wǒ de shìhào zhīyī.",
               "english": "Skating is one of my hobbies.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "eaa28ef0-2af2-5deb-8076-383e86b7727b",
+              "vocabulary_example_id": "a0887afa-3cb7-5648-bf5c-5f57d75ef6a2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4163"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 797082,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/797082"
+                },
+                "english": {
+                  "id": 52036,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/52036"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "cae0d012c80977ac457d11f86a97d8343b9d1290f45eba1eef66e042f7dc6f07",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -663,7 +753,42 @@
               "hanzi": "要是你不去滑雪我也不去。",
               "pinyin": "Yàoshi nǐ bù qù huáxuě wǒ yě bù qù.",
               "english": "If you don't go skiing, I won't, either.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ae31ba78-5de7-56e3-a6ee-159f0f32702a",
+              "vocabulary_example_id": "996aaacd-a4f6-5ef4-8bcc-a97053374054",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4165"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 417375,
+                  "author": "enzubii",
+                  "url": "https://tatoeba.org/en/sentences/show/417375"
+                },
+                "english": {
+                  "id": 71595,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/71595"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6884c55bf11c52d8ac977d3e9b99eba29ee9cb642a45dc3a6d77e4d5fa4470a9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4165-2",
@@ -672,7 +797,9 @@
               "hanzi": "游客在教练指导下练习滑雪。",
               "pinyin": "Yóukè zài jiàoliàn zhǐdǎo xià liànxí huáxuě.",
               "english": "The visitors practiced skiing under the coach's guidance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ae31ba78-5de7-56e3-a6ee-159f0f32702a",
+              "vocabulary_example_id": "d37a80a6-fd0f-5215-8507-b9d8eb038420"
             }
           ]
         },
@@ -792,22 +919,69 @@
           ],
           "examples": [
             {
-              "id": "ex-4173-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "老婆怀孕没了性欲我该怎么办？",
-              "pinyin": "Lǎopo huáiyùn méile xìngyù wǒ gāi zěnme bàn?",
-              "english": "My wife has no libido since she got pregnant. What can I do?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4173-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她怀孕后调整了工作安排。",
               "pinyin": "Tā huáiyùn hòu tiáozhěng le gōngzuò ānpái.",
               "english": "She adjusted her work schedule after becoming pregnant.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b5759294-d7cf-5ed4-b912-600e3383986c",
+              "vocabulary_example_id": "2b02252c-546e-5f91-9030-a87a7aa57348"
+            },
+            {
+              "id": "ex-tatoeba-59a4b17d-6e31-5b97-8def-ec8aac3767b2",
+              "hanzi": "不用，谢谢，我怀孕了。",
+              "pinyin": "Bú yòng, xièxie, wǒ huáiyùn le.",
+              "english": "No thanks, I'm pregnant.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "b5759294-d7cf-5ed4-b912-600e3383986c",
+              "vocabulary_example_id": "59a4b17d-6e31-5b97-8def-ec8aac3767b2",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3283113"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3283113,
+                  "author": "yangmaster",
+                  "url": "https://tatoeba.org/en/sentences/show/3283113"
+                },
+                "english": {
+                  "id": 3283007,
+                  "author": "Farvoyager",
+                  "url": "https://tatoeba.org/en/sentences/show/3283007"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Bu4 yong4, xie4xie5, wo3 huai2yun4 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "b8d4705b074108276d5a89b8e2a9815e8246dab1d42de1c57e820153e46b8f84",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -843,7 +1017,42 @@
               "hanzi": "咱们回顾一下。",
               "pinyin": "Zánmen huígù yíxià.",
               "english": "Let's review.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb2930ee-8a01-56d0-887c-fef4d5bc5f34",
+              "vocabulary_example_id": "c5e09b52-46fe-5000-a222-888d9500649f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4185"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5136700,
+                  "author": "JimmyUK",
+                  "url": "https://tatoeba.org/en/sentences/show/5136700"
+                },
+                "english": {
+                  "id": 2111619,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2111619"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c2fa0c8097e34a2651684c7e34d73d4867298b872d214999a3b186c2c290ac4a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4185-2",
@@ -852,7 +1061,9 @@
               "hanzi": "文章回顾了这座城市的变迁。",
               "pinyin": "Wénzhāng huígù le zhè zuò chéngshì de biànqiān.",
               "english": "The article reviewed the city's transformation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb2930ee-8a01-56d0-887c-fef4d5bc5f34",
+              "vocabulary_example_id": "b8090820-8a3a-5524-95fe-19ac3d7e5c8b"
             }
           ]
         },
@@ -882,22 +1093,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4191-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "她对绘画有很好的鉴赏力。",
-              "pinyin": "Tā duì huìhuà yǒu hěn hǎo de jiànshǎng lì.",
-              "english": "She's got a good eye for paintings.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4191-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "绘画让她学会观察生活细节。",
               "pinyin": "Huìhuà ràng tā xuéhuì guānchá shēnghuó xìjié.",
               "english": "Painting taught her to observe details of everyday life.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7e158cee-4ee8-5827-8f72-253354541325",
+              "vocabulary_example_id": "99b978bc-b8d1-5736-8af2-487cb0541c52"
             }
           ]
         },
@@ -1290,22 +1494,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4280-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他告诉了我们许多经验教训。",
-              "pinyin": "Tā gàosu le wǒmen xǔduō jīngyàn jiàoxùn.",
-              "english": "He told us many lessons.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4280-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这次失败给团队留下了教训。",
               "pinyin": "Zhè cì shībài gěi tuánduì liúxia le jiàoxùn.",
               "english": "This failure taught the team a lesson.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ecd3543f-3003-5214-8351-521efd590d16",
+              "vocabulary_example_id": "0510e9db-9166-5250-b54e-fe42c001c41c"
             }
           ]
         }
@@ -1322,13 +1519,11 @@
       {
         "id": "gp-2",
         "title": "Using 航空 (hángkōng)",
-        "explanation": "航空 (hángkōng) means “aviation” (verb).",
-        "example_id": "ex-4126-1"
+        "explanation": "航空 (hángkōng) means “aviation” (verb)."
       }
     ],
     "featured_example_ids": [
       "ex-4099-1",
-      "ex-4126-1",
       "ex-4133-1"
     ],
     "practice": {

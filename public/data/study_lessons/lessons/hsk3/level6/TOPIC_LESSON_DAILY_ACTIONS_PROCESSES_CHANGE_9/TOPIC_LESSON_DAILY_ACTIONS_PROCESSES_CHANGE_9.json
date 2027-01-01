@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-9",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -533,7 +533,42 @@
               "hanzi": "口语比书面语更贴近生活。",
               "pinyin": "Kǒuyǔ bǐ shūmiànyǔ gèng tiējìn shēnghuó.",
               "english": "Spoken language is closer to life than written language.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "669f958e-b284-5c60-92cf-425bf6f2743b",
+              "vocabulary_example_id": "02208975-be2a-5d88-b738-87d6609858c8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4899"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9987054,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9987054"
+                },
+                "english": {
+                  "id": 11290543,
+                  "author": "Aphima",
+                  "url": "https://tatoeba.org/en/sentences/show/11290543"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b9104478a263143280d2ba2f4f0ca8bad4504bb8f5d335ec182f5055a3b16b72",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4899-2",
@@ -542,7 +577,9 @@
               "hanzi": "课程内容贴近学生的实际生活。",
               "pinyin": "Kèchéng nèiróng tiējìn xuéshēng de shíjì shēnghuó.",
               "english": "The course content is closely related to students' daily lives.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "669f958e-b284-5c60-92cf-425bf6f2743b",
+              "vocabulary_example_id": "6cfa2d8a-3cd7-52aa-a8fc-097e2dddd69d"
             }
           ]
         },
@@ -578,7 +615,42 @@
               "hanzi": "我们要投票。",
               "pinyin": "Wǒmen yào tóupiào.",
               "english": "We want to vote.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "be76e2f3-c541-51ea-84fc-b4a7afab90fb",
+              "vocabulary_example_id": "06f5f5ac-a01b-55d8-a8c8-a27fd02edbb7",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4919"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9453421,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9453421"
+                },
+                "english": {
+                  "id": 2011328,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2011328"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "59dabee9d6bcddeef865b5c1e1d37cfd395609d362b4f300b2ce6f375cae2b99",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4919-2",
@@ -587,7 +659,9 @@
               "hanzi": "全体成员以无记名投票决定最终方案。",
               "pinyin": "Quántǐ chéngyuán yǐ wújìmíng tóupiào juédìng zuìzhōng fāng’àn.",
               "english": "All members decided on the final plan by secret ballot.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "be76e2f3-c541-51ea-84fc-b4a7afab90fb",
+              "vocabulary_example_id": "8cc2b371-778f-571d-b278-6108d73a61d9"
             }
           ]
         },
@@ -752,22 +826,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4976-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我是个委托人。",
-              "pinyin": "Wǒ shì gè wěituō rén.",
-              "english": "I'm a client.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4976-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "居民委托律师处理这场纠纷。",
               "pinyin": "Jūmín wěituō lǜshī chǔlǐ zhè chǎng jiūfēn.",
               "english": "The residents entrusted a lawyer with handling the dispute.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d5b43152-557e-57eb-bfe1-41d5bd472449",
+              "vocabulary_example_id": "c3ea007b-419c-5bc2-8fec-b4163be39856"
             }
           ]
         },
@@ -797,22 +864,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4997-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "世界语是无疑欧洲中心论的。",
-              "pinyin": "Shìjièyǔ shì wúyí Ōuzhōu zhōngxīn lùn de.",
-              "english": "Esperanto is blatantly Eurocentric.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4997-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这一发现无疑推动了相关研究。",
               "pinyin": "Zhè yī fāxiàn wúyí tuīdòng le xiāngguān yánjiū.",
               "english": "This discovery undoubtedly advanced research in the field.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "65398216-bdd2-58ac-828a-f7e22d8f2abe",
+              "vocabulary_example_id": "dd2769da-a5f4-5cbd-a186-4d1d47691a5d"
             }
           ]
         },
@@ -1118,7 +1178,42 @@
               "hanzi": "我们消耗了所有的自然资源。",
               "pinyin": "Wǒmen xiāohào le suǒyǒu de zìránzīyuán.",
               "english": "We have consumed all the natural resources.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7f46bf85-d343-519a-af4b-fc04caf9fa9c",
+              "vocabulary_example_id": "9c0b2e2c-bc34-5e13-9ee5-ad4bce2374f3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5048"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 813474,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/813474"
+                },
+                "english": {
+                  "id": 248040,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/248040"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "26120fc22fc1e1b77afc7d4ce2dc2dfee33d754ceb3163afbf1947c83ff037ae",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5048-2",
@@ -1127,7 +1222,42 @@
               "hanzi": "瑞士人消耗不少啤酒。",
               "pinyin": "Ruìshìrén xiāohào bùshǎo píjiǔ.",
               "english": "The Swiss consume a large amount of beer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7f46bf85-d343-519a-af4b-fc04caf9fa9c",
+              "vocabulary_example_id": "31fbe435-7865-51e5-b102-5a4410a17c12",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5048"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1250601,
+                  "author": "tsayng",
+                  "url": "https://tatoeba.org/en/sentences/show/1250601"
+                },
+                "english": {
+                  "id": 1250599,
+                  "author": "tsayng",
+                  "url": "https://tatoeba.org/en/sentences/show/1250599"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "60aef7c7b17915733b30b45369712226212b55d60766b316cd42bad8f662fd55",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1157,22 +1287,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5058-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他将协助这个计划。",
-              "pinyin": "Tā jiāng xiézhù zhège jìhuà.",
-              "english": "He will assist this project.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5058-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "志愿者协助老人完成了登记。",
               "pinyin": "Zhìyuànzhě xiézhù lǎorén wánchéng le dēngjì.",
               "english": "Volunteers helped the elderly man complete registration.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b1c94fee-5da8-5717-ac69-e0bdaaf4d46b",
+              "vocabulary_example_id": "c9fee0dc-f3ff-59f0-961e-97b56718693d"
             }
           ]
         },

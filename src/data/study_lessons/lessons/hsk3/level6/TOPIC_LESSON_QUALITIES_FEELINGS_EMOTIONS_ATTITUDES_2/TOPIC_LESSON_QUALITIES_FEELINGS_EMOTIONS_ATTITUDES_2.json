@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-qualities-feelings-emotions-attitudes-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -415,22 +415,48 @@
           ],
           "examples": [
             {
-              "id": "ex-3990-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "当我忘记约定时，他十分愤怒。",
-              "pinyin": "Dāng wǒ wàngjì yuēdìng shí, tā shífēn fènnù.",
-              "english": "When I forgot my promise, he got really angry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3990-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "即使他道歉了，我还是很愤怒。",
               "pinyin": "Jíshǐ tā dàoqiàn le, wǒ háishi hěn fènnù.",
               "english": "Even though he apologized, I'm still furious.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c2874224-56ef-5057-a332-440f17d190ee",
+              "vocabulary_example_id": "01045846-e4f5-5c5d-9d92-251a4ee19157",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3990"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 454663,
+                  "author": "peipei",
+                  "url": "https://tatoeba.org/en/sentences/show/454663"
+                },
+                "english": {
+                  "id": 1399,
+                  "author": "human600",
+                  "url": "https://tatoeba.org/en/sentences/show/1399"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "338d994eae50584061bc4e7babbbf4f7cfddea38876fe973cfa41bed2fd1964b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -511,16 +537,42 @@
               "hanzi": "我认为这很令人尴尬。",
               "pinyin": "Wǒ rènwéi zhè hěn lìngrén gāngà.",
               "english": "I thought that was embarrassing.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4022-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "观众面前唱歌让我们大家都感到尴尬。",
-              "pinyin": "Guānzhòng miànqián chànggē ràng wǒmen dàjiā dōu gǎndào gāngà.",
-              "english": "We all felt embarrassed to sing a song in public.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e110c196-2775-5089-8d89-eedadc43ed17",
+              "vocabulary_example_id": "f5e8e7d3-e185-5a49-821a-ab5e4a65c9c4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4022"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 11509138,
+                  "author": "megamanenm",
+                  "url": "https://tatoeba.org/en/sentences/show/11509138"
+                },
+                "english": {
+                  "id": 11509132,
+                  "author": "megamanenm",
+                  "url": "https://tatoeba.org/en/sentences/show/11509132"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2cb0f48c8ed365fcadd88c2638f7629be30d6dfdde6cce233ef3836c2d798185",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -556,7 +608,42 @@
               "hanzi": "我真的很感激你所做的一切。",
               "pinyin": "Wǒ zhēnde hěn gǎnjī nǐ suǒ zuò de yíqiè.",
               "english": "I really appreciate what you've done.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3e7c635e-4ee0-5523-b895-e6418d8d6620",
+              "vocabulary_example_id": "e131d4d6-5b52-58c0-8675-e971b8d22690",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4024"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 852215,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/852215"
+                },
+                "english": {
+                  "id": 37809,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/37809"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "dd83977a9b7e57834f8ec4210cfa0e4facfe7a5af7046748d2c96eded78b937b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4024-2",
@@ -565,7 +652,9 @@
               "hanzi": "她写信表达了对老师的感激。",
               "pinyin": "Tā xiěxìn biǎodá le duì lǎoshī de gǎnjī.",
               "english": "She wrote a letter expressing her gratitude to her teacher.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3e7c635e-4ee0-5523-b895-e6418d8d6620",
+              "vocabulary_example_id": "784671a3-e0d3-580a-b3c9-65645bac4b38"
             }
           ]
         },
@@ -648,7 +737,42 @@
               "hanzi": "我们有一些令人鼓舞的消息。",
               "pinyin": "Wǒmen yǒuyīxiē lìngrén gǔwǔ de xiāoxi.",
               "english": "We have some encouraging news.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6d33f9c9-1318-5c78-898c-6aaff01bf208",
+              "vocabulary_example_id": "8dcca091-3342-57b8-b060-35f22e1bddff",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4080"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10099066,
+                  "author": "ColawithIce",
+                  "url": "https://tatoeba.org/en/sentences/show/10099066"
+                },
+                "english": {
+                  "id": 2953656,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2953656"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a03fce5036dae566d9a84772d1a046d596b0b2836fa640fb57e913bc4abb1965",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4080-2",
@@ -657,7 +781,9 @@
               "hanzi": "她的成功鼓舞了许多年轻研究者。",
               "pinyin": "Tā de chénggōng gǔwǔ le xǔduō niánqīng yánjiūzhě.",
               "english": "Her success inspired many young researchers.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6d33f9c9-1318-5c78-898c-6aaff01bf208",
+              "vocabulary_example_id": "ae5c9468-48c9-5c39-80da-996542a721ec"
             }
           ]
         },
@@ -875,7 +1001,42 @@
               "hanzi": "他很坚强，不会那么容易灰心。",
               "pinyin": "Tā hěn jiānqiáng, bùhuì nàme róngyì huīxīn.",
               "english": "He won't be easily discouraged, because he's a tough guy.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a14bcb31-e675-5520-aa7b-e04636d81504",
+              "vocabulary_example_id": "5ccb7197-c186-5cd7-9ead-be6bcce47b5a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4183"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1944176,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1944176"
+                },
+                "english": {
+                  "id": 291677,
+                  "author": "Dejo",
+                  "url": "https://tatoeba.org/en/sentences/show/291677"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "78fa2f189ef06f2e5c50d6115b5a432eae3dc969f29d2dd40d88bd01aa5c74ef",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4183-2",
@@ -884,7 +1045,9 @@
               "hanzi": "尽管多次失败，她仍未灰心。",
               "pinyin": "Jǐnguǎn duōcì shībài, tā réng wèi huīxīn.",
               "english": "Despite repeated failures, she did not lose heart.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a14bcb31-e675-5520-aa7b-e04636d81504",
+              "vocabulary_example_id": "213baf0d-c62c-52ce-9955-cbf9d3b35aed"
             }
           ]
         },
@@ -957,26 +1120,7 @@
               "entry_id": 4213
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4213-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "分享激情，就是完全沉浸在里面。",
-              "pinyin": "Fēnxiǎng jīqíng, jiùshì wánquán chénjìn zài lǐmiàn.",
-              "english": "To share one's passion is to live it fully.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4213-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "这场足球赛充满着激情和精彩的竞争。",
-              "pinyin": "Zhè chǎng zúqiúsài chōngmǎn zhe jīqíng hé jīngcǎi de jìngzhēng.",
-              "english": "This soccer match is full of energetic and splendid competition.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4219",
@@ -1002,26 +1146,7 @@
               "entry_id": 4219
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4219-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他急切地学习了日语。",
-              "pinyin": "Tā jíqiè de xuéxí le rìyǔ.",
-              "english": "He studied Japanese eagerly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4219-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "做事千万别过于急切，把事情搞砸了。",
-              "pinyin": "Zuòshì qiānwàn bié guòyú jíqiè, bǎ shìqing gǎozá le.",
-              "english": "Never rush, or you risk doing things wrong.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4241",
@@ -1050,22 +1175,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4241-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "有了坚定的目标，你会做得很好。",
-              "pinyin": "Yǒule jiāndìng de mùbiāo, nǐ huì zuò dehěn hǎo.",
-              "english": "With a firm goal in mind, you will do well.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4241-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "经过多次失败，她仍然保持坚定的决心。",
               "pinyin": "Jīngguò duōcì shībài, tā réngrán bǎochí jiāndìng de juéxīn.",
               "english": "Despite repeated failures, she remained determined.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e3ed7ee7-e7d6-51c2-9ac8-1bd466968f23",
+              "vocabulary_example_id": "fba6fc9a-4e76-5712-8457-5e23c8e3bff5"
             }
           ]
         },
@@ -1121,8 +1239,7 @@
       {
         "id": "gp-1",
         "title": "Using 愤怒 (fènnù)",
-        "explanation": "愤怒 (fènnù) means “angry; indignant; wrath” (adjective).",
-        "example_id": "ex-3990-1"
+        "explanation": "愤怒 (fènnù) means “angry; indignant; wrath” (adjective)."
       },
       {
         "id": "gp-2",
@@ -1132,7 +1249,6 @@
       }
     ],
     "featured_example_ids": [
-      "ex-3990-1",
       "ex-3996-1",
       "ex-4022-1"
     ],

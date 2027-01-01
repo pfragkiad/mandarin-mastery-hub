@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-family-relationships-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -364,7 +364,11 @@
     "题": "Characters:题",
     "餐": "Characters:餐",
     "馆": "Characters:馆",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "亚": "Characters:亚",
+    "塞": "Characters:塞",
+    "尔": "Characters:尔",
+    "维": "Characters:维"
   },
   "sections": {
     "overview": {
@@ -446,7 +450,42 @@
               "hanzi": "我住在我姑姑家。",
               "pinyin": "Wǒ zhù zài wǒ gūgu jiā.",
               "english": "I'm staying at my aunt's.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "84d65860-fe63-574c-bd3a-0e0fb7979781",
+              "vocabulary_example_id": "5a142420-7809-5fbc-b0e7-a4962738de19",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4073"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 918000,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/918000"
+                },
+                "english": {
+                  "id": 253246,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/253246"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7a6f86ec609fd3354c1082e01645da8e820a76364a39827b248e94a8f75d9807",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4073-2",
@@ -455,7 +494,9 @@
               "hanzi": "放假后，他到姑姑家住了几天。",
               "pinyin": "Fàngjià hòu, tā dào gūgu jiāzhù le jǐ tiān.",
               "english": "He stayed at his paternal aunt's home for a few days during the holiday.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "84d65860-fe63-574c-bd3a-0e0fb7979781",
+              "vocabulary_example_id": "52ab0615-cfbf-53b5-8f06-cbddbd3cc113"
             }
           ]
         },
@@ -532,7 +573,42 @@
               "hanzi": "前人铺路，后人行路。",
               "pinyin": "Qiánrén pūlù, hòurén xínglù.",
               "english": "One generation builds the street that the next will travel on.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9e99ba5f-8646-55ce-ae73-00172fc5bd30",
+              "vocabulary_example_id": "dbba7b5c-be51-5015-9098-0f2588fe4100",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4153"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 7772138,
+                  "author": "jiangche",
+                  "url": "https://tatoeba.org/en/sentences/show/7772138"
+                },
+                "english": {
+                  "id": 6093019,
+                  "author": "shekitten",
+                  "url": "https://tatoeba.org/en/sentences/show/6093019"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c38c18614662b7f21942d5d88b3e6f0bf77e2e80523de6f0ebc481ee02a2ad39",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4153-2",
@@ -541,7 +617,9 @@
               "hanzi": "这份文献为后人研究历史提供了资料。",
               "pinyin": "Zhè fèn wénxiàn wèi hòurén yánjiū lìshǐ tígōng le zīliào.",
               "english": "This document provides material for future generations studying history.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9e99ba5f-8646-55ce-ae73-00172fc5bd30",
+              "vocabulary_example_id": "a468bff1-d891-505a-bcbb-dec1dbb2435e"
             }
           ]
         },
@@ -618,7 +696,42 @@
               "hanzi": "我很怀念我的童年。",
               "pinyin": "Wǒ hěn huáiniàn wǒ de tóngnián.",
               "english": "I think fondly of my childhood.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d628d7f9-4720-503e-8c9c-b9eaa1075b30",
+              "vocabulary_example_id": "639c06cb-d4ad-5901-8975-2b7afba1148c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4172"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 633985,
+                  "author": "ver",
+                  "url": "https://tatoeba.org/en/sentences/show/633985"
+                },
+                "english": {
+                  "id": 2797483,
+                  "author": "Deerhound",
+                  "url": "https://tatoeba.org/en/sentences/show/2797483"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7355be8ab13d8555ec0364c7f1693998a35e520bccc68afb2cb98d5c9bd1abda",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4172-2",
@@ -627,7 +740,42 @@
               "hanzi": "住在城市里最让我怀念的，是夜晚的星空。",
               "pinyin": "Zhù zài chéngshì lǐ zuì ràng wǒ huáiniàn de, shì yèwǎn de xīngkōng.",
               "english": "Living in the city makes me miss starry night skies the most.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d628d7f9-4720-503e-8c9c-b9eaa1075b30",
+              "vocabulary_example_id": "431dba64-11bf-5423-99d0-1e1cabd04a3c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4172"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9140821,
+                  "author": "vermouthmjl",
+                  "url": "https://tatoeba.org/en/sentences/show/9140821"
+                },
+                "english": {
+                  "id": 9419274,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9419274"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "45138cd84de72290bb5dc57d3a3392bfe4df2ca5fbe6c679f047f01f6abc766b",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -661,7 +809,42 @@
               "hanzi": "能告诉我你的婚姻状况吗？",
               "pinyin": "Néng gàosu wǒ nǐ de hūnyīn zhuàngkuàng ma?",
               "english": "Can you tell me about your marital status?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f5f42f8-c0ae-5e5f-bbfb-8b3cb9e64243",
+              "vocabulary_example_id": "9ceb960b-5b49-5d76-a232-f280bbe033d6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4192"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4313856,
+                  "author": "cindycute",
+                  "url": "https://tatoeba.org/en/sentences/show/4313856"
+                },
+                "english": {
+                  "id": 10645555,
+                  "author": "DJ_Saidez",
+                  "url": "https://tatoeba.org/en/sentences/show/10645555"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b1d83fff48d95fb9a5142f7065fb99e1bd17332be0ba73b4e6d1a209ac14b288",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4192-2",
@@ -670,7 +853,9 @@
               "hanzi": "婚姻需要双方共同经营。",
               "pinyin": "Hūnyīn xūyào shuāngfāng gòngtóng jīngyíng.",
               "english": "Marriage requires effort from both partners.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0f5f42f8-c0ae-5e5f-bbfb-8b3cb9e64243",
+              "vocabulary_example_id": "74372a09-d54a-5e0e-a7ce-96fd06dcf61b"
             }
           ]
         },
@@ -698,22 +883,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4233-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "胜败是兵家常事。",
-              "pinyin": "Shèngbài shì bīng jiācháng shì.",
-              "english": "Both victory and defeat are but an everyday occurrence to a soldier.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4233-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "餐馆以价格适中的家常菜受到欢迎。",
               "pinyin": "Cānguǎn yǐ jiàgé shìzhōng de jiācháng cài shòudào huānyíng.",
               "english": "The restaurant is popular for its reasonably priced home-style dishes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "386a7b36-dec2-51dd-a45c-7d772c45710d",
+              "vocabulary_example_id": "86766128-2e90-5817-90fc-20c6e57f393b"
             }
           ]
         },
@@ -870,22 +1048,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4340-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我舅舅给我买的这本书。",
-              "pinyin": "Wǒ jiùjiu gěi wǒ mǎi de zhè běn shū.",
-              "english": "My uncle bought me this book.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4340-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "舅舅的公司上个月推出了一款新产品。",
               "pinyin": "Jiùjiu de gōngsī shànggèyuè tuīchū le yī kuǎn xīn chǎnpǐn.",
               "english": "My uncle's company launched a new product last month.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f725011e-ff5b-5b18-bf2c-71f8d88d614e",
+              "vocabulary_example_id": "0918249e-2e86-5e01-9d7b-d57dedd1a56c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4340"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1468437,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1468437"
+                },
+                "english": {
+                  "id": 269316,
+                  "author": "Scott",
+                  "url": "https://tatoeba.org/en/sentences/show/269316"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c8e442acf55582bb77438466d20da4e29f732e807989e36ce4b0d4955979aa3e",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -956,22 +1160,69 @@
           ],
           "examples": [
             {
-              "id": "ex-4539-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我跟英语母语者学了四年英语。",
-              "pinyin": "Wǒ gēn yīngyǔ mǔyǔ zhě xué le sì nián yīngyǔ.",
-              "english": "I studied English for four years with a native speaker.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4539-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她用母语讲述了童年的故事。",
               "pinyin": "Tā yòng mǔyǔ jiǎngshù le tóngnián de gùshi.",
               "english": "She told stories of her childhood in her native language.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6434c3aa-b775-5005-b483-d7c496aa4316",
+              "vocabulary_example_id": "c6a9083c-e0c3-5ccf-ac48-466712b6ba9d"
+            },
+            {
+              "id": "ex-tatoeba-4d897dfe-7d3b-54fc-ac4f-ee4d3d25dbf7",
+              "hanzi": "塞尔维亚语是她的母语。",
+              "pinyin": "Sāi'ěrwéiyàyǔ shì tā de mǔyǔ.",
+              "english": "She is a native speaker of Serbian.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "6434c3aa-b775-5005-b483-d7c496aa4316",
+              "vocabulary_example_id": "4d897dfe-7d3b-54fc-ac4f-ee4d3d25dbf7",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4270729"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4270729,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4270729"
+                },
+                "english": {
+                  "id": 3476776,
+                  "author": "Ricardo14",
+                  "url": "https://tatoeba.org/en/sentences/show/3476776"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Sai1'er3wei2ya4yu3 shi4 ta1 de5 mu3yu3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "9e6e5a03eb0a4d5533ffd78da8687dc159c24aed0d4d074796f0dc8217b5a93d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1048,7 +1299,42 @@
               "hanzi": "我打算向她求婚。",
               "pinyin": "Wǒ dǎsuàn xiàng tā qiúhūn.",
               "english": "I'm going to propose to her.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "86cc38de-8454-575b-94f3-5ab98253bd64",
+              "vocabulary_example_id": "1db83cd9-9f82-5e52-a010-2ef1df9876b2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4669"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1446918,
+                  "author": "asosan",
+                  "url": "https://tatoeba.org/en/sentences/show/1446918"
+                },
+                "english": {
+                  "id": 308860,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/308860"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "dc5176d2fc5532170f67d2d86b013e5f12cf3b0a22800645764992b3d914da3b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4669-2",
@@ -1057,7 +1343,9 @@
               "hanzi": "他拿出戒指，向恋人求婚。",
               "pinyin": "Tā náchū jièzhi, xiàng liànrén qiúhūn.",
               "english": "He took out a ring and proposed to his partner.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "86cc38de-8454-575b-94f3-5ab98253bd64",
+              "vocabulary_example_id": "47da1c6d-3ca3-580d-8ec1-d282495612a7"
             }
           ]
         }

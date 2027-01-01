@@ -1,5 +1,11 @@
 # Lesson source handoffs
 
+The [separate example reconciliation](example-reconciliation/README.md) overlays
+the owner's existing Pass/held decisions onto actual topic word banks after base
+imports. It preserves these ZIP bytes and source schemas; derived runtime lessons
+use local 3.4.1 with exact example/attribution bindings. Apply it before lesson
+metadata generation and public sync; see its guide for ordering and checks.
+
 Only the current package for each collection is kept here, byte-for-byte. These
 ZIPs are offline importer inputs, not application bundles. The Core, HSK Level 1,
 HSK Level 2 and Other Lessons packages are imported together by

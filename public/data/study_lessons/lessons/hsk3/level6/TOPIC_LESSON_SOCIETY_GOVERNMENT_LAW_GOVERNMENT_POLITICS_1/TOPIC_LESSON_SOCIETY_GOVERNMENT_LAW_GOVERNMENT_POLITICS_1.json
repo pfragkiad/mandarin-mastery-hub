@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-society-government-law-government-politics-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -504,7 +504,42 @@
               "hanzi": "饿着肚子是没法打仗的。",
               "pinyin": "È zhe dùzi shì méifǎ dǎzhàng de.",
               "english": "You can't fight on an empty stomach.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a739c814-6dab-5b0e-8eb8-e577c3c23761",
+              "vocabulary_example_id": "b9706ea9-b18c-5299-bfc9-ffb214d8cccb",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3843"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10275162,
+                  "author": "miaojiandao",
+                  "url": "https://tatoeba.org/en/sentences/show/10275162"
+                },
+                "english": {
+                  "id": 10124927,
+                  "author": "tsp_2",
+                  "url": "https://tatoeba.org/en/sentences/show/10124927"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ce0769cbf3b54b49a48dbd5fa084fab6acc46df7f29aa2fda249f372406d185b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3843-2",
@@ -513,7 +548,9 @@
               "hanzi": "小说描写了士兵打仗的经历。",
               "pinyin": "Xiǎoshuō miáoxiě le shìbīng dǎzhàng de jīnglì.",
               "english": "The novel describes the soldiers' experiences of fighting in a war.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a739c814-6dab-5b0e-8eb8-e577c3c23761",
+              "vocabulary_example_id": "e63b807c-7ccb-5118-a81e-35917b70e11f"
             }
           ]
         },
@@ -543,22 +580,48 @@
           ],
           "examples": [
             {
-              "id": "ex-3870-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "当今世界需推进其食物生产。",
-              "pinyin": "Dāngjīn shìjiè xū tuījìn qí shíwù shēngchǎn.",
-              "english": "The world today needs to advance its production of food.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3870-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "英语是当今世界上一种非常重要的语言。",
               "pinyin": "Yīngyǔ shì dāngjīn shìjiè shàng yīzhǒng fēicháng zhòngyào de yǔyán.",
               "english": "English is a very important language in today's world.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "95f58b2e-8b60-57d0-ad08-2e9768126afb",
+              "vocabulary_example_id": "614c217f-70eb-59a6-bcec-0e364fb7fcf1",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3870"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 346714,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/346714"
+                },
+                "english": {
+                  "id": 26272,
+                  "author": "Zifre",
+                  "url": "https://tatoeba.org/en/sentences/show/26272"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "45422cf5802ec4d3c8ef0316760ff10b72a76a0c98b4fbe6df0d11f50dce4337",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -634,22 +697,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3922-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "在权利斗争中，非友即敌。",
-              "pinyin": "Zài quánlì dòuzhēng zhōng, fēi yǒu jí dí.",
-              "english": "In a struggle of power, if you aren't with us, you're against us.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3922-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "故事讲述了人们与风暴的斗争。",
               "pinyin": "Gùshi jiǎngshù le rénmen yǔ fēngbào de dòuzhēng.",
               "english": "The story tells of people's struggle against a storm.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "68983805-da6b-5228-9750-bcd7cae3619e",
+              "vocabulary_example_id": "6832b35c-626f-509b-b3b7-1ff2c69a3bf4"
             }
           ]
         },
@@ -730,16 +786,42 @@
               "hanzi": "去年官员的数量成倍增加了。",
               "pinyin": "Qùnián guānyuán de shùliàng chéngbèi zēngjiā le.",
               "english": "The number of officials doubled last year.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4094-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "政治家以揭露政府官员的腐败来推动改革。",
-              "pinyin": "Zhèngzhìjiā yǐ jiēlù zhèngfǔ guānyuán de fǔbài lái tuīdòng gǎigé.",
-              "english": "The politician pushed for reform by denouncing the corruption of the government officials.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d79e87b6-fd5a-5518-b14f-cad76a161dca",
+              "vocabulary_example_id": "88f605e7-01fa-54ef-961c-91284aa01e5d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4094"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5085563,
+                  "author": "Jubilee11",
+                  "url": "https://tatoeba.org/en/sentences/show/5085563"
+                },
+                "english": {
+                  "id": 5085415,
+                  "author": "Airvian",
+                  "url": "https://tatoeba.org/en/sentences/show/5085415"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1ce7426e17b98a68bf8b040893133044d3315b570d5865f3e23c54649ac948d4",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -775,7 +857,42 @@
               "hanzi": "熊猫是中国的国宝。",
               "pinyin": "Xióngmāo shì Zhōngguó de guóbǎo.",
               "english": "The panda is China's national treasure.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fd8d43f7-fe13-5dc9-83fb-3379fc44514c",
+              "vocabulary_example_id": "cece2850-f4d1-5656-946e-7a934b54c9a2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4107"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 765389,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/765389"
+                },
+                "english": {
+                  "id": 765391,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/765391"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "0f6efc49d26a518ccdf603816d3529a91a671b78be8971ea61d4efd434b3cb5f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4107-2",
@@ -784,7 +901,9 @@
               "hanzi": "这件古物被视为国宝。",
               "pinyin": "Zhè jiàn gǔwù bèi shìwéi guóbǎo.",
               "english": "This ancient object is regarded as a national treasure.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fd8d43f7-fe13-5dc9-83fb-3379fc44514c",
+              "vocabulary_example_id": "e85357fc-e5d8-527c-988a-56ef6808bad6"
             }
           ]
         },
@@ -820,7 +939,42 @@
               "hanzi": "美国国旗的颜色是红白蓝。",
               "pinyin": "Měiguó guóqí de yánsè shì hóng bái lán.",
               "english": "The colors of the American flag are red, white and blue.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8063030b-e185-508e-b582-de1f1b8048fe",
+              "vocabulary_example_id": "9eec3751-5680-5cdd-bbd0-01f0370a0992",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4110"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 466152,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/466152"
+                },
+                "english": {
+                  "id": 462660,
+                  "author": "lukaszpp",
+                  "url": "https://tatoeba.org/en/sentences/show/462660"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f9d78a591daed973da682c89d8d671f71a128cb9b42d562741effe52e38ff0d0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4110-2",
@@ -829,7 +983,42 @@
               "hanzi": "美国国旗有五十颗星。",
               "pinyin": "Měiguó guóqí yǒu wǔshí kē xīng.",
               "english": "The American flag has fifty stars.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8063030b-e185-508e-b582-de1f1b8048fe",
+              "vocabulary_example_id": "068f103f-983a-5461-a6b4-5ae95f80d877",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4110"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3376511,
+                  "author": "go_oo",
+                  "url": "https://tatoeba.org/en/sentences/show/3376511"
+                },
+                "english": {
+                  "id": 1159935,
+                  "author": "boogiepop",
+                  "url": "https://tatoeba.org/en/sentences/show/1159935"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f82f0386bc83c7c7167b5bf4182023ca5830cd0f499ce54c1a2734ba71982052",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -865,7 +1054,42 @@
               "hanzi": "你忠于我还是国王？",
               "pinyin": "Nǐ zhōngyú wǒ háishi guówáng?",
               "english": "To whom are you loyal: me or the king?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "477e963e-33b8-54a9-b78e-acbf389a5e23",
+              "vocabulary_example_id": "77e58d41-71b6-559b-9a62-9f30f8ea16f8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4112"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8558106,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8558106"
+                },
+                "english": {
+                  "id": 8557772,
+                  "author": "lucasmg123",
+                  "url": "https://tatoeba.org/en/sentences/show/8557772"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "328c76764975ebab54762d2373eb3438443b4ccc85f36988e35c7998dcb3f6b0",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4112-2",
@@ -874,7 +1098,9 @@
               "hanzi": "国王召集大臣商议救灾事宜。",
               "pinyin": "Guówáng zhàojí dàchén shāngyì jiùzāi shìyí.",
               "english": "The king gathered his ministers to discuss disaster relief.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "477e963e-33b8-54a9-b78e-acbf389a5e23",
+              "vocabulary_example_id": "3f795d65-5d01-5853-ad93-7ea080636124"
             }
           ]
         },

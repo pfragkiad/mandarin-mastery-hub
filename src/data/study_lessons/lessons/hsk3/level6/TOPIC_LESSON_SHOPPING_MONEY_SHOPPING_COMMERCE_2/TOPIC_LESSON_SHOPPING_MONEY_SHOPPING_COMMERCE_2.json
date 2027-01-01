@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-shopping-money-shopping-commerce-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -666,7 +666,42 @@
               "hanzi": "金子比水重得多。",
               "pinyin": "Jīnzi bǐ shuǐ zhòng de duō.",
               "english": "Gold is far heavier than water.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e94b12f5-a324-59a4-8a96-aacc1b219942",
+              "vocabulary_example_id": "3a117c8a-a6b2-5256-98c2-3c99c4e8eb6e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4305"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332591,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332591"
+                },
+                "english": {
+                  "id": 18583,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/18583"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "30812388d01176335956bf6ebe5811e3b5f93565e4f1bd8f54f597a9c9b7bfa8",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4305-2",
@@ -675,7 +710,9 @@
               "hanzi": "匠人用金子打造了一枚戒指。",
               "pinyin": "Jiàngrén yòng jīnzi dǎzào le yì méi jièzhi.",
               "english": "The craftsman made a ring from gold.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e94b12f5-a324-59a4-8a96-aacc1b219942",
+              "vocabulary_example_id": "a492b4b5-3b0a-5cfa-bc71-eada514bd902"
             }
           ]
         },
@@ -885,22 +922,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4658-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我早餐通常吃得很清淡。",
-              "pinyin": "Wǒ zǎocān tōngcháng chī dehěn qīngdàn.",
-              "english": "I usually have a light breakfast.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4658-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "今天想吃清淡的食物呢。",
               "pinyin": "Jīntiān xiǎng chī qīngdàn de shíwù ne.",
               "english": "Today I want to eat something light.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "37c3b843-3e43-5584-ab62-7bb0539d9929",
+              "vocabulary_example_id": "121e9e1a-4340-58b2-88e5-fbb028091a09",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4658"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3805154,
+                  "author": "rickjiang",
+                  "url": "https://tatoeba.org/en/sentences/show/3805154"
+                },
+                "english": {
+                  "id": 1103101,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1103101"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "bd393ff96f650bff339e6ee31e0b708d80ff615a976da5f221dd2c3a73a858cb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1246,22 +1309,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4874-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我想要点当日套餐。",
-              "pinyin": "Wǒ xiǎngyào diǎn dàngrì tàocān.",
-              "english": "I'd like to buy menu of the day.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4874-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这份套餐配有一杯热饮。",
               "pinyin": "Zhè fèn tàocān pèiyǒu yī bēi rèyǐn.",
               "english": "This set meal comes with a hot drink.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bc825282-1996-5a4e-9d61-7cbfe85ffb8f",
+              "vocabulary_example_id": "cc7fc50c-18f8-54ac-b096-c6fdc943ce27"
             }
           ]
         },
@@ -1292,22 +1348,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4910-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你将伴我同行。",
-              "pinyin": "Nǐ jiāng bàn wǒ tóngháng.",
-              "english": "You are to come with me.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4910-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "几位同行对他的研究给予肯定。",
               "pinyin": "Jǐ wèi tóngháng duì tā de yánjiū jǐyǔ kěndìng.",
               "english": "Several colleagues in his field endorsed his research.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3ba9d756-d629-527f-a96e-e411ae824ad6",
+              "vocabulary_example_id": "40b706cb-7627-5508-8aff-30c0370f6a3d"
             }
           ]
         }

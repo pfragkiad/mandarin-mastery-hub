@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-journeys-and-transit",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -1204,7 +1204,9 @@
               "hanzi": "我坐火车去看朋友。",
               "pinyin": "wǒ zuò huǒchē qù kàn péngyou.",
               "english": "I take the train to visit a friend.",
-              "teaching_note": "Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2."
+              "teaching_note": "Revised to exemplify the headword naturally using vocabulary from HSK 3.0 Levels 1–2.",
+              "vocabulary_entry_id": "c6d79db7-6ce1-4692-b290-89d518caaf09",
+              "vocabulary_example_id": "1856fac2-d07e-5b44-8f36-891842789323"
             },
             {
               "id": "ex-0083-2",
@@ -1213,7 +1215,66 @@
               "hanzi": "火车上午九点到。",
               "pinyin": "huǒchē shàngwǔ jiǔ diǎn dào.",
               "english": "The train arrives at nine in the morning.",
-              "teaching_note": "Daily time or schedule context illustrating 火车 in a straightforward sentence."
+              "teaching_note": "Daily time or schedule context illustrating 火车 in a straightforward sentence.",
+              "vocabulary_entry_id": "c6d79db7-6ce1-4692-b290-89d518caaf09",
+              "vocabulary_example_id": "6706e331-2f55-5d09-a88b-fc414d6dd2ce"
+            },
+            {
+              "id": "ex-tatoeba-e2313b77-724a-511b-910f-4d428bf734c5",
+              "hanzi": "火车6点出发。",
+              "pinyin": "Huǒchē liù diǎn chūfā.",
+              "english": "The train leaves at six.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "c6d79db7-6ce1-4692-b290-89d518caaf09",
+              "vocabulary_example_id": "e2313b77-724a-511b-910f-4d428bf734c5",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "333835"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 333835,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/333835"
+                },
+                "english": {
+                  "id": 1286887,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1286887"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Huo3che1 liu4 dian3 chu1fa1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "6475d7e80a6c34764f6024e2bd30740303f025d72ba8fde8b49f055954ccaa18",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "unavailable; whole text/pinyin retained without guessed character bindings"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

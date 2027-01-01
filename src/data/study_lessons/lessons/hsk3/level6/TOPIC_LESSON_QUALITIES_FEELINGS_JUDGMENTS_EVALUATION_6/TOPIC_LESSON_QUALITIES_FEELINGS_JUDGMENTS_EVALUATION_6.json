@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-6",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -384,7 +384,15 @@
     "飘": "Characters:飘",
     "验": "Characters:验",
     "高": "Characters:高",
-    "鲜": "Characters:鲜"
+    "鲜": "Characters:鲜",
+    "团": "Characters:团",
+    "廊": "Characters:廊",
+    "弄": "Characters:弄",
+    "斥": "Characters:斥",
+    "次": "Characters:次",
+    "糟": "Characters:糟",
+    "训": "Characters:训",
+    "走": "Characters:走"
   },
   "sections": {
     "overview": {
@@ -470,7 +478,9 @@
               "hanzi": "你有什么特长？",
               "pinyin": "Nǐ yǒu shénme tècháng?",
               "english": "What are your special skills?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ae527346-4b85-5e50-911e-39e3d6368cd5",
+              "vocabulary_example_id": "0e3002aa-b90f-5fb1-a49b-2010a99df2d0"
             },
             {
               "id": "ex-4876-2",
@@ -479,7 +489,42 @@
               "hanzi": "每个人有自己的特长。",
               "pinyin": "Měigerén yǒu zìjǐ de tècháng.",
               "english": "Every man has his own strong points.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ae527346-4b85-5e50-911e-39e3d6368cd5",
+              "vocabulary_example_id": "19e3a04b-1612-5c7d-b56d-40f2d0fdbd21",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4876"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 899615,
+                  "author": "shanghainese",
+                  "url": "https://tatoeba.org/en/sentences/show/899615"
+                },
+                "english": {
+                  "id": 270101,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/270101"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4d2be4ebae49c55cda2890c3dce0e93563a0c982a4600f361d615ce611d4b064",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -786,7 +831,42 @@
               "hanzi": "总体上说，日本的气候温和。",
               "pinyin": "Zǒngtǐshàngshuō, rìběn de qìhòu wēnhé.",
               "english": "Generally speaking, the climate of Japan is mild.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "56fe1208-cae3-542e-bf0c-2cf4e1224114",
+              "vocabulary_example_id": "f17356cd-61f3-5b44-8cf8-6ef9c8fbd27b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4984"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 426884,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/426884"
+                },
+                "english": {
+                  "id": 21784,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/21784"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fe4b8fc0441bd413b0fc3aad1a1a869ee59d43918819b805b9a0df51eb5139c4",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4984-2",
@@ -795,7 +875,42 @@
               "hanzi": "就现在这个节气来说天气是相当温和了。",
               "pinyin": "Jiù xiànzài zhège jiéqi lái shuō tiānqì shì xiāngdāng wēnhé le.",
               "english": "It's fairly mild for this time of year.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "56fe1208-cae3-542e-bf0c-2cf4e1224114",
+              "vocabulary_example_id": "53b724d4-686f-5d54-b0e3-f7161db9e170",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4984"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1605892,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/1605892"
+                },
+                "english": {
+                  "id": 1605895,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/1605895"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "54071b91061c520286751588be7b4474c93119c6da8796c4fb6d831c0f323239",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -825,22 +940,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4993-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "京都以它的祭坛和寺院而闻名。",
-              "pinyin": "Jīngdū yǐ tā de jìtán hé sìyuàn ér wénmíng.",
-              "english": "Kyoto is famous for its shrines and temples.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4993-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "现代版旗袍因能突显女人的身材而闻名。",
               "pinyin": "Xiàndài bǎn qípáo yīn néng tūxiǎn nǚrén de shēncái ér wénmíng.",
               "english": "The modernized version of the qipao is noted for accentuating the female figure.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6da0d6ff-7572-5bc7-9671-c6f604e47944",
+              "vocabulary_example_id": "a4f52bbd-2cbd-5a71-ae56-292a3dde817d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4993"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 728056,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/728056"
+                },
+                "english": {
+                  "id": 728054,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/728054"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1525d27bf8269556d47db52d4bb0fa83c8f1b30768642da68725ee3b13086939",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1103,7 +1244,42 @@
               "hanzi": "我打心底里感激你。",
               "pinyin": "Wǒ dǎ xīndǐ lǐ gǎnjī nǐ.",
               "english": "I thank you from the bottom of my heart.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3229017b-4f38-5a2d-9cfb-1391b4b9fef0",
+              "vocabulary_example_id": "aa8995ce-9316-5440-94db-8c339b6c3f37",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5061"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4759994,
+                  "author": "ryanwoo",
+                  "url": "https://tatoeba.org/en/sentences/show/4759994"
+                },
+                "english": {
+                  "id": 268952,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/268952"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d023abed7f8366687b98288c4b5dd11800b167f33cbe3c65ba937161d008c0bb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5061-2",
@@ -1112,7 +1288,9 @@
               "hanzi": "他从心底感谢帮助过自己的人。",
               "pinyin": "Tā cóng xīndǐ gǎnxiè bāngzhù guò zìjǐ de rén.",
               "english": "He thanked those who had helped him from the bottom of his heart.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3229017b-4f38-5a2d-9cfb-1391b4b9fef0",
+              "vocabulary_example_id": "3d058e2a-1e65-55b9-88fe-59c4d2ed5b0a"
             }
           ]
         },
@@ -1193,7 +1371,42 @@
               "hanzi": "拉拉队的选拔在明天。",
               "pinyin": "Lālāduì de xuǎnbá zài míngtiān.",
               "english": "Cheerleading tryouts are tomorrow.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e944e800-0408-5cff-b66a-0fc1f9189ab6",
+              "vocabulary_example_id": "53751df7-c59b-5edf-946b-e797434c9e9c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5087"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 13889023,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/13889023"
+                },
+                "english": {
+                  "id": 2852070,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2852070"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2010699201798d1ab6a261df2df43cd8ad6bd355abfa1097350cf835b112d7ba",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5087-2",
@@ -1202,7 +1415,9 @@
               "hanzi": "学校通过比赛选拔优秀运动员。",
               "pinyin": "Xuéxiào tōngguò bǐsài xuǎnbá yōuxiù yùndòngyuán.",
               "english": "The school selected outstanding athletes through a competition.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e944e800-0408-5cff-b66a-0fc1f9189ab6",
+              "vocabulary_example_id": "9c4b738c-0110-5162-b84a-d3e9d9f95f58"
             }
           ]
         },
@@ -1283,16 +1498,96 @@
               "hanzi": "我们要严厉。",
               "pinyin": "Wǒmen yào yánlì.",
               "english": "We have to be strict.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d97dd76e-4fa3-5122-8edb-f11ded4e2944",
+              "vocabulary_example_id": "28eb9db9-7776-53b7-afc1-9056a69f5b04",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5109"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9418989,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9418989"
+                },
+                "english": {
+                  "id": 9414443,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/9414443"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "67c249975ebe4fc80b102cf7bebf9628069992346097c0312310ec1db31b0479",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
-              "id": "ex-5109-2",
+              "id": "ex-tatoeba-bc6909bd-bdc2-5260-aaaf-87bf722ccc4f",
+              "hanzi": "每次学生把走廊弄得一团糟的时候，校长都会严厉地训斥他们。",
+              "pinyin": "Měi cì xuésheng bǎ zǒuláng nòng de yìtuánzāo de shíhou, xiàozhǎng dōu huì yánlì de xùnchì tāmen.",
+              "english": "The principal severely reproved the students whenever they made a mess in the hallway.",
               "style": "written",
               "register": "plain_written",
-              "hanzi": "艾希勒女士对学生严厉是出了名的。",
-              "pinyin": "Ài xī lēi nǚshì duì xuéshēng yánlì shì chū le míng de.",
-              "english": "Ms. Eichler had a notorious reputation for being austere to her students.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "d97dd76e-4fa3-5122-8edb-f11ded4e2944",
+              "vocabulary_example_id": "bc6909bd-bdc2-5260-aaaf-87bf722ccc4f",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "502995"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 502995,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/502995"
+                },
+                "english": {
+                  "id": 1978,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/1978"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Mei3ci4 xue2sheng5 ba3 zou3lang2 nong4 de5 yi1tuan2zao1 de5 shi2hou5, xiao4zhang3 dou1 hui4 yan2li4 de5 xun4chi4 ta1men5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "77e8801d98f05f99c906fc84f57de3e3a7bf492847ed84a13c4aa860fbce2d00",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

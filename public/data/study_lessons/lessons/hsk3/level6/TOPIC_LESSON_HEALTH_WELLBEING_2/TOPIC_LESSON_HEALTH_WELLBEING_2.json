@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-health-wellbeing-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -508,22 +508,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3980-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "很多美国人是肥胖的。",
-              "pinyin": "Hěn duō měiguórén shì féipàng de.",
-              "english": "Many Americans are obese.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3980-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "调查记录了不同年龄群体的肥胖比例。",
               "pinyin": "Diàochá jìlù le bù tóng niánlíng qúntǐ de féipàng bǐlì.",
               "english": "The survey recorded obesity rates across age groups.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c272a0a4-add9-5b9e-8769-fe360f1f44cd",
+              "vocabulary_example_id": "f92d89d6-236b-51ff-bbf7-87a0aafd1d94"
             }
           ]
         },
@@ -594,22 +587,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3983-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他得了肺炎，难怪他在不停的咳嗽。",
-              "pinyin": "Tā déle fèiyán, nánguài tā zài bùtíng de késou.",
-              "english": "He's got pneumonia. No wonder he is coughing nonstop.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3983-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "老人因肺炎住院接受治疗。",
               "pinyin": "Lǎorén yīn fèiyán zhùyuàn jiēshòu zhìliáo.",
               "english": "The elderly patient was hospitalized for pneumonia treatment.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9660f81a-51e2-53bb-9506-b38bc68f1b54",
+              "vocabulary_example_id": "8d6f334a-47dd-522b-be9e-c9fe6f84c7c1"
             }
           ]
         },
@@ -721,26 +707,7 @@
               "entry_id": 4025
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4025-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我被他的故事感染了。",
-              "pinyin": "Wǒ bèi tā de gùshi gǎnrǎn le.",
-              "english": "I was very impressed by his story.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4025-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他感染了旅行者的痢疾。",
-              "pinyin": "Tā gǎnrǎn le lǚxíngzhě de lìji.",
-              "english": "He caught the traveler's diarrhea.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4079",
@@ -815,7 +782,42 @@
               "hanzi": "刮胡子时，我把脸刮破了。",
               "pinyin": "Guā húzi shí, wǒ bǎ liǎn guā pò le.",
               "english": "I cut myself while shaving.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b4e030d3-3721-52c2-acf7-cab355f01d54",
+              "vocabulary_example_id": "405daa6f-c820-52f5-ae50-58ca45745001",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4157"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 721052,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/721052"
+                },
+                "english": {
+                  "id": 255468,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/255468"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a7942bb7a5d405b10aa078faf72623fc5982abca35ae00bbc9cd2c496f3a30b9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4157-2",
@@ -824,7 +826,42 @@
               "hanzi": "他留了胡子，为了让自己看起来更成熟。",
               "pinyin": "Tā liú le húzi, wèile ràng zìjǐ kànqǐlai gèng chéngshú.",
               "english": "He grew a beard to look more mature.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b4e030d3-3721-52c2-acf7-cab355f01d54",
+              "vocabulary_example_id": "b69c02ca-0b18-5ae2-9028-2afb2c677f20",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4157"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 363880,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/363880"
+                },
+                "english": {
+                  "id": 293142,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/293142"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4161029ee4d3cf997c8ace1cabe86064d62daea949245f54c735f121c8535283",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -901,7 +938,42 @@
               "hanzi": "患者现在处于深度昏迷状态。",
               "pinyin": "Huànzhě xiànzài chǔyú shēndù hūnmí zhuàngtài.",
               "english": "The patient is in a deep coma.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b4deed37-61f4-5534-8f8b-fcc31dc991a0",
+              "vocabulary_example_id": "0aec3f5c-75e2-5c8b-b6b9-565be42bd005",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4179"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8743959,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8743959"
+                },
+                "english": {
+                  "id": 1812127,
+                  "author": "Bah_Dure",
+                  "url": "https://tatoeba.org/en/sentences/show/1812127"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1b21611792263b09c8c7083b083e0b127c6f3656c44ebf160447f45f5e95b654",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4179-2",
@@ -910,7 +982,9 @@
               "hanzi": "经过一段时间的治疗，患者病情逐渐好转。",
               "pinyin": "Jīngguò yī duàn shíjiān de zhìliáo, huànzhě bìngqíng zhújiàn hǎozhuǎn.",
               "english": "After a period of treatment, the patient's condition gradually improved.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b4deed37-61f4-5534-8f8b-fcc31dc991a0",
+              "vocabulary_example_id": "8192555f-6d18-502e-8f15-5a46802c1908"
             }
           ]
         },
@@ -938,22 +1012,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4203-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我是只饥饿的蜘蛛。",
-              "pinyin": "Wǒ shì zhǐ jī’è de zhīzhū.",
-              "english": "I'm a starved spider.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4203-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "志愿者为饥饿的旅客提供食物。",
               "pinyin": "Zhìyuànzhě wèi jī'è de lǚkè tígōng shíwù.",
               "english": "Volunteers provided food for hungry travelers.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6797a395-379a-5724-9c7c-24f55e415f50",
+              "vocabulary_example_id": "8ff546b9-e421-5064-adab-e10c27dd5645"
             }
           ]
         },
@@ -987,7 +1054,42 @@
               "hanzi": "你知道海姆利克急救法吗？",
               "pinyin": "Nǐ zhīdào hǎi mǔ lì kè jíjiù fǎ ma?",
               "english": "Do you know the Heimlich maneuver?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "86bd726f-9527-5c9b-b28a-823eef9690de",
+              "vocabulary_example_id": "5e120c91-fdff-5645-847a-4f3fdc899366",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4218"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8791853,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8791853"
+                },
+                "english": {
+                  "id": 6583591,
+                  "author": "Eccles17",
+                  "url": "https://tatoeba.org/en/sentences/show/6583591"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3c5fd5d32c53f3655e651cc944a43f212c4e71d2fb3c8fff8e59c5c4b6ca7be7",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4218-2",
@@ -996,7 +1098,42 @@
               "hanzi": "医生，请给这孩子急救。",
               "pinyin": "Yīshēng, qǐng gěi zhè háizi jíjiù.",
               "english": "Doctor, please give this child first aid.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "86bd726f-9527-5c9b-b28a-823eef9690de",
+              "vocabulary_example_id": "3af24c3c-81d3-5793-8a58-9d59b7fe9f73",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4218"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332451,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332451"
+                },
+                "english": {
+                  "id": 272772,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/272772"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c749cc42e7c8d820716850cfb9b3323a50d2c4cddd56ee7823b1fdcc38fcfc03",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1073,7 +1210,42 @@
               "hanzi": "把你的肩膀借给我让我依靠。",
               "pinyin": "Bǎ nǐ de jiānbǎng jiègěi wǒ ràng wǒ yīkào.",
               "english": "Lend me your shoulder for me to lean on.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b749bc62-4c16-5306-aff7-331a3e459674",
+              "vocabulary_example_id": "0ab73af7-94aa-5619-aa91-d30090b11687",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4245"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 733113,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/733113"
+                },
+                "english": {
+                  "id": 13803768,
+                  "author": "haohao",
+                  "url": "https://tatoeba.org/en/sentences/show/13803768"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4eba210fd03b654371012f03cc1e055f6bf6a1a931b34043396b0156afffcf34",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4245-2",
@@ -1082,7 +1254,9 @@
               "hanzi": "他把背包轻轻放在肩膀上。",
               "pinyin": "Tā bǎ bēibāo qīngqīng fàng zài jiānbǎng shàng.",
               "english": "He gently put the backpack on his shoulder.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b749bc62-4c16-5306-aff7-331a3e459674",
+              "vocabulary_example_id": "13fc7a80-f789-5977-b696-3e199b6ab748"
             }
           ]
         },
@@ -1116,7 +1290,42 @@
               "hanzi": "你用什么方式减压？",
               "pinyin": "Nǐ yòng shénme fāngshì jiǎnyā?",
               "english": "How do you relieve stress?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb7b397c-845d-54b2-91b1-3b1d56c14f5d",
+              "vocabulary_example_id": "94f208df-37b4-5662-998b-cccc9c76ea70",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4254"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9955835,
+                  "author": "Akh2403",
+                  "url": "https://tatoeba.org/en/sentences/show/9955835"
+                },
+                "english": {
+                  "id": 9955799,
+                  "author": "Akh2403",
+                  "url": "https://tatoeba.org/en/sentences/show/9955799"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1e47b152f7a694a89abd29a0375ced33a2cbb3c3a44b6f0e7d8e77c86a728c23",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4254-2",
@@ -1125,7 +1334,9 @@
               "hanzi": "规律运动成为她日常减压的方式。",
               "pinyin": "Guīlǜ yùndòng chéngwéi tā rìcháng jiǎnyā de fāngshì.",
               "english": "Regular exercise became her everyday way of relieving stress.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fb7b397c-845d-54b2-91b1-3b1d56c14f5d",
+              "vocabulary_example_id": "f5296429-fc0e-5b63-8287-1a5ea754c086"
             }
           ]
         },
@@ -1235,8 +1446,7 @@
     ],
     "featured_example_ids": [
       "ex-3958-1",
-      "ex-3972-1",
-      "ex-3980-1"
+      "ex-3972-1"
     ],
     "practice": {
       "enabled": true,

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-qualities-feelings-physical-properties",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -506,22 +506,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4086-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你到这儿拐弯角上去坐地铁。",
-              "pinyin": "Nǐ dào zhèr guǎiwān jiǎo shàngqù zuò dìtiě.",
-              "english": "Turn here to get on the subway.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4086-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "往北拐弯走到第二条弄堂就是。",
               "pinyin": "Wǎng běi guǎiwān zǒu dào dì'èr tiáo lòngtáng jiùshì.",
               "english": "Turn north, walk to the second alley, and you're there.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dd383758-8e4d-5357-b748-23878952876f",
+              "vocabulary_example_id": "691c0d55-32bc-57a0-925f-64ced8a5e70a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4086"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 391120,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/391120"
+                },
+                "english": {
+                  "id": 12627168,
+                  "author": "weihaiping",
+                  "url": "https://tatoeba.org/en/sentences/show/12627168"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8ad79444a199a7e488898840bd17f07e9730817e4dd43832ca51120ecd599f79",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -603,7 +629,9 @@
               "hanzi": "这里有什么规矩？",
               "pinyin": "Zhèlǐ yǒu shénme guīju?",
               "english": "What rules are there here?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4e0c9182-d99e-5488-b48d-08cb2f7ab43d",
+              "vocabulary_example_id": "7160392b-48a2-52fb-9c8b-bfc28f2f3f11"
             },
             {
               "id": "ex-4102-2",
@@ -612,7 +640,42 @@
               "hanzi": "他给自己定下每天早上散步的规矩。",
               "pinyin": "Tā gěi zìjǐ dìngxià měitiān zǎoshang sànbù de guīju.",
               "english": "He makes it a rule to take a walk every morning.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4e0c9182-d99e-5488-b48d-08cb2f7ab43d",
+              "vocabulary_example_id": "183e91af-1b97-5b67-8d60-7a6441b69d2f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4102"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1394902,
+                  "author": "mtdot",
+                  "url": "https://tatoeba.org/en/sentences/show/1394902"
+                },
+                "english": {
+                  "id": 303879,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/303879"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "34f7442a755d2f61cfe873e0d03f22d8512a335de7f4939b30534663b8031be3",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -648,7 +711,42 @@
               "hanzi": "我害怕一个人处在黑暗之中。",
               "pinyin": "Wǒ hàipà yīgèrén chǔzài hēi’àn zhīzhōng.",
               "english": "I was scared to be alone in the dark.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "41821998-a878-5e84-a18c-afaad8b5ba94",
+              "vocabulary_example_id": "abd86076-a275-5c6e-b1f0-ed469933081e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4142"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2394389,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2394389"
+                },
+                "english": {
+                  "id": 252213,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/252213"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1d4073c4e78dbddedfeb44571f1451368f15bca50bc24cf39d3bbb28af569e9b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4142-2",
@@ -657,7 +755,9 @@
               "hanzi": "停电后，房间陷入一片黑暗。",
               "pinyin": "Tíngdiàn hòu, fángjiān xiànrù yí piàn hēi'àn.",
               "english": "The room fell into darkness after the power failed.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "41821998-a878-5e84-a18c-afaad8b5ba94",
+              "vocabulary_example_id": "60e8501c-563e-5493-af81-5858254e7b9e"
             }
           ]
         },
@@ -695,7 +795,42 @@
               "hanzi": "如果你想见她就回头。",
               "pinyin": "Rúguǒ nǐ xiǎngjiàn tā jiù huítóu.",
               "english": "Turn back if you want to see her.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4a5ad528-627d-5936-bd36-f4a6dc29866d",
+              "vocabulary_example_id": "b57b4d90-ceae-574c-8940-4a348f0f1137",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4186"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10083940,
+                  "author": "ColawithIce",
+                  "url": "https://tatoeba.org/en/sentences/show/10083940"
+                },
+                "english": {
+                  "id": 10083937,
+                  "author": "maaster",
+                  "url": "https://tatoeba.org/en/sentences/show/10083937"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "688491aad513b0dce84ceefcf2ab6276c5afad3fa32a27ffafac1ca5b34d845b",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4186-2",
@@ -704,7 +839,9 @@
               "hanzi": "他回头看了一眼空荡的教室。",
               "pinyin": "Tā huítóu kàn le yì yǎn kōngdàng de jiàoshì.",
               "english": "He looked back at the empty classroom.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4a5ad528-627d-5936-bd36-f4a6dc29866d",
+              "vocabulary_example_id": "1494cbc3-0cbb-56e5-a8ae-f5422ac16858"
             }
           ]
         },
@@ -740,7 +877,42 @@
               "hanzi": "这本书有精美的插图。",
               "pinyin": "Zhè běn shū yǒu jīngměi de chātú.",
               "english": "This book is beautifully illustrated.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1c033f31-1799-560b-98cc-980a1aa151cf",
+              "vocabulary_example_id": "e6deb913-456b-54c6-b964-6f76e62a3782",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4316"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332587,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332587"
+                },
+                "english": {
+                  "id": 57083,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/57083"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "166fa780380d77287eb37b69823eb20ed64fd2e023a39c16e4a2b0c219f44acc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4316-2",
@@ -749,7 +921,9 @@
               "hanzi": "盒中装着一套精美的茶具。",
               "pinyin": "Hé zhōngzhuāng zhe yītào jīngměi de chájù.",
               "english": "The box contained an exquisite tea set.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1c033f31-1799-560b-98cc-980a1aa151cf",
+              "vocabulary_example_id": "fd058697-a596-5166-afe5-39e990e711fb"
             }
           ]
         },
@@ -920,7 +1094,42 @@
               "hanzi": "着火的时候我妈妈恰好在那。",
               "pinyin": "Zháohuǒ de shíhou wǒ māma qiàhǎo zài nà.",
               "english": "My mother happened to be there when the fire broke out.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6d5c29ed-e2ad-5057-b50a-4191f57b3a3d",
+              "vocabulary_example_id": "a2f4a7ee-ae16-58ef-a252-c62bd404bf53",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4630"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8514598,
+                  "author": "gumblex",
+                  "url": "https://tatoeba.org/en/sentences/show/8514598"
+                },
+                "english": {
+                  "id": 23840,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/23840"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "41e6de6394f63c184221a1b986f7d8b1e382499d0392a033a712d9bdaac495fc",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4630-2",
@@ -929,7 +1138,9 @@
               "hanzi": "他抵达车站时，列车恰好进站。",
               "pinyin": "Tā dǐdá chēzhàn shí, lièchē qiàhǎo jìnzhàn.",
               "english": "The train was just arriving when he reached the station.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6d5c29ed-e2ad-5057-b50a-4191f57b3a3d",
+              "vocabulary_example_id": "a459f482-e700-54cb-9924-b44d2e7f9326"
             }
           ]
         },
@@ -1092,26 +1303,7 @@
               "entry_id": 5020
             }
           ],
-          "examples": [
-            {
-              "id": "ex-5020-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "广场被鲜明的灯火照亮。",
-              "pinyin": "Guǎngchǎng bèi xiānmíng de dēnghuǒ zhàoliàng.",
-              "english": "The square was illuminated by bright lights.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5020-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "中国之治与西方之乱形成了鲜明的对比。",
-              "pinyin": "Zhōngguó zhī zhì yǔ xīfāng zhī luàn xíngchéng le xiānmíng de duìbǐ.",
-              "english": "There is a stark contrast between China's order and the chaos of the West.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         }
       ],
       "related_entries": []
@@ -1132,8 +1324,7 @@
     ],
     "featured_example_ids": [
       "ex-3738-1",
-      "ex-3929-1",
-      "ex-4086-1"
+      "ex-3929-1"
     ],
     "practice": {
       "enabled": true,

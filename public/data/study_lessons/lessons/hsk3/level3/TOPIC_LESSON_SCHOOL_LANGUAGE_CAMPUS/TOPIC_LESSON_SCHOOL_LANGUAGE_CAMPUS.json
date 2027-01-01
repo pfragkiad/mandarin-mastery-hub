@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-campus-and-grades",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -199,7 +199,11 @@
     "非": "Characters:非",
     "馆": "Characters:馆",
     "高": "Characters:高",
-    "黑": "Characters:黑"
+    "黑": "Characters:黑",
+    "业": "Characters:业",
+    "毕": "Characters:毕",
+    "研": "Characters:研",
+    "究": "Characters:究"
   },
   "sections": {
     "overview": {
@@ -231,7 +235,9 @@
               "hanzi": "你在哪个班级？",
               "pinyin": "nǐ zài nǎge bānjí?",
               "english": "Which class are you in?",
-              "teaching_note": "Short everyday spoken use of 班级."
+              "teaching_note": "Short everyday spoken use of 班级.",
+              "vocabulary_entry_id": "da98455a-bd17-5e5a-9ae3-b953d8e33393",
+              "vocabulary_example_id": "9d4293bb-2da7-55f6-9d62-5550f949bed9"
             },
             {
               "id": "ex-0507-2",
@@ -240,7 +246,66 @@
               "hanzi": "我们班级有三十名学生。",
               "pinyin": "wǒmen bānjí yǒu sān shí míng xuéshēng.",
               "english": "Our class has thirty students.",
-              "teaching_note": "Simple descriptive or narrative use of 班级."
+              "teaching_note": "Simple descriptive or narrative use of 班级.",
+              "vocabulary_entry_id": "da98455a-bd17-5e5a-9ae3-b953d8e33393",
+              "vocabulary_example_id": "5c437d0f-6489-5bc3-ac94-044a3846b117"
+            },
+            {
+              "id": "ex-tatoeba-b1c5edb3-7e37-5c3a-bf70-ccddefa79b51",
+              "hanzi": "新的班级怎么样？",
+              "pinyin": "Xīn de bānjí zěnmeyàng?",
+              "english": "How is your new class?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "da98455a-bd17-5e5a-9ae3-b953d8e33393",
+              "vocabulary_example_id": "b1c5edb3-7e37-5c3a-bf70-ccddefa79b51",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "8756332"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8756332,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8756332"
+                },
+                "english": {
+                  "id": 3643166,
+                  "author": "boukensha",
+                  "url": "https://tatoeba.org/en/sentences/show/3643166"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Xin1 de5 ban1ji2 zen3me5yang4?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "3be522a82f21a0f32e1034294fabcd582ea10ab9e550e859ce06c395efc46dca",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -965,7 +1030,9 @@
               "hanzi": "我在大学学习中文。",
               "pinyin": "wǒ zài dàxué xuéxí Zhōngwén.",
               "english": "I study Chinese at university.",
-              "teaching_note": "大学 is the institution; 在 + place gives the location of the study activity."
+              "teaching_note": "大学 is the institution; 在 + place gives the location of the study activity.",
+              "vocabulary_entry_id": "507cb0ba-6780-4d06-9011-579155d0a85d",
+              "vocabulary_example_id": "4b4867b7-f5d5-4668-b82d-5dfc24a82ed0"
             },
             {
               "id": "ex-0027-2",
@@ -974,7 +1041,66 @@
               "hanzi": "大学里有很多学生。",
               "pinyin": "dàxué lǐ yǒu hěn duō xuéshēng.",
               "english": "There are many students at the university.",
-              "teaching_note": "School or study context showing 大学 in a simple description."
+              "teaching_note": "School or study context showing 大学 in a simple description.",
+              "vocabulary_entry_id": "507cb0ba-6780-4d06-9011-579155d0a85d",
+              "vocabulary_example_id": "089e06e4-babc-5c4b-80b0-621747db84ed"
+            },
+            {
+              "id": "ex-tatoeba-6617c20a-f8a6-5b47-a718-5ad756676b60",
+              "hanzi": "大学毕业以后我也想考研究生。",
+              "pinyin": "Dàxué bìyè yǐhòu wǒ yě xiǎng kǎo yánjiūshēng.",
+              "english": "After I graduate, I'd like to take the graduate school entrance examination.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "507cb0ba-6780-4d06-9011-579155d0a85d",
+              "vocabulary_example_id": "6617c20a-f8a6-5b47-a718-5ad756676b60",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4273635"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4273635,
+                  "author": "bailujia",
+                  "url": "https://tatoeba.org/en/sentences/show/4273635"
+                },
+                "english": {
+                  "id": 4344786,
+                  "author": "Blair0113",
+                  "url": "https://tatoeba.org/en/sentences/show/4344786"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Da4xue2 bi4ye4 yi3hou4 wo3 ye3 xiang3 kao3yan2 jiu1 sheng1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "8e2c5837fbbecd89406c635bd020fcda8ffb3d38ad57453bebf4a2ac56d03bd9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -1009,7 +1135,9 @@
               "hanzi": "她是大学生。",
               "pinyin": "tā shì dàxuéshēng.",
               "english": "She is a university student.",
-              "teaching_note": "大学生 refers to a university-level student, not an elementary-school pupil."
+              "teaching_note": "大学生 refers to a university-level student, not an elementary-school pupil.",
+              "vocabulary_entry_id": "a80f1e77-1665-4731-9884-981b89c92f41",
+              "vocabulary_example_id": "facdedec-3b67-4345-a827-8f60db2a4ed2"
             },
             {
               "id": "ex-0028-2",
@@ -1018,7 +1146,66 @@
               "hanzi": "大学生也可以在这里读书。",
               "pinyin": "dàxuéshēng yě kěyǐ zài zhèlǐ dúshū.",
               "english": "University students can also study here.",
-              "teaching_note": "School or study context showing 大学生 in a simple description."
+              "teaching_note": "School or study context showing 大学生 in a simple description.",
+              "vocabulary_entry_id": "a80f1e77-1665-4731-9884-981b89c92f41",
+              "vocabulary_example_id": "ef34941b-5e76-5971-8aa7-1b3ad0b20cac"
+            },
+            {
+              "id": "ex-tatoeba-55b2acdc-9dbb-5ca8-8d4b-f4efdeb38d6a",
+              "hanzi": "我是大学生。",
+              "pinyin": "Wǒ shì dàxuéshēng.",
+              "english": "I am a college student.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a80f1e77-1665-4731-9884-981b89c92f41",
+              "vocabulary_example_id": "55b2acdc-9dbb-5ca8-8d4b-f4efdeb38d6a",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "567558"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 567558,
+                  "author": "gnomebubble",
+                  "url": "https://tatoeba.org/en/sentences/show/567558"
+                },
+                "english": {
+                  "id": 602532,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/602532"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 shi4 da4xue2sheng1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "0edce4e20581a649c16d5ce3ee978d1cc9fe48e4fd3beb7d5e0250d9724df441",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

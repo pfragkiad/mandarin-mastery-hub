@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-linking-ideas-in-conversation",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -153,7 +153,35 @@
     "折": "Characters:折",
     "果": "Characters:果",
     "结": "Characters:结",
-    "转": "Characters:转"
+    "转": "Characters:转",
+    "乐": "Characters:乐",
+    "亲": "Characters:亲",
+    "人": "Characters:人",
+    "从": "Characters:从",
+    "停": "Characters:停",
+    "反": "Characters:反",
+    "响": "Characters:响",
+    "士": "Characters:士",
+    "对": "Characters:对",
+    "巴": "Characters:巴",
+    "快": "Characters:快",
+    "您": "Characters:您",
+    "成": "Characters:成",
+    "母": "Characters:母",
+    "法": "Characters:法",
+    "烦": "Characters:烦",
+    "的": "Characters:的",
+    "睡": "Characters:睡",
+    "穷": "Characters:穷",
+    "继": "Characters:继",
+    "续": "Characters:续",
+    "而": "Characters:而",
+    "耐": "Characters:耐",
+    "赞": "Characters:赞",
+    "车": "Characters:车",
+    "铃": "Characters:铃",
+    "闹": "Characters:闹",
+    "骗": "Characters:骗"
   },
   "sections": {
     "overview": {
@@ -227,7 +255,9 @@
               "hanzi": "我喜欢茶，但是不喜欢咖啡。",
               "pinyin": "wǒ xǐhuan chá, dànshì bù xǐhuan kāfēi.",
               "english": "I like tea, but I don't like coffee.",
-              "teaching_note": "A short spoken example using 但是."
+              "teaching_note": "A short spoken example using 但是.",
+              "vocabulary_entry_id": "20a24c8c-c089-4e44-b59c-6edd5025d662",
+              "vocabulary_example_id": "ea042a60-eb7a-5174-9d49-b82d9a8c083f"
             },
             {
               "id": "ex-331-2",
@@ -236,7 +266,66 @@
               "hanzi": "今天很冷，但是没有下雨。",
               "pinyin": "jīntiān hěn lěng, dànshì méiyǒu xià yǔ.",
               "english": "It is cold today, but it isn't raining.",
-              "teaching_note": "A simple written example using 但是."
+              "teaching_note": "A simple written example using 但是.",
+              "vocabulary_entry_id": "20a24c8c-c089-4e44-b59c-6edd5025d662",
+              "vocabulary_example_id": "7e76e446-932b-50e2-9c95-946d5d996042"
+            },
+            {
+              "id": "ex-tatoeba-12be747c-c274-5736-a8db-7ade6d74902e",
+              "hanzi": "我们穷，但是很快乐。",
+              "pinyin": "Wǒmen qióng, dànshì hěn kuàilè.",
+              "english": "We are poor, but we are happy.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "20a24c8c-c089-4e44-b59c-6edd5025d662",
+              "vocabulary_example_id": "12be747c-c274-5736-a8db-7ade6d74902e",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2091842"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2091842,
+                  "author": "liuzhongjun",
+                  "url": "https://tatoeba.org/en/sentences/show/2091842"
+                },
+                "english": {
+                  "id": 2038141,
+                  "author": "smarisbird",
+                  "url": "https://tatoeba.org/en/sentences/show/2038141"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3men5 qiong2, dan4shi4 hen3 kuai4le4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "bcc551c90372d341fb48ca14bdb719ed5ecf1c77cc8fb11c4a37ba0ce3bb5743",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -316,7 +405,9 @@
               "hanzi": "你喝茶还是咖啡？",
               "pinyin": "nǐ hē chá háishi kāfēi?",
               "english": "Do you drink tea or coffee?",
-              "teaching_note": "In these questions 还是 joins alternatives (conjunction); it may also function as an adverb."
+              "teaching_note": "In these questions 还是 joins alternatives (conjunction); it may also function as an adverb.",
+              "vocabulary_entry_id": "fd1f1f58-08b3-4dd0-ae17-b875592a3bfc",
+              "vocabulary_example_id": "699e1f05-3991-5428-8ae1-afc58eee211f"
             },
             {
               "id": "ex-352-2",
@@ -325,7 +416,66 @@
               "hanzi": "她问：“今天是星期六，还是星期日？”",
               "pinyin": "tā wèn: “jīntiān shì xīngqīliù, háishi xīngqīrì?”",
               "english": "She asked, “Is today Saturday or Sunday?”",
-              "teaching_note": "In these questions 还是 joins alternatives (conjunction); it may also function as an adverb."
+              "teaching_note": "In these questions 还是 joins alternatives (conjunction); it may also function as an adverb.",
+              "vocabulary_entry_id": "fd1f1f58-08b3-4dd0-ae17-b875592a3bfc",
+              "vocabulary_example_id": "9483f7ed-c3b1-554b-926e-d5037006c1d5"
+            },
+            {
+              "id": "ex-tatoeba-f99a0400-43c4-5c8c-9a0f-207029404368",
+              "hanzi": "您赞成还是反对他的想法？",
+              "pinyin": "Nín zànchéng háishi fǎnduì tā de xiǎngfǎ?",
+              "english": "Are you for or against his idea?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "fd1f1f58-08b3-4dd0-ae17-b875592a3bfc",
+              "vocabulary_example_id": "f99a0400-43c4-5c8c-9a0f-207029404368",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4287483"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4287483,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4287483"
+                },
+                "english": {
+                  "id": 15807,
+                  "author": "Swift",
+                  "url": "https://tatoeba.org/en/sentences/show/15807"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Nin2 zan4cheng2 hai2shi5 fan3dui4 ta1 de5 xiang3fa3?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "7d00f88d33f66e78141d0983bdc10a769302b3a322c6448e83461346c5338332",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -453,7 +603,9 @@
               "hanzi": "虽然下雨，但我还是想去。",
               "pinyin": "suīrán xià yǔ, dàn wǒ háishi xiǎng qù.",
               "english": "Although it's raining, I still want to go.",
-              "teaching_note": "Although  虽然 is usually paired with 但是/但 in beginner models."
+              "teaching_note": "Although  虽然 is usually paired with 但是/但 in beginner models.",
+              "vocabulary_entry_id": "8be122ea-5036-400b-88d1-c16db11aa005",
+              "vocabulary_example_id": "adb577f3-7eee-5461-9695-57de14f1e034"
             },
             {
               "id": "ex-438-2",
@@ -462,7 +614,66 @@
               "hanzi": "虽然他很忙，但是每天都学中文。",
               "pinyin": "suīrán tā hěn máng, dànshì měi tiān dōu xué Zhōngwén.",
               "english": "Although he is busy, he studies Chinese every day.",
-              "teaching_note": "Although  虽然 is usually paired with 但是/但 in beginner models."
+              "teaching_note": "Although  虽然 is usually paired with 但是/但 in beginner models.",
+              "vocabulary_entry_id": "8be122ea-5036-400b-88d1-c16db11aa005",
+              "vocabulary_example_id": "a4dbc9dd-355a-500a-8521-f122477f3fa5"
+            },
+            {
+              "id": "ex-tatoeba-554f13e7-2553-5326-b7b6-ddc7a6fe5816",
+              "hanzi": "巴士虽然停了，但是没有人下车。",
+              "pinyin": "Bāshì suīrán tíng le, dànshì méiyǒu rén xiàchē.",
+              "english": "The bus stopped, but no one got out.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "8be122ea-5036-400b-88d1-c16db11aa005",
+              "vocabulary_example_id": "554f13e7-2553-5326-b7b6-ddc7a6fe5816",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2518641"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2518641,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2518641"
+                },
+                "english": {
+                  "id": 2091214,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2091214"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ba1shi4 sui1ran2 ting2 le5, dan4shi4 mei2you3 ren2 xia4che1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "74ef6f947c099c227eb25446e216f2820f47f52d52064fee599518337e15cdb2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -497,7 +708,9 @@
               "hanzi": "我累了，所以想休息。",
               "pinyin": "wǒ lèi le, suǒyǐ xiǎng xiūxi.",
               "english": "I'm tired, so I want to rest.",
-              "teaching_note": "所以 introduces the result or consequence."
+              "teaching_note": "所以 introduces the result or consequence.",
+              "vocabulary_entry_id": "7266bf82-f717-4e98-a64c-0a12da80fee7",
+              "vocabulary_example_id": "aa173848-65e1-590f-b85e-c63edef35aa2"
             },
             {
               "id": "ex-439-2",
@@ -506,7 +719,66 @@
               "hanzi": "昨天他生病了，所以没有去上班。",
               "pinyin": "zuótiān tā shēngbìng le, suǒyǐ méiyǒu qù shàngbān.",
               "english": "He got sick yesterday, so he didn’t go to work.",
-              "teaching_note": "所以 introduces the result or consequence."
+              "teaching_note": "所以 introduces the result or consequence.",
+              "vocabulary_entry_id": "7266bf82-f717-4e98-a64c-0a12da80fee7",
+              "vocabulary_example_id": "c0582b48-6587-5d8b-9d6f-36ee785d9fed"
+            },
+            {
+              "id": "ex-tatoeba-5b3755c9-5e35-5e10-9a7e-49a9414a950d",
+              "hanzi": "因为闹铃没有响，所以我继续睡下去了。",
+              "pinyin": "Yīnwèi nàolíng méiyǒu xiǎng, suǒyǐ wǒ jìxù shuì xiàqù le.",
+              "english": "I overslept because my alarm didn't go off.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "7266bf82-f717-4e98-a64c-0a12da80fee7",
+              "vocabulary_example_id": "5b3755c9-5e35-5e10-9a7e-49a9414a950d",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1325206"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1325206,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1325206"
+                },
+                "english": {
+                  "id": 323801,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/323801"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Yin1wei4 nao4ling2 mei2you3 xiang3, suo3yi3 wo3 ji4xu4 shui4 xia4qu4 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "2e048dcbd6516b28e1b4dc31f66cfbef9df6335c48efa2bdd622d30cf5e6817a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -542,7 +814,9 @@
               "hanzi": "因为我生病了，今天不能来。",
               "pinyin": "yīnwèi wǒ shēngbìng le, jīntiān bù néng lái.",
               "english": "Because I'm ill, I can't come today.",
-              "teaching_note": "因为 introduces a reason and may precede 所以."
+              "teaching_note": "因为 introduces a reason and may precede 所以.",
+              "vocabulary_entry_id": "85771c3c-dacf-40c1-b3db-ee3f935ed196",
+              "vocabulary_example_id": "e3dfea98-bb64-5d97-81e2-dcbe0b68c9de"
             },
             {
               "id": "ex-476-2",
@@ -551,7 +825,66 @@
               "hanzi": "因为今天下雨，我们在家看电影。",
               "pinyin": "yīnwèi jīntiān xià yǔ, wǒmen zài jiā kàn diànyǐng.",
               "english": "Because it's raining today, we're watching a movie at home.",
-              "teaching_note": "因为 introduces a reason and may precede 所以."
+              "teaching_note": "因为 introduces a reason and may precede 所以.",
+              "vocabulary_entry_id": "85771c3c-dacf-40c1-b3db-ee3f935ed196",
+              "vocabulary_example_id": "b2effc1b-922a-528a-9ff4-7c76b5bdb6d3"
+            },
+            {
+              "id": "ex-tatoeba-715b58a5-0332-59fe-bb70-76cfeca08822",
+              "hanzi": "母亲从来没有因为我们而不耐烦。",
+              "pinyin": "Mǔqīn cónglái méiyǒu yīnwèi wǒmen ér bù nàifán.",
+              "english": "Mother is never impatient with us.",
+              "style": "written",
+              "register": "plain_written",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "85771c3c-dacf-40c1-b3db-ee3f935ed196",
+              "vocabulary_example_id": "715b58a5-0332-59fe-bb70-76cfeca08822",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2192788"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2192788,
+                  "author": "linzilyu",
+                  "url": "https://tatoeba.org/en/sentences/show/2192788"
+                },
+                "english": {
+                  "id": 320690,
+                  "author": "CN",
+                  "url": "https://tatoeba.org/en/sentences/show/320690"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Mu3qin1 cong2lai2mei2you3 yin1wei4 wo3men5 er2 bu4 nai4fan2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "96af15f4b075217c88c735003af4a07051f1881661255f2c9f6902d1fb66ca2b",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -674,7 +1007,9 @@
               "hanzi": "我不要这个。",
               "pinyin": "wǒ bú yào zhège.",
               "english": "I don't want this one.",
-              "teaching_note": "不要 directly rejects an offered object; in some contexts it can sound firm."
+              "teaching_note": "不要 directly rejects an offered object; in some contexts it can sound firm.",
+              "vocabulary_entry_id": "e1c41fde-ff57-4cfd-af6a-632a17896fb4",
+              "vocabulary_example_id": "df618411-f808-4f73-9ac6-6f6fcf229963"
             },
             {
               "id": "ex-015-2",
@@ -683,7 +1018,66 @@
               "hanzi": "请不要在这里吃东西。",
               "pinyin": "qǐng búyào zài zhèlǐ chī dōngxi.",
               "english": "Please don't eat here.",
-              "teaching_note": "Short everyday instruction or request using 不要; the tone is polite or neutral."
+              "teaching_note": "Short everyday instruction or request using 不要; the tone is polite or neutral.",
+              "vocabulary_entry_id": "e1c41fde-ff57-4cfd-af6a-632a17896fb4",
+              "vocabulary_example_id": "336018a2-3e45-5200-90b1-dd959de340d0"
+            },
+            {
+              "id": "ex-tatoeba-100bfad9-e909-5d3c-8f95-5387349618f0",
+              "hanzi": "不要骗我。",
+              "pinyin": "Bù yào piàn wǒ.",
+              "english": "Don't deceive me.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "e1c41fde-ff57-4cfd-af6a-632a17896fb4",
+              "vocabulary_example_id": "100bfad9-e909-5d3c-8f95-5387349618f0",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "818424"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 818424,
+                  "author": "tarim222",
+                  "url": "https://tatoeba.org/en/sentences/show/818424"
+                },
+                "english": {
+                  "id": 262454,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/262454"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Bu4 yao4 pian4 wo3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "8b4900815c195845c5c0bae41e11e697c69eefada0135d1ddcf3f0276b30ef6d",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

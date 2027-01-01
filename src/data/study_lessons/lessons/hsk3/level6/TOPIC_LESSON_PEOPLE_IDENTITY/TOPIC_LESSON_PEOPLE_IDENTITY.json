@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-people-identity",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -549,7 +549,42 @@
               "hanzi": "他的夫人是我们的意大利语老师。",
               "pinyin": "Tā de fūrén shì wǒmen de yìdàlìyǔ lǎoshī.",
               "english": "His wife is our Italian teacher.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e2984d57-d6e5-5d89-84cb-53710abd7c9e",
+              "vocabulary_example_id": "a78055bc-d40e-563e-8e18-7d3a8ae410ee",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3997"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 796127,
+                  "author": "yutaka",
+                  "url": "https://tatoeba.org/en/sentences/show/796127"
+                },
+                "english": {
+                  "id": 600666,
+                  "author": "qdii",
+                  "url": "https://tatoeba.org/en/sentences/show/600666"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "63e38646a3b62b321121731bfc393a419b07335c926b352f05ef5321f42e26c0",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3997-2",
@@ -558,7 +593,42 @@
               "hanzi": "女王为公爵夫人费心做了很多。",
               "pinyin": "Nǚwáng wèi gōngjué fūrén fèixīn zuò le hěn duō.",
               "english": "The Queen has gone to a lot of trouble for the Duchess.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e2984d57-d6e5-5d89-84cb-53710abd7c9e",
+              "vocabulary_example_id": "738efc82-8eed-5b0a-bab2-e474884121f0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3997"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1577145,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/1577145"
+                },
+                "english": {
+                  "id": 1577179,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/1577179"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "78fd2300c536a9401a9352be59eed11969a6424d0d77584bb334214df4f6876e",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -592,7 +662,42 @@
               "hanzi": "公主之前在哪里？",
               "pinyin": "Gōngzhǔ zhīqián zài nǎlǐ?",
               "english": "Where was the princess?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d51e731a-9dc3-5744-95ba-1e88a473b057",
+              "vocabulary_example_id": "e1a4194e-7846-51ca-b855-161713e17e28",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4062"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2888082,
+                  "author": "Popolon",
+                  "url": "https://tatoeba.org/en/sentences/show/2888082"
+                },
+                "english": {
+                  "id": 1840590,
+                  "author": "Amastan",
+                  "url": "https://tatoeba.org/en/sentences/show/1840590"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d71c1cc4b55e2d673bc1e15206d19b2e25bcc1b5002f93d8c8c8ccfd473311b7",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4062-2",
@@ -601,7 +706,42 @@
               "hanzi": "你妹妹看上去那么高贵，就像是个公主一样。",
               "pinyin": "Nǐ mèimei kànshangqu nàme gāoguì, jiù xiàng shì gè gōngzhǔ yíyàng.",
               "english": "Your sister looks as noble as if she were a princess.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d51e731a-9dc3-5744-95ba-1e88a473b057",
+              "vocabulary_example_id": "08b16858-7426-511e-80b1-ede3fb31b636",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4062"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4267305,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4267305"
+                },
+                "english": {
+                  "id": 17409,
+                  "author": "francaisr0wlet",
+                  "url": "https://tatoeba.org/en/sentences/show/17409"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "67dc4a67904988c6b8d23930650b77646444b10e8a5b00fe20b037da6c224595",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -635,7 +775,42 @@
               "hanzi": "知名文学界人士昨晚齐聚一堂。",
               "pinyin": "Zhīmíng wénxué jiè rénshì zuówǎn qíjùyītáng.",
               "english": "Noted literary personalities gathered together last evening.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "17e76475-61d7-5a8d-abe8-f3fd7b1beac5",
+              "vocabulary_example_id": "73c153d2-4284-5ce6-880a-aa47f5ee7b1d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4698"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 345730,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/345730"
+                },
+                "english": {
+                  "id": 277060,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/277060"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f2a82cc0cd988cfe13eaca85ff96802d00d44a053fbf462c6248b2f366ce3249",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4698-2",
@@ -644,7 +819,42 @@
               "hanzi": "她的演技堪比专业人士。",
               "pinyin": "Tā de yǎnjì kānbǐ zhuānyè rénshì.",
               "english": "Her acting is on the level of a professional.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "17e76475-61d7-5a8d-abe8-f3fd7b1beac5",
+              "vocabulary_example_id": "ece07d5e-cad4-53bc-a58c-61060a727812",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4698"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2440695,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2440695"
+                },
+                "english": {
+                  "id": 309088,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/309088"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "8292555e294f9ad4b832e9a07c439dd10004a4e6791f347a6ecfd18a4c67fa93",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -721,7 +931,42 @@
               "hanzi": "这个娃娃是你自己做的吗？",
               "pinyin": "Zhège wáwa shì nǐ zìjǐ zuò de ma?",
               "english": "Did you make this doll by yourself?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "130e159b-8df4-5a2c-a94d-09cada5a8506",
+              "vocabulary_example_id": "7c19a809-b1c7-59cb-acf6-2dc1fb0bca27",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4949"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 512876,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/512876"
+                },
+                "english": {
+                  "id": 58313,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/58313"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e7868d96c2b11f7205af1c6ee8b3f5602cd7e2f55372b260cf676f64abdb291c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4949-2",
@@ -730,7 +975,42 @@
               "hanzi": "她像喜爱自己的亲妹妹一样喜欢这个娃娃。",
               "pinyin": "Tā xiàng xǐ’ài zìjǐ de qīn mèimei yíyàng xǐhuan zhège wáwa.",
               "english": "She loves the doll like her own sister.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "130e159b-8df4-5a2c-a94d-09cada5a8506",
+              "vocabulary_example_id": "160c26d0-13e3-5ae4-867c-538fd244c933",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4949"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1409356,
+                  "author": "wangzi0921",
+                  "url": "https://tatoeba.org/en/sentences/show/1409356"
+                },
+                "english": {
+                  "id": 311313,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/311313"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d0fbb046be02d9f95e872cead60afd183185faaaaae972be26329aa1e590738a",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -764,7 +1044,42 @@
               "hanzi": "我不喜欢没有英雄的小说。",
               "pinyin": "Wǒ bù xǐhuan méiyǒu yīngxióng de xiǎoshuō.",
               "english": "I don't like novels without heroes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4167bc33-1f6c-5ae0-8f18-b117ced2c39d",
+              "vocabulary_example_id": "aee0aa0a-9cc3-50c5-be42-278f07db2b9f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5186"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 512879,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/512879"
+                },
+                "english": {
+                  "id": 697823,
+                  "author": "papabear",
+                  "url": "https://tatoeba.org/en/sentences/show/697823"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "381db14ecb56efe0f0941eb3b5ec8aa6032e67516a0b27d3aead33ac2fd91907",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5186-2",
@@ -773,7 +1088,9 @@
               "hanzi": "故事中的英雄始终没有放弃。",
               "pinyin": "Gùshi zhōng de yīngxióng shǐzhōng méiyǒu fàngqì.",
               "english": "The hero in the story never gave up.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4167bc33-1f6c-5ae0-8f18-b117ced2c39d",
+              "vocabulary_example_id": "7b609803-23b3-57c2-bfa6-78ef8d4c701a"
             }
           ]
         },
@@ -807,7 +1124,42 @@
               "hanzi": "你应该去上婴儿心肺复苏课程。",
               "pinyin": "Nǐ yīnggāi qù shàng yīng’ér xīnfèi fùsū kèchéng.",
               "english": "You should really take an infant CPR class.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6285213d-4c23-524d-bc42-0fd686e940f2",
+              "vocabulary_example_id": "35379a05-2e9e-59fc-8c86-f4053e9d1753",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5187"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8741556,
+                  "author": "cxpadonis",
+                  "url": "https://tatoeba.org/en/sentences/show/8741556"
+                },
+                "english": {
+                  "id": 6583382,
+                  "author": "Eccles17",
+                  "url": "https://tatoeba.org/en/sentences/show/6583382"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5d9d8b3ea8750ff676897f7981c7aaf3ae5b1fba28216594c45437cd09a2489a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5187-2",
@@ -816,7 +1168,9 @@
               "hanzi": "婴儿的皮肤比较软，需要小心护理。",
               "pinyin": "Yīng’ér de pífū bǐjiào ruǎn, xūyào xiǎoxīn hùlǐ.",
               "english": "A baby's skin is soft and needs gentle care.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6285213d-4c23-524d-bc42-0fd686e940f2",
+              "vocabulary_example_id": "8ef3ebbe-823b-5979-9b74-8a0ea029b686"
             }
           ]
         },
@@ -850,7 +1204,42 @@
               "hanzi": "我不再是你的助手了。",
               "pinyin": "Wǒ bùzài shì nǐ de zhùshǒu le.",
               "english": "I'm no longer your assistant.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "54e1f8a8-a1d6-54d5-8826-6c4dcf7d9f33",
+              "vocabulary_example_id": "f1ae205a-3cc8-5132-83f1-6ad6709eaed8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5353"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 6109275,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/6109275"
+                },
+                "english": {
+                  "id": 2542966,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2542966"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b5e6a0f7d3eb8716aa5224572379bb02a297b23f8b460b004c9f497965ddfbea",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5353-2",
@@ -859,7 +1248,9 @@
               "hanzi": "助手提前整理好了会议资料。",
               "pinyin": "Zhùshǒu tíqián zhěnglǐ hǎo le huìyì zīliào.",
               "english": "The assistant organized the meeting materials in advance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "54e1f8a8-a1d6-54d5-8826-6c4dcf7d9f33",
+              "vocabulary_example_id": "2d88b3da-e0f2-5b2e-a1b7-c23f2b41e16c"
             }
           ]
         }

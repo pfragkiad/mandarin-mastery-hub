@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-daily-actions-processes-change-7",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -395,7 +395,10 @@
     "风": "Characters:风",
     "馆": "Characters:馆",
     "验": "Characters:验",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "令": "Characters:令",
+    "姆": "Characters:姆",
+    "汤": "Characters:汤"
   },
   "sections": {
     "overview": {
@@ -481,7 +484,42 @@
               "hanzi": "你们要排除万难。",
               "pinyin": "Nǐmen yào páichú wànnán.",
               "english": "You have to overcome the difficulties.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a725f7fc-bfe6-5351-b8be-3916a2df137c",
+              "vocabulary_example_id": "d66f71f1-26ed-504e-bcc4-c82ef3c6f4c9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4566"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1883692,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1883692"
+                },
+                "english": {
+                  "id": 16596,
+                  "author": "xtofu80",
+                  "url": "https://tatoeba.org/en/sentences/show/16596"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "66b38a476f6a3ff5d8bcf0f4c952aaafef7f76df388d2636c9bf999509b037f8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4566-2",
@@ -490,7 +528,9 @@
               "hanzi": "技术人员逐步排除了故障。",
               "pinyin": "Jìshù rényuán zhúbù páichú le gùzhàng.",
               "english": "The technicians gradually eliminated the faults.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a725f7fc-bfe6-5351-b8be-3916a2df137c",
+              "vocabulary_example_id": "ca25a3c3-2518-5c33-b1e8-eb80331a1b53"
             }
           ]
         },
@@ -526,7 +566,9 @@
               "hanzi": "你们今晚还要排练吗？",
               "pinyin": "Nǐmen jīnwǎn háiyào páiliàn ma?",
               "english": "Are you rehearsing again tonight?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2c7e872c-8de6-5111-88a8-bf461d4636a3",
+              "vocabulary_example_id": "2412d598-3a28-5534-86e7-f4a90627379d"
             },
             {
               "id": "ex-4568-2",
@@ -535,7 +577,42 @@
               "hanzi": "明天是运动会的排练，没有往常的课程。",
               "pinyin": "Míngtiān shì yùndònghuì de páiliàn, méiyǒu wǎngcháng de kèchéng.",
               "english": "Tomorrow there will be no normal lessons, in view of the athletic meet rehearsal.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2c7e872c-8de6-5111-88a8-bf461d4636a3",
+              "vocabulary_example_id": "1de02f32-2fd6-535a-9f50-7ff0bdbcb4a0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4568"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 6484853,
+                  "author": "FAErika",
+                  "url": "https://tatoeba.org/en/sentences/show/6484853"
+                },
+                "english": {
+                  "id": 533370,
+                  "author": "blay_paul",
+                  "url": "https://tatoeba.org/en/sentences/show/533370"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c2d765750b43712983ca18b1edda42fa150197666de137886ac78ef87de237b9",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -610,22 +687,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4571-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "老师和学生一样盼望假期。",
-              "pinyin": "Lǎoshī hé xuéshēng yíyàng pànwàng jiàqī.",
-              "english": "Not only the student but their teacher is looking forward to holiday.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4571-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "孩子们盼望着假期的到来。",
               "pinyin": "Háizimen pànwàng zhe jiàqī de dàolái.",
               "english": "The children looked forward to the holidays.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7e1803c3-dfd0-5ff8-ac11-d7850e2bab51",
+              "vocabulary_example_id": "1f276a19-a4af-5da6-8e2d-c7cc547a3045"
             }
           ]
         },
@@ -706,7 +776,42 @@
               "hanzi": "你需要赔偿他损失的钱。",
               "pinyin": "Nǐ xūyào péicháng tā sǔnshī de qián.",
               "english": "You must compensate him for the money he lost.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0220850b-1a68-547b-8582-ed7f3d386ba5",
+              "vocabulary_example_id": "00f6f590-f9a6-5ea6-ab3b-08680cfd088f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4577"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10342272,
+                  "author": "iiujik",
+                  "url": "https://tatoeba.org/en/sentences/show/10342272"
+                },
+                "english": {
+                  "id": 15828,
+                  "author": "AlanF_US",
+                  "url": "https://tatoeba.org/en/sentences/show/15828"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fbd4daebeb51ce98a724dd0c3f51c964f8ac41d6cd5ee3fe5f6cf1b48849cfc7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4577-2",
@@ -715,7 +820,9 @@
               "hanzi": "损坏设备的一方应承担赔偿责任。",
               "pinyin": "Sǔnhuài shèbèi de yīfāng yīng chéngdān péicháng zérèn.",
               "english": "The party that damaged the equipment should be liable for compensation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0220850b-1a68-547b-8582-ed7f3d386ba5",
+              "vocabulary_example_id": "fc80cb53-962e-5ff4-90db-44338a1fbd85"
             }
           ]
         },
@@ -797,7 +904,42 @@
               "hanzi": "这个实验室配备了最新的计算机。",
               "pinyin": "Zhège shíyànshì pèibèi le zuìxīn de jìsuànjī.",
               "english": "This laboratory is equipped with the latest computers.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "09cea577-0956-522a-8124-1573471d5e1a",
+              "vocabulary_example_id": "cbd81882-2689-5f3d-b08a-50357e54f812",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4579"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9961292,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9961292"
+                },
+                "english": {
+                  "id": 2491374,
+                  "author": "JimBreen",
+                  "url": "https://tatoeba.org/en/sentences/show/2491374"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b4a244898b7cdb8bd6f9e88f5109248532977487a95d81333c2ebe3d71951557",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4579-2",
@@ -806,7 +948,9 @@
               "hanzi": "新学校配备了现代化教学设施。",
               "pinyin": "Xīn xuéxiào pèibèi le xiàndàihuà jiàoxué shèshī.",
               "english": "The new school is equipped with modern teaching facilities.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "09cea577-0956-522a-8124-1573471d5e1a",
+              "vocabulary_example_id": "59f29b7f-cdef-57e2-bb43-333857f5c224"
             }
           ]
         },
@@ -932,7 +1076,42 @@
               "hanzi": "她能很准确地评估投资。",
               "pinyin": "Tā néng hěn zhǔnquè de pínggū tóuzī.",
               "english": "She can assess investments very accurately.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ea5e0cbc-059e-5d32-baad-006f551e5150",
+              "vocabulary_example_id": "d3ecb925-a84e-53d6-81b2-5221e873f09d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4601"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 802914,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/802914"
+                },
+                "english": {
+                  "id": 802915,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/802915"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "53ea456641eafddc05aba982e744803785d3ede002b9bcf9ea27f32ee5f91995",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4601-2",
@@ -941,7 +1120,9 @@
               "hanzi": "研究中期的评估结果将决定后续计划。",
               "pinyin": "Yánjiū zhōngqī de pínggū jiéguǒ jiāng juédìng hòuxù jìhuà.",
               "english": "The midterm evaluation will determine subsequent plans.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ea5e0cbc-059e-5d32-baad-006f551e5150",
+              "vocabulary_example_id": "4b8bb9d7-dceb-58d3-b297-8a7ad090028b"
             }
           ]
         },
@@ -1022,16 +1203,42 @@
               "hanzi": "消防队员把火扑灭了。",
               "pinyin": "Xiāofángduìyuán bǎ huǒ pūmiè le.",
               "english": "The fire fighters put out the fire.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4609-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "蜡烛是自己熄灭的，而不是被扑灭的。",
-              "pinyin": "Làzhú shì zìjǐ xīmiè de, ér bùshi bèi pūmiè de.",
-              "english": "The candle went out instead of having been put out.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "78817229-bc6e-53e1-8c12-72b2d6eb15e0",
+              "vocabulary_example_id": "29c34b99-d80b-58d4-b3d2-906ff12aa1b8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4609"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 670014,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/670014"
+                },
+                "english": {
+                  "id": 268166,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/268166"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2a7329f6a6c98492d05138f987baa7ee14b4f4329c0c8041477988b8791141b4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1113,7 +1320,42 @@
               "hanzi": "奥林匹克的起源是什么？",
               "pinyin": "Àolínpǐkè de qǐyuán shì shénme?",
               "english": "What are the origins of the Olympics?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "62ced9cb-92a6-5928-839a-5d1e9856c419",
+              "vocabulary_example_id": "a842f303-4312-5bf2-b2c3-66def30d4879",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4624"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334994,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334994"
+                },
+                "english": {
+                  "id": 64813,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/64813"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4f444882d81d5024be490fa26a4c9644f17399c33c217732ae6e00a4a348145d",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4624-2",
@@ -1122,7 +1364,9 @@
               "hanzi": "这一问题的起源仍有待调查。",
               "pinyin": "Zhè yī wèntí de qǐyuán réng yǒudài diàochá.",
               "english": "The origin of this problem remains to be investigated.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "62ced9cb-92a6-5928-839a-5d1e9856c419",
+              "vocabulary_example_id": "ec45d27d-69bc-5a3e-88e2-c7b305741eca"
             }
           ]
         },
@@ -1158,7 +1402,42 @@
               "hanzi": "他强迫我到那里去。",
               "pinyin": "Tā qiǎngpò wǒ dào nàlǐ qù.",
               "english": "He forced me to go there.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4d627115-203b-50bf-9f05-002d104f4b6b",
+              "vocabulary_example_id": "0f278aab-6773-5df8-a516-0e04109b2035",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4644"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2192770,
+                  "author": "linzilyu",
+                  "url": "https://tatoeba.org/en/sentences/show/2192770"
+                },
+                "english": {
+                  "id": 2197633,
+                  "author": "Tximist",
+                  "url": "https://tatoeba.org/en/sentences/show/2197633"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b5e91ffc253df9331d6a202dfd081924a3b8b00dd6d289c43f0bf089a8041ca1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4644-2",
@@ -1167,7 +1446,9 @@
               "hanzi": "任何人都不应强迫别人撒谎。",
               "pinyin": "Rènhé rén dōu bùyīng qiǎngpò biérén sāhuǎng.",
               "english": "Nobody should force another person to lie.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "4d627115-203b-50bf-9f05-002d104f4b6b",
+              "vocabulary_example_id": "786023fd-1fc7-5405-baab-896813698231"
             }
           ]
         },
@@ -1287,22 +1568,102 @@
           ],
           "examples": [
             {
-              "id": "ex-4702-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你必须忍受这一切的噪音了。",
-              "pinyin": "Nǐ bìxū rěnshòu zhè yíqiè de zàoyīn le.",
-              "english": "You have to put up with all this noise.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4702-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "世界上已经够热的地方会变得让人无法忍受。",
               "pinyin": "Shìjiè shàng yǐjīng gòu rè de dìfāng huì biànde ràng rén wúfǎ rěnshòu.",
               "english": "Parts of the world that are already hot enough might become unbearably so.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "277ad649-9b30-5a8d-b1b7-db6e55b65719",
+              "vocabulary_example_id": "142ece36-c210-52d2-8d96-29f7a07b2347",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4702"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 727372,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/727372"
+                },
+                "english": {
+                  "id": 727362,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/727362"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4d41878336f39b1178b430b6e2ea596252716caf695853a809d49c0b2a38cca2",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
+            },
+            {
+              "id": "ex-tatoeba-32c1dd47-8516-56aa-bf9a-4ea96d823b17",
+              "hanzi": "汤姆令人难以忍受。",
+              "pinyin": "Tāngmǔ lìng rén nányǐ rěnshòu.",
+              "english": "Tom is unbearable.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "277ad649-9b30-5a8d-b1b7-db6e55b65719",
+              "vocabulary_example_id": "32c1dd47-8516-56aa-bf9a-4ea96d823b17",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "8692457"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8692457,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8692457"
+                },
+                "english": {
+                  "id": 8416410,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/8416410"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Tang1mu3 ling4 ren2 nan2yi3 ren3shou4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "e4c7f32f2c5add62382b93cc451a9080ea0b1b32edffe617e06567439060965c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         }

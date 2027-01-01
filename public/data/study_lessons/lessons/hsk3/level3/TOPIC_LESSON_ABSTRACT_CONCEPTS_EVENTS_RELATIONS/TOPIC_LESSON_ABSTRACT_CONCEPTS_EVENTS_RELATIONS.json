@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-events-culture-influence",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -229,7 +229,8 @@
     "饭": "Characters:饭",
     "饮": "Characters:饮",
     "馆": "Characters:馆",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "乐": "Characters:乐"
   },
   "sections": {
     "overview": {
@@ -870,7 +871,9 @@
               "hanzi": "我们一起学习。",
               "pinyin": "wǒmen yìqǐ xuéxí.",
               "english": "We study together.",
-              "teaching_note": "我们 is “we”; 一起 emphasizes acting as a group."
+              "teaching_note": "我们 is “we”; 一起 emphasizes acting as a group.",
+              "vocabulary_entry_id": "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+              "vocabulary_example_id": "ff33fc07-917a-4109-9fe0-d3a610ec9deb"
             },
             {
               "id": "ex-0222-2",
@@ -879,7 +882,66 @@
               "hanzi": "去年，我们一起在这个学校学习。",
               "pinyin": "qùnián, wǒmen yìqǐ zài zhè ge xuéxiào xuéxí.",
               "english": "Last year, we studied together at this school.",
-              "teaching_note": "The opening time word places this first-person account in the past."
+              "teaching_note": "The opening time word places this first-person account in the past.",
+              "vocabulary_entry_id": "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+              "vocabulary_example_id": "a13ca6cb-5bc4-5487-b139-232e3b3f2f4a"
+            },
+            {
+              "id": "ex-tatoeba-818703d5-d9fd-57e0-bc1e-a3f0e3c75ef1",
+              "hanzi": "我们很乐意帮你。",
+              "pinyin": "Wǒmen hěn lèyì bāng nǐ.",
+              "english": "We're willing to help you.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+              "vocabulary_example_id": "818703d5-d9fd-57e0-bc1e-a3f0e3c75ef1",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1995147"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1995147,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1995147"
+                },
+                "english": {
+                  "id": 248553,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/248553"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3men5 hen3 le4yi4 bang1 ni3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "955b4de68cd100719d5fbe8b2b92a251bc54d75a32a3c30a7051c21b96e95a8f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

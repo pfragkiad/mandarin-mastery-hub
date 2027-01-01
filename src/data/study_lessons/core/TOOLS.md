@@ -11,6 +11,19 @@ and report-field checks to the new formats; these guards are not bypassed.
 The following tools are maintained separately; changing them does not change the
 Core schema version:
 
+The local `validate_core.py` also accepts derived topic runtime **3.4.1** through
+an in-memory extension of the unchanged source schema. Word-bank example lists
+may contain zero or additional selected examples and their exact source/binding
+metadata; all 3.4.0 pattern, taxonomy, catalogue, teaching and progress guards
+remain enabled. Runtime grammar points may omit a removed held example's binding;
+grammar text/IDs stay intact, and dangling grammar/featured references fail.
+Original 3.4.0 documents still require one to two examples and the original grammar
+binding. Two
+exact new corpus examples repeat pre-existing teaching lines, with explicit
+lesson/item/example/review bindings in the validator. Full source/target fidelity
+is checked by `scripts/reconcile-lesson-examples.py --check`; see the
+[reconciliation guide](../../../../importer/data/lessons/example-reconciliation/README.md).
+
 | File | Purpose / consumer |
 | --- | --- |
 | `validate_core.py` | JSON Schema, quiz identities, exact catalog references, curriculum membership and parent/subtopic checks. Applies the existing teaching-plan rules to topic schemas v3.1–v3.4; with checkpoints (v3.3) the 4+ applied questions are those whose practice checkpoint is required, otherwise comprehension/production questions. Requires `jsonschema`. |

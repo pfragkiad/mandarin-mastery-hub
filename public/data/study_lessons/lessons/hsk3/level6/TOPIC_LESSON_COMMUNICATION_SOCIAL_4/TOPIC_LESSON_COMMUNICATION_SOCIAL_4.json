@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-communication-social-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -433,7 +433,42 @@
               "hanzi": "他们从不认错。",
               "pinyin": "Tāmen cóng bù rèncuò.",
               "english": "They never admit their own mistakes.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b25a5677-d41e-5064-af6c-f8cbc0214799",
+              "vocabulary_example_id": "f80fa95e-8498-5d3a-9e2c-991f4698738c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4703"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3700713,
+                  "author": "katshi94",
+                  "url": "https://tatoeba.org/en/sentences/show/3700713"
+                },
+                "english": {
+                  "id": 3700839,
+                  "author": "katshi94",
+                  "url": "https://tatoeba.org/en/sentences/show/3700839"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9e406fe9569722c073d6371cf15752d0b66cb7b1d01adaf686c7b4e84d0264eb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4703-2",
@@ -442,7 +477,9 @@
               "hanzi": "他主动认错，并提出了补救办法。",
               "pinyin": "Tā zhǔdòng rèncuò, bìng tíchū le bǔjiù bànfǎ.",
               "english": "He admitted his mistake and proposed a remedy.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b25a5677-d41e-5064-af6c-f8cbc0214799",
+              "vocabulary_example_id": "a4a45eb9-a248-5c8f-bd62-950569088463"
             }
           ]
         },
@@ -519,16 +556,9 @@
               "hanzi": "你认同他的说法吗？",
               "pinyin": "Nǐ rèntóng tā de shuōfǎ ma?",
               "english": "Do you agree with what he said?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4706-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "不需要去理解女人，但是要认同和爱她们。",
-              "pinyin": "Bù xūyào qù lǐjiě nǚrén, dànshì yào rèntóng hé ài tāmen.",
-              "english": "There's no need to understand women, but rather accept and love them.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3c9bd673-a9b3-5bc0-b2b0-cd9bde3f318e",
+              "vocabulary_example_id": "e29a0684-957d-51ce-a51f-33ed5982d11d"
             }
           ]
         },
@@ -562,7 +592,42 @@
               "hanzi": "说实话，我并不喜欢你。",
               "pinyin": "Shuō shíhuà, wǒ bìngbù xǐhuan nǐ.",
               "english": "To be honest, I don't like you at all.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e48750bb-3c61-5437-94d7-c480bd553df4",
+              "vocabulary_example_id": "6237a3f7-6b9c-5cb9-8b90-f9cddf64e2e2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4789"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1185676,
+                  "author": "dericteng",
+                  "url": "https://tatoeba.org/en/sentences/show/1185676"
+                },
+                "english": {
+                  "id": 1213440,
+                  "author": "alec",
+                  "url": "https://tatoeba.org/en/sentences/show/1213440"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f3779bca232dc124b79364a89f739c892e981b6223acbc72172950638d41fc9f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4789-2",
@@ -571,7 +636,9 @@
               "hanzi": "她终于鼓起勇气说出实话。",
               "pinyin": "Tā zhōngyú gǔ qǐ yǒngqì shuōchū shíhuà.",
               "english": "She finally found the courage to tell the truth.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e48750bb-3c61-5437-94d7-c480bd553df4",
+              "vocabulary_example_id": "0e089713-69bd-5595-9af0-e70953209808"
             }
           ]
         },
@@ -692,7 +759,42 @@
               "hanzi": "我们在严肃地谈论你的未来。",
               "pinyin": "Wǒmen zài yánsù de tánlùn nǐ de wèilái.",
               "english": "We are having a serious talk about your future.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e4dbdd09-23d7-5ebb-ac8b-251bcfd46a13",
+              "vocabulary_example_id": "88029c1b-169b-5ad0-9aec-efbc80f40711",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4861"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1397126,
+                  "author": "mtdot",
+                  "url": "https://tatoeba.org/en/sentences/show/1397126"
+                },
+                "english": {
+                  "id": 529404,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/529404"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "dd05b8dbd6c37baab994623b19068d6d3c7f4297b19195ce543f7d53672bbebf",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4861-2",
@@ -701,7 +803,42 @@
               "hanzi": "我们那时在谈论事情，但我不记得是什么了。",
               "pinyin": "Wǒmen nàshí zài tánlùn shìqing, dàn wǒ bù jìde shì shénme le.",
               "english": "We were talking about something at that time, but I don't remember what.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e4dbdd09-23d7-5ebb-ac8b-251bcfd46a13",
+              "vocabulary_example_id": "c44adee5-b4a2-56bf-8f55-41a2ae4ddad9",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4861"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5663537,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5663537"
+                },
+                "english": {
+                  "id": 2064978,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2064978"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6e93d81686a3fa073b03d36dc776ee5e2b81de56811be15447775ee43788529e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -821,7 +958,42 @@
               "hanzi": "一棵倒下的树挡住了通道。",
               "pinyin": "Yī kē dǎoxià de shù dǎngzhù le tōngdào.",
               "english": "A fallen tree blocked the path.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "046d6696-ba9c-5528-b3d3-6e2fc4d50f2d",
+              "vocabulary_example_id": "d1750aab-84fa-5339-83d5-935a642c017c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4903"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 829703,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/829703"
+                },
+                "english": {
+                  "id": 279591,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/279591"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9cafd42fbef54d2575dd13a5562d6b802cf8765ef1144a92722214ec4586be54",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4903-2",
@@ -830,7 +1002,9 @@
               "hanzi": "这条路是进入山区的唯一通道。",
               "pinyin": "Zhè tiáo lù shì jìnrù shānqū de wéiyī tōngdào.",
               "english": "This road is the only route into the mountain area.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "046d6696-ba9c-5528-b3d3-6e2fc4d50f2d",
+              "vocabulary_example_id": "8e31e2d0-a8e0-5aab-b197-2c7b367231fa"
             }
           ]
         },
@@ -994,7 +1168,42 @@
               "hanzi": "你本不该透露秘密的。",
               "pinyin": "Nǐ běn bùgāi tòulù mìmì de.",
               "english": "You ought not to have disclosed the secret.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "04d86390-329d-5943-93e2-13aff5358009",
+              "vocabulary_example_id": "ad8c97f7-382d-593e-9cf8-748903120487",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4924"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 805006,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/805006"
+                },
+                "english": {
+                  "id": 69945,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/69945"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "bbfe1da392e1941c96144a37bf323af980445f6c01d7592ad8dde03fe3185d5a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4924-2",
@@ -1003,7 +1212,9 @@
               "hanzi": "她没有向外界透露会议内容。",
               "pinyin": "Tā méiyǒu xiàng wàijiè tòulù huìyì nèiróng.",
               "english": "She did not disclose the meeting's content to outsiders.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "04d86390-329d-5943-93e2-13aff5358009",
+              "vocabulary_example_id": "3ba14c7f-b3d2-5103-822f-e24f1800b1d0"
             }
           ]
         },
@@ -1037,7 +1248,42 @@
               "hanzi": "到现在为止我们讨论什么来着？",
               "pinyin": "Dàoxiànzài wéizhǐ wǒmen tǎolùn shénme láizhe?",
               "english": "Remind me again what we've been discussing up to now?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f42b5dd0-f374-50b1-8947-cd973433a453",
+              "vocabulary_example_id": "b26bed42-ca9a-5554-88e6-7a5aec8138a5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4970"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2585077,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2585077"
+                },
+                "english": {
+                  "id": 2599417,
+                  "author": "FeuDRenais2",
+                  "url": "https://tatoeba.org/en/sentences/show/2599417"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "102a19daa6a4673f33b2f654e58b39e80db89d84047e25b6afea97fe3ffae1b6",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4970-2",
@@ -1046,7 +1292,9 @@
               "hanzi": "截至目前为止，所有样本均已完成检测。",
               "pinyin": "Jiézhì mùqián wéizhǐ, suǒyǒu yàngběn jūn yǐ wánchéng jiǎncè.",
               "english": "So far, testing has been completed on all samples.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f42b5dd0-f374-50b1-8947-cd973433a453",
+              "vocabulary_example_id": "e47731ea-ac86-52be-8914-3867a7362729"
             }
           ]
         },
@@ -1167,7 +1415,42 @@
               "hanzi": "如果我对你产生误解，我实在抱歉。",
               "pinyin": "Rúguǒ wǒ duì nǐ chǎnshēng wùjiě, wǒ shízài bàoqiàn.",
               "english": "If I've misjudged you, I'm terribly sorry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "127ca058-748f-54ca-a4e8-56fef81ba3b5",
+              "vocabulary_example_id": "8731d194-6acb-5939-97be-86ea7d5cd5d3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5001"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5630429,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5630429"
+                },
+                "english": {
+                  "id": 3730179,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/3730179"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "d329cf6808b0f7a9b5a94032bc198cb467be5e68844d1cd5af703a18862db994",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5001-2",
@@ -1176,7 +1459,9 @@
               "hanzi": "有效沟通有助于减少团队成员之间的误解。",
               "pinyin": "Yǒuxiào gōutōng yǒuzhùyú jiǎnshǎo tuánduì chéngyuán zhījiān de wùjiě.",
               "english": "Effective communication helps reduce misunderstandings among team members.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "127ca058-748f-54ca-a4e8-56fef81ba3b5",
+              "vocabulary_example_id": "4f193cff-6ad2-5a09-a1e6-12a5a579b563"
             }
           ]
         },
@@ -1210,16 +1495,9 @@
               "hanzi": "这次训练的效果很显著。",
               "pinyin": "Zhè cì xùnliàn de xiàoguǒ hěn xiǎnzhù.",
               "english": "The results of this training are very noticeable.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-5024-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "一名伟大的战士威力显著，无需抵死奋战。",
-              "pinyin": "Yī míng wěidà de zhànshì wēilì xiǎnzhù, wúxū dǐ sǐ fènzhàn.",
-              "english": "A great warrior radiates strength. He doesn't have to fight to the death.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f9426f37-3f83-5e52-9b25-5cb220419b1c",
+              "vocabulary_example_id": "d7f16059-3e4c-5929-ae92-20fd59a2b588"
             }
           ]
         }

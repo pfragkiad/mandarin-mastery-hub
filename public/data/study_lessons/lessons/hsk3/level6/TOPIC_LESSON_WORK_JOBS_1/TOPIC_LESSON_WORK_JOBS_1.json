@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-work-jobs-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -513,22 +513,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3713-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他在策划部工作。",
-              "pinyin": "Tā zài cèhuà bù gōngzuò.",
-              "english": "He works in the planning section.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3713-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "团队策划了一场公益演出。",
               "pinyin": "Tuánduì cèhuà le yī chǎng gōngyì yǎnchū.",
               "english": "The team planned a charity performance.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c7459c7a-f4e5-55eb-a594-4b9ea6fbd8e7",
+              "vocabulary_example_id": "25c432dd-1337-528d-aff9-315e0ae915c3"
             }
           ]
         },
@@ -683,26 +676,7 @@
               "entry_id": 3875
             }
           ],
-          "examples": [
-            {
-              "id": "ex-3875-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我给自己的邮件做了一份档案。",
-              "pinyin": "Wǒ gěi zìjǐ de yóujiàn zuò le yī fèn dàng’àn.",
-              "english": "I created an archive of my emails.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3875-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "我在下载这份网络档案。",
-              "pinyin": "Wǒ zàixià zài zhè fèn wǎngluò dàng’àn.",
-              "english": "I'm downloading this internet archive.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-3964",
@@ -734,7 +708,42 @@
               "hanzi": "这里交通繁忙。",
               "pinyin": "Zhèlǐ jiāotōng fánmáng.",
               "english": "Traffic is busy here.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "590470ba-b224-5b5e-a2a1-962bf8f8da14",
+              "vocabulary_example_id": "26c6e0c4-6d90-59a0-a834-05a5d71f90e5",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3964"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3667795,
+                  "author": "inkarl",
+                  "url": "https://tatoeba.org/en/sentences/show/3667795"
+                },
+                "english": {
+                  "id": 61653,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/61653"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "aaa9ce2430773c0365d0c239815bc096a0ffc89ca546852c6b179ee2052a09bb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3964-2",
@@ -743,7 +752,9 @@
               "hanzi": "节日期间，当地餐饮行业十分繁忙。",
               "pinyin": "Jiérì qījiān, dāngdì cānyǐn hángyè shífēn fánmáng.",
               "english": "The local food-service industry was very busy during the holiday.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "590470ba-b224-5b5e-a2a1-962bf8f8da14",
+              "vocabulary_example_id": "3f006315-ef12-5efd-ad51-cf6b617516e2"
             }
           ]
         },
@@ -820,16 +831,9 @@
               "hanzi": "这个岗位要求什么学历？",
               "pinyin": "Zhège gǎngwèi yāoqiú shénme xuélì?",
               "english": "What educational qualifications does this position require?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4028-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "计算机产业能够提供相当多的就业岗位。",
-              "pinyin": "Jìsuànjī chǎnyè nénggòu tígōng xiāngdāng duō de jiùyè gǎngwèi.",
-              "english": "There are many jobs available in the computer industry.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6fb1e217-85da-57bf-8169-d4209a678d81",
+              "vocabulary_example_id": "c9b8ba80-e205-5d1c-935d-2f090cae9603"
             }
           ]
         },

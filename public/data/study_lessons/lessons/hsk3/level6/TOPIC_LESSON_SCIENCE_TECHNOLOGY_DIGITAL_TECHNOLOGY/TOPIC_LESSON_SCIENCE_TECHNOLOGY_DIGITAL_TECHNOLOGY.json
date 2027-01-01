@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-science-technology-digital-technology",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -490,22 +490,15 @@
           ],
           "examples": [
             {
-              "id": "ex-3951-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这里正在筹划建设一座发电站。",
-              "pinyin": "Zhèlǐ zhèngzài chóuhuà jiànshè yī zuò fādiàn zhàn.",
-              "english": "Plans are being drawn up to build a power station here.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3951-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "村里的小水电站开始发电。",
               "pinyin": "Cūn lǐ de xiǎo shuǐ diàn zhàn kāishǐ fādiàn.",
               "english": "The village's small hydropower station began generating electricity.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b85e2c09-5dcd-5413-8bf7-a7eac2954a5d",
+              "vocabulary_example_id": "bfb673bf-3631-5733-9f0e-42edc7d6cf6f"
             }
           ]
         },
@@ -631,7 +624,42 @@
               "hanzi": "你最喜欢哪一个网络浏览器？",
               "pinyin": "Nǐ zuì xǐhuan nǎyīge wǎngluò liúlǎnqì?",
               "english": "What's your favorite web browser?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ca99e51d-de65-51c1-87b0-bd9453bbaeba",
+              "vocabulary_example_id": "f1c3aeda-1260-50a8-8a7d-8b7432f595c2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4454"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 948006,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/948006"
+                },
+                "english": {
+                  "id": 906941,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/906941"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "15a57cb54668fff33b788dc26a751fce917743b1f6cd3bcf3785fb766c507733",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4454-2",
@@ -640,7 +668,9 @@
               "hanzi": "浏览器更新后，页面加载速度有所提高。",
               "pinyin": "Liúlǎnqì gēngxīn hòu, yèmiàn jiāzài sùdù yǒusuǒ tígāo.",
               "english": "Pages loaded faster after the browser update.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ca99e51d-de65-51c1-87b0-bd9453bbaeba",
+              "vocabulary_example_id": "cf74f940-3a9b-5fed-82e9-0bee0b0242bd"
             }
           ]
         },
@@ -766,7 +796,42 @@
               "hanzi": "你必须重新启动你的电脑。",
               "pinyin": "Nǐ bìxū chóngxīn qǐdòng nǐ de diànnǎo.",
               "english": "You must reboot your computer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "03d92eba-ffec-5bda-b120-231e91e28f75",
+              "vocabulary_example_id": "d087057f-0e13-50a0-bcb6-8e56b958a30f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4618"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1472847,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/1472847"
+                },
+                "english": {
+                  "id": 1472844,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/1472844"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "80f911248c93b6ae71ace999f373c547192b819dba568924d2a5bae045e473b7",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4618-2",
@@ -775,7 +840,42 @@
               "hanzi": "他不情愿地启动引擎开车走了。",
               "pinyin": "Tā bùqíngyuàn de qǐdòng yǐnqíng kāichē zǒu le.",
               "english": "Reluctantly, he started the engine and drove off.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "03d92eba-ffec-5bda-b120-231e91e28f75",
+              "vocabulary_example_id": "ad2282bb-2fc1-53d5-be13-9b8cb2b4e175",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4618"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4757600,
+                  "author": "ryanwoo",
+                  "url": "https://tatoeba.org/en/sentences/show/4757600"
+                },
+                "english": {
+                  "id": 4752718,
+                  "author": "marllboro06",
+                  "url": "https://tatoeba.org/en/sentences/show/4752718"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f3bd0b0345dd21aae9eac5b435135473935976463a971f0424cedd09ad98df34",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -946,7 +1046,42 @@
               "hanzi": "你最好不要插手别人的事务。",
               "pinyin": "Nǐ zuìhǎo búyào chāshǒu biérén de shìwù.",
               "english": "It's best if you don't poke your nose into other people's business.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "70f8ebb4-5c5c-5df8-bb5d-ec10f6a1e4b6",
+              "vocabulary_example_id": "eba9d56c-d8e8-574f-a2bc-a861579074c8",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4800"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1409391,
+                  "author": "wangzi0921",
+                  "url": "https://tatoeba.org/en/sentences/show/1409391"
+                },
+                "english": {
+                  "id": 7785502,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7785502"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1c75853373591acb50c5e9a324724bd27941d29ee97a751a73f8877cc0dcd986",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4800-2",
@@ -955,7 +1090,42 @@
               "hanzi": "他无权干涉我们的家庭事务。",
               "pinyin": "Tā wúquán gānshè wǒmen de jiātíng shìwù.",
               "english": "He has no right to interfere in our family affairs.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "70f8ebb4-5c5c-5df8-bb5d-ec10f6a1e4b6",
+              "vocabulary_example_id": "b14c46b1-e3d2-5909-af02-4c632e55e183",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4800"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8635806,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8635806"
+                },
+                "english": {
+                  "id": 297389,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/297389"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7e4139c1a109564f0e0f67b30dc90564766826e90e67137bac6792904e0dd2b1",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -991,7 +1161,42 @@
               "hanzi": "我想看看您的邮票收藏。",
               "pinyin": "Wǒ xiǎng kànkan nín de yóupiào shōucáng.",
               "english": "I would like to have a look at your collection of stamps.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "03b16860-463f-5d95-9c5a-eba97baf1d10",
+              "vocabulary_example_id": "41ac8e9e-c91c-5269-820f-17b668a0625c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4808"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 782291,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/782291"
+                },
+                "english": {
+                  "id": 266871,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/266871"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ccf726849c39b0a4068ca03dbc7e6a49bbe113967222f9172a66370c2586f5d0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4808-2",
@@ -1000,7 +1205,9 @@
               "hanzi": "这座博物馆收藏了许多古书。",
               "pinyin": "Zhè zuò bówùguǎn shōucáng le xǔduō gǔshū.",
               "english": "This museum holds many old books.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "03b16860-463f-5d95-9c5a-eba97baf1d10",
+              "vocabulary_example_id": "8158ed0d-99d0-5375-9883-b56f286a4d5b"
             }
           ]
         },
@@ -1068,8 +1275,7 @@
     ],
     "featured_example_ids": [
       "ex-3617-1",
-      "ex-3830-1",
-      "ex-3951-1"
+      "ex-3830-1"
     ],
     "practice": {
       "enabled": true,

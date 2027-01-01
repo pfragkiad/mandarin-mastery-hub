@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -417,7 +417,13 @@
     "馆": "Characters:馆",
     "高": "Characters:高",
     "黄": "Characters:黄",
-    "鼓": "Characters:鼓"
+    "鼓": "Characters:鼓",
+    "内": "Characters:内",
+    "应": "Characters:应",
+    "当": "Characters:当",
+    "战": "Characters:战",
+    "挺": "Characters:挺",
+    "该": "Characters:该"
   },
   "sections": {
     "overview": {
@@ -544,22 +550,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4007-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "攀比心理会让人产生负面情绪。",
-              "pinyin": "Pānbǐ xīnlǐ huì ràng rén chǎnshēng fùmiàn qíngxù.",
-              "english": "Having a competitive mentality can give rise to negative emotions.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4007-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "噪声对居民生活产生负面影响。",
               "pinyin": "Zàoshēng duì jūmín shēnghuó chǎnshēng fùmiàn yǐngxiǎng.",
               "english": "Noise has a negative impact on residents' lives.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "9be384a2-f255-5980-98c8-b1c9f1259c82",
+              "vocabulary_example_id": "77524139-cc7c-5eec-9409-53710e0df0c3"
             }
           ]
         },
@@ -641,16 +640,96 @@
               "hanzi": "我更愿意贫穷而不是富裕。",
               "pinyin": "Wǒ gèng yuànyì pínqióng ér bùshi fùyù.",
               "english": "I'd rather be poor than rich.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f341ac3f-fc48-51ac-be4d-a3ffb8b7d0ad",
+              "vocabulary_example_id": "ce197813-e94d-5f82-ab92-3ec528740210",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4011"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1366060,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1366060"
+                },
+                "english": {
+                  "id": 708202,
+                  "author": "papabear",
+                  "url": "https://tatoeba.org/en/sentences/show/708202"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f918da08987631d3eef2b3ace9a0f1806904ace6e90db745fe1052b1f7a2d368",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
-              "id": "ex-4011-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "由于科学技术的进步，人类现在很富裕。",
-              "pinyin": "Yóuyú kēxuéjìshù de jìnbù, rénlèi xiànzài hěn fùyù.",
-              "english": "Humanity is now affluent due to progression in science and technology.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "id": "ex-tatoeba-b385d0dd-4840-5aec-85bd-aedf6879b830",
+              "hanzi": "要不是当初有内战，他们现在应该挺富裕了。",
+              "pinyin": "Yàobúshì dāngchū yǒu nèizhàn, tāmen xiànzài yīnggāi tǐng fùyù le.",
+              "english": "If it had not been for civil war, they would be wealthy now.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "f341ac3f-fc48-51ac-be4d-a3ffb8b7d0ad",
+              "vocabulary_example_id": "b385d0dd-4840-5aec-85bd-aedf6879b830",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4459718"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4459718,
+                  "author": "yuiyu",
+                  "url": "https://tatoeba.org/en/sentences/show/4459718"
+                },
+                "english": {
+                  "id": 280775,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/280775"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Yao4bu5shi4 dang1chu1 you3 nei4zhan4, ta1men5 xian4zai4 ying1gai1 ting3 fu4yu4 le5."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "e8bf23cdd089e922d52e3bc435ea0b86bcd140a22a97cef2dbb492f87e9aa84a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -686,7 +765,42 @@
               "hanzi": "你对这一切有什么感想？",
               "pinyin": "Nǐ duì zhè yíqiè yǒu shénme gǎnxiǎng?",
               "english": "How did you feel about all that?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ae14754d-43f6-5490-92db-e38151a43c82",
+              "vocabulary_example_id": "185e47fb-06ba-536f-80cc-c0660cdb533e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4026"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 13880546,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/13880546"
+                },
+                "english": {
+                  "id": 7128138,
+                  "author": "OsoHombre",
+                  "url": "https://tatoeba.org/en/sentences/show/7128138"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b9d9e6263e5c4b6e11458cee6bff8743814d4aa678531581bb6ed283c7cdea2c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4026-2",
@@ -695,7 +809,9 @@
               "hanzi": "学生在参观后写下了自己的感想。",
               "pinyin": "Xuéshēng zài cānguān hòu xiěxià le zìjǐ de gǎnxiǎng.",
               "english": "The students wrote down their impressions after the visit.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ae14754d-43f6-5490-92db-e38151a43c82",
+              "vocabulary_example_id": "3500e9d7-1283-561b-bf00-ba91f33a0816"
             }
           ]
         },
@@ -822,7 +938,42 @@
               "hanzi": "公开表示你对某人的爱。",
               "pinyin": "Gōngkāi biǎoshì nǐ duì mǒurén de ài.",
               "english": "Publicly express your love for someone.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a0b46dc7-6bb4-52fa-a760-53b51fa8da28",
+              "vocabulary_example_id": "9ef5d256-2c28-5931-8cdf-78f16ea7c750",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4055"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 336926,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/336926"
+                },
+                "english": {
+                  "id": 8253642,
+                  "author": "francaisr0wlet",
+                  "url": "https://tatoeba.org/en/sentences/show/8253642"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a6c121b0da90095ce72121b52f7891121cf7996d3181f4a3653b880774a329de",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4055-2",
@@ -831,7 +982,9 @@
               "hanzi": "本文参考了多项公开研究成果。",
               "pinyin": "Běnwén cānkǎo le duō xiàng gōngkāi yánjiū chéngguǒ.",
               "english": "This article draws on several published research findings.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a0b46dc7-6bb4-52fa-a760-53b51fa8da28",
+              "vocabulary_example_id": "66441e3d-c26f-5a9c-a857-92b36a8b1a2d"
             }
           ]
         },
@@ -867,7 +1020,42 @@
               "hanzi": "世界需要的是公正，不是施舍。",
               "pinyin": "Shìjiè xūyào de shì gōngzhèng, bùshi shīshě.",
               "english": "It is justice, not charity, that is wanting in the world.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a50d0f63-fe80-5438-b348-a95ac6a07bfd",
+              "vocabulary_example_id": "9fea6b2d-09e2-5573-92af-4b4fd6f4d72a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4060"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 464771,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/464771"
+                },
+                "english": {
+                  "id": 413854,
+                  "author": "Scott",
+                  "url": "https://tatoeba.org/en/sentences/show/413854"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1d15b0c7bb1b2fea745792c5f5de3ef89dce14597d9915e1abfffefefb68459d",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4060-2",
@@ -876,7 +1064,9 @@
               "hanzi": "裁判公正地处理了这次争议。",
               "pinyin": "Cáipàn gōngzhèng de chǔlǐ le zhè cì zhēngyì.",
               "english": "The referee handled this dispute fairly.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "a50d0f63-fe80-5438-b348-a95ac6a07bfd",
+              "vocabulary_example_id": "d7e7d32a-0db3-5497-abb6-e28d8729c17a"
             }
           ]
         },
@@ -957,7 +1147,42 @@
               "hanzi": "我在这座小镇感到很孤独。",
               "pinyin": "Wǒ zài zhè zuò xiǎozhèn gǎndào hěn gūdú.",
               "english": "I feel lonely in this town.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "749f84e9-ec3c-50ae-b803-6f395d6c9443",
+              "vocabulary_example_id": "ea65c415-cd61-5999-a4e3-bfdada25c15f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4072"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9965444,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9965444"
+                },
+                "english": {
+                  "id": 4127330,
+                  "author": "dan1ruusianspanish",
+                  "url": "https://tatoeba.org/en/sentences/show/4127330"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "6259fa144169199e60c226d5395b2b6be3b1472c037d796d366dde8d17d66888",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4072-2",
@@ -966,7 +1191,9 @@
               "hanzi": "她用阅读缓解独居时的孤独。",
               "pinyin": "Tā yòng yuèdú huǎnjiě dújū shí de gūdú.",
               "english": "Reading eased the loneliness of living alone.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "749f84e9-ec3c-50ae-b803-6f395d6c9443",
+              "vocabulary_example_id": "c1d88ee8-0520-5f57-bc43-9faeaa20042d"
             }
           ]
         },
@@ -1002,7 +1229,9 @@
               "hanzi": "你平时听古典音乐吗？",
               "pinyin": "Nǐ píngshí tīng gǔdiǎn yīnyuè ma?",
               "english": "Do you usually listen to classical music?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3cc7b499-f9da-5f4b-8832-70b7b84453bf",
+              "vocabulary_example_id": "605cf822-21bc-5e56-a1f8-94ac2a5de8b6"
             },
             {
               "id": "ex-4074-2",
@@ -1011,7 +1240,42 @@
               "hanzi": "有空的时候，我总喜欢听古典音乐。",
               "pinyin": "Yǒukòng de shíhou, wǒ zǒng xǐhuan tīng gǔdiǎn yīnyuè.",
               "english": "I always enjoy listening to classical music in my free time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "3cc7b499-f9da-5f4b-8832-70b7b84453bf",
+              "vocabulary_example_id": "7463a7db-7734-5f8f-8a28-29dc613221c0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4074"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334071,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334071"
+                },
+                "english": {
+                  "id": 386732,
+                  "author": "Mouseneb",
+                  "url": "https://tatoeba.org/en/sentences/show/386732"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "cf52eeea3739720b818718b1953c429155808e7409421a3b0fc2a40b102d5ee0",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1182,7 +1446,42 @@
               "hanzi": "所有的客人都被她的好客感动了。",
               "pinyin": "Suǒyǒu de kèrén dōu bèi tā de hàokè gǎndòng le.",
               "english": "All the guests were touched by her hospitality.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0e7510e4-b589-563d-a302-4106c6d09fa6",
+              "vocabulary_example_id": "224b4782-41f7-55af-aa33-d6b83a41d846",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4135"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 408260,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/408260"
+                },
+                "english": {
+                  "id": 268109,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/268109"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "abc4b53b941e65174697925b98c817dea5d9a6b78c4bc48dc10c47ae26334af1",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4135-2",
@@ -1191,7 +1490,9 @@
               "hanzi": "村民热情好客，让来访者感到温暖。",
               "pinyin": "Cūnmín rèqíng hàokè, ràng láifǎngzhě gǎndào wēnnuǎn.",
               "english": "The villagers' warm hospitality made visitors feel welcome.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0e7510e4-b589-563d-a302-4106c6d09fa6",
+              "vocabulary_example_id": "dd92d943-0da0-5c64-97db-f98ee2c8666f"
             }
           ]
         },
@@ -1351,8 +1652,7 @@
     ],
     "featured_example_ids": [
       "ex-3979-1",
-      "ex-3988-1",
-      "ex-4007-1"
+      "ex-3988-1"
     ],
     "practice": {
       "enabled": true,

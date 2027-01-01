@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-how-are-you-feeling",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -160,7 +160,23 @@
     "饭": "Characters:饭",
     "人": "Characters:人",
     "位": "Characters:位",
-    "部": "Characters:部"
+    "部": "Characters:部",
+    "公": "Characters:公",
+    "兴": "Characters:兴",
+    "内": "Characters:内",
+    "冷": "Characters:冷",
+    "园": "Characters:园",
+    "多": "Characters:多",
+    "对": "Characters:对",
+    "心": "Characters:心",
+    "恐": "Characters:恐",
+    "感": "Characters:感",
+    "慌": "Characters:慌",
+    "掩": "Characters:掩",
+    "管": "Characters:管",
+    "让": "Characters:让",
+    "趣": "Characters:趣",
+    "饰": "Characters:饰"
   },
   "sections": {
     "overview": {
@@ -233,7 +249,9 @@
               "hanzi": "我们一起跑步吧！",
               "pinyin": "wǒmen yìqǐ pǎobù ba!",
               "english": "Let's go running together!",
-              "teaching_note": "A short spoken example using 跑步."
+              "teaching_note": "A short spoken example using 跑步.",
+              "vocabulary_entry_id": "d3ed6186-ae9e-41ac-a63a-8ad917548c57",
+              "vocabulary_example_id": "3287dd30-0c23-52ab-bad2-2294b4d7ad8f"
             },
             {
               "id": "ex-415-2",
@@ -242,7 +260,66 @@
               "hanzi": "他每天早上跑步半个小时。",
               "pinyin": "tā měi tiān zǎoshang pǎobù bàn gè xiǎoshí.",
               "english": "He runs for half an hour every morning.",
-              "teaching_note": "A simple written example using 跑步."
+              "teaching_note": "A simple written example using 跑步.",
+              "vocabulary_entry_id": "d3ed6186-ae9e-41ac-a63a-8ad917548c57",
+              "vocabulary_example_id": "0cf1d660-5eaa-580f-94c3-b02a73ea879a"
+            },
+            {
+              "id": "ex-tatoeba-3206ab5b-5550-5727-9d79-c32bb932c8c8",
+              "hanzi": "不管天气多么冷，我每天都去公园跑步。",
+              "pinyin": "Bùguǎn tiānqì duōme lěng, wǒ měitiān dōu qù gōngyuán pǎobù.",
+              "english": "No matter how cold the weather is, I go to the park every day to run.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "d3ed6186-ae9e-41ac-a63a-8ad917548c57",
+              "vocabulary_example_id": "3206ab5b-5550-5727-9d79-c32bb932c8c8",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "10501705"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10501705,
+                  "author": "SecondInstance",
+                  "url": "https://tatoeba.org/en/sentences/show/10501705"
+                },
+                "english": {
+                  "id": 10501707,
+                  "author": "SecondInstance",
+                  "url": "https://tatoeba.org/en/sentences/show/10501707"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Bu4 guan3 tian1qi4 duo1me5 leng3, wo3 mei3tian1 dou1 qu4 gong1yuan2 pao3bu4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "1036a089ed99fc60f30d974ab525f5768a55f0335ac5ecc0f9a7493f569ab364",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -362,7 +439,9 @@
               "hanzi": "坐在这里真舒服！",
               "pinyin": "zuò zài zhèlǐ zhēn shūfu!",
               "english": "It is really comfortable to sit here!",
-              "teaching_note": "A short spoken example using 舒服."
+              "teaching_note": "A short spoken example using 舒服.",
+              "vocabulary_entry_id": "48e6f066-36c1-4ddb-9ba7-53db2ab45279",
+              "vocabulary_example_id": "439c2a34-c83a-5a99-a5a3-c1e39b3b3916"
             },
             {
               "id": "ex-436-2",
@@ -371,7 +450,66 @@
               "hanzi": "这个房间不大，但是很舒服。",
               "pinyin": "zhège fángjiān bú dà, dànshì hěn shūfu.",
               "english": "This room isn't big, but it's very comfortable.",
-              "teaching_note": "A simple written example using 舒服."
+              "teaching_note": "A simple written example using 舒服.",
+              "vocabulary_entry_id": "48e6f066-36c1-4ddb-9ba7-53db2ab45279",
+              "vocabulary_example_id": "52aada5a-9d52-5843-95e8-81a5cce7a700"
+            },
+            {
+              "id": "ex-tatoeba-61a1487c-1206-505d-b885-eb05af83370b",
+              "hanzi": "这药会让你舒服些。",
+              "pinyin": "Zhè yào huì ràng nǐ shūfu xiē.",
+              "english": "This medicine will give you some relief.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "48e6f066-36c1-4ddb-9ba7-53db2ab45279",
+              "vocabulary_example_id": "61a1487c-1206-505d-b885-eb05af83370b",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "8686694"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8686694,
+                  "author": "crescat",
+                  "url": "https://tatoeba.org/en/sentences/show/8686694"
+                },
+                "english": {
+                  "id": 56564,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/56564"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Zhe4 yao4 hui4 rang4 ni3 shu1fu5 xie1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "d0cf17ba023b48d08d589e1ecc7db346db91d91951027a3431af9417cbc6e215",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -492,7 +630,9 @@
               "hanzi": "你的眼睛怎么了？",
               "pinyin": "nǐ de yǎnjing zěnme le?",
               "english": "What happened to your eyes?",
-              "teaching_note": "A short spoken example using 眼睛."
+              "teaching_note": "A short spoken example using 眼睛.",
+              "vocabulary_entry_id": "54b3f54d-705a-4da0-8314-3ff7809ae4e2",
+              "vocabulary_example_id": "a74551fe-1821-5b5b-b75b-544b5c964184"
             },
             {
               "id": "ex-467-2",
@@ -501,7 +641,66 @@
               "hanzi": "这个女孩儿的眼睛很大。",
               "pinyin": "zhège nǚháir de yǎnjing hěn dà.",
               "english": "This girl has big eyes.",
-              "teaching_note": "A simple written example using 眼睛."
+              "teaching_note": "A simple written example using 眼睛.",
+              "vocabulary_entry_id": "54b3f54d-705a-4da0-8314-3ff7809ae4e2",
+              "vocabulary_example_id": "713166e4-ee9f-501d-bc9d-1fb96ef31c95"
+            },
+            {
+              "id": "ex-tatoeba-682147fa-9941-5593-9854-66e6bd4ffc9c",
+              "hanzi": "他的眼睛掩饰不了内心的恐慌。",
+              "pinyin": "Tā de yǎnjing yǎnshì buliǎo nèixīn de kǒnghuāng.",
+              "english": "His eyes betrayed his fear.",
+              "style": "written",
+              "register": "plain_written",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "54b3f54d-705a-4da0-8314-3ff7809ae4e2",
+              "vocabulary_example_id": "682147fa-9941-5593-9854-66e6bd4ffc9c",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1997127"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1997127,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1997127"
+                },
+                "english": {
+                  "id": 285810,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/285810"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 de5 yan3jing5 yan3shi4 bu5liao3 nei4xin1 de5 kong3huang1."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "6bbac6131fd0cb597d28828805585eb7d25041c6aea251c749f51630b3051e5d",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -621,7 +820,9 @@
               "hanzi": "你会游泳吗？",
               "pinyin": "nǐ huì yóuyǒng ma?",
               "english": "Can you swim?",
-              "teaching_note": "A short spoken example using 游泳."
+              "teaching_note": "A short spoken example using 游泳.",
+              "vocabulary_entry_id": "1b4b6b1c-178c-475f-941b-4568c9698a8b",
+              "vocabulary_example_id": "a4a4a313-df59-5c60-a111-e02816a0a4fc"
             },
             {
               "id": "ex-478-2",
@@ -630,7 +831,66 @@
               "hanzi": "哥哥每个星期都去游泳。",
               "pinyin": "gēge měi gè xīngqī dōu qù yóuyǒng.",
               "english": "My older brother goes swimming every week.",
-              "teaching_note": "A simple written example using 游泳."
+              "teaching_note": "A simple written example using 游泳.",
+              "vocabulary_entry_id": "1b4b6b1c-178c-475f-941b-4568c9698a8b",
+              "vocabulary_example_id": "fa21a00c-e837-5004-b8f5-a7e0d63cc113"
+            },
+            {
+              "id": "ex-tatoeba-d42f7812-1ced-5585-b2e0-4edb41efef69",
+              "hanzi": "他不会游泳。",
+              "pinyin": "Tā bù huì yóuyǒng.",
+              "english": "He can't swim.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "1b4b6b1c-178c-475f-941b-4568c9698a8b",
+              "vocabulary_example_id": "d42f7812-1ced-5585-b2e0-4edb41efef69",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "406690"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 406690,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/406690"
+                },
+                "english": {
+                  "id": 293929,
+                  "author": "CH",
+                  "url": "https://tatoeba.org/en/sentences/show/293929"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ta1 bu4 hui4 you2yong3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "dfc0ed1354fc97c9730eb8d2e5ccc9d415aaf864dc2022503797ef7c31dc651c",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -666,7 +926,9 @@
               "hanzi": "你今天运动了吗？",
               "pinyin": "nǐ jīntiān yùndòng le ma?",
               "english": "Did you exercise today?",
-              "teaching_note": "A short spoken example using 运动."
+              "teaching_note": "A short spoken example using 运动.",
+              "vocabulary_entry_id": "b2d734ad-f6c4-4e6f-97b7-016fc41f353b",
+              "vocabulary_example_id": "24c10093-3a55-5cf0-a341-76a8f46bf726"
             },
             {
               "id": "ex-485-2",
@@ -675,7 +937,66 @@
               "hanzi": "学生们每天上午都运动。",
               "pinyin": "xuéshēngmen měi tiān shàngwǔ dōu yùndòng.",
               "english": "The students exercise every morning.",
-              "teaching_note": "A simple written example using 运动."
+              "teaching_note": "A simple written example using 运动.",
+              "vocabulary_entry_id": "b2d734ad-f6c4-4e6f-97b7-016fc41f353b",
+              "vocabulary_example_id": "a030a2fd-01cd-5125-8a49-1b433129a80a"
+            },
+            {
+              "id": "ex-tatoeba-75f9b1ce-d1bc-5002-a833-f76639a190ec",
+              "hanzi": "我对运动不感兴趣。",
+              "pinyin": "Wǒ duì yùndòng bù gǎnxìngqù.",
+              "english": "I am not interested in sports.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "b2d734ad-f6c4-4e6f-97b7-016fc41f353b",
+              "vocabulary_example_id": "75f9b1ce-d1bc-5002-a833-f76639a190ec",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "3378139"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3378139,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/3378139"
+                },
+                "english": {
+                  "id": 3378140,
+                  "author": "_undertoad",
+                  "url": "https://tatoeba.org/en/sentences/show/3378140"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Wo3 dui4 yun4dong4 bu4 gan3xing4qu4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "ba1b0be72fbc2dcb3a92bdf625ed51737a1982a15f3f470125c193c3c360b03b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",

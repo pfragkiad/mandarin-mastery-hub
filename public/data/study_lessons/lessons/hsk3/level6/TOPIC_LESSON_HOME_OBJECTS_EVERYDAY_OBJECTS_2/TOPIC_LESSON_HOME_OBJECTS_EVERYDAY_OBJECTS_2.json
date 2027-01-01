@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-home-objects-everyday-objects-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -373,7 +373,9 @@
     "题": "Characters:题",
     "风": "Characters:风",
     "飞": "Characters:飞",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "可": "Characters:可",
+    "燃": "Characters:燃"
   },
   "sections": {
     "overview": {
@@ -414,7 +416,42 @@
               "hanzi": "您有火柴吗？",
               "pinyin": "Nín yǒu huǒchái ma?",
               "english": "Do you have a match?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6e4156d1-198a-5a49-baf3-1e3bf674f037",
+              "vocabulary_example_id": "9c481059-1687-58ab-b69a-ee8ce668f33a",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4198"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 676993,
+                  "author": "sysko",
+                  "url": "https://tatoeba.org/en/sentences/show/676993"
+                },
+                "english": {
+                  "id": 32525,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/32525"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f28ee8ef9331458233ff11f5615ad176288ae0c55d9a2e267fb658b021533b4b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4198-2",
@@ -423,7 +460,42 @@
               "hanzi": "最上面的抽屉里应该有一盒火柴。",
               "pinyin": "Zuì shàngmiàn de chōuti lǐ yīnggāi yǒu yī hé huǒchái.",
               "english": "There should be a box of matches in the top drawer.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6e4156d1-198a-5a49-baf3-1e3bf674f037",
+              "vocabulary_example_id": "d1166820-0fcf-5c86-aa31-0dd54a2a2d96",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4198"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 6956948,
+                  "author": "znc",
+                  "url": "https://tatoeba.org/en/sentences/show/6956948"
+                },
+                "english": {
+                  "id": 6954637,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/6954637"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fd5f9df141323df77dd0ae491517909f500e79d9a50b22d6897f1f59978df651",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -639,7 +711,42 @@
               "hanzi": "我需要胶水。",
               "pinyin": "Wǒ xūyào jiāoshuǐ.",
               "english": "I need glue.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fcd90f20-4ae5-5654-bee5-fb0b501f2caf",
+              "vocabulary_example_id": "c3828d03-267d-53ce-bf32-a6b6f5cf4509",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4274"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 5576802,
+                  "author": "verdastelo9604",
+                  "url": "https://tatoeba.org/en/sentences/show/5576802"
+                },
+                "english": {
+                  "id": 2631795,
+                  "author": "Joseph",
+                  "url": "https://tatoeba.org/en/sentences/show/2631795"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ca5cc50e8d563d51a687862f5db2f719e56a5b5cf9c402fbb12fd3e987f3e327",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4274-2",
@@ -648,7 +755,9 @@
               "hanzi": "学生用胶水将纸片粘在卡片上。",
               "pinyin": "Xuéshēng yòng jiāoshuǐ jiāng zhǐpiàn zhān zài kǎpiàn shàng.",
               "english": "The student used glue to stick the paper pieces onto the card.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "fcd90f20-4ae5-5654-bee5-fb0b501f2caf",
+              "vocabulary_example_id": "6051bb8d-fff5-5a04-ab04-76ac65e38ce2"
             }
           ]
         },
@@ -684,7 +793,42 @@
               "hanzi": "我们之间完了，把戒指还给我！",
               "pinyin": "Wǒmen zhījiān wánle, bǎ jièzhi huángěi wǒ!",
               "english": "It's over between us. Give me back my ring!",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c1c014cc-786f-5516-989a-ee0865fd9797",
+              "vocabulary_example_id": "23b4a2c9-fb2f-58e8-babc-66209764ec47",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4297"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 389792,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/389792"
+                },
+                "english": {
+                  "id": 1861,
+                  "author": "Swift",
+                  "url": "https://tatoeba.org/en/sentences/show/1861"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b782587f24c047c0a7ed1af89365832bbbc945237416122d17481e95d7654cc9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4297-2",
@@ -693,7 +837,9 @@
               "hanzi": "她把那枚银戒指妥善收藏起来。",
               "pinyin": "Tā bǎ nà méi yín jièzhi tuǒshàn shōucáng qǐlái.",
               "english": "She carefully stored away the silver ring.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c1c014cc-786f-5516-989a-ee0865fd9797",
+              "vocabulary_example_id": "befa250e-1b59-50dd-91a3-23366d094df0"
             }
           ]
         },
@@ -819,7 +965,42 @@
               "hanzi": "这种款式的帽子现在很流行。",
               "pinyin": "Zhèzhǒng kuǎnshì de màozi xiànzài hěn liúxíng.",
               "english": "This style of hat is now in fashion.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c6ec3fc4-d174-544b-9cc2-16e83699d59c",
+              "vocabulary_example_id": "c767ef69-b8ca-5282-88d2-f7ea872cffee",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4406"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332554,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332554"
+                },
+                "english": {
+                  "id": 59562,
+                  "author": "frpzzd",
+                  "url": "https://tatoeba.org/en/sentences/show/59562"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b3385a63be0c76a00091b2ef71d8a3678c8663b62d4c47533e06ea59d3966a34",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4406-2",
@@ -828,7 +1009,9 @@
               "hanzi": "新款服装的款式更加简洁。",
               "pinyin": "Xīnkuǎn fúzhuāng de kuǎnshì gèngjiā jiǎnjié.",
               "english": "The new clothing designs are simpler.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c6ec3fc4-d174-544b-9cc2-16e83699d59c",
+              "vocabulary_example_id": "ac8b8af3-9203-59d8-811e-c3624140b853"
             }
           ]
         },
@@ -1038,22 +1221,58 @@
           ],
           "examples": [
             {
-              "id": "ex-4540-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他们要发送木材给我们。",
-              "pinyin": "Tāmen yào fāsòng mùcái gěi wǒmen.",
-              "english": "They will send us lumber.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4540-2",
+              "id": "ex-tatoeba-ffa6cb63-659b-5e5f-aebe-20141c8cb180",
+              "hanzi": "木材可燃。",
+              "pinyin": "Mùcái kěrán.",
+              "english": "Wood burns.",
               "style": "written",
               "register": "plain_written",
-              "hanzi": "现在正缺良好的建筑木材。",
-              "pinyin": "Xiànzài zhèng quē liánghǎo de jiànzhù mùcái.",
-              "english": "There is a shortage of good building wood.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "3c605372-3fa5-5f43-a941-6da7152fafd8",
+              "vocabulary_example_id": "ffa6cb63-659b-5e5f-aebe-20141c8cb180",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "826256"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 826256,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/826256"
+                },
+                "english": {
+                  "id": 323576,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/323576"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Mu4cai2 ke3ran2."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "981449766f88e1402bbd86706ddc32001be0e8d6001f608ae105222def52345c",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-society-government-law-government-politics-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -393,16 +393,9 @@
               "hanzi": "你哥哥还在军队服役吗？",
               "pinyin": "Nǐ gēge hái zài jūnduì fúyì ma?",
               "english": "Is your elder brother still serving in the army?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4357-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "韩国随着朝鲜的外患而在边界附近集结军队。",
-              "pinyin": "Hánguó suízhe cháoxiǎn de wàihuàn ér zài biānjiè fùjìn jíjié jūnduì.",
-              "english": "As North Korea displays aggression, South Korea concentrates its forces near the border.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "6579dbea-017c-57a5-b196-1aa07c24cdab",
+              "vocabulary_example_id": "d9470503-031a-5f93-ad4d-8d537f7c7616"
             }
           ]
         },
@@ -573,7 +566,42 @@
               "hanzi": "很快，城市就被士兵占领了。",
               "pinyin": "Hěn kuài, chéngshì jiù bèi shìbīng zhànlǐng le.",
               "english": "The city was soon occupied by the soldiers.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b08e7dcf-d1eb-52f1-a87f-914f466a8fa8",
+              "vocabulary_example_id": "14ea5cb2-a859-5f45-8240-e45ef34c89c3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4796"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 334298,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/334298"
+                },
+                "english": {
+                  "id": 47355,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/47355"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f43b961b4c2b50f130815487ea4c28fae95e46e1802c8a6d9038de6aadd583b6",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4796-2",
@@ -582,7 +610,9 @@
               "hanzi": "士兵帮助村民搬运救援物资。",
               "pinyin": "Shìbīng bāngzhù cūnmín bānyùn jiùyuán wùzī.",
               "english": "The soldiers helped villagers carry relief supplies.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b08e7dcf-d1eb-52f1-a87f-914f466a8fa8",
+              "vocabulary_example_id": "0f0d0d63-d81b-5bda-bcce-c815f8c15bf9"
             }
           ]
         },
@@ -618,7 +648,42 @@
               "hanzi": "他试图扩大自己的势力范围。",
               "pinyin": "Tā shìtú kuòdà zìjǐ de shìlì fànwéi.",
               "english": "He tried to enlarge his sphere of influence.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b31b3661-a5f2-5ea8-b557-f25e6d14d19c",
+              "vocabulary_example_id": "2526697b-1883-5767-9010-0137b9074a7d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4798"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1883635,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1883635"
+                },
+                "english": {
+                  "id": 300296,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/300296"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "1eb93760306029bc678703f06129874619826ff43fff4340d9a60fc127de5e37",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4798-2",
@@ -627,7 +692,9 @@
               "hanzi": "小说描写了两股势力的冲突。",
               "pinyin": "Xiǎoshuō miáoxiě le liǎnggǔ shìlì de chōngtū.",
               "english": "The novel depicts a conflict between two opposing forces.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "b31b3661-a5f2-5ea8-b557-f25e6d14d19c",
+              "vocabulary_example_id": "c7757fc0-1509-5a1d-a832-ce2d40bc2014"
             }
           ]
         },
@@ -663,16 +730,96 @@
               "hanzi": "我见到了王子真人。",
               "pinyin": "Wǒ jiàndào le wángzǐ zhēnrén.",
               "english": "I met the prince himself.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7fa4189e-c523-5912-bba8-18856989b084",
+              "vocabulary_example_id": "537979b9-e738-554e-98c2-9916185797ca",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4960"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 791493,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/791493"
+                },
+                "english": {
+                  "id": 256311,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/256311"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "ff6ae2acf9974022e2f21653ef0bb5b8564fd1abe2053b631176e2f906f6dd1f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
-              "id": "ex-4960-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "威廉王子是英国王位第二顺位继承人。",
-              "pinyin": "Wēilián wángzǐ shì yīngguó wángwèi dì'èr shùnwèi jìchéngrén.",
-              "english": "Prince William is second in line to the English throne.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "id": "ex-tatoeba-cd5943d6-86a4-5698-a13f-40da3e506ebf",
+              "hanzi": "王子继承了王位。",
+              "pinyin": "Wángzǐ jìchéng le wángwèi.",
+              "english": "The prince succeeded to the throne.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "7fa4189e-c523-5912-bba8-18856989b084",
+              "vocabulary_example_id": "cd5943d6-86a4-5698-a13f-40da3e506ebf",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "845127"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 845127,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/845127"
+                },
+                "english": {
+                  "id": 25624,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/25624"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Wang2zi3 ji4cheng2 le5 wang2wei4."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "0d9ef2642bfa560b3d87c83beb84314d1a6fc91004f471d0ba26dfb728a52320",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -708,7 +855,42 @@
               "hanzi": "放下你们的武器。",
               "pinyin": "Fàngxià nǐmen de wǔqì.",
               "english": "Put down your weapons.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f7388dba-729d-56e3-994c-600ca78fc410",
+              "vocabulary_example_id": "c5454a85-5d4b-554e-b35c-9d70e53dba01",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4998"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 344205,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/344205"
+                },
+                "english": {
+                  "id": 3636142,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/3636142"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "14526f2acf97b5819a4b87ab868705efc2c27f4de1d81d6dc8887745f56e89e8",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4998-2",
@@ -717,7 +899,42 @@
               "hanzi": "熟练的士兵知道怎么以他们的环境为武器。",
               "pinyin": "Shúliàn de shìbīng zhīdào zěnme yǐ tāmen de huánjìng wéi wǔqì.",
               "english": "Skilled soldiers know how to use their environment as a weapon.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "f7388dba-729d-56e3-994c-600ca78fc410",
+              "vocabulary_example_id": "b49e3544-995f-5694-8810-7acde9547413",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4998"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 751264,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/751264"
+                },
+                "english": {
+                  "id": 751265,
+                  "author": "eastasiastudent",
+                  "url": "https://tatoeba.org/en/sentences/show/751265"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "fcdb94d6aeac85f4616982b1ed5c60156e9417e5a7f33a0988c31e39d054f574",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -754,7 +971,42 @@
               "hanzi": "我会战斗到最后一口气。",
               "pinyin": "Wǒ huì zhàndòu dào zuìhòu yìkǒuqì.",
               "english": "I will fight to the last breath.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "84115371-d540-5829-91ce-c93cf979a496",
+              "vocabulary_example_id": "1df2bef0-b74b-555f-9469-64912a3f067b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5262"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335838,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335838"
+                },
+                "english": {
+                  "id": 258022,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/258022"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e90069d5720f35a8e2af3dec4ae5d4b24c35789b19b681cab3b929675e7d3c33",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5262-2",
@@ -763,7 +1015,42 @@
               "hanzi": "尽管受了伤，他们还是继续战斗。",
               "pinyin": "Jǐnguǎn shòu le shāng, tāmen háishi jìxù zhàndòu.",
               "english": "Though wounded, they continued to fight.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "84115371-d540-5829-91ce-c93cf979a496",
+              "vocabulary_example_id": "c134c29e-ab16-5e8b-a542-6cc50fc07b8d",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5262"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335837,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335837"
+                },
+                "english": {
+                  "id": 62609,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/62609"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a4524264bd760ec8b119239c96f3d80e20f56a001456122cd419d3b5535163a8",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -838,22 +1125,15 @@
           ],
           "examples": [
             {
-              "id": "ex-5387-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "董事会一致决定任命她为执行总裁。",
-              "pinyin": "Dǒngshìhuì yízhì juédìng rènmìng tā wèi zhíxíng zǒngcái.",
-              "english": "The board unanimously decided to appoint her as CEO.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5387-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "公司总裁宣布了新的发展计划。",
               "pinyin": "Gōngsī zǒngcái xuānbù le xīn de fāzhǎn jìhuà.",
               "english": "The company president announced a new development plan.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "95ece18b-f46b-504f-9c91-aad5d62c28bc",
+              "vocabulary_example_id": "d8967f3a-507f-57b3-8eb3-9b1bc8dbd05b"
             }
           ]
         },
@@ -889,7 +1169,42 @@
               "hanzi": "他是这个国家的总理。",
               "pinyin": "Tā shì zhège guójiā de zǒnglǐ.",
               "english": "He is the prime minister of this country.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0275cf34-df48-5d39-bc61-acd19155cb7b",
+              "vocabulary_example_id": "fc153b8a-3a20-5106-bddd-4986978c60b6",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5389"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3713331,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3713331"
+                },
+                "english": {
+                  "id": 3713332,
+                  "author": "trieuho",
+                  "url": "https://tatoeba.org/en/sentences/show/3713332"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c00350f8998838bc603824066963d7d49dc1118e1580157062730be7f2047d05",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-5389-2",
@@ -898,7 +1213,9 @@
               "hanzi": "总理会见了来访的代表团。",
               "pinyin": "Zǒnglǐ huìjiàn le láifǎng de dàibiǎo tuán.",
               "english": "The prime minister met the visiting delegation.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "0275cf34-df48-5d39-bc61-acd19155cb7b",
+              "vocabulary_example_id": "26215549-b6b5-51b3-adee-8734cff0f4d9"
             }
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-office-and-leave",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -193,7 +193,12 @@
     "非": "Characters:非",
     "面": "Characters:面",
     "题": "Characters:题",
-    "馆": "Characters:馆"
+    "馆": "Characters:馆",
+    "么": "Characters:么",
+    "什": "Characters:什",
+    "任": "Characters:任",
+    "胜": "Characters:胜",
+    "觉": "Characters:觉"
   },
   "sections": {
     "overview": {
@@ -225,7 +230,9 @@
               "hanzi": "办公室在哪儿？",
               "pinyin": "bàngōngshì zài nǎr?",
               "english": "Where is the office?",
-              "teaching_note": "Short everyday spoken use of 办公室."
+              "teaching_note": "Short everyday spoken use of 办公室.",
+              "vocabulary_entry_id": "a2126d67-60ac-5f09-afaf-711a1ea2fd31",
+              "vocabulary_example_id": "f36c943b-a498-59df-81e0-44e3de7d47b1"
             },
             {
               "id": "ex-0512-2",
@@ -234,7 +241,66 @@
               "hanzi": "老师正在办公室工作。",
               "pinyin": "lǎoshī zhèngzài bàngōngshì gōngzuò.",
               "english": "The teacher is working in the office.",
-              "teaching_note": "Simple descriptive or narrative use of 办公室."
+              "teaching_note": "Simple descriptive or narrative use of 办公室.",
+              "vocabulary_entry_id": "a2126d67-60ac-5f09-afaf-711a1ea2fd31",
+              "vocabulary_example_id": "316ef696-12e3-527f-a239-129a0d68a082"
+            },
+            {
+              "id": "ex-tatoeba-db2c8e74-037a-54d0-9893-f4774c82e20a",
+              "hanzi": "您为什么没去办公室？",
+              "pinyin": "Nín wèishénme méi qù bàngōngshì?",
+              "english": "Why did you not go to the office?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "a2126d67-60ac-5f09-afaf-711a1ea2fd31",
+              "vocabulary_example_id": "db2c8e74-037a-54d0-9893-f4774c82e20a",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "2052235"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2052235,
+                  "author": "cranewang",
+                  "url": "https://tatoeba.org/en/sentences/show/2052235"
+                },
+                "english": {
+                  "id": 16452,
+                  "author": "Swift",
+                  "url": "https://tatoeba.org/en/sentences/show/16452"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Nin2 wei4shen2me5 mei2 qu4 ban4gong1shi4?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "45df8a11d2e30569806072fb1ea506a4b3accf2db291abd26d67c76c1fb03bc2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -268,7 +334,9 @@
               "hanzi": "这里的服务很好。",
               "pinyin": "zhèlǐ de fúwù hěn hǎo.",
               "english": "The service here is very good.",
-              "teaching_note": "Short everyday spoken use of 服务."
+              "teaching_note": "Short everyday spoken use of 服务.",
+              "vocabulary_entry_id": "d15d40fb-7cde-53b1-bf54-acea82a12b2f",
+              "vocabulary_example_id": "c05a993c-9f7a-5d88-99eb-e2a6ab0cdfb0"
             },
             {
               "id": "ex-0632-2",
@@ -277,7 +345,66 @@
               "hanzi": "这家宾馆的服务很好。",
               "pinyin": "zhè jiā bīnguǎn de fúwù hěn hǎo.",
               "english": "This hotel has good service.",
-              "teaching_note": "Simple descriptive or narrative use of 服务."
+              "teaching_note": "Simple descriptive or narrative use of 服务.",
+              "vocabulary_entry_id": "d15d40fb-7cde-53b1-bf54-acea82a12b2f",
+              "vocabulary_example_id": "59e99ab6-6049-5c9e-bc74-0ce579796337"
+            },
+            {
+              "id": "ex-tatoeba-adc5896b-5673-5760-a54e-41a79f52e729",
+              "hanzi": "有人为您服务吗？",
+              "pinyin": "Yǒurén wèi nín fúwù ma?",
+              "english": "Are you being served?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "d15d40fb-7cde-53b1-bf54-acea82a12b2f",
+              "vocabulary_example_id": "adc5896b-5673-5760-a54e-41a79f52e729",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1218191"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1218191,
+                  "author": "U2FS",
+                  "url": "https://tatoeba.org/en/sentences/show/1218191"
+                },
+                "english": {
+                  "id": 1218064,
+                  "author": "PeterR",
+                  "url": "https://tatoeba.org/en/sentences/show/1218064"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "You3ren2 wei4 nin2 fu2wu4 ma5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "27117addfc1d1b5cb3590cc4929c3fbcb808e3a96a32df47b338fec81b45ad21",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "introduced",
@@ -699,7 +826,9 @@
               "hanzi": "我今天要工作。",
               "pinyin": "wǒ jīntiān yào gōngzuò.",
               "english": "I have to work today.",
-              "teaching_note": "要 can express necessity or a planned action; context determines how strong “have to” is."
+              "teaching_note": "要 can express necessity or a planned action; context determines how strong “have to” is.",
+              "vocabulary_entry_id": "779b9fae-6033-4f39-9ed4-6df54856643a",
+              "vocabulary_example_id": "13e8312e-4207-4062-bf9e-b411f3a0538f"
             },
             {
               "id": "ex-0062-2",
@@ -708,7 +837,66 @@
               "hanzi": "妈妈在医院工作。",
               "pinyin": "māma zài yīyuàn gōngzuò.",
               "english": "Mom works at a hospital.",
-              "teaching_note": "Family or daily-life description using 工作 without advanced grammar."
+              "teaching_note": "Family or daily-life description using 工作 without advanced grammar.",
+              "vocabulary_entry_id": "779b9fae-6033-4f39-9ed4-6df54856643a",
+              "vocabulary_example_id": "2d68445f-4bbd-5c92-a269-191adeed6779"
+            },
+            {
+              "id": "ex-tatoeba-e190fa15-d0e8-5db4-8575-1c479695d005",
+              "hanzi": "你觉得我能胜任那个工作吗？",
+              "pinyin": "Nǐ juéde wǒ néng shèngrèn nàge gōngzuò ma?",
+              "english": "Do you think I'm qualified for that job?",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "779b9fae-6033-4f39-9ed4-6df54856643a",
+              "vocabulary_example_id": "e190fa15-d0e8-5db4-8575-1c479695d005",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "1944847"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1944847,
+                  "author": "bigfatpanda",
+                  "url": "https://tatoeba.org/en/sentences/show/1944847"
+                },
+                "english": {
+                  "id": 953222,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/953222"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Ni3 jue2de5 wo3 neng2 sheng4ren4 na4ge5 gong1zuo4 ma5?"
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "44ddde6a6e834dc21134467c5a4087d30e46d3edc68db35486086593bcbe84fd",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",
@@ -743,7 +931,9 @@
               "hanzi": "她在一家公司上班。",
               "pinyin": "tā zài yì jiā gōngsī shàngbān.",
               "english": "She works for a company.",
-              "teaching_note": "家 classifies companies; 一 is pronounced yì before first-tone 家."
+              "teaching_note": "家 classifies companies; 一 is pronounced yì before first-tone 家.",
+              "vocabulary_entry_id": "ec2f08cc-e0f4-42d2-b32b-bd2c96ed3fbe",
+              "vocabulary_example_id": "f26d0c1d-3c4f-4b5b-9c47-4ed1f551fa28"
             },
             {
               "id": "ex-0063-2",
@@ -752,7 +942,66 @@
               "hanzi": "公司里有很多人。",
               "pinyin": "gōngsī lǐ yǒu hěn duō rén.",
               "english": "There are many people at the company.",
-              "teaching_note": "Short beginner-level description illustrating 公司 in context."
+              "teaching_note": "Short beginner-level description illustrating 公司 in context.",
+              "vocabulary_entry_id": "ec2f08cc-e0f4-42d2-b32b-bd2c96ed3fbe",
+              "vocabulary_example_id": "3c283cf1-3fb9-5f27-9ffb-01328a6e6a31"
+            },
+            {
+              "id": "ex-tatoeba-25427044-d831-5636-a918-8d752dab4fec",
+              "hanzi": "在她的公司里，我感觉很好。",
+              "pinyin": "Zài tā de gōngsī lǐ, wǒ gǎnjué hěn hǎo.",
+              "english": "I feel happy in her firm.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "ec2f08cc-e0f4-42d2-b32b-bd2c96ed3fbe",
+              "vocabulary_example_id": "25427044-d831-5636-a918-8d752dab4fec",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "4270713"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4270713,
+                  "author": "notabene",
+                  "url": "https://tatoeba.org/en/sentences/show/4270713"
+                },
+                "english": {
+                  "id": 7830348,
+                  "author": "sharris123",
+                  "url": "https://tatoeba.org/en/sentences/show/7830348"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": null,
+                    "markedReviewed": false,
+                    "text": "Zai4 ta1 de5 gong1si1 li3, wo3 gan3jue2 hen3 hao3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "review-500",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/review-500/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "895a8ce9706eafe10b3261a280a9c2cc248f17b3a87839cba367601a4b86dfe3",
+                  "applicationEvidence": "importer/data/tatoeba/word-review/review-500-application.json",
+                  "applicationEvidenceSha256": "191e60f34eaa63def246d1f16fbe124e9b36bd3fc88e792bda7605279c8d3158",
+                  "bindingSha256": "4c23706675c5fca36cf22046331eb3ed0912184e4985fbcf55999156d6ef8448",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false,
+                  "pinyin": "Application-checked returned AI transcription; raw source transcription retained separately",
+                  "tokenAlignment": "paired"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ],
           "learning_role": "reviewed",

@@ -1,5 +1,12 @@
 # Audit and review reports
 
+[Lesson example reconciliation](lesson-example-reconciliation.md) closes all 536
+topic-item discrepancies from the frontend resync audit in a separate source-bound
+pass: 312 selected Pass occurrences added, 277 exact held copies removed, all
+6,011 items/12,057 tuples equal to Vocabulary. The
+[complete audit](lesson-example-reconciliation.json) retains exact decisions and
+bindings; pinned source ZIPs/Core schemas and Vocabulary records are unchanged.
+
 [Start / grouped Vocabulary sync review](frontend-resync-audit.md) rechecks the
 previous frontend batches against the restored Roadpath design, fixes three
 grouping integration gaps, and separates local validation from the older

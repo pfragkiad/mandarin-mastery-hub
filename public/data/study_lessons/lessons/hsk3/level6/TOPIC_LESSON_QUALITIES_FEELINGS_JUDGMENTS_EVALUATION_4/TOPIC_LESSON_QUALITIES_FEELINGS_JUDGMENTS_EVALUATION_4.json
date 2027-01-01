@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-4",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -413,7 +413,9 @@
     "饮": "Characters:饮",
     "马": "Characters:马",
     "高": "Characters:高",
-    "齐": "Characters:齐"
+    "齐": "Characters:齐",
+    "喜": "Characters:喜",
+    "欢": "Characters:欢"
   },
   "sections": {
     "overview": {
@@ -590,16 +592,96 @@
               "hanzi": "要这么做，你需要冒险。",
               "pinyin": "Yào zhème zuò, nǐ xūyào màoxiǎn.",
               "english": "In order to do that, you have to take risks.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7757c43c-a73b-58fb-b409-417329ac72f6",
+              "vocabulary_example_id": "7e8635cc-55cd-5fc2-9869-c4f7d58d2329",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4494"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 501339,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/501339"
+                },
+                "english": {
+                  "id": 1366,
+                  "author": "Zifre",
+                  "url": "https://tatoeba.org/en/sentences/show/1366"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b71660d18c93f38fa024fd47fc7d43fc7897af3ace707d145e3a3a89c41070c3",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
-              "id": "ex-4494-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "他写了一本关于丛林冒险的书。",
-              "pinyin": "Tā xiě le yī běn guānyú cónglín màoxiǎn de shū.",
-              "english": "He wrote a book about a jungle adventure.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "id": "ex-tatoeba-c91f0d75-3b63-5749-846a-87c451297bf0",
+              "hanzi": "他喜欢冒险。",
+              "pinyin": "Tā xǐhuan màoxiǎn.",
+              "english": "He likes adventure.",
+              "style": "conversational",
+              "register": "neutral_spoken",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "7757c43c-a73b-58fb-b409-417329ac72f6",
+              "vocabulary_example_id": "c91f0d75-3b63-5749-846a-87c451297bf0",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "335025"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 335025,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/335025"
+                },
+                "english": {
+                  "id": 303714,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/303714"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Ta1 xi3huan5 mao4xian3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "7732e36f97b8e74301a49a2b75dfb7c7a58ba0c6f7eedb5a04fad21f074de798",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -635,7 +717,42 @@
               "hanzi": "今天你看起来很迷人啊。",
               "pinyin": "Jīntiān nǐ kànqǐlai hěn mírén a.",
               "english": "You look very charming today.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1683122e-8f8d-5649-adc6-ef90bab9c210",
+              "vocabulary_example_id": "e69bf754-7374-524b-a445-26a291f1c31e",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4501"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1992644,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/1992644"
+                },
+                "english": {
+                  "id": 16136,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/16136"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5e9e39767399758b7759934d03c3afbd080e926f1eab355b76baa4377e5b813b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4501-2",
@@ -644,7 +761,42 @@
               "hanzi": "秋天的森林五彩斑斓，景色十分迷人。",
               "pinyin": "Qiūtiān de sēnlín wǔcǎi bānlán, jǐngsè shífēn mírén.",
               "english": "The forest in the fall is splendidly colorful, a thoroughly enchanting sight.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1683122e-8f8d-5649-adc6-ef90bab9c210",
+              "vocabulary_example_id": "3856cf83-a4e2-5923-a4e4-c0777266db23",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4501"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 14028311,
+                  "author": "enclectm",
+                  "url": "https://tatoeba.org/en/sentences/show/14028311"
+                },
+                "english": {
+                  "id": 14028312,
+                  "author": "enclectm",
+                  "url": "https://tatoeba.org/en/sentences/show/14028312"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "767370b085a2a703472534b6e2351a9331f84487bc8a6d935c18edbe64e7fada",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -770,7 +922,42 @@
               "hanzi": "今晚的夜空星光非常明亮。",
               "pinyin": "Jīnwǎn de yèkōng xīngguāng fēicháng míngliàng.",
               "english": "The stars are shining very brightly in the sky tonight.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d12a2404-c6ea-5f7b-94d6-1d576ed5ccf7",
+              "vocabulary_example_id": "9e73d6e3-4538-5ca4-9aff-dd8ccb1d5a48",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4527"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 781539,
+                  "author": "Martha",
+                  "url": "https://tatoeba.org/en/sentences/show/781539"
+                },
+                "english": {
+                  "id": 3054436,
+                  "author": "WestofEden",
+                  "url": "https://tatoeba.org/en/sentences/show/3054436"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "812e0f1f1f454342184af1a52110a8d89bd5449de5ce3cc3140e96153500b7f4",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4527-2",
@@ -779,7 +966,9 @@
               "hanzi": "海边的沙子在阳光下显得十分明亮。",
               "pinyin": "Hǎibiān de shāzi zài yángguāng xià xiǎnde shífēn míngliàng.",
               "english": "The sand on the beach looked very bright in the sunlight.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "d12a2404-c6ea-5f7b-94d6-1d576ed5ccf7",
+              "vocabulary_example_id": "1d1762f8-f541-5c37-9a94-4fb3bdc9969f"
             }
           ]
         },
@@ -906,7 +1095,42 @@
               "hanzi": "所有的动物都是平等的。",
               "pinyin": "Suǒyǒu de dòngwù dōu shì píngděng de.",
               "english": "All animals are equal.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dba6b949-d524-5254-85c7-2b3d141a14ae",
+              "vocabulary_example_id": "68801a73-edd1-5bca-bbd1-096e89daf4a4",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4597"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2777861,
+                  "author": "iMaple",
+                  "url": "https://tatoeba.org/en/sentences/show/2777861"
+                },
+                "english": {
+                  "id": 2774903,
+                  "author": "Tepan",
+                  "url": "https://tatoeba.org/en/sentences/show/2774903"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "c49cf6de493d6900e0bd201c7150c047a2aca7721c86380e23474b32250bea27",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4597-2",
@@ -915,7 +1139,9 @@
               "hanzi": "每位成员都享有平等的机会。",
               "pinyin": "Měi wèi chéngyuán dōu xiǎngyǒu píngděng de jīhuì.",
               "english": "Every member enjoys equal opportunities.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "dba6b949-d524-5254-85c7-2b3d141a14ae",
+              "vocabulary_example_id": "be00cb50-4301-5be2-9da8-dc02a23f9044"
             }
           ]
         },
@@ -943,26 +1169,7 @@
               "entry_id": 4598
             }
           ],
-          "examples": [
-            {
-              "id": "ex-4598-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "她只是一个平凡的小女孩。",
-              "pinyin": "Tā zhǐshì yīge píngfán de xiǎonǚ hái.",
-              "english": "She is just an ordinary girl.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4598-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "生活真正的艺术是在平凡中看到不平凡。",
-              "pinyin": "Shēnghuó zhēnzhèng de yìshù shì zài píngfán zhōngkàn dào bù píngfán.",
-              "english": "True art of life is to see the extraordinary amongst the ordinary.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            }
-          ]
+          "examples": []
         },
         {
           "id": "w-4606",
@@ -996,7 +1203,42 @@
               "hanzi": "我迫切需要冷饮。",
               "pinyin": "Wǒ pòqiè xūyào lěngyǐn.",
               "english": "I'm dying for a cold drink.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "478d77fc-33a0-53e4-b56a-8b7aaee8236b",
+              "vocabulary_example_id": "5b700a9a-784f-51d7-9e41-56b1e1d6d797",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4606"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1450467,
+                  "author": "asosan",
+                  "url": "https://tatoeba.org/en/sentences/show/1450467"
+                },
+                "english": {
+                  "id": 262251,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/262251"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "269928fdb47ff804465d9285bfb1be32a54c2f39ebb6ac14fa5f32932453c209",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4606-2",
@@ -1005,7 +1247,9 @@
               "hanzi": "村民迫切希望修复受损道路。",
               "pinyin": "Cūnmín pòqiè xīwàng xiūfù shòusǔn dàolù.",
               "english": "The villagers urgently hoped to repair the damaged road.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "478d77fc-33a0-53e4-b56a-8b7aaee8236b",
+              "vocabulary_example_id": "9fad6107-20f6-5c0d-9878-5666b438714e"
             }
           ]
         },
@@ -1221,7 +1465,42 @@
               "hanzi": "他有极大的潜力。",
               "pinyin": "Tā yǒu jídà de qiánlì.",
               "english": "He has enormous potential.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ea61e8f3-7f67-586a-9f2d-1540df9a8c80",
+              "vocabulary_example_id": "a15407a0-2f71-5c2f-978b-8c36b4edc273",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4639"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 805205,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/805205"
+                },
+                "english": {
+                  "id": 4091839,
+                  "author": "andymakespasta",
+                  "url": "https://tatoeba.org/en/sentences/show/4091839"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "3bf389986314e3f74ac970b4c2af19c1a3d6131c4b812e2018b45b32b9190b14",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4639-2",
@@ -1230,7 +1509,9 @@
               "hanzi": "研究表明，这种材料具有广泛的应用潜力。",
               "pinyin": "Yánjiū biǎomíng, zhèzhǒng cáiliào jùyǒu guǎngfàn de yìngyòng qiánlì.",
               "english": "Research shows that this material has broad potential applications.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ea61e8f3-7f67-586a-9f2d-1540df9a8c80",
+              "vocabulary_example_id": "ff6a6738-4140-5bf9-8dce-618d00636fd5"
             }
           ]
         },
@@ -1267,7 +1548,42 @@
               "hanzi": "你肯定比以前强壮。",
               "pinyin": "Nǐ kěndìng bǐ yǐqián qiángzhuàng.",
               "english": "You've definitely gotten stronger.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bacb130d-65db-5612-b369-b49e459a91c9",
+              "vocabulary_example_id": "5a33d34e-f78f-5b7d-b59f-8b327aed3f32",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4642"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9415193,
+                  "author": "BobbyLee",
+                  "url": "https://tatoeba.org/en/sentences/show/9415193"
+                },
+                "english": {
+                  "id": 2955091,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2955091"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a505082888687c28b30b1e8b3b4e93219df3126e29f5252020d326aa23ee94c5",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4642-2",
@@ -1276,7 +1592,9 @@
               "hanzi": "这匹强壮的马能拉动重车。",
               "pinyin": "Zhè pǐ qiángzhuàng de mǎnéng lādòng zhòngchē.",
               "english": "This strong horse can pull a heavy cart.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "bacb130d-65db-5612-b369-b49e459a91c9",
+              "vocabulary_example_id": "87f6de06-ba76-5092-95dc-97f05502a6c6"
             }
           ]
         },
@@ -1312,7 +1630,42 @@
               "hanzi": "好巧妙啊。",
               "pinyin": "Hǎo qiǎomiào a.",
               "english": "That's clever.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "85bdd229-6fff-5c0f-b407-d0b5fba56460",
+              "vocabulary_example_id": "ca318824-7cde-5cfe-a0e9-b7e22cb15597",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4647"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 805579,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/805579"
+                },
+                "english": {
+                  "id": 1357082,
+                  "author": "sacredceltic",
+                  "url": "https://tatoeba.org/en/sentences/show/1357082"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "60509436fbd1a1c0147965ec7571fa20a174d35911a24783c22f60e08c1e2bcd",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4647-2",
@@ -1321,7 +1674,9 @@
               "hanzi": "巧妙的设计节省了室内空间。",
               "pinyin": "Qiǎomiào de shèjì jiéshěng le shì nèi kōngjiān.",
               "english": "The clever design saved indoor space.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "85bdd229-6fff-5c0f-b407-d0b5fba56460",
+              "vocabulary_example_id": "c09a6d19-c573-54bf-9aa7-3543e9e297ff"
             }
           ]
         }

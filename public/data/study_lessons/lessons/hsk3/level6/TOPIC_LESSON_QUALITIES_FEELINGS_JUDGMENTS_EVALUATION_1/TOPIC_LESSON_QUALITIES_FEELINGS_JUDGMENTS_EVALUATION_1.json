@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-qualities-feelings-judgments-evaluation-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -690,7 +690,42 @@
               "hanzi": "夏天总是闷热而又潮湿。",
               "pinyin": "Xiàtiān zǒngshì mēnrè ér yòu cháoshī.",
               "english": "Summer is always hot and humid.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c9a68858-719f-5a24-97a5-ef4e4a8f2c30",
+              "vocabulary_example_id": "aa00c791-216c-50cf-be1e-099a2cc9b138",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3745"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 10024462,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/10024462"
+                },
+                "english": {
+                  "id": 10055156,
+                  "author": "sundown",
+                  "url": "https://tatoeba.org/en/sentences/show/10055156"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4bf92069092fa9dc43fdd832ec7b8dedecad9f76c7e4dbac8ce9789099d0c091",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3745-2",
@@ -699,7 +734,9 @@
               "hanzi": "连续降雨使地下室变得潮湿。",
               "pinyin": "Liánxù jiàngyǔ shǐ dìxià shì biàn de cháoshī.",
               "english": "Continuous rain made the basement damp.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "c9a68858-719f-5a24-97a5-ef4e4a8f2c30",
+              "vocabulary_example_id": "955cf0cc-c7af-51ec-b087-f282659737b3"
             }
           ]
         },
@@ -735,7 +772,42 @@
               "hanzi": "她的脚步沉重地落在木地板上。",
               "pinyin": "Tā de jiǎobù chénzhòng de luò zài mù dìbǎn shàng.",
               "english": "Her footsteps fell ponderously on the wooden floor.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e6377e5c-d56f-54a0-96bb-6843b6a1d924",
+              "vocabulary_example_id": "7fabb174-217c-5a90-a565-dfd83044d908",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3750"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8791841,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8791841"
+                },
+                "english": {
+                  "id": 2024729,
+                  "author": "darinmex",
+                  "url": "https://tatoeba.org/en/sentences/show/2024729"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2cb38a67caa64ee228341a099481926422a53f0002a072af6e4d14e1a91c8d63",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3750-2",
@@ -744,7 +816,9 @@
               "hanzi": "他迈着沉重的脚步走出病房。",
               "pinyin": "Tā mài zhe chénzhòng de jiǎobù zǒuchū bìngfáng.",
               "english": "He left the hospital room with heavy steps.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "e6377e5c-d56f-54a0-96bb-6843b6a1d924",
+              "vocabulary_example_id": "937263b0-a755-5707-9560-4bcc83ea849a"
             }
           ]
         },
@@ -781,7 +855,42 @@
               "hanzi": "冲动是魔鬼。",
               "pinyin": "Chōngdòng shì móguǐ.",
               "english": "Impulsiveness is the devil.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "94782435-12d0-5e48-8728-450966936593",
+              "vocabulary_example_id": "23390c5c-98c9-57bf-96dd-17da04843ac3",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3773"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2615163,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2615163"
+                },
+                "english": {
+                  "id": 2628656,
+                  "author": "yarrow",
+                  "url": "https://tatoeba.org/en/sentences/show/2628656"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "46389742de92ed15b64cc6f49594f33dd4d68c08fb1c8b13d7f5edb5e8bcdf7d",
+                  "spokenSuitability": "context_dependent",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3773-2",
@@ -790,7 +899,9 @@
               "hanzi": "他压下心中的冲动，没有立刻回信。",
               "pinyin": "Tā yā xià xīnzhōng de chōngdòng, méiyǒu lìkè huíxìn.",
               "english": "He resisted the impulse to reply immediately.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "94782435-12d0-5e48-8728-450966936593",
+              "vocabulary_example_id": "e061d19b-7769-5ddc-b7f9-f1922b5d60bc"
             }
           ]
         },
@@ -826,7 +937,42 @@
               "hanzi": "这个描述太抽象了。",
               "pinyin": "Zhège miáoshù tài chōuxiàng le.",
               "english": "This description is too abstract.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8e534337-3bc9-557a-8bed-e7d0ab659b6c",
+              "vocabulary_example_id": "1cce1864-0eed-5883-9490-8e9a6addc5d2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3781"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8635820,
+                  "author": "slo_oth",
+                  "url": "https://tatoeba.org/en/sentences/show/8635820"
+                },
+                "english": {
+                  "id": 4800241,
+                  "author": "feyero",
+                  "url": "https://tatoeba.org/en/sentences/show/4800241"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "89f11a01ff6f76339769cbefd037ba2a781139b6463b7306ad6909e65b5c2880",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3781-2",
@@ -835,7 +981,9 @@
               "hanzi": "教师用图画解释抽象的概念。",
               "pinyin": "Jiàoshī yòng túhuà jiěshì chōuxiàng de gàiniàn.",
               "english": "The teacher used pictures to explain abstract concepts.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8e534337-3bc9-557a-8bed-e7d0ab659b6c",
+              "vocabulary_example_id": "14d99a41-3ebd-5bae-87ad-b0b0c02e0235"
             }
           ]
         },
@@ -871,7 +1019,42 @@
               "hanzi": "我小的时候从没想过自己会出名。",
               "pinyin": "Wǒ xiǎode shíhou cóngméi xiǎng guò zìjǐ huì chūmíng.",
               "english": "When I was growing up, I never imagined that I would become famous.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "978590a6-a38a-5006-9062-d1ba82921530",
+              "vocabulary_example_id": "2f64da0d-4a09-53f9-895e-6cf25cb31513",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3787"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1517485,
+                  "author": "gonnastop",
+                  "url": "https://tatoeba.org/en/sentences/show/1517485"
+                },
+                "english": {
+                  "id": 954611,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/954611"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "32c65bdb1493482ac10be4a24ffafebcbb825e6456d5e4de8730a2c036e237e2",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3787-2",
@@ -880,7 +1063,42 @@
               "hanzi": "那个意大利作家在日本不太出名。",
               "pinyin": "Nàge yìdàlì zuòjiā zài rìběn bù tài chūmíng.",
               "english": "That Italian author is little known in Japan.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "978590a6-a38a-5006-9062-d1ba82921530",
+              "vocabulary_example_id": "13ee323e-e8d5-5993-8477-876c5c9fc12c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3787"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 472311,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/472311"
+                },
+                "english": {
+                  "id": 68736,
+                  "author": "shekitten",
+                  "url": "https://tatoeba.org/en/sentences/show/68736"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "f773f1bcdb695454f746d1b02f7db4fd1f0a75699ce383c0aafd7e4a504db3bb",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1053,16 +1271,42 @@
               "hanzi": "这个项目我大致了解。",
               "pinyin": "Zhège xiàngmù wǒ dàzhì liǎojiě.",
               "english": "I know about this project for the most part.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-3854-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "我不喜欢茶，所以我早餐大致上都喝咖啡。",
-              "pinyin": "Wǒ bù xǐhuan chá, suǒyǐ wǒ zǎocān dàzhì shàngdū hē kāfēi.",
-              "english": "I do not like tea, so I generally drink coffee for breakfast.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "1194f70c-48c3-5a83-87f4-af281636bb16",
+              "vocabulary_example_id": "a5a2581a-8033-5842-9bdd-7bb265a3118f",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3854"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 353583,
+                  "author": "ruicong",
+                  "url": "https://tatoeba.org/en/sentences/show/353583"
+                },
+                "english": {
+                  "id": 59544,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/59544"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "395f7542c280696ac6900b350ae7d80b7009cca9582012e69a5fafe63045d9ba",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1143,7 +1387,42 @@
               "hanzi": "我厌倦了现在单调的生活。",
               "pinyin": "Wǒ yànjuàn le xiànzài dāndiào de shēnghuó.",
               "english": "I am tired of my monotonous life.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "89cf5bfe-a2b0-521c-8673-d99cb75661bf",
+              "vocabulary_example_id": "4baa20c8-f54c-537d-a73a-35922ed33e44",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3863"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1941105,
+                  "author": "fercheung",
+                  "url": "https://tatoeba.org/en/sentences/show/1941105"
+                },
+                "english": {
+                  "id": 259386,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/259386"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7e7d0d2d7ed73f1855e41dac09503cd98ed3ce20974e65f57c3df8640eea715a",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3863-2",
@@ -1152,7 +1431,9 @@
               "hanzi": "作者用不同句式避免叙述单调。",
               "pinyin": "Zuòzhě yòng bù tóng jùshì bìmiǎn xùshù dāndiào.",
               "english": "The author varied sentence structures to avoid monotonous narration.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "89cf5bfe-a2b0-521c-8673-d99cb75661bf",
+              "vocabulary_example_id": "c5d14200-2d41-59e2-b3b6-362a2098b435"
             }
           ]
         },
@@ -1233,7 +1514,42 @@
               "hanzi": "这样说是不是更加地道呢？",
               "pinyin": "Zhèyàng shuō shìbushì gèngjiā dìdao ne?",
               "english": "Is it more idiomatic if I say it like this?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "67fabf65-98a8-5df3-bd51-ae78cf87edb3",
+              "vocabulary_example_id": "2e9bc9cb-5aed-577e-9bb2-75763a0e79fa",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3891"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4813369,
+                  "author": "sadhen",
+                  "url": "https://tatoeba.org/en/sentences/show/4813369"
+                },
+                "english": {
+                  "id": 4844628,
+                  "author": "pig8322",
+                  "url": "https://tatoeba.org/en/sentences/show/4844628"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "16b0639b95527c667f6c83684387439ecca7475baf7ce34a653c0f95340d5dac",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3891-2",
@@ -1242,7 +1558,9 @@
               "hanzi": "她的方言说得十分地道。",
               "pinyin": "Tā de fāngyán shuō de shífēn dìdao.",
               "english": "She spoke the dialect very authentically.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "67fabf65-98a8-5df3-bd51-ae78cf87edb3",
+              "vocabulary_example_id": "ccd9b672-6df6-5b79-b48d-89e6f360e7bd"
             }
           ]
         },
@@ -1368,7 +1686,42 @@
               "hanzi": "由于天气恶劣，飞机延误了。",
               "pinyin": "Yóuyú tiānqì èliè, fēijī yánwù le.",
               "english": "The plane was late due to bad weather.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "aabe70af-dd1a-5d89-a106-b5aea9edbf37",
+              "vocabulary_example_id": "c299470c-70f4-5b09-b03d-d5c0e4208318",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3945"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 381119,
+                  "author": "sherryyyf",
+                  "url": "https://tatoeba.org/en/sentences/show/381119"
+                },
+                "english": {
+                  "id": 1332075,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1332075"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "9ff73b8715d63599ae12257345fb7ec0964b6f8b83d2d26204981286bdf49712",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-3945-2",
@@ -1377,7 +1730,9 @@
               "hanzi": "恶劣天气可能影响飞机的正常飞行。",
               "pinyin": "Èliè tiānqì kěnéng yǐngxiǎng fēijī de zhèngcháng fēixíng.",
               "english": "Bad weather may affect normal flight operations.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "aabe70af-dd1a-5d89-a106-b5aea9edbf37",
+              "vocabulary_example_id": "de2551ec-2f90-5b30-bffa-484ac7f7ffdf"
             }
           ]
         }

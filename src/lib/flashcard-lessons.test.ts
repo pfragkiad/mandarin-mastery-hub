@@ -31,7 +31,8 @@ describe('Flashcard lesson decks', () => {
   });
   it('lists lessons grouped by course, HSK course first, then independent lessons', () => {
     const groups = lessonDeckGroups();
-    expect(groups.map(g => g.lessons.length)).toEqual([327, 17, 3]);
+    expect(groups.map(g => g.lessons.length)).toEqual([327, 17, 4]);
+    expect(groups[2]?.lessons.map(l => l.id).sort()).toEqual(['char-4EE5', 'char-6B21', 'grammar-measure-words', 'grammar-time-and-dates']);
     expect(groups[2]?.label).toBe('Independent lessons');
     expect(groups[0]?.lessons[0]?.title).toMatch(/^1\. /);
   });

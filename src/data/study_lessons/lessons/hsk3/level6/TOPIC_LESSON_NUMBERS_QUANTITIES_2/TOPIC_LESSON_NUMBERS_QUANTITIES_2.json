@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-numbers-quantities-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -744,7 +744,42 @@
               "hanzi": "他常说我们要互帮互助。",
               "pinyin": "Tā cháng shuō wǒmen yào hù bāng hùzhù.",
               "english": "He often says that we need to help one another.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "beb7d3b7-0f91-5ee1-be7e-bb102f5ddb2f",
+              "vocabulary_example_id": "f6128a8d-4cb7-53e0-9960-e235f861fbe0",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4159"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 9959035,
+                  "author": "GlossaMatik",
+                  "url": "https://tatoeba.org/en/sentences/show/9959035"
+                },
+                "english": {
+                  "id": 11698131,
+                  "author": "Jokubas",
+                  "url": "https://tatoeba.org/en/sentences/show/11698131"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "2a251f2a0e95f74c3d547871bf93b7fd2c424268ac3000fba7cb420eca3d16e9",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4159-2",
@@ -753,7 +788,9 @@
               "hanzi": "村民通过互助解决生活困难。",
               "pinyin": "Cūnmín tōngguò hùzhù jiějué shēnghuó kùnnan.",
               "english": "The villagers solved everyday difficulties through mutual help.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "beb7d3b7-0f91-5ee1-be7e-bb102f5ddb2f",
+              "vocabulary_example_id": "4bab9518-4886-5bda-a292-e44665886946"
             }
           ]
         },
@@ -832,7 +869,42 @@
               "hanzi": "电脑可以做极为复杂的工作。",
               "pinyin": "Diànnǎo kěyǐ zuò jíwéi fùzá de gōngzuò.",
               "english": "Computers are capable of doing extremely complicated work.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2fb8e61d-5afe-545c-8ca2-f4b7c6869398",
+              "vocabulary_example_id": "6febc939-1378-5d14-b89d-4ef55e9fbe28",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4216"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 2393778,
+                  "author": "fenfang557",
+                  "url": "https://tatoeba.org/en/sentences/show/2393778"
+                },
+                "english": {
+                  "id": 54559,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/54559"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "e5eeea0085be68738c578cff2aeec04625f3f5604f61b97420bdac8ff0f69ab7",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4216-2",
@@ -841,7 +913,42 @@
               "hanzi": "所有成员都极为重视她的意见。",
               "pinyin": "Suǒyǒu chéngyuán dōu jíwéi zhòngshì tā de yìjiàn.",
               "english": "All the members made much of her opinion.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "2fb8e61d-5afe-545c-8ca2-f4b7c6869398",
+              "vocabulary_example_id": "d6e6f583-7618-597c-b048-721806734fa2",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4216"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1394974,
+                  "author": "mtdot",
+                  "url": "https://tatoeba.org/en/sentences/show/1394974"
+                },
+                "english": {
+                  "id": 273698,
+                  "author": "\\N",
+                  "url": "https://tatoeba.org/en/sentences/show/273698"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "946382abd96d1fc653afe0d33a7112f661b57151986963af6d9af29b8e5cd292",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },

@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-travel-transport-1",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -374,7 +374,10 @@
     "飞": "Characters:飞",
     "驶": "Characters:驶",
     "驾": "Characters:驾",
-    "高": "Characters:高"
+    "高": "Characters:高",
+    "声": "Characters:声",
+    "汽": "Characters:汽",
+    "笛": "Characters:笛"
   },
   "sections": {
     "overview": {
@@ -450,22 +453,48 @@
           ],
           "examples": [
             {
-              "id": "ex-3790-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "你在计划什么出游吗？",
-              "pinyin": "Nǐ zài jìhuà shénme chūyóu ma?",
-              "english": "What trips are you planning?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-3790-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这次出游下了三次雨。",
               "pinyin": "Zhè cì chūyóu xià le sāncì yǔ.",
               "english": "It rained three times during the trip.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "137652ae-ad97-532d-8938-30bc5888d952",
+              "vocabulary_example_id": "5b808b28-b974-5fc4-becc-ed0fbe018f1c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "3790"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 7885791,
+                  "author": "basilhan",
+                  "url": "https://tatoeba.org/en/sentences/show/7885791"
+                },
+                "english": {
+                  "id": 325589,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/325589"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "5803cde0afdbeede36dcdb5e641e3d83560de4b038e117f370de17ccc132625b",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -665,22 +694,69 @@
           ],
           "examples": [
             {
-              "id": "ex-4029-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "迷路的渔船安全地返回了港口。",
-              "pinyin": "Mílù de yúchuán ānquán dìfǎn huí le gǎngkǒu.",
-              "english": "The lost fishing boat made a safe return to harbour.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4029-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这个港口每年进口大量商品。",
               "pinyin": "Zhège gǎngkǒu měinián jìnkǒu dàliàng shāngpǐn.",
               "english": "This port imports large quantities of goods every year.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "50015534-3129-561e-8312-c765b8d41a89",
+              "vocabulary_example_id": "2c16f9e1-202d-5174-a163-bf4b75cd9be1"
+            },
+            {
+              "id": "ex-tatoeba-bf95fe15-e681-5109-8230-3a8eb8a783d0",
+              "hanzi": "汽笛声响起，船开始慢慢地驶离港口。",
+              "pinyin": "Qìdí shēng xiǎngqǐ, chuán kāishǐ mànmàn de shǐlí gǎngkǒu.",
+              "english": "A whistle blew, and the boat slowly began to pull out of port.",
+              "style": "written",
+              "register": "plain_written",
+              "teaching_note": "Tatoeba contributors (CC BY 2.0 FR).",
+              "vocabulary_entry_id": "50015534-3129-561e-8312-c765b8d41a89",
+              "vocabulary_example_id": "bf95fe15-e681-5109-8230-3a8eb8a783d0",
+              "source": {
+                "sourceName": "Tatoeba",
+                "sourceVersion": "2026-11-21",
+                "sourceId": "332689"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 332689,
+                  "author": "fucongcong",
+                  "url": "https://tatoeba.org/en/sentences/show/332689"
+                },
+                "english": {
+                  "id": 20241,
+                  "author": "fishda",
+                  "url": "https://tatoeba.org/en/sentences/show/20241"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "importer/data/tatoeba/manifest.json",
+                "source_pinyin": [
+                  {
+                    "script": "Latn",
+                    "reviewer": "Yorwba",
+                    "markedReviewed": true,
+                    "text": "Qi4di2 sheng1xiang3 qi3, chuan2 kai1shi3 man4man4 de5 shi3li2 gang3kou3."
+                  }
+                ],
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "batch": "002",
+                  "reviewer": "Codex AI",
+                  "evidence": "importer/data/tatoeba/word-review/batch-002-review.json",
+                  "evidenceSha256": "01e3f1abb10558326dda5880acbfd944f1a014f9d9adc0781313661582760746",
+                  "bindingSha256": "98a323458845ad7f1bab88f817ec2df1630f3c8521166a9c944a90ff570d2a5f",
+                  "spokenSuitability": "written_or_literary",
+                  "spokenOriginVerified": false,
+                  "pinyin": "AI-checked contextual transcription; original source pinyin retained separately"
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -708,22 +784,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4090-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "他的工作是驾驶观光巴士。",
-              "pinyin": "Tā de gōngzuò shì jiàshǐ guānguāng bāshì.",
-              "english": "His job is driving a sight-seeing bus.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4090-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "这座湖每年吸引大量游客前来观光。",
               "pinyin": "Zhè zuò hú měinián xīyǐn dàliàng yóukè qiánlái guānguāng.",
               "english": "The lake attracts many tourists each year.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ecd17331-2958-5e91-821d-8c91c8feecc6",
+              "vocabulary_example_id": "ba7c2f7b-4936-5978-bcca-26a8f7d99eb9"
             }
           ]
         },
@@ -751,22 +820,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4103-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "特快火车正驶进轨道。",
-              "pinyin": "Tèkuài huǒchē zhèng shǐ jìn guǐdào.",
-              "english": "The express train is moving down the track.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4103-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "列车沿着新铺设的轨道行驶。",
               "pinyin": "Lièchē yánzhe xīn pūshè de guǐdào xíngshǐ.",
               "english": "The train traveled along the newly laid track.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "43ed95cf-8983-5a9d-85b1-c72cb1560d77",
+              "vocabulary_example_id": "1793cf83-bf5a-5cfc-8bf9-52703b155f7b"
             }
           ]
         },
@@ -886,7 +948,42 @@
               "hanzi": "你不是住在货车里吗？",
               "pinyin": "Nǐ bùshi zhù zài huòchē lǐ ma?",
               "english": "Don't you live in a van?",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "98230bda-939c-5501-a410-00c28980af3a",
+              "vocabulary_example_id": "accabd02-aabe-54d7-8f00-0110ce3cc445",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4201"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 13881518,
+                  "author": "jan_OkulaJu",
+                  "url": "https://tatoeba.org/en/sentences/show/13881518"
+                },
+                "english": {
+                  "id": 11619714,
+                  "author": "shekitten",
+                  "url": "https://tatoeba.org/en/sentences/show/11619714"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b2054ce6fb073dadf81a674929151b9a819a5df1b0a64da4f723a9da184ee506",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4201-2",
@@ -895,7 +992,9 @@
               "hanzi": "货车将物资运往山区。",
               "pinyin": "Huòchē jiāng wùzī yùn wǎng shānqū.",
               "english": "Trucks transported supplies to the mountains.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "98230bda-939c-5501-a410-00c28980af3a",
+              "vocabulary_example_id": "f3bd7b6a-5c0c-5ce3-8e37-23dadc4e71bc"
             }
           ]
         },
@@ -1095,22 +1194,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4468-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "这个地区的路面需要重新铺设。",
-              "pinyin": "Zhège dìqū de lùmiàn xūyào chóngxīn pūshè.",
-              "english": "The floor in this area needs to be redone.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4468-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "雨后，路面湿滑，驾驶员应注意安全。",
               "pinyin": "Yǔ hòu, lùmiàn shīhuá, jiàshǐyuán yīng zhùyì ānquán.",
               "english": "After the rain, the road was wet and slippery, so drivers should take care.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "43855a74-3a1b-55d1-a5f8-22cccbdb8ab1",
+              "vocabulary_example_id": "15a4f5bd-7e2b-5334-9fee-777a7caec91f"
             }
           ]
         },
@@ -1138,22 +1230,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4470-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我这趟旅程一共需要十二天。",
-              "pinyin": "Wǒ zhè tàng lǚchéng yígòng xūyào shí'èr tiān.",
-              "english": "This trip of mine would need twelve days in total.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4470-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她在旅程中记录沿途的风景。",
               "pinyin": "Tā zài lǚchéng zhōng jìlù yán tú de fēngjǐng.",
               "english": "She recorded the scenery along the journey.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "40977ca6-7762-5289-8f01-75f8c06340f8",
+              "vocabulary_example_id": "95782c42-7caa-53a6-a7de-29881a808425"
             }
           ]
         }
@@ -1170,13 +1255,11 @@
       {
         "id": "gp-2",
         "title": "Using 出游 (chūyóu)",
-        "explanation": "出游 (chūyóu) means “to go on a tour; to have an outing” (verb).",
-        "example_id": "ex-3790-1"
+        "explanation": "出游 (chūyóu) means “to go on a tour; to have an outing” (verb)."
       }
     ],
     "featured_example_ids": [
       "ex-3785-1",
-      "ex-3790-1",
       "ex-3808-1"
     ],
     "practice": {

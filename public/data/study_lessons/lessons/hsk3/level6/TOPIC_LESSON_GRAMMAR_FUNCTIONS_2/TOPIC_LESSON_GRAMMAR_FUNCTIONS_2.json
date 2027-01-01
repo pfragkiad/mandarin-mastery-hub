@@ -1,5 +1,5 @@
 {
-  "schema_version": "mandarin-topic-lesson/3.4.0",
+  "schema_version": "mandarin-topic-lesson/3.4.1",
   "lesson_id": "topic-hsk6-grammar-functions-2",
   "lesson_type": "topic_vocabulary",
   "lesson": {
@@ -440,7 +440,42 @@
               "hanzi": "外交部长称战争在所难免。",
               "pinyin": "Wàijiāobùzhǎng chēng zhànzhēng zài suǒ nánmiǎn.",
               "english": "The Foreign Minister said that war was inevitable.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7ef878bd-9e1a-5460-9418-a8ca427f6e02",
+              "vocabulary_example_id": "fa72a979-7583-5947-85d9-417af86ae993",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4546"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 1314412,
+                  "author": "vicch",
+                  "url": "https://tatoeba.org/en/sentences/show/1314412"
+                },
+                "english": {
+                  "id": 21848,
+                  "author": "shekitten",
+                  "url": "https://tatoeba.org/en/sentences/show/21848"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "64988b27ea083702eb020240c7caa06b2d60d8983616645664242787effcbcdc",
+                  "spokenSuitability": "formal_or_specialist",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4546-2",
@@ -449,7 +484,9 @@
               "hanzi": "初次操作时，出现错误在所难免。",
               "pinyin": "Chūcì cāozuò shí, chūxiàn cuòwù zài suǒ nánmiǎn.",
               "english": "Errors are hard to avoid when operating it for the first time.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "7ef878bd-9e1a-5460-9418-a8ca427f6e02",
+              "vocabulary_example_id": "1e3b7e0a-7d5f-5269-bcf2-0b448a4e1462"
             }
           ]
         },
@@ -483,7 +520,42 @@
               "hanzi": "我仍旧无法相信我居然做了这种事。",
               "pinyin": "Wǒ réngjiù wúfǎ xiāngxìn wǒ jūrán zuò le zhèzhǒng shì.",
               "english": "I still can't believe I did it.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8a7162f4-31d6-59e0-a2a8-d6e8656182cd",
+              "vocabulary_example_id": "bd9e1252-9b5f-5b23-8b44-81dca674690b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4708"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 4866939,
+                  "author": "TroubleTree",
+                  "url": "https://tatoeba.org/en/sentences/show/4866939"
+                },
+                "english": {
+                  "id": 2406581,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/2406581"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "06d46473262c3c3d5095ee8c5a1334365229cc3f75f06ebe511218c3e71e0bc6",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             },
             {
               "id": "ex-4708-2",
@@ -492,7 +564,9 @@
               "hanzi": "多年过去，老街仍旧保持着原来的格局。",
               "pinyin": "Duōnián guòqù, lǎojiē réngjiù bǎochí zhe yuánlái de géjú.",
               "english": "Years later, the old street still retained its original layout.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "8a7162f4-31d6-59e0-a2a8-d6e8656182cd",
+              "vocabulary_example_id": "bf07f485-9552-5543-915d-c7646aa26540"
             }
           ]
         },
@@ -612,16 +686,42 @@
               "hanzi": "他偷偷地给我看了她的照片。",
               "pinyin": "Tā tōutōu de gěi wǒ kàn le tā de zhàopiàn.",
               "english": "He secretly showed me her photo.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
-              "id": "ex-4917-2",
-              "style": "written",
-              "register": "plain_written",
-              "hanzi": "偶尔偷偷地去想这个问题，还是很有意思的。",
-              "pinyin": "Ǒu’ěr tōutōu de qù xiǎng zhège wèntí, háishi hěn yǒu yìsi de.",
-              "english": "Sometimes it's fun to creep yourself out thinking about it.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "ab4bed06-f44c-571c-9fbe-d2134f65dbd1",
+              "vocabulary_example_id": "8e857735-6050-58d0-8193-ea97db021219",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4917"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 3078795,
+                  "author": "hsuan07",
+                  "url": "https://tatoeba.org/en/sentences/show/3078795"
+                },
+                "english": {
+                  "id": 1315828,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/1315828"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "7f5e77be9c5ca7d0a9a1ed8fbf217b8be91fca063f055736a7cbe14220373885",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -692,22 +792,15 @@
           ],
           "examples": [
             {
-              "id": "ex-4978-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "我不明白他为何搞这样。",
-              "pinyin": "Wǒ bùmíng bái tā wèihé gǎo zhèyàng.",
-              "english": "I have no idea why he did that.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4978-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "她终于明白老师为何这样安排。",
               "pinyin": "Tā zhōngyú míngbai lǎoshī wèihé zhèyàng ānpái.",
               "english": "She finally understood why the teacher had arranged things this way.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "45c9a456-e3ac-559d-bcf1-bd8604484185",
+              "vocabulary_example_id": "decdb0ec-30cb-5a17-8c32-966995b88f12"
             }
           ]
         },
@@ -735,22 +828,48 @@
           ],
           "examples": [
             {
-              "id": "ex-4980-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "虽说是高学历，也未必就有教养。",
-              "pinyin": "Suīshuō shì gāoxuélì, yě wèibì jiù yǒu jiàoyǎng.",
-              "english": "A good education doesn't imply a good upbringing.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-4980-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "有钱人未必比穷人幸福。",
               "pinyin": "Yǒuqiánrén wèibì bǐ qióngrén xìngfú.",
               "english": "The rich are not always happier than the poor.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "00abeb38-f2c8-563e-907d-05ac4c8fa1b5",
+              "vocabulary_example_id": "b3db98ae-9dce-5b64-8230-ce31773b9067",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "4980"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 8591290,
+                  "author": "easononizuka",
+                  "url": "https://tatoeba.org/en/sentences/show/8591290"
+                },
+                "english": {
+                  "id": 18538,
+                  "author": "Zifre",
+                  "url": "https://tatoeba.org/en/sentences/show/18538"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "b8cf051e6460e4780a07595b0da90ea74fd6e35ea9d8ffab84575bc0a4eb6fea",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -778,22 +897,48 @@
           ],
           "examples": [
             {
-              "id": "ex-5128-1",
-              "style": "conversational",
-              "register": "neutral_spoken",
-              "hanzi": "咱们要么说汉语，要么就别说话。",
-              "pinyin": "Zánmen yàome shuō Hànyǔ, yàome jiù biéshuō huà.",
-              "english": "Let’s either speak Chinese, or not speak at all.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
-            },
-            {
               "id": "ex-5128-2",
               "style": "written",
               "register": "plain_written",
               "hanzi": "我每天要么骑自行车，要么坐公车上班。",
               "pinyin": "Wǒ měitiān yàome qí zìxíngchē, yàome zuò gōngchē shàngbān.",
               "english": "Every day I either ride a bike or get the bus to work.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "37a45e1e-c152-5303-a7b8-1c93d3889ed1",
+              "vocabulary_example_id": "cb9688b7-3b62-51f6-b545-c34034a0870c",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5128"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 813438,
+                  "author": "DaoSeng",
+                  "url": "https://tatoeba.org/en/sentences/show/813438"
+                },
+                "english": {
+                  "id": 813444,
+                  "author": "CM",
+                  "url": "https://tatoeba.org/en/sentences/show/813444"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "a2de96d27f46b66bed0b933cbf2aad4d984d4f4c0227781a774456be3f95f14f",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
@@ -1259,7 +1404,9 @@
               "hanzi": "我之所以早起，是因为要赶早班车。",
               "pinyin": "Wǒ zhīsuǒyǐ zǎoqǐ, shì yīnwèi yào gǎn zǎobānchē.",
               "english": "The reason I got up early is that I had to catch the early bus.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "31af0a44-774c-5564-b73e-8d26632e2550",
+              "vocabulary_example_id": "0d9ffbe5-d936-5882-9be7-1b513bf12e4e"
             },
             {
               "id": "ex-5294-2",
@@ -1268,7 +1415,42 @@
               "hanzi": "他们之所以没有游泳，就因为天气很冷。",
               "pinyin": "Tāmen zhīsuǒyǐ méiyǒu yóuyǒng, jiù yīnwèi tiānqì hěn lěng.",
               "english": "They didn't swim because it was cold.",
-              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding."
+              "teaching_note": "Newly authored editorial example; independent native-speaker review remains outstanding.",
+              "vocabulary_entry_id": "31af0a44-774c-5564-b73e-8d26632e2550",
+              "vocabulary_example_id": "fc8abab0-96ca-50dd-877a-8702246d383b",
+              "source": {
+                "sourceName": "hsk3_level6_1.0.1.json",
+                "sourceVersion": "1.0.1",
+                "sourceId": "5294"
+              },
+              "sourceReference": {
+                "chinese": {
+                  "id": 408614,
+                  "author": "FeuDRenais",
+                  "url": "https://tatoeba.org/en/sentences/show/408614"
+                },
+                "english": {
+                  "id": 306185,
+                  "author": "CK",
+                  "url": "https://tatoeba.org/en/sentences/show/306185"
+                },
+                "license": "CC BY 2.0 FR",
+                "license_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+                "snapshot_manifest": "../data/tatoeba/manifest.json",
+                "review": {
+                  "kind": "ai",
+                  "status": "Pass",
+                  "version": "v2-secondary-review",
+                  "evidence": "reports/tatoeba-word-review/reviews/v2-secondary-review/review.tsv",
+                  "evidenceSha256": "8411859e5d7085c4eedfba7bf78ab7b2731c072c60ff5de8760a069c40005f76",
+                  "bindingSha256": "4edb958ea10c59786df547d229268985a96ba90e482882c9aec49abdcb6c371e",
+                  "spokenSuitability": "everyday_conversation",
+                  "spokenOriginVerified": false
+                }
+              },
+              "linguisticSource": "tatoeba",
+              "provenance": "selected_corpus_example",
+              "reviewStatus": "ai_review_pass"
             }
           ]
         },
