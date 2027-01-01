@@ -75,7 +75,7 @@ export const ROAD_STAGES: readonly RoadStage[] = [
   },
   {
     number: '2B', phase: 'Mastery & fluency', kind: 'Components', goal: 500, title: 'The Extended Building Blocks', unit: 'Components', range: 'Components 301–500',
-    summary: 'Extend your visual vocabulary with 200 more recurring components.',
+    summary: 'Add 200 recurring components to reach 500 in total.',
     intro: 'Build on the first 300 components with further phonetic indicators and structural frames.',
     milestone: 'At 500 components, you can recognize more recurring parts across the script; less frequent components remain to be learned.',
     tiers: [
@@ -84,7 +84,7 @@ export const ROAD_STAGES: readonly RoadStage[] = [
   },
   {
     number: '3B', phase: 'Mastery & fluency', kind: 'Characters', goal: 2000, title: 'The Fluency Horizon', unit: 'Characters', range: 'Characters 1,001–2,000',
-    summary: 'Full working literacy across modern text, literature and news.',
+    summary: 'Add 1,000 characters to reach 2,000 in total for reading modern text, literature and news.',
     intro: 'The second thousand turns functional reading into fluent reading.',
     milestone: 'At 2,000 characters you can read modern novels, newspapers and professional articles with fluid speed.',
     tiers: [

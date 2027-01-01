@@ -38,7 +38,7 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
       <Link to="/" className="roadpath-back"><ArrowLeft aria-hidden="true"/>Start</Link>
       <div className="eyebrow">ROADPATH</div>
       <h1>The mastery path</h1>
-      <p>Build a foundation with 100 radicals, 300 components and 1,000 characters, then continue toward mastery and fluency with 500 components and 2,000 characters.</p>
+      <p>Build a foundation with 100 radicals, 300 components and 1,000 characters, then add 200 components and 1,000 characters to reach 500 components and 2,000 characters in total.</p>
     </header>
 
     <MilestoneLadder/>
@@ -101,10 +101,13 @@ function MilestoneCard({ stage }: { stage: RoadStage }) {
   const coverage = useCoverage(stage.kind, stage.goal);
   const Icon = sectionIcons[stage.kind];
   const count = stage.goal.toLocaleString('en-US');
+  const additional = stage.phase === 'Mastery & fluency'
+    ? (stage.goal - stageRange(stage).min + 1).toLocaleString('en-US')
+    : null;
   return <Link to="/characters" search={roadLibrarySearch(stage.kind, 1, stage.goal)} className="roadpath-milestone"
-    title={`Open ${stage.unit} ranked 1–${count} in Glyphs`} aria-label={`Stage ${stage.number}, ${stage.title}: open ${stage.unit} ranked 1 to ${count} in Glyphs`}>
+    title={`Open ${stage.unit} ranked 1–${count} in Glyphs`} aria-label={`Stage ${stage.number}, ${stage.title}: ${additional ? `${additional} additional ${stage.unit}, ${count} total; ` : ''}open ${stage.unit} ranked 1 to ${count} in Glyphs`}>
     <span className="roadpath-milestone-stage"><span className="roadpath-milestone-number">{stage.number}</span>Stage {stage.number}</span>
-    <span className="roadpath-milestone-count"><strong>{count}</strong><span><Icon aria-hidden="true"/>{stage.unit}</span></span>
+    <span className="roadpath-milestone-count"><strong>{additional ? `+${additional}` : count}</strong><span><Icon aria-hidden="true"/>{stage.unit}</span></span>
     <span className="roadpath-milestone-title">{stage.title}</span>
     <span className="roadpath-milestone-summary">{stage.summary}</span>
     <span className="roadpath-milestone-coverage">

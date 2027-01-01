@@ -26,8 +26,15 @@ it('shows five ordered milestones with cumulative links and additional-rank prac
     .toEqual(['1', '2A', '3A', '2B', '3B']);
   expect(cards[1]).toHaveTextContent('93.4%');
   expect(cards[3]).toHaveTextContent('97.9%');
+  expect(cards[3]).toHaveTextContent(/\+200\s*Components/);
+  expect(cards[3]).toHaveTextContent('reach 500 in total');
+  expect(cards[3]).toHaveAccessibleName(/200 additional Components, 500 total/);
+  expect(cards[4]).toHaveTextContent(/\+1,000\s*Characters/);
+  expect(cards[4]).toHaveTextContent('reach 2,000 in total');
+  expect(cards[4]).toHaveAccessibleName(/1,000 additional Characters, 2,000 total/);
   expect(JSON.parse(cards[1]!.getAttribute('data-search')!)).toEqual({ tab: 'Components', usage: 'range:1-300' });
   expect(JSON.parse(cards[3]!.getAttribute('data-search')!)).toEqual({ tab: 'Components', usage: 'range:1-500' });
+  expect(JSON.parse(cards[4]!.getAttribute('data-search')!)).toEqual({ rank: 'written', usage: 'range:1-2000' });
   const stage2b = screen.getByRole('group', { name: 'Study stage 2B' });
   const stage3b = screen.getByRole('group', { name: 'Study stage 3B' });
   for (const link of within(stage2b).getAllByRole('link')) {
