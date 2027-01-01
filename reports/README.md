@@ -1,5 +1,10 @@
 # Audit and review reports
 
+[Start / grouped Vocabulary sync review](frontend-resync-audit.md) rechecks the
+previous frontend batches against the restored Roadpath design, fixes three
+grouping integration gaps, and separates local validation from the older
+published build. It also records the existing lesson/example discrepancies.
+
 [Published D3/F1 verification and assertion cleanup](published-d3-f1-verification.md)
 closes the publication/live-network check: ten error-free cold navigations,
 306 exact font responses, default Words data at 4.82 MB gzip, and the four stale

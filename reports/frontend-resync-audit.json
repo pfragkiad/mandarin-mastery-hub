@@ -1,0 +1,2417 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "remoteReviewed": "5cbbd3b83",
+  "mergeCommits": [
+    "6d2f225a8",
+    "c2fb89036"
+  ],
+  "fixCommit": "7ff3fd33a",
+  "testRuns": [
+    {
+      "name": "core and shared surfaces",
+      "passed": 394,
+      "failed": 0,
+      "files": [
+        "src/test/css-build-safety.test.ts",
+        "src/test/css-tokens.test.ts",
+        "src/lib/catalog-demand.test.ts",
+        "src/lib/character-variants.test.ts",
+        "src/lib/course-lesson-deck.test.ts",
+        "src/lib/data-contract.test.ts",
+        "src/lib/lessons.test.ts",
+        "src/lib/mandarin.test.ts",
+        "src/lib/nav-layout.test.ts",
+        "src/lib/overview-tone-pair.test.ts",
+        "src/lib/overview.test.ts",
+        "src/lib/roadpath.test.ts",
+        "src/lib/self-hosted-fonts.test.ts",
+        "src/lib/site-search.test.ts",
+        "src/lib/supplement-fonts.test.ts",
+        "src/lib/vocabulary-browse.test.ts",
+        "src/lib/vocabulary-fonts.test.ts",
+        "src/lib/vocabulary-groups.test.ts",
+        "src/lib/word-frequency.test.ts",
+        "src/components/tutor/bookmark-collections.test.tsx",
+        "src/components/tutor/drawing-game.test.tsx",
+        "src/components/tutor/flashcards.test.tsx",
+        "src/components/tutor/lesson-hint-current-record.test.tsx",
+        "src/components/tutor/lesson-hint-speakers.test.tsx",
+        "src/components/tutor/overview-discovery-hints.test.tsx",
+        "src/components/tutor/overview-saved-strip.test.tsx",
+        "src/components/tutor/reading-hint-audio.test.tsx",
+        "src/components/tutor/record-card-footer.test.tsx",
+        "src/components/tutor/record-kind-switch.test.tsx",
+        "src/components/tutor/script-forms.test.ts",
+        "src/components/tutor/vocabulary-record.test.tsx",
+        "src/components/tutor/vocabulary.test.tsx",
+        "src/components/tutor/word-card-example-pills.test.tsx",
+        "src/components/tutor/workspace.test.tsx"
+      ]
+    },
+    {
+      "name": "Practice, window resizing and audio preparation",
+      "passed": 36,
+      "failed": 0,
+      "files": [
+        "src/components/tutor/audio-preparation.test.tsx",
+        "src/components/tutor/detail-sheet.test.tsx",
+        "src/components/tutor/writing-practice.test.tsx"
+      ]
+    },
+    {
+      "name": "Finder after final repository sync",
+      "passed": 48,
+      "failed": 0,
+      "files": [
+        "src/lib/finder-eraser.test.ts",
+        "src/lib/hanzi-finder.test.ts",
+        "src/components/tutor/hanzi-finder.test.tsx"
+      ]
+    }
+  ],
+  "focusedPassed": 478,
+  "focusedFailed": 0,
+  "typescript": {
+    "result": "pass",
+    "command": "npx tsc --noEmit --pretty false"
+  },
+  "build": {
+    "result": "pass",
+    "command": "npx vite build --configLoader runner",
+    "nodeOptions": "--max-old-space-size=8192 --no-experimental-webstorage"
+  },
+  "generatorAndFontChecks": {
+    "vocabularyBrowse": "pass",
+    "vocabularyGrouping": "297 primary faces; candidate order unchanged",
+    "renewal": {
+      "serifGap": 0,
+      "kaiGap": 50,
+      "kaiGapApprovedFallback": true
+    },
+    "measureWordsImporterPythonTests": 3
+  },
+  "cssChecks": {
+    "widths": [
+      390,
+      1280
+    ],
+    "checksPerWidth": 44,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "result": "pass"
+  },
+  "lint": {
+    "normal": "blocked by compact formatting and CRLF/Prettier disagreements; no bulk formatting applied",
+    "withPrettierRuleDisabled": {
+      "errors": 0,
+      "warnings": 2,
+      "warningsPreexisting": [
+        "react-refresh/only-export-components",
+        "react-hooks/exhaustive-deps"
+      ]
+    }
+  },
+  "local": {
+    "origin": "http://127.0.0.1:4173",
+    "cacheDisabled": true,
+    "serviceWorkersBypassed": true,
+    "noInterception": true,
+    "results": [
+      {
+        "name": "preferences",
+        "route": "/preferences",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 31499,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/5927.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 726,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 35
+      },
+      {
+        "name": "lessons",
+        "route": "/lessons",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 30773,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 7
+      },
+      {
+        "name": "sound",
+        "route": "/pinyin",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 30773,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 8
+      },
+      {
+        "name": "start",
+        "route": "/",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 6555709,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [
+            "Characters:哳",
+            "Components:坴",
+            "Radicals:舛",
+            "84ae3594-b941-456d-a4c9-c0ec450455d0",
+            "sentence-834b4527-6172-5c17-8975-0f6598c5d8f0",
+            "idiom-467"
+          ],
+          "masteryWidth": 461,
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 657719,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/idioms.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 483669,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 125215,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/unlevelled.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 458988,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 84180,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 168006,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-4.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 309778,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-5.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 561318,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 393518,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 400798,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 589742,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 557049,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 613549,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6211.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1302,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/8bf7.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1556,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 9
+      },
+      {
+        "name": "roadpath",
+        "route": "/roadpath",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 3903482,
+        "errors": [],
+        "historyRestored": true,
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 109,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 657719,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/search-index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 2095139,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6211.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1302,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 9
+      },
+      {
+        "name": "words",
+        "route": "/vocabulary?tab=word",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 3918032,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [
+            "b9ae6bdc-ce00-41d3-921f-ba24971fea05",
+            "57e9db8b-b309-49f7-bb8e-893c2a1e59eb",
+            "b8a2c1ac-66c9-424f-bb24-8a691784f6af",
+            "cd93eabd-f367-4967-965d-515344db1fb9",
+            "4acf54bb-a35e-41cf-8844-51c11d4af89f",
+            "4f85f3b3-2661-4ce9-8235-1a7ca5775bd9",
+            "033ca5f9-d88d-48f2-8b2e-abffbbc2e727",
+            "bf50756d-9e5c-4430-9164-f8e84b571bf3",
+            "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+            "34bcd925-9a55-49c7-a8e4-3cfe88126e14"
+          ],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/browse-index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1056878,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/word-frequency.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 802129,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 125215,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/idioms.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 483669,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/wiktionary/index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 201530,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 99289,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 8
+      },
+      {
+        "name": "old-group-id",
+        "route": "/vocabulary?word=cee686f7-916e-5da4-b551-04c4b231d405",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 8973361,
+        "errors": [],
+        "mergedMeaning": true,
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [
+            "59ecd964-5775-417b-8275-d7274a22e45c",
+            "92638d10-a7cd-450b-af28-d7f911b472f1",
+            "8063ab27-4d41-44dd-860c-68fe0c1e4255",
+            "4dbed31a-cdfe-4965-a430-b3b89f757ee4",
+            "344de6da-967d-4b73-be0e-4c50afb60628",
+            "d8ed9566-08f5-44e0-bd22-988a9ec5ad3b",
+            "01df3ea4-a740-57a2-b038-38f318b584fb",
+            "60196f4e-ecfb-5b78-9d7f-2e18fdd78673",
+            "f8eea6b9-e73b-4370-93f7-42c35e276023",
+            "58066796-f5fb-5e90-bdd2-df429be8e6f4"
+          ],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 657719,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/browse-index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1056878,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/word-frequency.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 802129,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 125215,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 84180,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/unlevelled.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 458988,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 168006,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-5.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 561318,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/idioms.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 483669,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/wiktionary/index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 201530,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 99289,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6ca1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1225,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-enrichment/6ca1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 788,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6709.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1051,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-enrichment/6709.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 762,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-4.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 309778,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 393518,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 400798,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 589742,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 557049,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 613549,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/glyphs/006c.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 57874,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/glyphs/0067.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 57325,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/wiktionary/glyphs/006c.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 44343,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/wiktionary/glyphs/0067.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 44806,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/etymology/glyphs/008f.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 52510,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 8
+      },
+      {
+        "name": "start-phone",
+        "route": "/",
+        "status": 200,
+        "width": 390,
+        "theme": "light",
+        "fetchBytes": 6555709,
+        "errors": [],
+        "layout": {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [
+            "Characters:踏",
+            "Components:衰",
+            "Radicals:力",
+            "8fff4c81-724d-562d-8612-4ec90fb16bb8",
+            "sentence-4acb490a-b415-547b-af13-2aa5d4cc4d7d",
+            "idiom-356"
+          ],
+          "masteryWidth": 350,
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 657719,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/idioms.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 483669,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 125215,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/unlevelled.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 458988,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 84180,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 168006,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-4.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 309778,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-5.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 561318,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 393518,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 400798,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 589742,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 557049,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 613549,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6211.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1302,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/8bf7.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1556,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 10
+      },
+      {
+        "name": "start-dark",
+        "route": "/",
+        "status": 200,
+        "width": 1280,
+        "theme": "dark",
+        "fetchBytes": 6555709,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "dark",
+          "chipCount": 0,
+          "entryIds": [
+            "Characters:授",
+            "Components:邕",
+            "Radicals:龍",
+            "12f6735b-0e71-5961-a550-20ef3b3b8592",
+            "sentence-38372479-7215-4621-b9c3-200f172b0e97",
+            "idiom-99"
+          ],
+          "masteryWidth": 461,
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 657719,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/idioms.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 483669,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 125215,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/unlevelled.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 458988,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 84180,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 168006,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-4.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 309778,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-5.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 561318,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 393518,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 400798,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 589742,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 557049,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 613549,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6211.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1302,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/8bf7.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1556,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 9
+      },
+      {
+        "name": "roadpath-phone",
+        "route": "/roadpath",
+        "status": 200,
+        "width": 390,
+        "theme": "light",
+        "fetchBytes": 3903482,
+        "errors": [],
+        "layout": {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "theme": "",
+          "chipCount": 109,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 657719,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/search-index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 2095139,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6211.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1302,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 10
+      },
+      {
+        "name": "roadpath-small",
+        "route": "/roadpath",
+        "status": 200,
+        "width": 320,
+        "theme": "dark",
+        "fetchBytes": 3903482,
+        "errors": [],
+        "layout": {
+          "viewport": 320,
+          "scrollWidth": 320,
+          "theme": "dark",
+          "chipCount": 109,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 657719,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/search-index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 2095139,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6211.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1302,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 10
+      },
+      {
+        "name": "roadpath-dark",
+        "route": "/roadpath",
+        "status": 200,
+        "width": 1280,
+        "theme": "dark",
+        "fetchBytes": 3903482,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "dark",
+          "chipCount": 109,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-D49YeB1K.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 646805,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 223740,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5776,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 38063,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 8895,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 25406,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 58787,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1254,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5256,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 104567,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 657719,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 30773,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/vocabulary/search-index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 2095139,
+            "encoding": "br"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6211.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1302,
+            "encoding": "br"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 9
+      }
+    ]
+  },
+  "publicSite": {
+    "origin": "https://mandarin-character-joy.lovable.app",
+    "cacheDisabled": true,
+    "serviceWorkersBypassed": true,
+    "noInterception": true,
+    "results": [
+      {
+        "name": "preferences",
+        "route": "/preferences",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 38231,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-j69M8v9t.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 36971,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/hanzi-writer-data/5927.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 875,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/__l5e/trackevents",
+            "type": "Fetch",
+            "status": 202,
+            "wireBytes": 385,
+            "encoding": null
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 0
+      },
+      {
+        "name": "lessons",
+        "route": "/lessons",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 37501,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-j69M8v9t.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/__l5e/trackevents",
+            "type": "Fetch",
+            "status": 202,
+            "wireBytes": 338,
+            "encoding": null
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 37163,
+            "encoding": "gzip"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 0
+      },
+      {
+        "name": "sound",
+        "route": "/pinyin",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 37387,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [],
+          "stylesheet": [
+            "/assets/styles-j69M8v9t.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/__l5e/trackevents",
+            "type": "Fetch",
+            "status": 202,
+            "wireBytes": 336,
+            "encoding": null
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 37051,
+            "encoding": "gzip"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 0
+      },
+      {
+        "name": "start",
+        "route": "/",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 9164505,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [
+            "Characters:镢",
+            "Components:氵",
+            "Radicals:足",
+            "95ed9415-79ae-4f7b-a53e-d00cabfbf783",
+            "sentence-671e60b6-aef0-5aa1-8626-958531ac47dc",
+            "idiom-332",
+            "31ff1db4-2ea2-5d67-979a-07f27d2c2f61",
+            "bf537b50-2e27-5c69-8b6e-b0da202abde4"
+          ],
+          "stylesheet": [
+            "/assets/styles-j69M8v9t.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/__l5e/trackevents",
+            "type": "Fetch",
+            "status": 202,
+            "wireBytes": 339,
+            "encoding": null
+          },
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 827975,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 261165,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 6318,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 40319,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 12203,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 40149,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 72669,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1432,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5700,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 118267,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/usage-order.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 917535,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 36953,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/idioms.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 629494,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 180755,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/unlevelled.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 594107,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 113813,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 241054,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-4.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 445573,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-5.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 842273,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 584344,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-6-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 596281,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 867452,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-2.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 814051,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-7-part-3.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 911087,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/hanzi-writer-data/6211.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1420,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/hanzi-writer-data/8bf7.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1777,
+            "encoding": "gzip"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 0
+      },
+      {
+        "name": "roadpath",
+        "route": "/roadpath",
+        "status": 404,
+        "width": 1280,
+        "theme": "light",
+        "errors": [],
+        "failure": "locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.roadpath-word').first() to be visible\u001b[22m\n",
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 0
+      },
+      {
+        "name": "words",
+        "route": "/vocabulary?tab=word",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "fetchBytes": 4824062,
+        "errors": [],
+        "layout": {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "theme": "",
+          "chipCount": 0,
+          "entryIds": [
+            "b9ae6bdc-ce00-41d3-921f-ba24971fea05",
+            "57e9db8b-b309-49f7-bb8e-893c2a1e59eb",
+            "b8a2c1ac-66c9-424f-bb24-8a691784f6af",
+            "cd93eabd-f367-4967-965d-515344db1fb9",
+            "4acf54bb-a35e-41cf-8844-51c11d4af89f",
+            "4f85f3b3-2661-4ce9-8235-1a7ca5775bd9",
+            "033ca5f9-d88d-48f2-8b2e-abffbbc2e727",
+            "bf50756d-9e5c-4430-9164-f8e84b571bf3",
+            "b7339cc1-0af4-43f5-b7de-90ce791e5444",
+            "34bcd925-9a55-49c7-a8e4-3cfe88126e14"
+          ],
+          "stylesheet": [
+            "/assets/styles-j69M8v9t.css"
+          ]
+        },
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [
+          {
+            "path": "/__l5e/trackevents",
+            "type": "Fetch",
+            "status": 202,
+            "wireBytes": 360,
+            "encoding": null
+          },
+          {
+            "path": "/data/catalog.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 827936,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/characters.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 261145,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/radicals.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 6320,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/components.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 40313,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/radical-identities.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 12286,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/radical-strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 40332,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/character-variants-v1.4.0.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 72551,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/strokes.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1433,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/character-meaning-normalizations.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 5773,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/translation-sense-leads.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 118254,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/vocabulary-summary.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 36881,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/browse-index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 1288175,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/word-frequency.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 878529,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/vocabulary/level-1.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 180839,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/idioms.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 629532,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/etymology/wiktionary/index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 287568,
+            "encoding": "gzip"
+          },
+          {
+            "path": "/data/etymology/index.json",
+            "type": "Fetch",
+            "status": 200,
+            "wireBytes": 135835,
+            "encoding": "gzip"
+          }
+        ],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 0
+      },
+      {
+        "name": "old-group-id",
+        "route": "/vocabulary?word=cee686f7-916e-5da4-b551-04c4b231d405",
+        "status": 200,
+        "width": 1280,
+        "theme": "light",
+        "errors": [],
+        "failure": "locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('group', { name: 'Script forms of 没有', exact: true }) to be visible\u001b[22m\n",
+        "incompleteFetchOrScript": 0,
+        "dataRequests": [],
+        "referenceChunkRequests": [],
+        "localUploadCdnFontErrors": 0
+      }
+    ]
+  },
+  "finalBuildSmoke": [
+    {
+      "route": "/",
+      "status": 200,
+      "errors": [],
+      "overlay": []
+    },
+    {
+      "route": "/roadpath",
+      "status": 200,
+      "errors": [],
+      "overlay": []
+    },
+    {
+      "route": "/finder",
+      "status": 200,
+      "errors": [],
+      "overlay": [
+        {
+          "backdropFilter": "none",
+          "background": "oklab(0.075 -0.00679731 0.00316964 / 0.8)"
+        }
+      ]
+    }
+  ],
+  "recallResize": [
+    {
+      "width": 1280,
+      "errors": [],
+      "testedOnlyWindowResize": true,
+      "drawingEvents": 0,
+      "smallWidth": 360,
+      "restoredWidth": 840,
+      "writers": 2,
+      "visibleGuidePaths": 0
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "testedOnlyWindowResize": true,
+      "drawingEvents": 0,
+      "phoneViewportResize": true,
+      "smallWidth": 320,
+      "restoredWidth": 390,
+      "writers": 2,
+      "visibleGuidePaths": 0
+    }
+  ],
+  "localAdapterLimitations": [
+    "Upload-CDN font assets explicitly return 503; no browser interception or font substitution.",
+    "Brotli-q5 local transfers must not be directly compared with live gzip."
+  ],
+  "existingLessonExampleFinding": {
+    "method": "Parse repository JSON; join official HSK 3.0 entry number plus exact headword; compare ordered tuples (hanzi, pinyin, english, style, register).",
+    "items": 6011,
+    "exact": 5475,
+    "extraTatoebaOnly": 287,
+    "otherTupleDifferences": 249,
+    "sourceRowsChangedByThisTask": false,
+    "failingTests": [
+      {
+        "name": "topic-lesson words and Vocabulary records all Level 1–3 word-card examples and recorded topic/subtopic IDs match the vocabulary",
+        "message": "AssertionError: topic-abilities-interests: 16ba283f-d85d-4304-9886-d6c78ce79e88 觉得: expected [ [ '我觉得这个很好。', …(4) ], …(1) ] to deeply equal [ [ '我觉得这个很好。', …(4) ], …(2) ]\n    at D:/repos/mandarin-mastery/mandarin-mastery-hub/src/lib/lesson-curricula.test.ts:110:143\n    at async file:///D:/repos/mandarin-mastery/mandarin-mastery-hub/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20"
+      }
+    ],
+    "firstWordId": "16ba283f-d85d-4304-9886-d6c78ce79e88",
+    "firstLessonId": "topic-abilities-interests"
+  },
+  "pending": [
+    "Publish synced new Start/grouping UI: current public /roadpath is 404 and the stylesheet is the earlier D3/F1 artifact.",
+    "Source-bound lesson/example reconciliation, preserving all Pass/held decisions.",
+    "Manual native hand-drawn Recall acceptance."
+  ],
+  "newlinesAndProvenance": "No source hashes refreshed. Repository-owned text fingerprints retain UTF-8 CRLF-to-LF-only canonicalization; comparisons here parse JSON tuples. Pinned upstream font/source/notice/archive bytes remain exact."
+}

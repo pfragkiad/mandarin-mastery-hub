@@ -50,6 +50,9 @@
 - [x] Complete [F1 font renewal](reports/vocabulary-font-renewal-f1.md): Serif effective gap 3,039 → 0; Kai 3,039 → the owner-approved 50 existing fallback points. Reuse verified font bytes and add a 7,488-byte original-WenKai 17-point subset; retain Kai Variants priority.
 - [x] Verify [published D3/F1 loading and fonts](reports/published-d3-f1-verification.md): default Words 10.46 → 4.82 MB gzip versus the earlier published baseline, unchanged record IDs/order, and 306/306 exact font responses.
 - [x] Resolve the four stale D2 assertions (`1fd31dd0a`): role labels keep rank metadata and exact links/speakers; whole-form idioms receive exact Vocabulary identities. All 61 related tests and TypeScript pass.
+- [x] Recheck Start and reviewed Vocabulary grouping after repo sync: fix retained-ID hydration, duplicate Start bookmark aliases and Roadpath full/compact grouping; retain the latest Roadpath layout and shared Finder overlay. See [the sync audit](reports/frontend-resync-audit.md).
+- [ ] Publish the synced Start/grouping UI and repeat live acceptance: the audit still finds the prior D3/F1 build and `/roadpath` returns 404.
+- [ ] Reconcile the topic-lesson example handoff with reviewed Vocabulary examples: 287 items have later Tatoeba additions and 249 have other tuple differences; preserve Pass/held decisions and exact source identities.
 - [ ] Owner hand-drawn native Recall acceptance remains open. Any further Kai source work must preserve the exact reviewed 50-point fallback scope until a separately reviewed handwriting source is available.
 
 ## Practice Reset all
