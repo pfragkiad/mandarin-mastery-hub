@@ -1,4 +1,5 @@
 import { vocabularyLevelsReady } from '@/lib/mandarin';
+import { groupVocabularyWords, vocabularyPrimaryId } from '@/lib/vocabulary-groups';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { courses as pickerCourses, CourseLessonPickerBody, NO_LESSONS, parseCourseValue, courseCollectionSummary, courseLessonsList } from './course-lesson-collection';
 import { loadCourseLessonDeck, parseLessonContent, parseLessonIdsParam, type LessonFlashcardContent } from '@/lib/course-lesson-deck';
@@ -56,7 +57,8 @@ const FINISH_PAUSE_MS = 450;
 const idiomBandRangeLabel = (band: IdiomRankClass) => `${band.from.toLocaleString('en-US')}–${band.to.toLocaleString('en-US')}`;
 
 export function FlashcardsPage({ category: controlledCategory, collection: controlledCollection, subtopic: controlledSubtopic, level: controlledLevel, pos: controlledPos, usage: controlledUsage, strokes: controlledStrokes, saved: controlledSaved, usageUpTo: controlledUsageUpTo, strokesUpTo: controlledStrokesUpTo, style: controlledStyle, course: controlledCourse, lesson: controlledLesson, lessons: controlledLessons, lessonContent: controlledLessonContent, rank: controlledRank, savedCollection: controlledSavedCollection, onFiltersChange, picker }: Partial<FlashcardFilters> & { onFiltersChange?: (filters: FlashcardFilters) => void; /** Picker mode (Collections' "New collection from library"): only the "what" filters and the match count are shown, and `footer` receives every matching card with the selection's summary to render the closing fields and actions. No round is dealt and the game session is left untouched. */ picker?: { footer: (cards: FlashCard[], selection: string, ready: boolean) => ReactNode } } = {}) {
-  const { items, preferences, saved, toggleSaved, bookmarkCollections = [], catalogVersion, wordFrequencyVersion, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency } = useWorkspace();
+  const { items: rawItems, preferences, saved, toggleSaved, bookmarkCollections = [], catalogVersion, wordFrequencyVersion, ensureVocabulary, ensureSentencePhrases, ensureWordFrequency } = useWorkspace();
+  const items = useMemo(() => groupVocabularyWords(rawItems), [rawItems]);
   const wantedLevels = !controlledCourse && !controlledLesson && controlledCategory !== 'Phrases' && controlledLevel && controlledLevel !== 'All levels' ? parseSelectedLevels(controlledLevel) : undefined;
   const wantedKey = wantedLevels?.join(',') ?? '';
   useEffect(() => { ensureVocabulary?.(wantedLevels); }, [ensureVocabulary, wantedKey]);
@@ -84,7 +86,7 @@ export function FlashcardsPage({ category: controlledCategory, collection: contr
   // old link, or one naming a collection this browser no longer has). Every other "saved"
   // filter and count keeps meaning the Default collection.
   const savedDeck = bookmarkCollections.find(c => c.id === applied.savedCollection) ?? bookmarkCollections[0];
-  const poolSaved = useSavedCollection && savedDeck ? savedDeck.itemIds : saved;
+  const poolSaved = useMemo(() => useSavedCollection && savedDeck ? savedDeck.itemIds.map(vocabularyPrimaryId) : saved, [useSavedCollection, savedDeck, saved]);
   const [courseDeck, setCourseDeck] = useState<Card[]>([]);
   const [courseDeckLoading, setCourseDeckLoading] = useState(false);
   useEffect(() => {

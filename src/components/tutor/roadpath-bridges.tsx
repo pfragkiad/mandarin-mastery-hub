@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from '@tanstack/react-router';
-import { ArrowRight, AudioLines, BookOpen, Volume2 } from 'lucide-react';
+import { ArrowRight, AudioLines, BookOpen } from 'lucide-react';
 import { useWorkspace } from './workspace';
 import { usePinyinPlayer, sound } from './pinyin-shared';
+import { TileSpeaker } from './tile-speaker';
 import { GlyphChip } from './roadpath-chip';
 import { libraryEntries } from '@/lib/character-library';
 import { primaryReadings } from '@/lib/catalog-store';
@@ -67,7 +68,7 @@ export function SoundBridge({ tone, part, onTone, onPart }: { tone: RoadSoundTon
       <div className="roadpath-spot-head">
         <h3>Sounds like</h3>
         <div className="roadpath-toggle" role="group" aria-label="Tone of shi">{ROAD_SOUND_TONES.map(option => <button key={option} type="button" className={`roadpath-toggle-option${option === tone ? ' is-on' : ''}`} aria-pressed={option === tone} title={TONE_NAMES[option]} onClick={() => { if (option !== tone) { player.stop(); onTone(option); } }}><span lang="zh-Latn-pinyin">{toneMark(ROAD_SOUND_BASE, option)}</span></button>)}</div>
-        {data && hasRecording(data, ROAD_SOUND_BASE, tone) && <button type="button" className={`roadpath-speaker${player.playing === current.id ? ' is-playing' : ''}`} aria-label={`Play ${reading}`} title={`Play ${reading} · Recording`} onClick={() => void player.play(current)}><Volume2 aria-hidden="true"/></button>}
+        {data && hasRecording(data, ROAD_SOUND_BASE, tone) && <TileSpeaker available hasRecording label={`Play ${reading}`} title={`Play ${reading} · Recording`} onActivate={() => void player.play(current)}/>}
       </div>
       {homophones.length
         ? <ul className="roadpath-chips roadpath-chips-meaning" aria-live="polite">{homophones.map(entry => { const lead = exactReadingLead(entry.hanzi, reading, entry.meaning).lead; return <li key={entry.id}><GlyphChip entry={entry} kind="Characters" search={search(entry.id)} reading={reading} caption={lead} captionTitle={lead}/></li>; })}</ul>

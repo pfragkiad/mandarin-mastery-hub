@@ -1,3 +1,9 @@
+import type { Word } from '@/lib/mandarin';
+import { recordedWordForms } from '@/lib/word-forms';
+import { vocabularyReadingKey } from '@/lib/vocabulary-groups';
+import { audioCandidates, audioMessage, playPronunciation } from '@/lib/audio';
+import { characterAudioRequest } from '@/lib/catalog-store';
+import { TonePairLink } from './tone-pair-link';
 import type { MatchedMeaning } from '@/lib/reviewed-translation-senses';
 import { AudioPlaybackIcon } from './audio-playback-icon';
 import { AudioControlGroup } from './audio-control-group';
@@ -42,13 +48,14 @@ const buttonClass: Record<Exclude<ReadingSpeakerVariant, 'tile'>, string> = {
 };
 
 /** Speaker for one exact reading. Errors go to `onError` when given, else show inline. */
-export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spoken: string; reading: string; variant: ReadingSpeakerVariant; onError?: ((message: string | null) => void) | undefined }) {
+export function GlyphReadingSpeaker({ spoken, reading, variant, onError, word }: { spoken: string; reading: string; variant: ReadingSpeakerVariant; /** Exact vocabulary attachment; never borrow a primary word recording for an alternate reading. */ word?: Word; onError?: ((message: string | null) => void) | undefined }) {
   const { preferences } = useWorkspace();
   const [error, setError] = useState<string | null>(null);
-  const recording = characterRecording(spoken, reading);
+  const request = word ? { ...characterAudioRequest(spoken, reading), audio: word.audio ?? null } : undefined;
+  const recording = request ? audioCandidates(request).some(candidate => candidate.kind === 'recording') : characterRecording(spoken, reading);
   const available = usePronunciationAvailability(Boolean(recording), reading, spoken);
   const report = onError ?? setError;
-  const play = async () => report(await playCharacter(spoken, preferences.slow, reading));
+  const play = async () => report(request ? audioMessage(await playPronunciation(request, preferences.slow)) : await playCharacter(spoken, preferences.slow, reading));
   const label = `Listen to ${spoken} ${reading}`;
   const title = available ? recording ? `Listen to ${reading} · Recording` : `${reading} · Mandarin speech · no recording` : undefined;
   const control = variant === 'tile'
@@ -58,12 +65,38 @@ export function GlyphReadingSpeaker({ spoken, reading, variant, onError }: { spo
 }
 
 /** Shared count opens exact per-reading translations instead of extending the record card. */
-export function MoreReadingsBadge({ count, spoken, reading, currentReading, currentMeaning, chartFrom, onError }: { count: number; spoken: string; reading: string; currentReading?: string | undefined; currentMeaning?: MatchedMeaning | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
+export function MoreReadingsBadge({ count, spoken, reading, currentReading, currentMeaning, chartFrom, onError, word, tile = false }: { tile?: boolean; /** Reviewed words use their source-scoped readings instead of a glyph lookup. */ word?: Word; count: number; spoken: string; reading: string; currentReading?: string | undefined; currentMeaning?: MatchedMeaning | undefined; chartFrom?: string | undefined; onError?: ((message: string | null) => void) | undefined }) {
   const { preferences } = useWorkspace();
   // Hints opened outside Glyphs also need the shared two-control capsule. Each link
   // still validates its own exact syllable and respects the common sound-link preference.
   const soundFrom = preferences.soundChartLinks !== false ? chartFrom ?? spoken : undefined;
   const speaker = (each: string) => <AudioControlGroup><GlyphReadingSpeaker spoken={spoken} reading={each} variant="tile" onError={onError}/>{soundFrom && <SoundChartLink reading={each} from={soundFrom} variant="tile"/>}</AudioControlGroup>;
+  // Reviewed vocabulary uses the same count, popup and speaker as glyphs. Group only
+  // explicitly attached source rows by exact reading (spacing ignored, tones preserved).
+  if (word) {
+    const primaryKey = vocabularyReadingKey(word.pinyin);
+    const readings = new Map<string, { source: Word; meanings: string[]; forms: string[] }>();
+    for (const source of word.groupedSources ?? []) {
+      const key = vocabularyReadingKey(source.pinyin);
+      if (!key || key === primaryKey) continue;
+      const existing = readings.get(key);
+      if (existing) {
+        if (!existing.meanings.includes(source.meaning)) existing.meanings.push(source.meaning);
+        for (const form of recordedWordForms(source)) if (!existing.forms.includes(form)) existing.forms.push(form);
+      } else readings.set(key, { source, meanings: [source.meaning], forms: recordedWordForms(source) });
+    }
+    if (!readings.size) return null;
+    return <ReadingsPopup tile={tile} count={readings.size} glyph={word.hanzi} primary={word.pinyin} recordReviews={{}}
+      items={[{ reading: word.pinyin, meaning: word.meaning }, ...[...readings.values()].map(({ source, meanings }) => ({ reading: source.pinyin, meaning: meanings.join('; ') }))]}
+      speaker={each => {
+        const entry = readings.get(vocabularyReadingKey(each));
+        const source = entry?.source ?? word;
+        return <>{entry && <span lang="zh">{entry.forms.join(' / ')}</span>}<AudioControlGroup>
+          <GlyphReadingSpeaker spoken={source.hanzi} reading={each} word={source} variant="tile" onError={onError}/>
+          {preferences.soundChartLinks !== false && <TonePairLink word={source} variant="tile"/>}
+        </AudioControlGroup></>;
+      }}/>;
+  }
   if (count < 1) return null;
   const data = readingPopupData(spoken, reading);
   // An ambiguous/contextual component reading must never borrow lexical translations.
@@ -116,9 +149,9 @@ export function CharacterMeaningsBadge({ glyph, reading, meaning, kind = 'Charac
  * Inputs: that exact entry's headword, reading and recorded meaning — never another entry of
  * the same written word — and `speaker`, the entry's own audio control for the form's row.
  * The form is the shared readings popup in meanings mode (numbered senses, already open). */
-export function WordMeaningsBadge({ hanzi, pinyin, meaning, more, speaker }: { hanzi: string; pinyin: string; meaning: string; /** Further senses, from wordLead / wordEntryLead. */ more: number; speaker: ReactNode }) {
+export function WordMeaningsBadge({ hanzi, pinyin, meaning, more, speaker, tile = false }: { tile?: boolean; hanzi: string; pinyin: string; meaning: string; /** Further senses, from wordLead / wordEntryLead. */ more: number; speaker: ReactNode }) {
   if (!more) return null;
   // Reuse the caller's shared speaker unchanged: it already owns its circular
   // border (or its speaker/navigation capsule). Another group distorts that border.
-  return <ReadingsPopup meanings count={more} glyph={hanzi} items={[{ reading: pinyin, meaning }]} speaker={() => speaker}/>;
+  return <ReadingsPopup tile={tile} meanings count={more} glyph={hanzi} items={[{ reading: pinyin, meaning }]} speaker={() => speaker}/>;
 }

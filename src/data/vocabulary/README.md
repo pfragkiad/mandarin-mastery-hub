@@ -26,6 +26,23 @@ coverage. Regenerate variant glosses, lesson/vocabulary summaries, public mirror
 and word frequency afterward. Search uses only recorded word spellings, including
 the compact index's optional trailing Traditional field.
 
+`reviewed-hsk-groups.json` records the separately reviewed associations for
+72 unindexed records and 71 primary HSK cards; the four excluded records
+remain independent. The [review](../../../reports/vocabulary-hsk-overlap-review.md)
+records their exact identities and decisions. `src/lib/vocabulary-groups.ts`
+validates the bound source tuples and groups complete pairs for display without
+rewriting or deleting records. Browse/search indexes and full records must still
+contain both IDs. Old links and bookmarks resolve to the primary card; related
+forms, readings, meanings and attribution remain source-qualified. Recordings
+and corpus frequencies remain attached to their own exact records and forms.
+The detail card uses the same script-form selector as idioms, including all
+recorded alternatives. Its 1-1 badge requires one recorded Traditional form
+and independently verified one-to-one pairs at every changed character.
+Level-filtered study pools load the owning parts of directly associated records
+before grouping; no spelling-based or cross-HSK-index grouping is performed.
+Run `npx vitest run src/lib/vocabulary-groups.test.ts` after changes to these
+records, the compact indexes or the associations.
+
 The [reference-only word review](../../../importer/data/vocabulary-glosses/README.md)
 prepends sourced English translations to 73 actual records, retaining the complete
 original meaning array afterward (星系: `galaxy`, then its original `see …` note).

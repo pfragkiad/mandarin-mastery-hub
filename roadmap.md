@@ -318,3 +318,21 @@
 - [x] Centre the Trace/Recall previous/next character chevrons on the writing square's own mid line, in both switch placements (switches inside the square, and switches above it when the square is small).
 - [x] Keep the resize grip in sync: the room around the square lives on the stage, so dragging the square's size moves the chevrons with it. Verified 328px, 430px (switches inside), 248px narrow and 143px after a shrink drag — offset 0.0 in every case.
 - [x] Guard test for the alignment contract plus the existing 41 practice page tests pass; build OK.
+
+## Reviewed vocabulary UI alignment
+- [x] Replace added grouped controls with existing reading/speaker controls, expose recorded alternatives consistently, and remove inline licence text. No new components or styles.
+- [x] Verify focused tests and wide/narrow UI against the shared reference controls; preserve Simplified headings, exact audio bindings and compatible form URLs.
+
+- Verified grouped 恶心 popup speakers and exact 噁心 URL at 1280/390px; primary heading retained. Shared-popup and changed card/search tests pass. Known unrelated 爱 idiom assertion remains unchanged; audible playback and live hand-drawn Recall were not tested.
+
+## Roadpath shared UI
+- [x] Remove Roadpath-only CSS and chip component; reuse shared cards, selectors, buttons, audio and HSK pills.
+- [x] Check shared-control appearance and Roadpath navigation at wide/narrow widths; no overflow or page errors.
+
+## Start mastery-path card
+- [x] Add a stationary neon edge and match the resolved library-card width without changing random records.
+- [x] Keep the card short with square corners, as clarified by the owner; verify wide/narrow layouts.
+
+## Roadpath layout regression
+- [x] Restore original Roadpath structure and compact strips after the incompatible full-card replacement.
+- [x] Change only the Roadpath speaker to the existing common audio control; leave other original controls and layout unchanged. Verified 32px foreground speaker, tone selection/URL and compact tiers at 1280/1962/390px.

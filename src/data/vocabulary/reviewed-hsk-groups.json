@@ -1,0 +1,2370 @@
+{
+  "version": 1,
+  "associations": [
+    {
+      "primary": {
+        "id": "73f39a58-bf9a-40ad-b7f3-0536a32f4b29",
+        "sourceName": "hsk3_level1_1.7.2.json",
+        "sourceVersion": "1.7.2",
+        "sourceId": "24",
+        "simplified": "打电话",
+        "traditional": null,
+        "pinyinDisplay": "dǎ diànhuà",
+        "meanings": [
+          "make a phone call"
+        ],
+        "entryKind": "word",
+        "hsk_index": 24
+      },
+      "related": {
+        "id": "20b19f97-ed67-5ffd-8b4c-774722300882",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "e8e07db569eb3f010f084fb3261d8fa909439b75fa5f31b331d78cf133fc7f9e",
+        "simplified": "打电话",
+        "traditional": "打電話",
+        "pinyinDisplay": "dǎ diàn huà",
+        "meanings": [
+          "to make a telephone call"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "507cb0ba-6780-4d06-9011-579155d0a85d",
+        "sourceName": "hsk3_level1_1.7.2.json",
+        "sourceVersion": "1.7.2",
+        "sourceId": "27",
+        "simplified": "大学",
+        "traditional": null,
+        "pinyinDisplay": "dàxué",
+        "meanings": [
+          "university"
+        ],
+        "entryKind": "word",
+        "hsk_index": 27
+      },
+      "related": {
+        "id": "dbcd245a-6e7d-57fc-a8fe-0e7e9ad3c31b",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "8aa3b152e0d2fca86eefc4c04b81b3c94214791d8bbb7cffdde4b8bf8d7f0f06",
+        "simplified": "大学",
+        "traditional": "大學",
+        "pinyinDisplay": "dà xué",
+        "meanings": [
+          "university; college",
+          "CL:所[suo3]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "b6c7e3f6-261b-4572-9c94-8ae77b00b353",
+        "sourceName": "hsk3_level1_1.7.2.json",
+        "sourceVersion": "1.7.2",
+        "sourceId": "90",
+        "simplified": "饺子",
+        "traditional": null,
+        "pinyinDisplay": "jiǎozi",
+        "meanings": [
+          "dumplings"
+        ],
+        "entryKind": "word",
+        "hsk_index": 90
+      },
+      "related": {
+        "id": "7095bc1c-5a33-5249-80eb-9aa96e9bba40",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "24d5921a8113cc0d8cb1727bc79a76a080fdd4da83232dc4edc536605d850403",
+        "simplified": "饺子",
+        "traditional": "餃子",
+        "pinyinDisplay": "jiǎo zi",
+        "meanings": [
+          "dumpling",
+          "pot-sticker",
+          "CL:個|个[ge4],隻|只[zhi1]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "344de6da-967d-4b73-be0e-4c50afb60628",
+        "sourceName": "hsk3_level1_1.7.2.json",
+        "sourceVersion": "1.7.2",
+        "sourceId": "122",
+        "simplified": "没有",
+        "traditional": null,
+        "pinyinDisplay": "méiyǒu",
+        "meanings": [
+          "do not have"
+        ],
+        "entryKind": "word",
+        "hsk_index": 122
+      },
+      "related": {
+        "id": "cee686f7-916e-5da4-b551-04c4b231d405",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "ec3d7aed298ab4d5c4fc733ebe3b811c0f117aaee49d56a12a5697aae9f712d2",
+        "simplified": "没有",
+        "traditional": "沒有",
+        "pinyinDisplay": "méi yǒu",
+        "meanings": [
+          "haven't",
+          "hasn't",
+          "doesn't exist",
+          "to not have",
+          "to not be"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "e042e8de-f355-4606-8307-0564dcd396f0",
+        "sourceName": "hsk3_level1_1.7.2.json",
+        "sourceVersion": "1.7.2",
+        "sourceId": "159",
+        "simplified": "苹果",
+        "traditional": null,
+        "pinyinDisplay": "píngguǒ",
+        "meanings": [
+          "apple"
+        ],
+        "entryKind": "word",
+        "hsk_index": 159
+      },
+      "related": {
+        "id": "9afb0850-48c0-5ef1-80e9-a7de806362df",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "8a1f0f21864e2ede846565034abbb4be48e135b41b5302d172b4113db8b49681",
+        "simplified": "苹果",
+        "traditional": "蘋果",
+        "pinyinDisplay": "píng guǒ",
+        "meanings": [
+          "apple",
+          "CL:個|个[ge4],顆|颗[ke1]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "4f004639-fc92-4c35-bede-75eb807dd186",
+        "sourceName": "hsk3_level1_1.7.2.json",
+        "sourceVersion": "1.7.2",
+        "sourceId": "182",
+        "simplified": "什么",
+        "traditional": null,
+        "pinyinDisplay": "shénme",
+        "meanings": [
+          "what"
+        ],
+        "entryKind": "word",
+        "hsk_index": 182
+      },
+      "related": {
+        "id": "7581a151-3e02-55c8-b8c3-ce174c987867",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "dd8f65ae93477027292bafa444d831a61d6cedc1b06bba5ade0358642db74b05",
+        "simplified": "什么",
+        "traditional": "什麼",
+        "pinyinDisplay": "shén me",
+        "meanings": [
+          "what?",
+          "something; anything"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "ada09d73-3614-42ad-a89a-48f245716392",
+        "sourceName": "hsk3_level1_1.7.2.json",
+        "sourceVersion": "1.7.2",
+        "sourceId": "276",
+        "simplified": "怎么",
+        "traditional": null,
+        "pinyinDisplay": "zěnme",
+        "meanings": [
+          "how"
+        ],
+        "entryKind": "word",
+        "hsk_index": 276
+      },
+      "related": {
+        "id": "aee8a664-d9ae-56f3-a777-4995ff2975ff",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "f3b58d226d2947203f283ceef0604e691a96a06dbf6ad9c57fbe5d4169409648",
+        "simplified": "怎么",
+        "traditional": "怎麼",
+        "pinyinDisplay": "zěn me",
+        "meanings": [
+          "how?",
+          "what?",
+          "why?"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "406c9040-351e-4bf6-be18-7de4d4776207",
+        "sourceName": "hsk3_level2_1.1.3.json",
+        "sourceVersion": "1.1.3",
+        "sourceId": "488",
+        "simplified": "这么",
+        "traditional": null,
+        "pinyinDisplay": "zhème",
+        "meanings": [
+          "so",
+          "this",
+          "to such a degree"
+        ],
+        "entryKind": "word",
+        "hsk_index": 488
+      },
+      "related": {
+        "id": "385802ff-25be-5dfa-8af2-c0c52cf268cb",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "d856568ea290e5c1fdff8ef7f1b95271706a1a9fffe7315cdd93a089c8b7190a",
+        "simplified": "这么",
+        "traditional": "這麼",
+        "pinyinDisplay": "zhè me",
+        "meanings": [
+          "so much",
+          "this much",
+          "how much?",
+          "this way",
+          "like this"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "1405f31c-1bd1-5682-bd70-8fd5216c9afa",
+        "sourceName": "hsk3_level3_1.1.4.json",
+        "sourceVersion": "1.1.4",
+        "sourceId": "569",
+        "simplified": "词典",
+        "traditional": null,
+        "pinyinDisplay": "cídiǎn",
+        "meanings": [
+          "dictionary"
+        ],
+        "entryKind": "word",
+        "hsk_index": 569
+      },
+      "related": {
+        "id": "7f8d47a0-91a6-5ad5-b133-a11fc70f7e4b",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "5053d0f901ad5ead49ad04aa5f61353720446189e7a583910da337c52e244cf5",
+        "simplified": "词典",
+        "traditional": "詞典",
+        "pinyinDisplay": "cí diǎn",
+        "meanings": [
+          "dictionary",
+          "CL:本[ben3],部[bu4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "416ec97c-d4e9-5372-810c-318872125d09",
+        "sourceName": "hsk3_level3_1.1.4.json",
+        "sourceVersion": "1.1.4",
+        "sourceId": "673",
+        "simplified": "后天",
+        "traditional": null,
+        "pinyinDisplay": "hòutiān",
+        "meanings": [
+          "the day after tomorrow"
+        ],
+        "entryKind": "word",
+        "hsk_index": 673
+      },
+      "related": {
+        "id": "59793fc1-0fff-5584-ba39-c3ff244fa030",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "c3bfce14f04bcfc7470b93f3ba45d0eda5daf517ac0b583e87801aa984912243",
+        "simplified": "后天",
+        "traditional": "後天",
+        "pinyinDisplay": "hòu tiān",
+        "meanings": [
+          "the day after tomorrow",
+          "life after birth (the period in which one develops through experiences, contrasted with 先天[xian1 tian1])",
+          "acquired (not innate or congenital)",
+          "a posteriori"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "2457b45c-be88-5832-a94b-11147936131e",
+        "sourceName": "hsk3_level4_1.1.3.json",
+        "sourceVersion": "1.1.3",
+        "sourceId": "1017",
+        "simplified": "报名",
+        "traditional": null,
+        "pinyinDisplay": "bàomíng",
+        "meanings": [
+          "register",
+          "sign up"
+        ],
+        "entryKind": "word",
+        "hsk_index": 1017
+      },
+      "related": {
+        "id": "4b196747-eba9-5d80-b3a0-0bbdabbf78fe",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "5d74935901427627862767af1fa45b0edf5f9ff618ad8c165e2ce04b3b002077",
+        "simplified": "报名",
+        "traditional": "報名",
+        "pinyinDisplay": "bào míng",
+        "meanings": [
+          "to sign up",
+          "to enter one's name",
+          "to apply",
+          "to register",
+          "to enroll",
+          "to enlist"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "ac82c4b4-fe16-51fb-a8e2-2c111c009331",
+        "sourceName": "hsk3_level4_1.1.3.json",
+        "sourceVersion": "1.1.3",
+        "sourceId": "1111",
+        "simplified": "答应",
+        "traditional": null,
+        "pinyinDisplay": "dāying",
+        "meanings": [
+          "agree to",
+          "promise"
+        ],
+        "entryKind": "word",
+        "hsk_index": 1111
+      },
+      "related": {
+        "id": "574523b9-539f-559f-90af-eb60bd5c7dbd",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "32d710a7c18eab63491f6c6fe4ef1c7318b9db13da3e2bca920a16d029d466c9",
+        "simplified": "答应",
+        "traditional": "答應",
+        "pinyinDisplay": "dā ying",
+        "meanings": [
+          "to answer; to respond",
+          "to answer positively; to agree; to accept; to promise"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "8e54b146-3093-5258-91ce-1a6d3d9c8d0b",
+        "sourceName": "hsk3_level4_1.1.3.json",
+        "sourceVersion": "1.1.3",
+        "sourceId": "1122",
+        "simplified": "打针",
+        "traditional": null,
+        "pinyinDisplay": "dǎzhēn",
+        "meanings": [
+          "get an injection"
+        ],
+        "entryKind": "word",
+        "hsk_index": 1122
+      },
+      "related": {
+        "id": "ce1e1e3f-5fbf-52fe-b5c8-f2bfc593b9d0",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "2d023d7151c5b754f94da35b2cae623ca4a87e903b028cef45c031d7371c97f8",
+        "simplified": "打针",
+        "traditional": "打針",
+        "pinyinDisplay": "dǎ zhēn",
+        "meanings": [
+          "to give or get an injection"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "7f4db749-122b-58e9-ab40-53c83b8dc877",
+        "sourceName": "hsk3_level4_1.1.3.json",
+        "sourceVersion": "1.1.3",
+        "sourceId": "1830",
+        "simplified": "性别",
+        "traditional": null,
+        "pinyinDisplay": "xìngbié",
+        "meanings": [
+          "sex",
+          "gender"
+        ],
+        "entryKind": "word",
+        "hsk_index": 1830
+      },
+      "related": {
+        "id": "3a24d717-ba6e-59e4-9f95-a8eaa7652f06",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "07be248a76146bd5128b0b3f425941584e26d3979b524fcd2b30e9aeb002a523",
+        "simplified": "性别",
+        "traditional": "性別",
+        "pinyinDisplay": "xìng bié",
+        "meanings": [
+          "sex; gender"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "caf02355-afc5-5dd8-bbb6-635f41804c47",
+        "sourceName": "hsk3_level4_1.1.3.json",
+        "sourceVersion": "1.1.3",
+        "sourceId": "1860",
+        "simplified": "钥匙",
+        "traditional": null,
+        "pinyinDisplay": "yàoshi",
+        "meanings": [
+          "key"
+        ],
+        "entryKind": "word",
+        "hsk_index": 1860
+      },
+      "related": {
+        "id": "3c28adae-f16f-5502-8911-32f1d51b20a0",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "b7182f1988501765ce42b180b8f4131f6d83e599eb38b1395acd9e46dde79855",
+        "simplified": "钥匙",
+        "traditional": "鑰匙",
+        "pinyinDisplay": "yào shi",
+        "meanings": [
+          "key",
+          "CL:把[ba3]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "87eeae26-00bc-539d-a7de-7899fa6712f8",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2262",
+        "simplified": "登录",
+        "traditional": null,
+        "pinyinDisplay": "dēnglù",
+        "meanings": [
+          "to register"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2262
+      },
+      "related": {
+        "id": "734a097f-b162-5861-adc4-8e1ad310a5fe",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "c8260cc4d3d03fdec01a622c328b67af589496f9a92a7c5f7d39378bdb4ee142",
+        "simplified": "登录",
+        "traditional": "登錄",
+        "pinyinDisplay": "dēng lù",
+        "meanings": [
+          "to register",
+          "to log in"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "bc9954ed-ee8b-54d1-835a-c95b9d03a09f",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2343",
+        "simplified": "仿佛",
+        "traditional": null,
+        "pinyinDisplay": "fǎngfú",
+        "meanings": [
+          "as if",
+          "seemingly"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2343
+      },
+      "related": {
+        "id": "d6fde9c0-fa0f-5019-a190-52aa04231060",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "9d909dc1b02540372cb85e0c1162d47fa03b9124ebba8a53816e1ef7dea33979",
+        "simplified": "仿佛",
+        "traditional": "彷彿",
+        "pinyinDisplay": "fǎng fú",
+        "meanings": [
+          "to seem; as if; seemingly",
+          "alike; similar"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "ec910953-d51b-5606-bd03-0b31a7dd6d95",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2436",
+        "simplified": "光临",
+        "traditional": null,
+        "pinyinDisplay": "guānglín",
+        "meanings": [
+          "(formal) to honor with one's presence"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2436
+      },
+      "related": {
+        "id": "3bdc4caa-0456-5c80-9581-3ded35bf4664",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "1e2288202be70b22be323f5823d5f915c4d6c6a19db2578a2a947545fc6ad741",
+        "simplified": "光临",
+        "traditional": "光臨",
+        "pinyinDisplay": "guāng lín",
+        "meanings": [
+          "(formal) to honor with one's presence",
+          "to attend"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "04af0e5b-eeae-54cd-8221-a912bddcdb4a",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2498",
+        "simplified": "化学",
+        "traditional": null,
+        "pinyinDisplay": "huàxué",
+        "meanings": [
+          "chemistry"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2498
+      },
+      "related": {
+        "id": "56bf15db-0a48-599c-8673-a0038302e2a7",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "1a5c0e41c04cd923180f83b290a9073be4f69dabaac6ad3040e4ea978a7804dd",
+        "simplified": "化学",
+        "traditional": "化學",
+        "pinyinDisplay": "huà xué",
+        "meanings": [
+          "chemistry",
+          "chemical"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "a5842fa4-7e28-5409-9e40-4f40d97a5681",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2685",
+        "simplified": "老板",
+        "traditional": null,
+        "pinyinDisplay": "lǎobǎn",
+        "meanings": [
+          "boss",
+          "employer"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2685
+      },
+      "related": {
+        "id": "7caeb643-3bcc-52a4-813d-f742a0d8dabe",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "4ad59f73600b3037d1c9397e709f746be86eeeb19a4722882baeaf92fb07c115",
+        "simplified": "老板",
+        "traditional": "老闆",
+        "pinyinDisplay": "lǎo bǎn",
+        "meanings": [
+          "boss; proprietor"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "56801f20-a3e4-53ea-87f5-b167dad84d26",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2808",
+        "simplified": "欧洲",
+        "traditional": null,
+        "pinyinDisplay": "Ōuzhōu",
+        "meanings": [
+          "Europe (abbr. for 欧罗巴洲)"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2808
+      },
+      "related": {
+        "id": "43b367bd-2012-5868-af89-44fe8ed1187d",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "073b17f4280032442d076710d752358ddd1dc8812602487851bc2ed1c357485f",
+        "simplified": "欧洲",
+        "traditional": "歐洲",
+        "pinyinDisplay": "Ōu zhōu",
+        "meanings": [
+          "Europe (abbr. for 歐羅巴洲|欧罗巴洲[Ou1 luo2 ba1 Zhou1])"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "81d38542-28ea-5f29-b6f1-bc8899490a0a",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2856",
+        "simplified": "企业",
+        "traditional": null,
+        "pinyinDisplay": "qǐyè",
+        "meanings": [
+          "company",
+          "firm",
+          "enterprise",
+          "corporation"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2856
+      },
+      "related": {
+        "id": "3ce34746-34c4-5322-ae26-daf889a6b465",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "f52a9bec5711fbbf6d01f898bb41625cef611c69cda69eff16b93927300a7da2",
+        "simplified": "企业",
+        "traditional": "企業",
+        "pinyinDisplay": "qǐ yè",
+        "meanings": [
+          "company; firm; enterprise; corporation",
+          "CL:家[jia1]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "7382c0b4-68d2-52b9-a137-baa02e76120f",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2977",
+        "simplified": "社区",
+        "traditional": null,
+        "pinyinDisplay": "shèqū",
+        "meanings": [
+          "community"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2977
+      },
+      "related": {
+        "id": "53dc763c-5ba3-5627-9544-ebdda0eaa58b",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "758a269ec715e522d59daebd8249781eab7016dbf47f6d0c437de85f09bcd20b",
+        "simplified": "社区",
+        "traditional": "社區",
+        "pinyinDisplay": "shè qū",
+        "meanings": [
+          "community",
+          "neighborhood"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "d7c6bcc3-5d42-525e-99da-fe1fb198f944",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "3207",
+        "simplified": "无奈",
+        "traditional": null,
+        "pinyinDisplay": "wúnài",
+        "meanings": [
+          "to have no alternative"
+        ],
+        "entryKind": "word",
+        "hsk_index": 3207
+      },
+      "related": {
+        "id": "ce658b51-c631-5053-af65-487d495693f0",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "5de5d6e80cdd0d65be033c4fad46c0cac1b735b771e6c30a8d31bf4d0b0c9a72",
+        "simplified": "无奈",
+        "traditional": "無奈",
+        "pinyinDisplay": "wú nài",
+        "meanings": [
+          "to have no alternative",
+          "frustrated",
+          "exasperated",
+          "helpless",
+          "(conjunction) but unfortunately"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "6f07c805-07e5-5e0f-8bcc-fe232def7fad",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "3406",
+        "simplified": "犹豫",
+        "traditional": null,
+        "pinyinDisplay": "yóuyù",
+        "meanings": [
+          "to hesitate"
+        ],
+        "entryKind": "word",
+        "hsk_index": 3406
+      },
+      "related": {
+        "id": "86dcbb76-8d70-57bf-b4f3-dbf0c72e41b2",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "c6d4d8ba35eadf53095697b8b56c0f35c3c0c7032262397947904b15ee8dfc04",
+        "simplified": "犹豫",
+        "traditional": "猶豫",
+        "pinyinDisplay": "yóu yù",
+        "meanings": [
+          "to hesitate"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "6e0ac25d-de92-5076-8cf9-91935c325ae7",
+        "sourceName": "hsk3_level6_1.0.1.json",
+        "sourceVersion": "1.0.1",
+        "sourceId": "4079",
+        "simplified": "骨头",
+        "traditional": null,
+        "pinyinDisplay": "gǔtou",
+        "meanings": [
+          "bone",
+          "moral character",
+          "bitterness"
+        ],
+        "entryKind": "word",
+        "hsk_index": 4079
+      },
+      "related": {
+        "id": "bb7bc497-ab29-523b-b4da-48da436f98ad",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "136c1d8d5dd4b07b77be0819d5014aecc845ba9876c17ddfc95d19312096c6ca",
+        "simplified": "骨头",
+        "traditional": "骨頭",
+        "pinyinDisplay": "gǔ tou",
+        "meanings": [
+          "bone",
+          "CL:根[gen1],塊|块[kuai4]",
+          "moral character",
+          "bitterness",
+          "Taiwan pr. [gu2 tou5]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "97353ab4-a11d-58af-925c-3c415235598d",
+        "sourceName": "hsk3_level6_1.0.1.json",
+        "sourceVersion": "1.0.1",
+        "sourceId": "4485",
+        "simplified": "蚂蚁",
+        "traditional": null,
+        "pinyinDisplay": "mǎyǐ",
+        "meanings": [
+          "ant"
+        ],
+        "entryKind": "word",
+        "hsk_index": 4485
+      },
+      "related": {
+        "id": "659ec35a-405c-5d71-93da-8b68facb0908",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "fe74a6c3c90839b8030ff7a002a6703643110770a7604f0114cf1e2f7ce7bb22",
+        "simplified": "蚂蚁",
+        "traditional": "螞蟻",
+        "pinyinDisplay": "mǎ yǐ",
+        "meanings": [
+          "ant"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "8e4708f0-d2de-5907-bd4b-57646eb2bff6",
+        "sourceName": "hsk3_level6_1.0.1.json",
+        "sourceVersion": "1.0.1",
+        "sourceId": "4489",
+        "simplified": "麦克风",
+        "traditional": null,
+        "pinyinDisplay": "màikèfēng",
+        "meanings": [
+          "(loanword) microphone"
+        ],
+        "entryKind": "word",
+        "hsk_index": 4489
+      },
+      "related": {
+        "id": "fecfbfac-bbcf-50f1-8862-cdbf4b719c3f",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "9bddda1d526596c046ad60053f951c2d9fb5d5759b541db33ae4d1067a85138f",
+        "simplified": "麦克风",
+        "traditional": "麥克風",
+        "pinyinDisplay": "mài kè fēng",
+        "meanings": [
+          "(loanword) microphone"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "ad92c1c2-1c62-5159-9b4c-c510016b62de",
+        "sourceName": "hsk3_level6_1.0.1.json",
+        "sourceVersion": "1.0.1",
+        "sourceId": "4535",
+        "simplified": "摩托车",
+        "traditional": null,
+        "pinyinDisplay": "mótuōchē",
+        "meanings": [
+          "(loanword) motorbike",
+          "motorcycle"
+        ],
+        "entryKind": "word",
+        "hsk_index": 4535
+      },
+      "related": {
+        "id": "0b0a2641-f85b-54eb-b761-6a9a1fe36d97",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "9124b624863c9f7e902a4ebb9d12649f98fd0a8106d11837bc7f5550d8117303",
+        "simplified": "摩托车",
+        "traditional": "摩托車",
+        "pinyinDisplay": "mó tuō chē",
+        "meanings": [
+          "(loanword) motorbike; motorcycle",
+          "CL:輛|辆[liang4],部[bu4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "8214c726-cb31-5cf5-86cf-d1b42acb0062",
+        "sourceName": "hsk3_level6_1.0.1.json",
+        "sourceVersion": "1.0.1",
+        "sourceId": "4855",
+        "simplified": "踏实",
+        "traditional": null,
+        "pinyinDisplay": "tāshi",
+        "meanings": [
+          "firmly-based",
+          "steady",
+          "steadfast"
+        ],
+        "entryKind": "word",
+        "hsk_index": 4855
+      },
+      "related": {
+        "id": "30deec9d-dcb3-59ea-8b73-2494b2c8f9b2",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "e0a123c9beb1d7187274a0150bd34c29ee6b7c6c362dd1d640d0c2b71fd87e2d",
+        "simplified": "踏实",
+        "traditional": "踏實",
+        "pinyinDisplay": "tā shi",
+        "meanings": [
+          "firmly-based",
+          "steady",
+          "steadfast",
+          "to have peace of mind",
+          "free from anxiety",
+          "Taiwan pr. [ta4 shi2]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "804aafea-f6ab-546e-8243-21e854ec8ace",
+        "sourceName": "hsk3_level6_1.0.1.json",
+        "sourceVersion": "1.0.1",
+        "sourceId": "4974",
+        "simplified": "维生素",
+        "traditional": null,
+        "pinyinDisplay": "wéishēngsù",
+        "meanings": [
+          "vitamin"
+        ],
+        "entryKind": "word",
+        "hsk_index": 4974
+      },
+      "related": {
+        "id": "5972e2f7-f6d9-566e-9586-54dc28b730ee",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "62f307de43a1ba2729bcbcf3d7e201df06f902e3e61c092606808af6811686a3",
+        "simplified": "维生素",
+        "traditional": "維生素",
+        "pinyinDisplay": "wéi shēng sù",
+        "meanings": [
+          "vitamin"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "10991aa1-94fe-52f4-83b2-e0331700ce3e",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "6047",
+        "simplified": "淳朴",
+        "traditional": null,
+        "pinyinDisplay": "chúnpǔ",
+        "meanings": [
+          "simple and honest",
+          "unsophisticated",
+          "guileless"
+        ],
+        "entryKind": "word",
+        "hsk_index": 6047
+      },
+      "related": {
+        "id": "8dc0f941-0d53-5aea-88d3-4c7ba848d067",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "ae6c41630782e9dfe33b95fd513199275c0222ea8ec8c56c6a183969728ad1af",
+        "simplified": "淳朴",
+        "traditional": "淳樸",
+        "pinyinDisplay": "chún pǔ",
+        "meanings": [
+          "simple and honest",
+          "unsophisticated",
+          "guileless"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "fbb89bc4-1841-589a-ac91-4fabf7400901",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "6051",
+        "simplified": "绰号",
+        "traditional": null,
+        "pinyinDisplay": "chuòhào",
+        "meanings": [
+          "nickname"
+        ],
+        "entryKind": "word",
+        "hsk_index": 6051
+      },
+      "related": {
+        "id": "09ed24a4-161a-5726-b6b4-a08c771ea6ec",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "7be781c1f081bb3d24fb0f0215ae80672394d406e9da98595244d3c03588ec8d",
+        "simplified": "绰号",
+        "traditional": "綽號",
+        "pinyinDisplay": "chuò hào",
+        "meanings": [
+          "nickname"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "e507c8d4-2a17-5f89-a733-fdea06308dc5",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "6436",
+        "simplified": "发酵",
+        "traditional": null,
+        "pinyinDisplay": "fājiào",
+        "meanings": [
+          "to ferment",
+          "(fig.) (of trends, emotions or repercussions etc) to bubble away",
+          "to simmer",
+          "to develop"
+        ],
+        "entryKind": "word",
+        "hsk_index": 6436
+      },
+      "related": {
+        "id": "abc847bf-ca6f-5c08-a9d7-0887d333bf0c",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "4ee963606c7cc564ea3037d32245647da18a6c5768007b41d224040c345550b9",
+        "simplified": "发酵",
+        "traditional": "發酵",
+        "pinyinDisplay": "fā jiào",
+        "meanings": [
+          "to ferment",
+          "(fig.) (of trends, emotions or repercussions etc) to bubble away; to simmer; to develop"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "827e3185-e21c-5822-9d95-a0c2746c2a37",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "6471",
+        "simplified": "繁体字",
+        "traditional": null,
+        "pinyinDisplay": "fántǐzì",
+        "meanings": [
+          "traditional Chinese character"
+        ],
+        "entryKind": "word",
+        "hsk_index": 6471
+      },
+      "related": {
+        "id": "96d6c7e5-e223-54b6-9be6-8c66114cc2f2",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "521a7399b3454f253ea1dbe53fff24438f6a4b47895208eb05471b2898c6897f",
+        "simplified": "繁体字",
+        "traditional": "繁體字",
+        "pinyinDisplay": "fán tǐ zì",
+        "meanings": [
+          "traditional Chinese character"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "dbac0282-c49e-56ff-ac1e-d4f10728e5b1",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "7202",
+        "simplified": "会意",
+        "traditional": null,
+        "pinyinDisplay": "huìyì",
+        "meanings": [
+          "combined ideogram (one of the Six Methods 六書|六书[liu4 shu1] of forming Chinese characters)",
+          "Chinese character that combines the meanings of existing elements",
+          "also known as joint ideogram or associative compound",
+          "to comprehend without being told explicitly"
+        ],
+        "entryKind": "word",
+        "hsk_index": 7202
+      },
+      "related": {
+        "id": "64748e05-3bad-5fe8-9879-c86f1fda5077",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "af9adb8ccfc3287eed28ddb830ed429578019a1775e0d6a23065cb72c6e1b3b9",
+        "simplified": "会意",
+        "traditional": "會意",
+        "pinyinDisplay": "huì yì",
+        "meanings": [
+          "combined ideogram (one of the Six Methods 六書|六书[liu4 shu1] of forming Chinese characters)",
+          "Chinese character that combines the meanings of existing elements",
+          "also known as joint ideogram or associative compound",
+          "to comprehend without being told explicitly",
+          "to cotton on",
+          "knowing (smile, glance etc)"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "e908dc8d-d150-5b67-8194-25704c8be29f",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "7681",
+        "simplified": "倔强",
+        "traditional": null,
+        "pinyinDisplay": "juéjiàng",
+        "meanings": [
+          "stubborn",
+          "obstinate",
+          "unbending"
+        ],
+        "entryKind": "word",
+        "hsk_index": 7681
+      },
+      "related": {
+        "id": "8db61d9f-382b-5510-8759-da06a1f833d8",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "51d01134e536bb4f8dc11a915b38fca00dc8305dcf0dfaee1ac49d6ecc484c8a",
+        "simplified": "倔强",
+        "traditional": "倔強",
+        "pinyinDisplay": "jué jiàng",
+        "meanings": [
+          "stubborn; obstinate; unbending"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "00821d0b-ad93-556b-bde5-bd9ed80d265e",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "7895",
+        "simplified": "唠叨",
+        "traditional": null,
+        "pinyinDisplay": "láodao",
+        "meanings": [
+          "to prattle",
+          "to chatter away",
+          "to nag",
+          "garrulous"
+        ],
+        "entryKind": "word",
+        "hsk_index": 7895
+      },
+      "related": {
+        "id": "9e4929e3-acf5-5456-b30d-2dd7b9f17983",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "aa9a13cce2e829795afbfabb33c3df297577950a8f2148b4248df5b15c9d3908",
+        "simplified": "唠叨",
+        "traditional": "嘮叨",
+        "pinyinDisplay": "láo dao",
+        "meanings": [
+          "to prattle",
+          "to chatter away",
+          "to nag",
+          "garrulous",
+          "nagging"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "b9ae7d8f-7f0f-5931-8c31-383dd66045f7",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "7907",
+        "simplified": "累赘",
+        "traditional": null,
+        "pinyinDisplay": "léizhui",
+        "meanings": [
+          "superfluous",
+          "cumbersome",
+          "burdensome",
+          "a burden",
+          "an encumbrance",
+          "to burden",
+          "to inconvenience",
+          "(of speech or writing) long-winded"
+        ],
+        "entryKind": "word",
+        "hsk_index": 7907
+      },
+      "related": {
+        "id": "0560f665-da68-5147-adf7-084fe14435f4",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "a0dae2b588f042bcc6fd45bfe971083b70e21a46ffdee3fc33e8af1b7c56769e",
+        "simplified": "累赘",
+        "traditional": "累贅",
+        "pinyinDisplay": "léi zhui",
+        "meanings": [
+          "superfluous; cumbersome; burdensome",
+          "a burden; an encumbrance",
+          "to burden; to inconvenience",
+          "(of speech or writing) long-winded",
+          "Taiwan pr. [lei3zhui4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "5b323713-f88b-51eb-af32-1c94145f1f79",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "8070",
+        "simplified": "笼子",
+        "traditional": null,
+        "pinyinDisplay": "lóngzi",
+        "meanings": [
+          "cage",
+          "basket",
+          "container"
+        ],
+        "entryKind": "word",
+        "hsk_index": 8070
+      },
+      "related": {
+        "id": "0ce71b20-a019-5dec-932c-fe4d66d7e40a",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "b95951070632134df652723b0f45bc3aeaa27842d9680eaf10c151c3416528a2",
+        "simplified": "笼子",
+        "traditional": "籠子",
+        "pinyinDisplay": "lóng zi",
+        "meanings": [
+          "cage; basket; container"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "6e03f3b9-0371-5719-86d6-c0295fb8dc6a",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "8108",
+        "simplified": "啰唆",
+        "traditional": null,
+        "pinyinDisplay": "luōsuo",
+        "meanings": [
+          "long-winded",
+          "wordy",
+          "troublesome",
+          "pesky",
+          "to talk endlessly",
+          "to go on and on",
+          "also pr. [luo1suo1]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 8108
+      },
+      "related": {
+        "id": "7bbc1fa6-e756-58dd-93dd-550ffe6af8aa",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "ba8c4e670cde47d7ea5bf1188d2bf7f90c3405384c5f98939f258209f9c1af3c",
+        "simplified": "啰唆",
+        "traditional": "囉唆",
+        "pinyinDisplay": "luō suo",
+        "meanings": [
+          "long-winded; wordy",
+          "troublesome; pesky",
+          "to talk endlessly; to go on and on",
+          "also pr. [luo1suo1]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "f90cbc87-43e3-5a15-b3c0-e294b68de077",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "8109",
+        "simplified": "萝卜",
+        "traditional": null,
+        "pinyinDisplay": "luóbo",
+        "meanings": [
+          "radish (Raphanus sativus), esp. daikon"
+        ],
+        "entryKind": "word",
+        "hsk_index": 8109
+      },
+      "related": {
+        "id": "e7322e3c-8b6b-5e60-a8ca-cd16246f1167",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "d5eaaf1c7ab6cb204ee27677320ddbfc9715ba88715019e6a91371c1f34456b1",
+        "simplified": "萝卜",
+        "traditional": "蘿蔔",
+        "pinyinDisplay": "luó bo",
+        "meanings": [
+          "radish (Raphanus sativus), esp. daikon",
+          "CL:根[gen1]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "ccbdfa0f-0932-52ae-aa1d-91d204b4640e",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "8212",
+        "simplified": "腼腆",
+        "traditional": null,
+        "pinyinDisplay": "miǎntiǎn",
+        "meanings": [
+          "shy",
+          "bashful"
+        ],
+        "entryKind": "word",
+        "hsk_index": 8212
+      },
+      "related": {
+        "id": "4bf5bb5e-9327-54a7-a935-6ef3cc9a19ab",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "b88e2291abf6bcdf91515dbc6f8484e7a7a982bbcdd70eab96698e8f3309a402",
+        "simplified": "腼腆",
+        "traditional": "靦腆",
+        "pinyinDisplay": "miǎn tiǎn",
+        "meanings": [
+          "shy; bashful"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "86a2da36-5f12-5fb8-a131-d04a6cf3a0f8",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "8408",
+        "simplified": "派别",
+        "traditional": null,
+        "pinyinDisplay": "pàibié",
+        "meanings": [
+          "group",
+          "sect",
+          "clique",
+          "faction",
+          "school"
+        ],
+        "entryKind": "word",
+        "hsk_index": 8408
+      },
+      "related": {
+        "id": "18dd2c88-c0ee-5495-a727-b4b0b9a51317",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "956c012757e31a77856887f1e0ab49cc62ba6b673cac68051545f97740e88b70",
+        "simplified": "派别",
+        "traditional": "派別",
+        "pinyinDisplay": "pài bié",
+        "meanings": [
+          "group; sect; clique; faction; school"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "b9636936-1d9f-56e0-8d16-b45892d210c3",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "9275",
+        "simplified": "怂恿",
+        "traditional": null,
+        "pinyinDisplay": "sǒngyǒng",
+        "meanings": [
+          "to instigate",
+          "to incite",
+          "to urge",
+          "to encourage"
+        ],
+        "entryKind": "word",
+        "hsk_index": 9275
+      },
+      "related": {
+        "id": "e0708287-82e3-5f24-bc1b-1d3c803dec1f",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "8812df8ef0af5a67985120e761d7d659ab91c66c66110eee7b7f2c8af99f31a7",
+        "simplified": "怂恿",
+        "traditional": "慫恿",
+        "pinyinDisplay": "sǒng yǒng",
+        "meanings": [
+          "to instigate; to incite; to urge; to encourage"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "81e20589-9869-5631-9ce8-7987fe4dffa2",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10112",
+        "simplified": "压轴",
+        "traditional": null,
+        "pinyinDisplay": "yāzhòu",
+        "meanings": [
+          "final and most important item (on a program, schedule etc)",
+          "grand finale",
+          "(attributive) final",
+          "climactic",
+          "(traditional Chinese opera) penultimate item on the program",
+          "Taiwan pr. [ya1zhou2]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10112
+      },
+      "related": {
+        "id": "44fd336b-7402-5e5f-9aca-6261321571b4",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "01951ce0dd33a2cec063e82389397a5ec2ff65a8dec304be6b499d6cd62fba78",
+        "simplified": "压轴",
+        "traditional": "壓軸",
+        "pinyinDisplay": "yā zhòu",
+        "meanings": [
+          "final and most important item (on a program, schedule etc); grand finale; (attributive) final; climactic",
+          "(traditional Chinese opera) penultimate item on the program",
+          "Taiwan pr. [ya1zhou2]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "e36dbb80-74e3-5d96-b442-30496752257e",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10312",
+        "simplified": "音响",
+        "traditional": null,
+        "pinyinDisplay": "yīnxiǎng",
+        "meanings": [
+          "sound",
+          "acoustics",
+          "audio",
+          "hi-fi system",
+          "stereo sound system (abbr. for 組合音響|组合音响[zu3 he2 yin1 xiang3])"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10312
+      },
+      "related": {
+        "id": "72b19e27-56f7-51a4-a122-443fe1562e55",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "2ee766116948c73de9c76ca3b6d53ce769a10ccd3bb729a59f0d3347ab1480cb",
+        "simplified": "音响",
+        "traditional": "音響",
+        "pinyinDisplay": "yīn xiǎng",
+        "meanings": [
+          "sound; acoustics; audio",
+          "hi-fi system; stereo sound system (abbr. for 組合音響|组合音响[zu3 he2 yin1 xiang3])"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "50483c1e-6ce6-5dfa-99da-562d33c3482c",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10357",
+        "simplified": "拥护",
+        "traditional": null,
+        "pinyinDisplay": "yōnghù",
+        "meanings": [
+          "to endorse",
+          "to support"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10357
+      },
+      "related": {
+        "id": "845e6a31-d4cc-5898-9d8f-d9a957eed08f",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "fe085cc854759802611653470b0be508caff43f55a2275b7fef49d9bcc17d7e6",
+        "simplified": "拥护",
+        "traditional": "擁護",
+        "pinyinDisplay": "yōng hù",
+        "meanings": [
+          "to endorse; to support"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "38ee5970-393f-5e1e-b335-db2671a3b15c",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10553",
+        "simplified": "辗转",
+        "traditional": null,
+        "pinyinDisplay": "zhǎnzhuǎn",
+        "meanings": [
+          "to toss about in bed",
+          "from person to person",
+          "indirectly",
+          "to wander"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10553
+      },
+      "related": {
+        "id": "9a7ccf95-59c3-5cbf-838f-2d1004529348",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "379322f8cb4221d179844cc8aa362e665a7e5b7058828d99b66df5effea5fe53",
+        "simplified": "辗转",
+        "traditional": "輾轉",
+        "pinyinDisplay": "zhǎn zhuǎn",
+        "meanings": [
+          "to toss about in bed",
+          "from person to person",
+          "indirectly",
+          "to wander"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "4c26394f-e44d-5601-9576-7306f9c98396",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10651",
+        "simplified": "挣扎",
+        "traditional": null,
+        "pinyinDisplay": "zhēngzhá",
+        "meanings": [
+          "to struggle"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10651
+      },
+      "related": {
+        "id": "b585fe0d-f29b-5af8-869b-c41d228a3ccb",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "41da666c10798c05c6809c97ce5805f9a0abf44ce2aed1e55d9ba77aa2275a63",
+        "simplified": "挣扎",
+        "traditional": "掙扎",
+        "pinyinDisplay": "zhēng zhá",
+        "meanings": [
+          "to struggle"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "206ab2a6-1177-55ca-9b24-c2465508275f",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10693",
+        "simplified": "执着",
+        "traditional": null,
+        "pinyinDisplay": "zhízhuó",
+        "meanings": [
+          "dedicated",
+          "devoted",
+          "persistent",
+          "to persist in",
+          "to cling to",
+          "(Buddhism) attachment"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10693
+      },
+      "related": {
+        "id": "7de46fa8-c7e4-5043-bada-310b997eaeb4",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "694150142d00828a53363dc95d6e0df49c4a3413c025c3aa13aca50e53917d02",
+        "simplified": "执着",
+        "traditional": "執著",
+        "pinyinDisplay": "zhí zhuó",
+        "meanings": [
+          "dedicated; devoted; persistent",
+          "to persist in; to cling to",
+          "(Buddhism) attachment"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "8faa58db-6ad7-500f-ac05-2258395fdcaa",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10739",
+        "simplified": "致辞",
+        "traditional": null,
+        "pinyinDisplay": "zhìcí",
+        "meanings": [
+          "to express in words or writing",
+          "to make a speech (esp. short introduction, vote of thanks, afterword, funeral homily etc)",
+          "to address (an audience)",
+          "same as 致詞|致词"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10739
+      },
+      "related": {
+        "id": "3e9bd2da-c2d0-589c-add2-5251ca5b3084",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "3b5f8e7861225fb5e9c905ca091e5f911fe4b1b0e52b5065f00f473eae9ad2cd",
+        "simplified": "致辞",
+        "traditional": "致辭",
+        "pinyinDisplay": "zhì cí",
+        "meanings": [
+          "to express in words or writing",
+          "to make a speech (esp. short introduction, vote of thanks, afterword, funeral homily etc)",
+          "to address (an audience)",
+          "same as 致詞|致词"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "3e167144-08ae-5029-8851-7e12efd2ff90",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10804",
+        "simplified": "主义",
+        "traditional": null,
+        "pinyinDisplay": "zhǔyì",
+        "meanings": [
+          "-ism",
+          "ideology"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10804
+      },
+      "related": {
+        "id": "fd200f9a-c711-5347-a6b7-9ea90506e0af",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "5db49f1e165e76cfe721b54e92e263e8997574579ef7c0c35d7d006fc2820cc2",
+        "simplified": "主义",
+        "traditional": "主義",
+        "pinyinDisplay": "zhǔ yì",
+        "meanings": [
+          "-ism",
+          "ideology"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "17a4b03a-7d91-5435-9800-f22e0a845dd9",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "5501",
+        "simplified": "包扎",
+        "traditional": null,
+        "pinyinDisplay": "bāozā",
+        "meanings": [
+          "variant of 包紮|包扎[bao1 za1]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 5501
+      },
+      "related": {
+        "id": "c2ee1252-c19e-5d36-80a4-36efc1231f27",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "8a7732a15a5cf90c26207b27f70979a24d2906f8ea05b45d38270bc099b85a09",
+        "simplified": "包扎",
+        "traditional": "包紮",
+        "pinyinDisplay": "bāo zā",
+        "meanings": [
+          "to wrap up",
+          "to pack",
+          "to bind up (a wound)"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "包扎 包扎 [bao1 za1] /variant of 包紮|包扎[bao1 za1]/"
+    },
+    {
+      "primary": {
+        "id": "5a0c2d67-285d-5061-add4-31aa7a3ae718",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "7180",
+        "simplified": "回避",
+        "traditional": null,
+        "pinyinDisplay": "huíbì",
+        "meanings": [
+          "variant of 迴避|回避[hui2 bi4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 7180
+      },
+      "related": {
+        "id": "7943845b-8deb-5ed7-8ad3-efc162eb54ea",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "f2b6effd1b48f89c94a99f2402fcad4d4a0e35921fd49c4638d830fb5e0b991e",
+        "simplified": "回避",
+        "traditional": "迴避",
+        "pinyinDisplay": "huí bì",
+        "meanings": [
+          "to shun",
+          "to avoid (sb)",
+          "to skirt",
+          "to evade (an issue)",
+          "to step back",
+          "to withdraw",
+          "to recuse (a judge etc)"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "回避 回避 [hui2 bi4] /variant of 迴避|回避[hui2 bi4]/"
+    },
+    {
+      "primary": {
+        "id": "35a94908-729b-50f4-ad6f-5b657a289681",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "7358",
+        "simplified": "艰巨",
+        "traditional": null,
+        "pinyinDisplay": "jiānjù",
+        "meanings": [
+          "variant of 艱鉅|艰巨[jian1 ju4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 7358
+      },
+      "related": {
+        "id": "41f25669-9106-5a8b-bed6-0aef26be6489",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "3cd494be896e2c75ae03b16ca7a1f08862ffa66f6c21950f516b2f35d3adda1b",
+        "simplified": "艰巨",
+        "traditional": "艱鉅",
+        "pinyinDisplay": "jiān jù",
+        "meanings": [
+          "(of a task, mission or responsibility) extremely difficult; challenging; demanding"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "艱巨 艰巨 [jian1 ju4] /variant of 艱鉅|艰巨[jian1 ju4]/"
+    },
+    {
+      "primary": {
+        "id": "92d4436c-e19f-5d79-91a6-2dd400cb3216",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "7818",
+        "simplified": "夸夸其谈",
+        "traditional": null,
+        "pinyinDisplay": "kuākuā-qítán",
+        "meanings": [
+          "variant of 誇誇其談|夸夸其谈[kua1 kua1 qi2 tan2]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 7818
+      },
+      "related": {
+        "id": "f7c6747a-c7b3-5207-a5c1-979361bdb506",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "fcac8d6e820f3aff26f38b0cfd6de214a2839e745cf3821a13c4835ca9c41b32",
+        "simplified": "夸夸其谈",
+        "traditional": "誇誇其談",
+        "pinyinDisplay": "kuā kuā qí tán",
+        "meanings": [
+          "(idiom) to talk big; to sound off; to be full of hot air"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "夸夸其談 夸夸其谈 [kua1 kua1 qi2 tan2] /variant of 誇誇其談|夸夸其谈[kua1 kua1 qi2 tan2]/"
+    },
+    {
+      "primary": {
+        "id": "11afcaeb-6e75-5e7e-9626-d4a74752c454",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "9697",
+        "simplified": "污蔑",
+        "traditional": null,
+        "pinyinDisplay": "wūmiè",
+        "meanings": [
+          "variant of 污衊|污蔑[wu1 mie4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 9697
+      },
+      "related": {
+        "id": "c4a13be3-30a2-5f0b-aa53-91c967a316c3",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "ea104e72228ad9698f6c09bb0193a1e87aac47b994210a29ccfe8fa4af9edd1a",
+        "simplified": "污蔑",
+        "traditional": "污衊",
+        "pinyinDisplay": "wū miè",
+        "meanings": [
+          "to slander",
+          "to smear",
+          "to tarnish"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "污蔑 污蔑 [wu1 mie4] /variant of 污衊|污蔑[wu1 mie4]/"
+    },
+    {
+      "primary": {
+        "id": "29a6b5b9-4864-59e3-b6e0-f8994c757172",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10685",
+        "simplified": "知识分子",
+        "traditional": null,
+        "pinyinDisplay": "zhīshi fènzǐ",
+        "meanings": [
+          "variant of 知識分子|知识分子[zhi1 shi5 fen4 zi3]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10685
+      },
+      "related": {
+        "id": "1b100b5c-096f-5b46-b915-54df423b6a05",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "34b7f7447c440e6ce2896df678e84e6bb1105d5c5a8e59cac95c52814b93ea43",
+        "simplified": "知识分子",
+        "traditional": "知識分子",
+        "pinyinDisplay": "zhī shi fèn zǐ",
+        "meanings": [
+          "intellectual; intelligentsia"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "知識份子 知识分子 [zhi1 shi5 fen4 zi3] /variant of 知識分子|知识分子[zhi1 shi5 fen4 zi3]/"
+    },
+    {
+      "primary": {
+        "id": "529b4198-9c3c-5a83-a7b1-a65fdedd3fd8",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "5872",
+        "simplified": "沉淀",
+        "traditional": null,
+        "pinyinDisplay": "chéndiàn",
+        "meanings": [
+          "variant of 沉澱|沉淀[chen2 dian4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 5872
+      },
+      "related": {
+        "id": "9a239690-9f26-59cc-8e8c-cea644ea9677",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "1b0d0d44a9b3d93f5f4c8cd8911edb9fb8318e5fa5bff6409474e029d54c030f",
+        "simplified": "沉淀",
+        "traditional": "沉澱",
+        "pinyinDisplay": "chén diàn",
+        "meanings": [
+          "(chemistry) to settle; to precipitate",
+          "(chemistry) sediment; precipitate",
+          "(fig.) (of emotions, thoughts, experience etc) to settle and be absorbed over time; to take shape gradually (through reflection or maturation)"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "沈澱 沉淀 [chen2 dian4] /variant of 沉澱|沉淀[chen2 dian4]/"
+    },
+    {
+      "primary": {
+        "id": "7db58c46-b0ae-5eaa-9a9e-6ea58f99302b",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "6191",
+        "simplified": "荡漾",
+        "traditional": null,
+        "pinyinDisplay": "dàngyàng",
+        "meanings": [
+          "variant of 蕩漾|荡漾[dang4 yang4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 6191
+      },
+      "related": {
+        "id": "b07d4169-3aa5-59fb-82e0-514c3396004d",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "1fc201010f6b05400f7e66b6eba382e36dd3ce5115019114fdfd263c1d5809ef",
+        "simplified": "荡漾",
+        "traditional": "蕩漾",
+        "pinyinDisplay": "dàng yàng",
+        "meanings": [
+          "to ripple",
+          "to undulate"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "盪漾 荡漾 [dang4 yang4] /variant of 蕩漾|荡漾[dang4 yang4]/"
+    },
+    {
+      "primary": {
+        "id": "5f1c580c-04ec-56af-acd2-48b58dc19824",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "6338",
+        "simplified": "动荡",
+        "traditional": null,
+        "pinyinDisplay": "dòngdàng",
+        "meanings": [
+          "variant of 動蕩|动荡[dong4 dang4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 6338
+      },
+      "related": {
+        "id": "ddd6dd08-aaa5-557b-bc97-cdfb77d55c1d",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "8d8e087581ca2460129bbc3111f7eebab96f50826f2b07366b92bbe25516f341",
+        "simplified": "动荡",
+        "traditional": "動蕩",
+        "pinyinDisplay": "dòng dàng",
+        "meanings": [
+          "unrest (social or political)",
+          "turmoil",
+          "upheaval",
+          "commotion"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "動盪 动荡 [dong4 dang4] /variant of 動蕩|动荡[dong4 dang4]/"
+    },
+    {
+      "primary": {
+        "id": "bf90627d-f12d-5bd0-bf04-b3e62626320b",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "6930",
+        "simplified": "柜台",
+        "traditional": null,
+        "pinyinDisplay": "guìtái",
+        "meanings": [
+          "variant of 櫃檯|柜台[gui4 tai2]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 6930
+      },
+      "related": {
+        "id": "b281ceba-1127-5f90-94d2-efd322510ba9",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "c1081140e86596fabf5a20c9be5140330391c082ddd5c702adcd76c7cf4066ff",
+        "simplified": "柜台",
+        "traditional": "櫃檯",
+        "pinyinDisplay": "guì tái",
+        "meanings": [
+          "sales counter; front desk; bar",
+          "(of financial trading, medicines etc) OTC (over-the-counter)"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "櫃台 柜台 [gui4 tai2] /variant of 櫃檯|柜台[gui4 tai2]/"
+    },
+    {
+      "primary": {
+        "id": "4ec2888e-2067-563f-975c-0098bf208bc3",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "8201",
+        "simplified": "秘诀",
+        "traditional": null,
+        "pinyinDisplay": "mìjué",
+        "meanings": [
+          "variant of 秘訣|秘诀[mi4 jue2]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 8201
+      },
+      "related": {
+        "id": "7f5f4ebe-1d04-5680-832f-f19a41d42e29",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "4434ae72789b94d511a10640267421f57b12026c896320b510f776c1463e3daa",
+        "simplified": "秘诀",
+        "traditional": "秘訣",
+        "pinyinDisplay": "mì jué",
+        "meanings": [
+          "secret know-how",
+          "key (to longevity)",
+          "secret (of happiness)",
+          "recipe (for success)"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "祕訣 秘诀 [mi4 jue2] /variant of 秘訣|秘诀[mi4 jue2]/"
+    },
+    {
+      "primary": {
+        "id": "19107974-1c05-5146-9bf4-6933453efff9",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "9063",
+        "simplified": "湿地",
+        "traditional": null,
+        "pinyinDisplay": "shīdì",
+        "meanings": [
+          "variant of 濕地|湿地[shi1 di4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 9063
+      },
+      "related": {
+        "id": "1298e540-bcdd-5085-b0ac-47c0b5a86e60",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "127fcff8146dceca569d8c55d959b306602a5985609f3abebde277b735f6374e",
+        "simplified": "湿地",
+        "traditional": "濕地",
+        "pinyinDisplay": "shī dì",
+        "meanings": [
+          "wetland"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "溼地 湿地 [shi1 di4] /variant of 濕地|湿地[shi1 di4]/"
+    },
+    {
+      "primary": {
+        "id": "09975bc9-8a9e-5f5f-ad53-f89bef88907c",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "10205",
+        "simplified": "一并",
+        "traditional": null,
+        "pinyinDisplay": "yíbìng",
+        "meanings": [
+          "variant of 一併|一并[yi1 bing4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": 10205
+      },
+      "related": {
+        "id": "a4b06290-1004-5325-9d6d-1107cdc42268",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "96ddca6b1a4448e1d8ee865c81d9f9dd5cdd78a6c57584634a3899abd7efba6f",
+        "simplified": "一并",
+        "traditional": "一併",
+        "pinyinDisplay": "yī bìng",
+        "meanings": [
+          "to lump together; to treat along with all the others"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      },
+      "primarySourceEntry": "一並 一并 [yi1 bing4] /variant of 一併|一并[yi1 bing4]/"
+    },
+    {
+      "primary": {
+        "id": "22a4206d-9552-5ce0-b1ff-eec387f81d0e",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "7744",
+        "simplified": "可不是",
+        "traditional": null,
+        "pinyinDisplay": "kěbúshi",
+        "meanings": [
+          "(coll.) exactly!",
+          "indeed",
+          "that's for sure"
+        ],
+        "entryKind": "word",
+        "hsk_index": 7744
+      },
+      "related": {
+        "id": "74f01fd3-0a3b-589a-9848-8a34917d1f12",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "b3713f0cb47844f52073152bd722c812e869f63c01d1102717baa255b41be920",
+        "simplified": "可不是",
+        "traditional": "可不是",
+        "pinyinDisplay": "kě bu shì",
+        "meanings": [
+          "(coll.) exactly!; indeed; that's for sure"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "011a478b-12b3-54f0-8e3a-18575f754241",
+        "sourceName": "hsk3_level7-9_0.1.0.json",
+        "sourceVersion": "0.1.0",
+        "sourceId": "8546",
+        "simplified": "蹊跷",
+        "traditional": null,
+        "pinyinDisplay": "qīqiao",
+        "meanings": [
+          "odd",
+          "queer",
+          "strange",
+          "fishy"
+        ],
+        "entryKind": "word",
+        "hsk_index": 8546
+      },
+      "related": {
+        "id": "72b57552-cba7-5e41-b0a1-191bff2c6cd6",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "66f7729d10fc80e970107b310c113f2952dbdb9f2e024f09a51583f6558f771e",
+        "simplified": "蹊跷",
+        "traditional": "蹊蹺",
+        "pinyinDisplay": "qī qiāo",
+        "meanings": [
+          "odd; queer; strange; fishy"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "ef0b9663-29f7-5e82-85ae-f3c0d754d8fb",
+        "sourceName": "hsk3_level3_1.1.4.json",
+        "sourceVersion": "1.1.4",
+        "sourceId": "757",
+        "simplified": "了解",
+        "traditional": null,
+        "pinyinDisplay": "liǎojiě",
+        "meanings": [
+          "understand",
+          "get to know"
+        ],
+        "entryKind": "word",
+        "hsk_index": 757
+      },
+      "related": {
+        "id": "73b39eba-def1-549d-8b86-913c9b659a14",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "68778acad9aedc564e0e8860b4717530fd0ac772b12ce99bab3c9f0709911e1f",
+        "simplified": "了解",
+        "traditional": "瞭解",
+        "pinyinDisplay": "liǎo jiě",
+        "meanings": [
+          "Cited dictionary form; an independent English definition is not supplied in the recorded entry.",
+          "variant of 了解[liao3 jie3]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "3512816c-d365-5d06-87f0-6571ee7c5ba5",
+        "sourceName": "hsk3_level5_1.0.7.json",
+        "sourceVersion": "1.0.7",
+        "sourceId": "2489",
+        "simplified": "胡同",
+        "traditional": null,
+        "pinyinDisplay": "hútòng",
+        "meanings": [
+          "lane"
+        ],
+        "entryKind": "word",
+        "hsk_index": 2489
+      },
+      "related": {
+        "id": "665b991e-3fae-5cef-875a-7c50e0c2ebd3",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "f8b1c6849717325a8af8513da7a50ba69aefd85a2584ec9cd772b449a6422411",
+        "simplified": "胡同",
+        "traditional": "衚衕",
+        "pinyinDisplay": "hú tòng",
+        "meanings": [
+          "Cited dictionary form; an independent English definition is not supplied in the recorded entry.",
+          "variant of 胡同[hu2 tong4]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "6dd24c02-27ff-527c-9075-f1e03a9f95c2",
+        "sourceName": "hsk3_level6_1.0.1.json",
+        "sourceVersion": "1.0.1",
+        "sourceId": "3944",
+        "simplified": "恶心",
+        "traditional": null,
+        "pinyinDisplay": "ěxin",
+        "meanings": [
+          "nausea",
+          "disgust",
+          "nauseating"
+        ],
+        "entryKind": "word",
+        "hsk_index": 3944
+      },
+      "related": {
+        "id": "3b74fdae-808f-565e-ac9d-b4577f981c33",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "e04f523d8a69759083e2aa759ecb5c81b2a944d1e9757a4a6c7a1da2a693ec6f",
+        "simplified": "恶心",
+        "traditional": "惡心",
+        "pinyinDisplay": "ě xīn",
+        "meanings": [
+          "nausea",
+          "to feel sick",
+          "disgust",
+          "nauseating",
+          "to embarrass (deliberately)"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    },
+    {
+      "primary": {
+        "id": "6dd24c02-27ff-527c-9075-f1e03a9f95c2",
+        "sourceName": "hsk3_level6_1.0.1.json",
+        "sourceVersion": "1.0.1",
+        "sourceId": "3944",
+        "simplified": "恶心",
+        "traditional": null,
+        "pinyinDisplay": "ěxin",
+        "meanings": [
+          "nausea",
+          "disgust",
+          "nauseating"
+        ],
+        "entryKind": "word",
+        "hsk_index": 3944
+      },
+      "related": {
+        "id": "c7472779-c56b-5adf-8ada-14d051c1e6f2",
+        "sourceName": "CC-CEDICT reference",
+        "sourceVersion": "meaning-reference-expansion-1",
+        "sourceId": "08df36370620a3880532dcf041595050c257e09975b7653b4c5fce0e8830a8fe",
+        "simplified": "恶心",
+        "traditional": "噁心",
+        "pinyinDisplay": "ě xīn",
+        "meanings": [
+          "(reference: 惡心) nausea",
+          "(reference: 惡心) to feel sick",
+          "(reference: 惡心) disgust",
+          "(reference: 惡心) nauseating",
+          "(reference: 惡心) to embarrass (deliberately)",
+          "variant of 惡心|恶心[e3 xin1]"
+        ],
+        "entryKind": "word",
+        "hsk_index": null
+      }
+    }
+  ]
+}

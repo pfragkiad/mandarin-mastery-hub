@@ -1657,6 +1657,8 @@ p.source-note { color: var(--muted-foreground); font-size: 9px; line-height: 1.7
 .daily-greeting-en { font-family: var(--font-display); font-size: clamp(24px, 2.1vw, 32px); line-height: 1.15; letter-spacing: -.01em; color: var(--muted-foreground); }
 .daily-hero-copy > p { color: var(--muted-foreground); max-width: 46ch; margin-bottom: 10px; }
 .daily-hero-copy .overview-library-search { margin: 0; }
+.overview-mastery-link { --form-radius: 0px; width: var(--overview-card-width, 100%); max-width: 100%; }
+@media (max-width: 700px) { .overview-mastery-link { width: 100%; } }
 .daily-hero-card { --daily-glyph-size: 300px; position: relative; overflow: hidden; border: 1px solid var(--border); border-radius: var(--form-radius); background: radial-gradient(120% 90% at 50% 30%, color-mix(in oklab, var(--primary) 12%, var(--card)), var(--card) 70%); box-shadow: var(--shadow-soft); padding: 22px 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .daily-hero-label { align-self: flex-start; position: relative; display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
 .daily-hero-ghost { position: absolute; right: -8%; top: -10%; font-size: 340px; line-height: 1; color: var(--primary); opacity: .05; pointer-events: none; user-select: none; }
@@ -4884,6 +4886,9 @@ a.lesson-word-link { text-decoration: none; }
 .lesson-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
 .lesson-stack { display: grid; gap: 12px; }
 .lesson-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 16px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); }
+/* Reusable prominent-card treatment: existing primary ink, stationary neon edge. */
+.card-highlight { --card-glow: color-mix(in oklab, var(--primary) 35%, transparent); border-color: var(--primary); box-shadow: 0 0 12px var(--card-glow), inset 0 0 12px color-mix(in oklab, var(--primary) 8%, transparent); }
+.card-highlight:is(:hover, :focus-visible) { background: var(--secondary); outline: 2px solid var(--primary); outline-offset: 3px; }
 .lesson-card p { font-size: 14px; line-height: 1.6; }
 .lesson-card-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; }
 .lesson-card-title { font-size: 14px; font-weight: 600; line-height: 1.5; }
@@ -8439,17 +8444,6 @@ html:root .own-entry-row-actions > button:hover { color: var(--foreground); }
    and the shared Start games. Every rule is scoped to a roadpath-* class, so no library,
    card or Start rule is refined here. Sizes are set on the page's own classes. */
 
-/* Start hero: the one link that opens Roadpath. */
-.roadpath-entry { align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; max-width: 100%; padding: 10px 16px 10px 14px; border: 1px solid var(--border); border-radius: var(--form-radius); background: var(--card); color: var(--foreground); text-decoration: none; transition: border-color .18s ease, background-color .18s ease; }
-.roadpath-entry:hover, .roadpath-entry:focus-visible { border-color: color-mix(in oklab, var(--primary) 60%, var(--border)); background: color-mix(in oklab, var(--primary) 6%, var(--card)); outline: none; }
-.roadpath-entry:focus-visible { box-shadow: 0 0 0 2px color-mix(in oklab, var(--primary) 45%, transparent); }
-.roadpath-entry > svg { flex-shrink: 0; color: var(--primary); }
-.roadpath-entry > svg:first-child { width: 22px; height: 22px; }
-.roadpath-entry > svg:last-child { width: 16px; height: 16px; }
-.roadpath-entry > span { display: grid; gap: 1px; min-width: 0; }
-.roadpath-entry strong { font-size: 15px; font-weight: 600; line-height: 1.35; }
-.roadpath-entry small { font-size: 13px; line-height: 1.4; color: var(--muted-foreground); }
-
 .roadpath-page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 44px; }
 .roadpath-page a { text-decoration: none; }
 .roadpath-page :is(a, button):focus-visible { outline: none; box-shadow: 0 0 0 2px color-mix(in oklab, var(--primary) 45%, transparent); }
@@ -8485,9 +8479,6 @@ html:root .own-entry-row-actions > button:hover { color: var(--foreground); }
 .roadpath-toggle-option:hover { background: var(--secondary); color: var(--foreground); }
 .roadpath-toggle-option.is-on { background: var(--primary); color: var(--primary-foreground); }
 .roadpath-toggle-option [lang="zh-CN"] { font-size: 21px; }
-.roadpath-speaker { width: 36px; height: 36px; display: grid; place-items: center; flex-shrink: 0; border: 1px solid var(--border); border-radius: 50%; background: var(--card); color: var(--primary); cursor: pointer; transition: background-color .18s ease, border-color .18s ease; }
-.roadpath-speaker svg { width: 17px; height: 17px; }
-.roadpath-speaker:hover, .roadpath-speaker.is-playing { border-color: var(--primary); background: color-mix(in oklab, var(--primary) 14%, var(--card)); }
 
 /* Milestone ladder: four linked cards on one rail. */
 .roadpath-ladder-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }

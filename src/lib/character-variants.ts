@@ -194,6 +194,16 @@ export function oneToOnePairHint(simplified: string, traditional: string) {
   return shape ? `These are a one-to-one pair: two printed shapes of the same character, not a simplification. ${shape.regions}` : undefined;
 }
 
+/** A source-recorded word pair qualifies only when each changed position is independently verified. */
+export function oneToOneRecordedWordHint(simplified: string, traditional: string): string | undefined {
+  const left = Array.from(simplified);
+  const right = Array.from(traditional);
+  if (left.length !== right.length || simplified === traditional) return undefined;
+  const changed = left.flatMap((glyph, index) => glyph === right[index] ? [] : [[glyph, right[index]!] as const]);
+  if (!changed.every(([from, to]) => oneToOnePairHint(from, to))) return undefined;
+  return `These recorded word forms differ only in verified one-to-one character pairs: ${changed.map(([from, to]) => `${from} / ${to}`).join(', ')}.`;
+}
+
 const listed = (forms: string[]) => forms.length > 1 ? `${forms.slice(0, -1).join(', ')} or ${forms[forms.length - 1]}` : forms[0] ?? '';
 /** Plain sentence for one regional difference, stated only from its recorded targets. When
  *  one side keeps the character unchanged, that side anchors the sentence so a narrower form

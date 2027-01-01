@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from '@tanstack/react-router';
 import { Search, Maximize2, Minimize2, Library, BookOpen, AudioLines, Milestone, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -34,10 +34,27 @@ export function OverviewPage() {
   const discoveryRef = useRef<HTMLElement>(null);
   // The returned callback goes on the grid's ref, so the column rule follows the mounted grid.
   const discoveryFit = useFooterFitColumns(discoveryRef, [preferences.font], START_CARD_COLUMNS);
+  // Follow the grid's resolved track, including the shared footer-fit hook's column cap.
+  // No React state: resizing the highlighted link must not replace random records.
+  useEffect(() => {
+    const grid = discoveryRef.current;
+    const page = grid?.parentElement;
+    if (!grid || !page) return;
+    const syncWidth = () => {
+      const width = getComputedStyle(grid).gridTemplateColumns.split(' ')[0];
+      page.style.setProperty('--overview-card-width', width ?? '100%');
+    };
+    syncWidth();
+    const resize = new ResizeObserver(syncWidth);
+    const columns = new MutationObserver(syncWidth);
+    resize.observe(grid);
+    columns.observe(grid, { attributes: true, attributeFilter: ['style'] });
+    return () => { resize.disconnect(); columns.disconnect(); page.style.removeProperty('--overview-card-width'); };
+  }, []);
   return <div className="page-enter overview-page">
     {/* No search here: the header Search already covers the library. The hero's one extra
         link opens Roadpath, the second start page (routes/roadpath.tsx). */}<DailyCharacterHero>
-      <Link to="/roadpath" className="roadpath-entry" title="Open the 4-stage mastery path"><Milestone aria-hidden="true"/><span><strong>The 4-stage mastery path</strong><small>100 radicals to 2,000 characters, one milestone at a time</small></span><ArrowRight aria-hidden="true"/></Link>
+      <Link to="/roadpath" className="lesson-card card-highlight overview-mastery-link min-w-0 self-start" title="Open the 4-stage mastery path"><span className="flex items-center gap-3"><Milestone aria-hidden="true" className="shrink-0 text-primary"/><strong>The 4-stage mastery path</strong><ArrowRight aria-hidden="true" className="ml-auto shrink-0 text-primary"/></span><span className="overview-game-line">100 radicals to 2,000 characters, one milestone at a time</span></Link>
     </DailyCharacterHero>
     <section ref={discoveryFit} className="overview-discovery-row" aria-label="Learning library — totals and a random record per category">
       {/* Recorded syllables, tone pairs and tone changes join the library cards; narrow rows

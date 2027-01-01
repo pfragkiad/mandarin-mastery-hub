@@ -101,6 +101,11 @@
       "optional": 8,
       "estimated_minutes": 45
     },
+    "grammar-time-and-dates": {
+      "required": 24,
+      "optional": 8,
+      "estimated_minutes": 35
+    },
     "topic-abilities-interests": {
       "required": 18,
       "optional": 3,

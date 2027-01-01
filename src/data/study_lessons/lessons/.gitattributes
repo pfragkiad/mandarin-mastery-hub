@@ -4,6 +4,8 @@ conversational/CONVERSATIONAL_LESSON_*/* -text
 conversational/CONVERSATIONAL_LESSON_*/*.md whitespace=-blank-at-eol
 independent/CHARACTER_LESSON_CI/* -text
 independent/CHARACTER_LESSON_YI/* -text
+independent/GRAMMAR_LESSON_MEASURE_WORDS/* -text
+independent/GRAMMAR_LESSON_MEASURE_WORDS/*.md whitespace=-blank-at-eol
 curricula/CONVERSATIONAL_MANDARIN.json -text
 conversational/COLLECTION_README.md -text
 conversational/PACKAGE_README.md -text

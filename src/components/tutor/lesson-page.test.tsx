@@ -135,6 +135,26 @@ describe('LessonPage', () => {
     expect(items.filter(i => i.usage_note)).toHaveLength(1);
   });
 
+  it('keeps calendar sequences in recorded order even when only some months have a Vocabulary record', async () => {
+    const { container } = render(<LessonPage lesson={(await loadLesson('grammar-time-and-dates'))!} priority={undefined} onPriority={() => {}}/>);
+    const text = (id: string) => container.querySelector(`#lesson-block-${id}`)!.textContent!;
+    const inOrder = (value: string, forms: string[]) => forms.reduce((at, form) => { const next = value.indexOf(form, at); expect(next, form).toBeGreaterThanOrEqual(at); return next + form.length; }, 0);
+    inOrder(text('sequence-months'), ['January', 'March', 'April', 'May', 'June', 'July', 'December']);
+    inOrder(text('sequence-weekdays'), ['Monday', 'Tuesday', 'Saturday', 'Sunday']);
+  });
+
+  it('names each measure-word group in the outline by its recorded label, keeping Key expressions for unlabelled sets', async () => {
+    const outline = (container: HTMLElement) => Array.from(container.querySelectorAll('.lesson-toc-list a[data-section^="block-"]')).map(a => a.firstChild?.textContent);
+    const grammar = render(<LessonPage lesson={(await loadLesson('grammar-measure-words'))!} priority={undefined} onPriority={() => {}}/>);
+    const titles = outline(grammar.container);
+    expect(titles).toEqual(expect.arrayContaining(['P1 · Essential', 'P2 · Common', 'P3 · Intermediate', 'P4 · Specialized', 'P5 · Advanced', 'Measurement unit', 'HSK 1–9 · Additional']));
+    expect(titles).not.toContain('Key expressions');
+    cleanup();
+    // One labelled item among unlabelled ones does not rename the whole set.
+    const conversation = render(<LessonPage lesson={(await loadLesson('convm-with-someone'))!} priority={undefined} onPriority={() => {}}/>);
+    expect(outline(conversation.container)).toContain('Key expressions');
+  }, 20_000); // A cold render of all 245 measure-word cards can exceed the default 5s.
+
   it('shows final vocabulary with its own reading and meaning when no library word exists', async () => {
     const lesson = (await loadLesson('convm-speaking-languages'))!;
     const bank = lesson.sections.blocks!.find(b => b.kind === 'review_set' && b.id === 'study-vocabulary');

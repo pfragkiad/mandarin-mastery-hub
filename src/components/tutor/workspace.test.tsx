@@ -6,6 +6,7 @@ import { usageOrder } from '@/lib/usage-frequency';
 import { defaultPreferences } from '@/lib/learning-preferences';
 import { useLibraryMinimal } from './library-minimal';
 import { WorkspaceProvider, useWorkspace } from './workspace';
+import { COLLECTIONS_STORAGE_KEY, DEFAULT_COLLECTION_ID, restoreCollections, storedCollections, toggleCollectionItem } from '@/lib/collections';
 
 vi.mock('@/lib/catalog-store', () => ({ loadCatalog: vi.fn(async () => {}), loadCatalogMetadata: vi.fn(async () => {}), catalog: { version: 1 } }));
 vi.mock('@/lib/mandarin', async importOriginal => {
@@ -28,6 +29,27 @@ afterEach(() => {
   vi.mocked(getVocabularySearchWords).mockReturnValue(null);
   vi.mocked(loadVocabularySearchIndex).mockReset().mockResolvedValue([]);
   vi.mocked(loadSentencePhrases).mockReset().mockResolvedValue([]);
+});
+
+it('keeps an old grouped bookmark resolvable and removes its exact stored ID when unsaved', async () => {
+  const oldId = 'cee686f7-916e-5da4-b551-04c4b231d405';
+  const primaryId = '344de6da-967d-4b73-be0e-4c50afb60628';
+  const previous = localStorage.getItem(COLLECTIONS_STORAGE_KEY);
+  const stored = toggleCollectionItem(restoreCollections(null), DEFAULT_COLLECTION_ID, oldId);
+  localStorage.setItem(COLLECTIONS_STORAGE_KEY, JSON.stringify(storedCollections(stored)));
+  let workspace: ReturnType<typeof useWorkspace> | undefined;
+  function Probe() { workspace = useWorkspace(); return null; }
+  try {
+    await act(async () => { render(<WorkspaceProvider><Probe/></WorkspaceProvider>); });
+    expect(workspace?.saved).toContain(primaryId);
+    expect(workspace?.bookmarkCollections[0]?.itemIds).toContain(oldId);
+    await act(async () => { workspace?.toggleSaved(primaryId); });
+    expect(workspace?.saved).not.toContain(primaryId);
+    expect(workspace?.bookmarkCollections[0]?.itemIds).not.toContain(oldId);
+  } finally {
+    if (previous === null) localStorage.removeItem(COLLECTIONS_STORAGE_KEY);
+    else localStorage.setItem(COLLECTIONS_STORAGE_KEY, previous);
+  }
 });
 
 it('shows all 300 loaded records rather than the 20 Start seeds before all levels are loaded', async () => {

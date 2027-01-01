@@ -20,7 +20,9 @@ export function readingsDragDelta(delta: number, start: number, size: number, vi
 /** Shared +N readings form. Exact rows and speakers are supplied by the caller; it owns
  * visibility and lazy editorial-partition loading. A bottom sheet replaces the anchored popup when its readable width
  * no longer fits, not based on device type. Neither presentation changes library history. */
-export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker, meanings = false, primary, currentReading, currentMeaning, recordReviews }: {
+export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview, speaker, meanings = false, primary, currentReading, currentMeaning, recordReviews, tile = false }: {
+  /** Card-body triggers are spans so they never nest a native button inside the card button. */
+  tile?: boolean;
   count: number; glyph: string;
   items: { reading: string; meaning: string }[];
   /** Exact section-owned partitions, already source-bound by the shared meaning adapter.
@@ -83,7 +85,7 @@ export function ReadingsPopup({ count, glyph, items, sourceItems = [], overview,
   const noun = meanings ? 'meaning' : 'reading';
   const label = `+${count} ${count === 1 ? noun : `${noun}s`}`;
   const title = meanings ? 'All meanings' : 'All readings';
-  const trigger = <Button variant="outline" size="sm" ref={triggerRef} className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onPointerDown={event => placeFrom(event.currentTarget)} onKeyDown={event => placeFrom(event.currentTarget)} onClick={event => event.stopPropagation()}>{label}</Button>;
+  const trigger = <Button asChild={tile} variant="outline" size="sm" ref={triggerRef} className="more-readings-badge" aria-label={`${title} of ${glyph}: ${label}`} onPointerDown={event => placeFrom(event.currentTarget)} onKeyDown={event => { placeFrom(event.currentTarget); if (tile && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); event.stopPropagation(); event.currentTarget.click(); } }} onClick={event => event.stopPropagation()}>{tile ? <span role="button" tabIndex={0}>{label}</span> : label}</Button>;
   // Cantonese text stays in its own entry below; classifier lists stay with their reading.
   // The overview is learner-facing too: remove classification-only index notes just like
   // card translations, without altering the original row retained in source metadata.

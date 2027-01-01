@@ -12,13 +12,16 @@ vi.mock('@tanstack/react-router', () => ({
   useNavigate: () => navigate,
   useLocation: () => ({ pathname: '/', search: {}, state: {} }),
 }));
-vi.mock('./workspace', () => ({ useWorkspace: () => ({
+vi.mock('./workspace', () => {
+  const workspace = () => ({
   items: words.filter(word => word.hanzi === '你好'), saved: [], toggleSaved: vi.fn(),
   preferences: { pinyin: true, meaning: true, gridHints: false, lessonHints: false },
   catalogVersion: 0,
   // Complete collection totals stay independent of the small Start sample/cached pool.
   vocabularySummary: { wordCount: 10996, phraseCount: 16245, seedWords: [] },
-}) }));
+  });
+  return { useOptionalWorkspace: workspace, useWorkspace: workspace };
+});
 
 import { DiscoveryReroll, DiscoveryTile } from './overview-discovery';
 
@@ -48,7 +51,7 @@ describe('Start grid character hints', () => {
 describe('Start collection totals', () => {
   it('keeps the complete word and phrase totals when only a small pool is cached', () => {
     render(<><DiscoveryTile category="word"/><DiscoveryTile category="phrase"/></>);
-    expect(screen.getByLabelText('Words: 10996 records')).toHaveTextContent('10,996');
+    expect(screen.getByLabelText('Words: 10924 records')).toHaveTextContent('10,924');
     expect(screen.getByLabelText('Phrases: 16245 records')).toHaveTextContent('16,245');
   });
 });

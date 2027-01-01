@@ -18,13 +18,15 @@ export function partitionLessonCards<T extends { associated: boolean; rank?: num
 }
 
 /** Shared section-local word grid. A full-width divider separates only mixed lists;
- * all cards retain the same fit policy and exact supplied content. */
-export function LessonEntryGrid({ cards, className = 'lesson-grid lesson-vocab-grid pinyin-characters' }: {
-  cards: readonly { key: string; associated: boolean; word?: Word | null; content: ReactNode }[]; className?: string;
+ * all cards retain the same fit policy and exact supplied content. `recordedOrder` keeps
+ * sequences (weekdays, months…) in lesson order, with no ranking or divider. */
+export function LessonEntryGrid({ cards, recordedOrder = false, className = 'lesson-grid lesson-vocab-grid pinyin-characters' }: {
+  cards: readonly { key: string; associated: boolean; word?: Word | null; content: ReactNode }[]; recordedOrder?: boolean; className?: string;
 }) {
   const { preferences, ensureWordFrequency } = useWorkspace();
   useEffect(() => { ensureWordFrequency?.(); }, [ensureWordFrequency]);
   const source = defaultWordRankSource(preferences.wordRankSource);
+  if (recordedOrder) return <LessonFitGrid className={className}>{cards.map(card => <Fragment key={card.key}>{card.content}</Fragment>)}</LessonFitGrid>;
   // Wait for the lazy frequency handoff rather than flashing the original order.
   if (!wordFrequencyStore.loaded && cards.some(card => card.associated)) {
     return <LessonFitGrid className={className}><GridCardPlaceholder/></LessonFitGrid>;
