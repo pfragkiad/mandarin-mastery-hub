@@ -8,6 +8,6 @@ export function catalogDemand(pathname: string, search: string): CatalogDemand {
   const params = new URLSearchParams(search);
   if (path === '/vocabulary') return params.has('word') ? 'ranked' : 'metadata';
   if (path === '/pinyin') return params.has('s') ? 'ranked' : 'none';
-  if (['/', '/characters', '/finder', '/collections', '/flashcards', '/drawing', '/strokes', '/pinyin/tone-pairs', '/pinyin/tone-changes'].includes(path) || path.startsWith('/lessons/')) return 'ranked';
+  if (['/', '/roadpath', '/characters', '/finder', '/collections', '/flashcards', '/drawing', '/strokes', '/pinyin/tone-pairs', '/pinyin/tone-changes'].includes(path) || path.startsWith('/lessons/')) return 'ranked';
   return 'none';
 }

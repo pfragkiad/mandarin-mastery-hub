@@ -18,6 +18,7 @@ import { Route as FlashcardsRouteImport } from './routes/flashcards'
 import { Route as PinyinRouteImport } from './routes/pinyin'
 import { Route as PreferencesRouteImport } from './routes/preferences'
 import { Route as ReferencesRouteImport } from './routes/references'
+import { Route as RoadpathRouteImport } from './routes/roadpath'
 import { Route as SettingsRouteImport } from './routes/settings'
 import { Route as StrokesRouteImport } from './routes/strokes'
 import { Route as VocabularyRouteImport } from './routes/vocabulary'
@@ -72,6 +73,11 @@ const PreferencesRoute = PreferencesRouteImport.update({
 const ReferencesRoute = ReferencesRouteImport.update({
   id: '/references',
   path: '/references',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RoadpathRoute = RoadpathRouteImport.update({
+  id: '/roadpath',
+  path: '/roadpath',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SettingsRoute = SettingsRouteImport.update({
@@ -135,6 +141,7 @@ export interface FileRoutesByFullPath {
   '/pinyin': typeof PinyinRoute
   '/preferences': typeof PreferencesRoute
   '/references': typeof ReferencesRoute
+  '/roadpath': typeof RoadpathRoute
   '/settings': typeof SettingsRoute
   '/strokes': typeof StrokesRoute
   '/vocabulary': typeof VocabularyRoute
@@ -156,6 +163,7 @@ export interface FileRoutesByTo {
   '/pinyin': typeof PinyinRoute
   '/preferences': typeof PreferencesRoute
   '/references': typeof ReferencesRoute
+  '/roadpath': typeof RoadpathRoute
   '/settings': typeof SettingsRoute
   '/strokes': typeof StrokesRoute
   '/vocabulary': typeof VocabularyRoute
@@ -178,6 +186,7 @@ export interface FileRoutesById {
   '/pinyin': typeof PinyinRoute
   '/preferences': typeof PreferencesRoute
   '/references': typeof ReferencesRoute
+  '/roadpath': typeof RoadpathRoute
   '/settings': typeof SettingsRoute
   '/strokes': typeof StrokesRoute
   '/vocabulary': typeof VocabularyRoute
@@ -201,6 +210,7 @@ export interface FileRouteTypes {
     | '/pinyin'
     | '/preferences'
     | '/references'
+    | '/roadpath'
     | '/settings'
     | '/strokes'
     | '/vocabulary'
@@ -222,6 +232,7 @@ export interface FileRouteTypes {
     | '/pinyin'
     | '/preferences'
     | '/references'
+    | '/roadpath'
     | '/settings'
     | '/strokes'
     | '/vocabulary'
@@ -243,6 +254,7 @@ export interface FileRouteTypes {
     | '/pinyin'
     | '/preferences'
     | '/references'
+    | '/roadpath'
     | '/settings'
     | '/strokes'
     | '/vocabulary'
@@ -265,6 +277,7 @@ export interface RootRouteChildren {
   PinyinRoute: typeof PinyinRoute
   PreferencesRoute: typeof PreferencesRoute
   ReferencesRoute: typeof ReferencesRoute
+  RoadpathRoute: typeof RoadpathRoute
   SettingsRoute: typeof SettingsRoute
   StrokesRoute: typeof StrokesRoute
   VocabularyRoute: typeof VocabularyRoute
@@ -340,6 +353,13 @@ declare module '@tanstack/react-router' {
       path: '/references'
       fullPath: '/references'
       preLoaderRoute: typeof ReferencesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/roadpath': {
+      id: '/roadpath'
+      path: '/roadpath'
+      fullPath: '/roadpath'
+      preLoaderRoute: typeof RoadpathRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/settings': {
@@ -425,6 +445,7 @@ const rootRouteChildren: RootRouteChildren = {
   PinyinRoute: PinyinRoute,
   PreferencesRoute: PreferencesRoute,
   ReferencesRoute: ReferencesRoute,
+  RoadpathRoute: RoadpathRoute,
   SettingsRoute: SettingsRoute,
   StrokesRoute: StrokesRoute,
   VocabularyRoute: VocabularyRoute,

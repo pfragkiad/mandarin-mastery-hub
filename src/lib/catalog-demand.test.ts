@@ -5,7 +5,7 @@ it.each(['/preferences', '/lessons', '/pinyin', '/pinyin/tone-quiz', '/pinyin/so
   expect(catalogDemand(path, '')).toBe('none');
 });
 
-it.each(['/', '/characters', '/finder', '/collections', '/flashcards', '/drawing', '/strokes', '/lessons/char-6B21', '/pinyin/tone-pairs', '/pinyin/tone-changes'])('keeps full rank pools on %s', path => {
+it.each(['/', '/roadpath', '/characters', '/finder', '/collections', '/flashcards', '/drawing', '/strokes', '/lessons/char-6B21', '/pinyin/tone-pairs', '/pinyin/tone-changes'])('keeps full rank pools on %s', path => {
   expect(catalogDemand(path, '')).toBe('ranked');
 });
 

@@ -42,6 +42,7 @@ describe('phone tab bar', () => {
   });
   it('Start has its own tab, Preferences sits under More, Practice claims no tab', () => {
     expect(phoneTabFor('/')).toBe('start');
+    expect(phoneTabFor('/roadpath')).toBe('start');
     expect(phoneTabFor('/preferences')).toBe('more');
     expect(phoneTabFor('/lessons')).toBe('lessons');
     expect(phoneTabFor('/lessons/char-6B21')).toBe('lessons');
