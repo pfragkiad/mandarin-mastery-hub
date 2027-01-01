@@ -16,7 +16,7 @@ const vocabularySections = [{ label: 'Words', tab: 'word' }, { label: 'Idioms', 
 // glyph, so it sits under Glyphs in the side menu, the header dropdown and the phone tab
 // bar. It is not a catalogue tab, so it keeps its own route and never a `tab` value.
 const finderSection = { key: 'finder', label: 'Hanzi finder', to: '/finder' } as const;
-import { Grid3x3, AudioWaveform, ArrowRightLeft, LayoutGrid, BookOpen, BookText, Settings, Gamepad2, Library, ArrowUpRight, ChevronRight, X, Search, CircleHelp, ArrowRight, Sun, Moon, AudioLines, PanelLeftClose, PanelLeftOpen, MoreHorizontal, Bookmark } from 'lucide-react';
+import { Grid3x3, AudioWaveform, ArrowRightLeft, LayoutGrid, BookOpen, BookText, Settings, Gamepad2, Library, ArrowUpRight, ChevronRight, X, Search, CircleHelp, ArrowRight, Sun, Moon, AudioLines, PanelLeftClose, PanelLeftOpen, MoreHorizontal, Bookmark, Milestone } from 'lucide-react';
 import { sectionIcons } from '@/lib/section-icons';
 import { NAV_EXPANDED_KEY, NAV_PHONE_MAX, navModeFor, navSizeFor, phoneTabFor, readNavExpanded, type NavSize, type PhoneTab } from '@/lib/nav-layout';
 import { Button } from '@/components/ui/button';
@@ -34,7 +34,7 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 // small uppercase heading; the icon strip draws it as a thin line.
 // `games` marks a game family: its sub-items are that family's games, and it is
 // the current item on any of those game pages.
-type NavItem = { key: string; to: '/' | '/characters' | '/vocabulary' | GameEntry['to'] | '/pinyin' | '/lessons' | '/collections'; name: string; icon: GameIcon; games?: GameEntry[] };
+type NavItem = { key: string; to: '/' | '/characters' | '/vocabulary' | GameEntry['to'] | '/pinyin' | '/lessons' | '/collections' | '/roadpath'; name: string; icon: GameIcon; games?: GameEntry[] };
 // Pinyin sounds pages, in menu order; each is its own route and the header dropdown switches them.
 const pinyinSoundPages = [
   { key: 'chart', label: 'Sound chart', to: '/pinyin', icon: Grid3x3 },
@@ -49,7 +49,7 @@ const navSections: { label: string | null; divided?: boolean; items: NavItem[] }
     { key: 'pinyin-games', to: PINYIN_GAMES[0]!.to, name: 'Pinyin games', icon: PinyinGamesIcon, games: PINYIN_GAMES },
   ] },
   // Collections manages the workspace, independently of the games that use it.
-  { label: null, divided: true, items: [{ key: 'lessons', to: '/lessons', name: 'Lessons', icon: BookText }, { key: 'collections', to: '/collections', name: 'Collections', icon: Bookmark }] },
+  { label: null, divided: true, items: [{ key: 'roadpath', to: '/roadpath', name: 'Mastery path', icon: Milestone }, { key: 'lessons', to: '/lessons', name: 'Lessons', icon: BookText }, { key: 'collections', to: '/collections', name: 'Collections', icon: Bookmark }] },
 ];
 const navigation = navSections.flatMap(section => section.items);
 // Preferences lives in the menu's bottom row (beside the shrink/expand button, under
@@ -182,8 +182,8 @@ export function TutorShell({ children }: { children: React.ReactNode }) {
           : n.key === 'pinyin' ? pinyinSoundPages.map(p => ({ key: p.key, label: p.label, to: p.to, active: currentSoundPage?.key === p.key, icon: p.icon, cls: 'nav-sub-tab' }))
           : n.games ? n.games.map(g => ({ key: g.key, label: g.label, to: g.to, active: currentGame?.key === g.key, icon: g.icon, cls: 'nav-sub-game' }))
           : null;
-        // A game family owns its own game pages; Pinyin sounds owns its three pages; Lessons owns every lesson page; Start owns Roadpath, its second page.
-        const selected = n.games ? Boolean(currentGame && n.games.includes(currentGame)) : n.key === 'pinyin' ? Boolean(currentSoundPage) : n.to === '/lessons' ? path === '/lessons' || path.startsWith('/lessons/') : path === n.to || (n.to === '/characters' && path === '/finder') || (n.to === '/' && path === '/roadpath');
+        // A game family owns its own game pages; Pinyin sounds owns its three pages; Lessons owns every lesson page; Mastery path owns Roadpath independently of Start.
+        const selected = n.games ? Boolean(currentGame && n.games.includes(currentGame)) : n.key === 'pinyin' ? Boolean(currentSoundPage) : n.to === '/lessons' ? path === '/lessons' || path.startsWith('/lessons/') : path === n.to || (n.to === '/characters' && path === '/finder');
         return <NavGroup key={n.key} id={n.key} name={n.name} to={n.to} icon={n.icon} selected={selected} subs={subs} folded={foldNav && !selected} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={flyout === n.key} onOpenChange={open => setFlyout(current => open ? n.key : current === n.key ? null : current)}/>;
         })}</div>)}</nav>
       <div className="sidebar-bottom"><Button variant="ghost" onClick={() => setHelp(true)} className="help-link" title="About this workspace"><CircleHelp /><span>A little guidance</span><ArrowUpRight size={14}/></Button><div className="sidebar-bottom-row"><NavGroup id="settings" name={settingsItem.name} to={settingsItem.to} icon={settingsItem.icon} selected={path === settingsItem.to} subs={null} rail={navMode === 'rail'} onNavigate={() => setMobileOpen(false)} open={false} onOpenChange={() => setFlyout(null)}/>{navSize === 'wide' && (expanded
