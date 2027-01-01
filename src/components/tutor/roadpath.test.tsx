@@ -20,6 +20,8 @@ afterEach(cleanup);
 
 it('shows five ordered milestones with cumulative links and additional-rank practice for 2B and 3B', () => {
   render(<RoadpathPage search={{}} onSearch={() => {}}/>);
+  expect(screen.getByText(/over 10,000 characters, roughly 2,000 components/)).toHaveTextContent('214 Kangxi radicals');
+  expect(screen.getByText(/over 10,000 characters, roughly 2,000 components/)).toHaveTextContent('including graphical forms');
   const ladder = screen.getByRole('region', { name: 'THE MILESTONE LADDER' });
   const cards = within(ladder).getAllByRole('link');
   expect(cards.map(card => card.getAttribute('aria-label')?.match(/^Stage (\w+)/)?.[1]))

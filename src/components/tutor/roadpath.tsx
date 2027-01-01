@@ -38,6 +38,7 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
       <Link to="/" className="roadpath-back"><ArrowLeft aria-hidden="true"/>Start</Link>
       <div className="eyebrow">ROADPATH</div>
       <h1>The mastery path</h1>
+      <p>Our library contains over 10,000 characters, roughly 2,000 components (including graphical forms), and 214 Kangxi radicals. Many characters and components are rare, so you do not need to learn them all to start reading: the most frequent provide a useful foundation. Understanding words and context matters too.</p>
       <p>Build a foundation with 100 radicals, 300 components and 1,000 characters, then add 200 components and 1,000 characters to reach 500 components and 2,000 characters in total.</p>
     </header>
 
