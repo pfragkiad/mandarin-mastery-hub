@@ -1,7 +1,7 @@
 import { act, cleanup, render, screen } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
 import type { Word } from '@/lib/mandarin';
-import { loadVocabularyRecords } from '@/lib/mandarin';
+import { loadVocabularyRecords, words } from '@/lib/mandarin';
 import { VocabularyRecord } from './vocabulary-record';
 
 const state = vi.hoisted(() => ({ items: [] as Word[], ensure: vi.fn() }));
@@ -31,6 +31,27 @@ it('never requests another part for a full record or a source-only lesson captio
   view.rerender(<VocabularyRecord word={null}>{() => <p>Lesson caption</p>}</VocabularyRecord>);
   expect(screen.getByText('Lesson caption')).toBeInTheDocument();
   expect(loadVocabularyRecords).not.toHaveBeenCalled();
+});
+
+it('hydrates a retained related-ID descriptor into its reviewed primary card', async () => {
+  const primary = words.find(word => word.id === '344de6da-967d-4b73-be0e-4c50afb60628')!;
+  const related = words.find(word => word.id === 'cee686f7-916e-5da4-b551-04c4b231d405')!;
+  const pendingRelated: Word = { ...related, browseOnly: true, audio: null };
+  let release!: () => void;
+  vi.mocked(loadVocabularyRecords).mockReturnValue(new Promise(resolve => {
+    release = () => resolve([primary, related]);
+  }));
+  state.items = [{ ...primary, browseOnly: true }, pendingRelated];
+  const contents = vi.fn((word: Word | null) => <p>{word?.meaning}</p>);
+  const tree = () => <VocabularyRecord word={pendingRelated}>{contents}</VocabularyRecord>;
+  const view = render(tree());
+  expect(contents).not.toHaveBeenCalled();
+  expect(state.ensure).toHaveBeenCalledWith([related.id]);
+  await act(async () => { state.items = [primary, related]; release(); view.rerender(tree()); });
+  expect(contents).toHaveBeenLastCalledWith(expect.objectContaining({
+    id: primary.id, groupedSources: [related], audio: primary.audio,
+  }));
+  expect(screen.getByText(/to not be/)).toBeInTheDocument();
 });
 
 it('offers a retry instead of presenting a failed descriptor as a complete record', async () => {

@@ -107,7 +107,7 @@ describe('topic-lesson words and Vocabulary records', () => {
         expect(item.topic_ids).toEqual(entry.studyMetadata?.topicIds);
         expect(item.primary_subtopic_id).toBe(entry.studyMetadata?.primarySubtopicId);
         expect(item.subtopic_ids).toEqual(entry.studyMetadata?.subtopicIds);
-        expect(item.examples.map(ex => [ex.hanzi, ex.pinyin, ex.english, ex.style, ex.register])).toEqual(
+        expect(item.examples.map(ex => [ex.hanzi, ex.pinyin, ex.english, ex.style, ex.register]), `${summary.id}: ${entry.id} ${item.hanzi}`).toEqual(
           entry.examples.map(ex => [ex.simplified, ex.pinyinDisplay, ex.english, ex.style, ex.register]));
         checked += item.examples.length;
       }

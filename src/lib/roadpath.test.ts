@@ -5,7 +5,8 @@ import { parseRankRange } from './rank-range';
 import { ROAD_STAGES, roadCompounds, roadCoverage, roadDrawingSearch, roadExamples, roadFlashcardSearch, roadHomophones, roadLibrarySearch, roadSharedPart } from './roadpath';
 import { roadpathSearch } from './roadpath-search';
 import { hydrateUsageOrder, usageOrder } from './usage-frequency';
-import type { Word } from './mandarin';
+import { words, type Word } from './mandarin';
+import { groupVocabularyWords } from './vocabulary-groups';
 
 const usage = JSON.parse(readFileSync('public/data/usage-order.json', 'utf8'));
 beforeAll(() => { hydrateUsageOrder(usage); });
@@ -51,6 +52,17 @@ describe('roadpath recorded figures', () => {
 });
 
 describe('roadpath bridges', () => {
+  it('keeps reviewed identities and meanings stable when compact search gives way to full records', () => {
+    const primary = words.find(word => word.id === '344de6da-967d-4b73-be0e-4c50afb60628')!;
+    const related = words.find(word => word.id === 'cee686f7-916e-5da4-b551-04c4b231d405')!;
+    const full = [primary, related];
+    const compact = full.map(word => ({ ...word, browseOnly: true as const }));
+    const shown = roadCompounds('没', full, false, 6);
+    expect(shown.map(word => word.id)).toEqual([primary.id]);
+    expect(shown[0]?.meaning).toContain('to not be');
+    expect(roadCompounds('没', groupVocabularyWords(compact), false, 6).map(word => [word.id, word.meaning]))
+      .toEqual(shown.map(word => [word.id, word.meaning]));
+  });
   it('lists shì characters whose main reading is that sound', () => {
     const found = roadHomophones('shi', 4, false, 10);
     expect(found.slice(0, 2).map(entry => entry.hanzi)).toEqual(['是', '事']);

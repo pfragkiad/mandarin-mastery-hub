@@ -1,8 +1,10 @@
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest';
 import type { ReactNode } from 'react';
 import { words } from '@/lib/mandarin';
 import { detailTrail, soundTrail } from '@/lib/detail-trail';
+import { readFileSync } from 'node:fs';
+import { hydrateUsageOrder } from '@/lib/usage-frequency';
 
 // Exercise Start's real WordCard and shared hint popup with library hints off;
 // router navigation is observed so a glyph click cannot accidentally open Details.
@@ -16,7 +18,7 @@ vi.mock('./workspace', () => {
   const workspace = () => ({
   items: words.filter(word => word.hanzi === '你好'), saved: [], toggleSaved: vi.fn(),
   preferences: { pinyin: true, meaning: true, gridHints: false, lessonHints: false },
-  catalogVersion: 0,
+  catalogVersion: 1, vocabularyReady: true,
   // Complete collection totals stay independent of the small Start sample/cached pool.
   vocabularySummary: { wordCount: 10996, phraseCount: 16245, seedWords: [] },
   });
@@ -24,6 +26,9 @@ vi.mock('./workspace', () => {
 });
 
 import { DiscoveryReroll, DiscoveryTile } from './overview-discovery';
+
+// Hint rows wait for the ranked catalogue under D2; this fixture represents that settled state.
+beforeAll(() => hydrateUsageOrder(JSON.parse(readFileSync('public/data/usage-order.json', 'utf8'))));
 
 afterEach(() => { cleanup(); navigate.mockClear(); detailTrail.clear(); soundTrail.clear(); });
 
@@ -42,9 +47,9 @@ describe('Start grid character hints', () => {
     render(<DiscoveryTile category="word"/>);
     fireEvent.click(screen.getByRole('button', { name: '你: quick card' }));
     const dialog = screen.getByRole('dialog', { name: 'Quick card for 你' });
-    const row = Array.from(dialog.querySelectorAll<HTMLElement>('.lesson-hint-word'))
-      .find(card => card.querySelector('.lesson-hint-word-label > span:first-child')?.textContent === 'In the word');
-    expect(row?.querySelector('.hsk-level-pill')?.textContent).toBe('HSK L1/#147');
+    const pill = within(dialog).getByText('HSK L1/#147');
+    expect(pill).toHaveClass('hsk-level-pill');
+    expect(pill.closest('.lesson-hint-word')).toHaveTextContent('In the word');
   });
 });
 

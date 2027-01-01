@@ -21,6 +21,7 @@ import { toneMark, type Tone } from './pinyin-guide';
 import { formatRankRange } from './rank-range';
 import { syllableCharacters } from './syllable-characters';
 import { scopeFor, usageGroups, usageOrder, usageRank } from './usage-frequency';
+import { groupVocabularyWords } from './vocabulary-groups';
 
 export type RoadKind = 'Radicals' | 'Components' | 'Characters';
 export type RoadTier = { min: number; max: number; label: string; note: string };
@@ -158,7 +159,7 @@ export function roadSharedPart(part: string, includeTraditional: boolean, limit:
  *  unlevelled last, recorded order within a level. Exact headwords only (characterWords). */
 export function roadCompounds(seed: string, items: Word[], includeTraditional: boolean, limit: number): Word[] {
   const level = (word: Word) => word.entry?.hskLevel ?? Infinity;
-  return characterWords(seed, items, includeTraditional)
+  return characterWords(seed, groupVocabularyWords(items), includeTraditional)
     .filter(word => Array.from(word.hanzi).length > 1)
     .map((word, index) => ({ word, index }))
     .sort((a, b) => (level(a.word) === level(b.word) ? a.index - b.index : level(a.word) < level(b.word) ? -1 : 1))
