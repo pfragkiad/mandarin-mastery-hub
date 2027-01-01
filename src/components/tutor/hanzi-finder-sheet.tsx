@@ -19,7 +19,7 @@ export function HanziFinderSheet({ onClose, back, onBack, children }: {
 }) {
   const resize = useDetailSheetResize('tutor-finder-window-width');
   return <Dialog modal open onOpenChange={open => { if (!open) onClose(); }}>
-    <DialogPortal><DialogOverlay/><DialogPrimitive.Content ref={resize.sheet} className="detail-sheet finder-sheet"
+    <DialogPortal><DialogOverlay className="detail-sheet-overlay"/><DialogPrimitive.Content ref={resize.sheet} className="detail-sheet finder-sheet"
       style={resize.width === null ? undefined : { ['--detail-sheet-width' as string]: `${resize.width}px` }}
       onInteractOutside={event => event.preventDefault()}>
       <DialogTitle className="sr-only">Hanzi finder</DialogTitle>
