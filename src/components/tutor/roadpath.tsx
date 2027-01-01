@@ -16,6 +16,13 @@ import { ROAD_SOUND_DEFAULT_TONE, ROAD_SOUND_PARTS, ROAD_WORD_SEEDS, type Roadpa
 /** Example glyphs listed per tier: one row of chips on a wide page. */
 const TIER_EXAMPLES = 10;
 
+/** Existing identity inks also distinguish each stage's numeric prose; source wording stays intact. */
+const ROAD_COUNT_INK = { Radicals: 'text-(--hsk-id)', Components: 'text-(--component-card-ink)', Characters: 'text-primary' } as const;
+function roadNumberText(text: string, kind: RoadKind) {
+  return text.split(/(\d[\d,]*(?:\s+(?:historical Kangxi radicals|recurring components|radicals|components|characters))?)/gi)
+    .map((part, index) => index % 2 ? <strong key={index} className={ROAD_COUNT_INK[kind]}>{part}</strong> : part);
+}
+
 /**
  * Roadpath: the second start page (/roadpath, opened from Start's hero). It lays the library out
  * as five milestones — 100 radicals, 300 components, 1,000 characters, 500 components and
@@ -38,8 +45,8 @@ export function RoadpathPage({ search, onSearch }: { search: RoadpathSearch; onS
       <Link to="/" className="roadpath-back"><ArrowLeft aria-hidden="true"/>Start</Link>
       <div className="eyebrow">ROADPATH</div>
       <h1>The mastery path</h1>
-      <p>Our library contains over <strong className="text-primary">10,000 characters</strong>, roughly <strong className="text-foreground">2,000 components</strong> (including graphical forms), and <strong className="text-(--hsk-id)">214 Kangxi radicals</strong>. Many characters and components are rare, so you do not need to learn them all to start reading: the most frequent provide a useful foundation. Understanding words and context matters too.</p>
-      <p>Build a foundation with <strong className="text-(--hsk-id)">100 radicals</strong>, <strong className="text-foreground">300 components</strong> and <strong className="text-primary">1,000 characters</strong>, then add <strong className="text-foreground">200 components</strong> and <strong className="text-primary">1,000 characters</strong> to reach <strong className="text-foreground">500 components</strong> and <strong className="text-primary">2,000 characters</strong> in total.</p>
+      <p>Our library contains over <strong className="text-primary">10,000 characters</strong>, roughly <strong className="text-(--component-card-ink)">2,000 components</strong> (including graphical forms), and <strong className="text-(--hsk-id)">214 Kangxi radicals</strong>. Many characters and components are rare, so you do not need to learn them all to start reading: the most frequent provide a useful foundation. Understanding words and context matters too.</p>
+      <p>Build a foundation with <strong className="text-(--hsk-id)">100 radicals</strong>, <strong className="text-(--component-card-ink)">300 components</strong> and <strong className="text-primary">1,000 characters</strong>, then add <strong className="text-(--component-card-ink)">200 components</strong> and <strong className="text-primary">1,000 characters</strong> to reach <strong className="text-(--component-card-ink)">500 components</strong> and <strong className="text-primary">2,000 characters</strong> in total.</p>
     </header>
 
     <MilestoneLadder/>
@@ -108,9 +115,9 @@ function MilestoneCard({ stage }: { stage: RoadStage }) {
   return <Link to="/characters" search={roadLibrarySearch(stage.kind, 1, stage.goal)} className="roadpath-milestone"
     title={`Open ${stage.unit} ranked 1–${count} in Glyphs`} aria-label={`Stage ${stage.number}, ${stage.title}: ${additional ? `${additional} additional ${stage.unit}, ${count} total; ` : ''}open ${stage.unit} ranked 1 to ${count} in Glyphs`}>
     <span className="roadpath-milestone-stage"><span className="roadpath-milestone-number">{stage.number}</span>Stage {stage.number}</span>
-    <span className="roadpath-milestone-count"><strong>{additional ? `+${additional}` : count}</strong><span><Icon aria-hidden="true"/>{stage.unit}</span></span>
+    <span className={`roadpath-milestone-count ${ROAD_COUNT_INK[stage.kind]}`}><strong>{additional ? `+${additional}` : count}</strong><span><Icon aria-hidden="true"/>{stage.unit}</span></span>
     <span className="roadpath-milestone-title">{stage.title}</span>
-    <span className="roadpath-milestone-summary">{stage.summary}</span>
+    <span className="roadpath-milestone-summary">{roadNumberText(stage.summary, stage.kind)}</span>
     <span className="roadpath-milestone-coverage">
       <span className="roadpath-meter" aria-hidden="true"><span style={{ width: `${coverage.percent ?? 0}%` }}/></span>
       <span className="roadpath-milestone-figure"><strong>{coverage.text}</strong> {ROAD_COVERAGE_UNIT[stage.kind]}</span>
@@ -139,12 +146,12 @@ function StageSection({ stage }: { stage: RoadStage }) {
       <div>
         <div className="roadpath-stage-range">Stage {stage.number} · {stage.range} · {stage.phase}</div>
         <h2 id={`${stageAnchor(stage)}-title`}>{stage.title}</h2>
-        <p>{stage.intro}</p>
+        <p>{roadNumberText(stage.intro, stage.kind)}</p>
       </div>
     </header>
     <div className="roadpath-tiers">{stage.tiers.map(tier => <TierRow key={tier.label} kind={stage.kind} tier={tier} destinations={destinations}/>)}</div>
     <div className="roadpath-stage-foot">
-      <p className="roadpath-stage-milestone"><Flag aria-hidden="true"/><span><strong>The milestone.</strong> {stage.milestone}</span></p>
+      <p className="roadpath-stage-milestone"><Flag aria-hidden="true"/><span><strong>The milestone.</strong> {roadNumberText(stage.milestone, stage.kind)}</span></p>
       <div className="roadpath-stage-actions" role="group" aria-label={`Study stage ${stage.number}`}>
         <Link to="/characters" search={roadLibrarySearch(stage.kind, range.min, range.max)} className="roadpath-action is-primary"><Library aria-hidden="true"/>Browse this stage</Link>
         {flashcards && <Link to="/flashcards" search={roadFlashcardSearch(stage.kind, range.min, range.max)} className="roadpath-action"><flashcards.icon aria-hidden="true"/>{flashcards.label}</Link>}

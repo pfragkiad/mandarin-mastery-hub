@@ -8493,7 +8493,7 @@ html:root .own-entry-row-actions > button:hover { color: var(--foreground); }
 .roadpath-milestone-stage { display: flex; align-items: center; gap: 9px; color: var(--muted-foreground); font-size: 12px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; }
 .roadpath-milestone-number { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--primary); color: var(--primary-foreground); font-size: 13px; letter-spacing: 0; }
 .roadpath-milestone-count { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 4px; }
-.roadpath-milestone-count > strong { font-family: var(--font-display); font-size: clamp(38px, 3.4vw, 52px); font-weight: 500; line-height: 1; letter-spacing: -.015em; color: var(--primary); }
+.roadpath-milestone-count > strong { font-family: var(--font-display); font-size: clamp(38px, 3.4vw, 52px); font-weight: 700; line-height: 1; letter-spacing: -.015em; }
 .roadpath-milestone-count > span { display: inline-flex; align-items: center; gap: 6px; font-size: 16px; font-weight: 500; }
 .roadpath-milestone-count svg { width: 16px; height: 16px; color: var(--muted-foreground); }
 .roadpath-milestone-title { font-family: var(--font-display); font-size: 21px; line-height: 1.25; }
