@@ -91,7 +91,7 @@ function DictionaryExamples({ value, wordIndex }: { value: NonNullable<ReturnTyp
     <span className="dictionary-example-heading">{(() => {
       const linked = wordIndex ? resolveMeaningWord(wordIndex, example.hanzi.split(/\s*[|/]\s*/u), example.reading) : null;
       return linked ? <MeaningWordLink word={linked} text={example.hanzi} className="dictionary-example-hanzi"/> : <span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span>;
-    })()}<MeaningReading reading={example.reading} glyph={example.spoken} stacked/></span>
+    })()}<MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
     <span lang="en" className="dictionary-example-translation">{example.translation}</span>
   </span>)}</span></span>;
 }

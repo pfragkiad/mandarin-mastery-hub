@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from "vitest";
 import { MeaningText, MeaningHanziHidden, maskMeaningHanzi, withoutRepeatedMeaningReading } from "./meaning-text";
 
 // Isolate playback hooks while checking the exact written-form/reading binding.
-vi.mock("./meaning-reading", () => ({ MeaningReading: ({ reading, glyph }: { reading: string; glyph: string }) => <span aria-label={`Listen to ${glyph} ${reading}`}>{reading}</span> }));
+vi.mock("./meaning-reading", () => ({ MeaningReading: ({ reading, glyph, bare = false, stacked = false }: { reading: string; glyph: string; bare?: boolean; stacked?: boolean }) => <span aria-label={`Listen to ${glyph} ${reading}`} className={stacked ? 'example-pinyin-row' : undefined}>{bare ? reading : `(${reading})`}</span> }));
 
 describe('hidden-answer translations', () => {
   it('masks Hanzi runs while retaining English, pinyin and punctuation', () => {
@@ -155,6 +155,14 @@ describe("structured references inside meanings", () => {
     expect(html).toContain('dictionary-example-translation">chair</span>');
     expect(html).toContain('noun suffix, as in');
     expect(html).not.toContain('&quot;chair&quot;');
+  });
+
+  it("puts bare pinyin below the Hanzi in a structured small card", () => {
+    const html = renderToStaticMarkup(<MeaningText text='noun suffix, as in 椅子 (yǐ zi) "chair"' stackExamples/>);
+    expect(html).toContain('class="example-pinyin-row"');
+    expect(html).toContain('>yǐ zi</span>');
+    expect(html).not.toContain('(yǐ zi)');
+    expect(html.indexOf('dictionary-example-hanzi">椅子</span>')).toBeLessThan(html.indexOf('>yǐ zi</span>'));
   });
 
   it("keeps category styling and translation-internal context in structured examples", () => {

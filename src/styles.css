@@ -7541,15 +7541,15 @@ html:root .reading-classifier .translation-qualifier.word-hsk-id { display: inli
 html:root .translation-qualifier.translation-qualifier .tile-speaker { width: 18px; min-width: 18px; height: 18px; margin: 0 0 0 3px; padding: 0; border: 0; background: none; vertical-align: middle; }
 html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucide-volume-2 { width: 13px; height: 13px; }
 
-/* Structured dictionary examples in readings forms: Hanzi + pinyin/audio, translation below.
-   The pronunciation row and speaker retain the shared spacing and sizing policy. */
+/* Structured dictionary examples in readings forms: slightly larger Hanzi, then bare
+   pinyin with the standard bordered audio group, then the translation below. */
 .dictionary-example-sense { display: block; font-style: normal; }
 .meaning-parenthetical, .dictionary-example-lead { color: var(--muted-foreground); font-style: normal; }
 .dictionary-example-list { display: grid; gap: 10px; min-width: 0; margin-top: 8px; }
 /* Each recorded Hanzi/reading/translation unit uses the shared small-card border. */
 .dictionary-example { display: grid; gap: 2px; min-width: 0; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
-.dictionary-example-heading { display: flex; flex-wrap: wrap; align-items: center; gap: var(--pronunciation-group-gap); min-width: 0; }
-.dictionary-example-hanzi { font-family: var(--font-hanzi); font-size: 1.5em; font-style: normal; line-height: 1.4; }
+.dictionary-example-heading { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 2px; min-width: 0; }
+.dictionary-example-hanzi { font-family: var(--font-hanzi); font-size: 1.65em; font-style: normal; line-height: 1.4; }
 html:root .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; column-gap: var(--pronunciation-group-gap); min-width: 0; font-style: normal; }
 .dictionary-example-heading .meaning-reading-control { display: inline-flex; align-items: center; }
 .dictionary-example-translation { min-width: 0; overflow-wrap: anywhere; }
