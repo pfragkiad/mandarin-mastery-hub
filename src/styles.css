@@ -7547,7 +7547,11 @@ html:root .translation-qualifier.translation-qualifier .tile-speaker > svg.lucid
 .meaning-parenthetical, .dictionary-example-lead { color: var(--muted-foreground); font-style: normal; }
 .dictionary-example-list { display: grid; gap: 10px; min-width: 0; margin-top: 8px; }
 /* Each recorded Hanzi/reading/translation unit uses the shared small-card border. */
-.dictionary-example { display: grid; gap: 2px; min-width: 0; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
+.dictionary-example { position: relative; display: grid; gap: 2px; min-width: 0; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--control-radius); background: var(--card); }
+/* Placement only: the shared small-card Open chevron sits at the right edge, centred
+   on the example card. Reserve its column without changing the common control itself. */
+.dictionary-example:has(> .small-card-target) { padding-right: calc(10px + 32px + var(--small-card-edge-gap)); }
+.dictionary-example > .small-card-target { position: absolute; right: var(--small-card-edge-gap); top: 50%; transform: translateY(-50%); margin: 0; }
 .dictionary-example-heading { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 2px; min-width: 0; }
 .dictionary-example-hanzi { font-family: var(--font-hanzi); font-size: 1.65em; font-style: normal; line-height: 1.4; }
 html:root .meaning-reading.example-pinyin-row { display: inline-flex; align-items: center; column-gap: var(--pronunciation-group-gap); min-width: 0; font-style: normal; }

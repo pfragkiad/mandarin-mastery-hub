@@ -1,7 +1,11 @@
 import { vocabularyData } from '@/lib/data-contract';
+import { vocabularyKind } from '@/lib/mandarin';
+import { openDetailsHint } from '@/lib/tile-hints';
+import { Link } from '@tanstack/react-router';
 import { parsePinyin, toneMark } from '@/lib/pinyin-guide';
 import { MeaningReading } from './meaning-reading';
 import { MeaningWordLink } from './meaning-word-link';
+import { CardDetailsAction } from './record-card-footer';
 import { useOptionalWorkspace } from './workspace';
 import { createContext, Fragment, useContext, useEffect, useMemo, type ReactNode } from 'react';
 import { isCantoneseUsage, pronunciationNote } from '@/lib/translation-senses';
@@ -85,15 +89,26 @@ export function stackedDictionaryExamples(text: string): { lead: string; example
   return /^\s*\)?$/.test(tail) ? { lead: text.slice(0, first.index), examples, tail } : null;
 }
 
-/** Shared structured example presentation; the source reading owns its independent audio. */
+/** Shared structured example presentation; the source reading owns its independent audio.
+ * Exact word matches open through the common small-card chevron. The Hanzi stays inert so
+ * a reading card never navigates accidentally while the learner is selecting or copying it. */
 function DictionaryExamples({ value, wordIndex }: { value: NonNullable<ReturnType<typeof stackedDictionaryExamples>>; wordIndex: MeaningWordIndex | null }) {
-  return <span className="dictionary-example-sense"><span className="dictionary-example-lead"><MeaningText text={value.tail.trim() === ')' ? value.lead.replace(/^[（(]/u, '') : value.lead} notes/></span><span className="dictionary-example-list">{value.examples.map(example => <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
-    <span className="dictionary-example-heading">{(() => {
+  return <span className="dictionary-example-sense">
+    <span className="dictionary-example-lead"><MeaningText text={value.tail.trim() === ')' ? value.lead.replace(/^[（(]/u, '') : value.lead} notes/></span>
+    <span className="dictionary-example-list">{value.examples.map(example => {
       const linked = wordIndex ? resolveMeaningWord(wordIndex, example.hanzi.split(/\s*[|/]\s*/u), example.reading) : null;
-      return linked ? <MeaningWordLink word={linked} text={example.hanzi} className="dictionary-example-hanzi"/> : <span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span>;
-    })()}<MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/></span>
-    <span lang="en" className="dictionary-example-translation">{example.translation}</span>
-  </span>)}</span></span>;
+      const kind = linked ? vocabularyKind(linked) : null;
+      const hint = linked && kind ? openDetailsHint(linked.hanzi, kind) : '';
+      return <span className="dictionary-example" key={`${example.hanzi}-${example.reading}`}>
+        <span className="dictionary-example-heading">
+          <span lang="zh-CN" className="dictionary-example-hanzi">{example.hanzi}</span>
+          <MeaningReading reading={example.reading} glyph={example.spoken} stacked bare/>
+        </span>
+        <span lang="en" className="dictionary-example-translation">{example.translation}</span>
+        {linked && kind && <CardDetailsAction hanzi={linked.hanzi} className="small-card-target" renderLink={content => <Link to="/vocabulary" search={{ tab: kind, word: linked.id }} resetScroll={false} title={hint} aria-label={hint}>{content}</Link>}/>}
+      </span>;
+    })}</span>
+  </span>;
 }
 
 /** Compatibility splitter backed by the policy used by the renderer and audit. */
